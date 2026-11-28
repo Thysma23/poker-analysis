@@ -1,0 +1,3371 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCKYA1F9RZH9CG5KZ5654DK
+Date & Time: 2026-06-05 19:25:13 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 70
+Blinds: 350/700
+Total Pot: 6015
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (44498, €5.00 bounty) [SB]
+Seat 2: LaBikette (50094, €6.00 bounty) [BB]
+Seat 3: mika34 (19426, €5.00 bounty)
+Seat 4: l_animal (1189, €6.00 bounty) [Hero]
+Seat 5: Kingirls (86081, €6.00 bounty)
+Seat 6: NiCKOPeL (58712, €7.40 bounty) [BTN]
+*** HOLE CARDS ***
+LaBikette: [Tc Jd]
+l_animal: [4c Ks]
+*** PRE-FLOP ***
+19:25:13 - ouaksss: Posts Ante 70
+19:25:13 - LaBikette: Posts Ante 70
+19:25:13 - mika34: Posts Ante 70
+19:25:13 - l_animal: Posts Ante 70
+19:25:13 - Kingirls: Posts Ante 70
+19:25:13 - NiCKOPeL: Posts Ante 70
+19:25:13 - ouaksss: Posts SB 350
+19:25:13 - LaBikette: Posts BB 700
+19:25:15 - mika34: Folds
+19:25:19 - l_animal: Raises to 1119 and is all-in
+19:25:21 - Kingirls: Calls 1119
+19:25:23 - NiCKOPeL: Calls 1119
+19:25:24 - ouaksss: Calls 769
+19:25:26 - LaBikette: Calls 419
+*** FLOP *** [Js Jc 3c]
+19:25:34 - ouaksss: Checks
+19:25:35 - LaBikette: Checks
+19:25:41 - Kingirls: Checks
+19:25:44 - NiCKOPeL: Checks
+*** TURN *** [Js Jc 3c 7c]
+19:25:47 - ouaksss: Checks
+19:25:48 - LaBikette: Bets 3909
+19:25:50 - Kingirls: Folds
+19:25:50 - NiCKOPeL: Folds
+19:25:52 - ouaksss: Folds
+*** RIVER *** [Js Jc 3c 7c 6d]
+*** SHOWDOWN ***
+LaBikette shows [Tc Jd] (Three of a Kind) [Js Jd Jc Tc 7c]
+l_animal shows [4c Ks] (Pair) [Js Jc Ks 7c 6d]
+*** SUMMARY ***
+LaBikette wins main pot of 6015
+l_animal finished 585th
+LaBikette wins €3.00 for eliminating l_animal (x1), LaBikette own bounty increases from €6.00 to €9.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCKWS4T66QMX7YP0DKVCQJ1
+Date & Time: 2026-06-05 19:24:23 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 70
+Blinds: 350/700
+Total Pot: 8238
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (40064, €5.00 bounty) [BB]
+Seat 2: LaBikette (50164, €6.00 bounty)
+Seat 3: mika34 (23230, €5.00 bounty)
+Seat 4: l_animal (1259, €6.00 bounty) [Hero]
+Seat 5: Kingirls (86151, €6.00 bounty) [BTN]
+Seat 6: NiCKOPeL (59132, €7.40 bounty) [SB]
+*** HOLE CARDS ***
+ouaksss: [5d Ad]
+mika34: [Ks Js]
+l_animal: [5c 7d]
+*** PRE-FLOP ***
+19:24:23 - ouaksss: Posts Ante 70
+19:24:23 - LaBikette: Posts Ante 70
+19:24:23 - mika34: Posts Ante 70
+19:24:23 - l_animal: Posts Ante 70
+19:24:23 - Kingirls: Posts Ante 70
+19:24:23 - NiCKOPeL: Posts Ante 70
+19:24:23 - NiCKOPeL: Posts SB 350
+19:24:23 - ouaksss: Posts BB 700
+19:24:26 - LaBikette: Folds
+19:24:28 - mika34: Calls 700
+19:24:33 - l_animal: Folds
+19:24:39 - Kingirls: Folds
+19:24:39 - NiCKOPeL: Folds
+19:24:50 - ouaksss: Checks
+*** FLOP *** [5s Td 2c]
+19:24:53 - ouaksss: Checks
+19:24:54 - mika34: Bets 700
+19:24:56 - ouaksss: Calls 700
+*** TURN *** [5s Td 2c Tc]
+19:24:58 - ouaksss: Checks
+19:24:59 - mika34: Bets 700
+19:25:02 - ouaksss: Raises to 2334
+19:25:04 - mika34: Calls 1634
+*** RIVER *** [5s Td 2c Tc 3h]
+19:25:06 - ouaksss: Checks
+19:25:07 - mika34: Checks
+*** SHOWDOWN ***
+ouaksss shows [5d Ad] (Two Pair) [Td Tc 5s 5d Ad]
+mika34 shows [Ks Js] (Pair) [Td Tc Ks Js 5s]
+*** SUMMARY ***
+ouaksss wins main pot of 8238
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCKV0B4HKBSMW0MA290RX8S
+Date & Time: 2026-06-05 19:23:25 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 70
+Blinds: 350/700
+Total Pot: 40064
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (19367, €5.00 bounty)
+Seat 2: LaBikette (50234, €6.00 bounty)
+Seat 3: mika34 (23300, €5.00 bounty)
+Seat 4: l_animal (20626, €6.00 bounty) [BTN Hero]
+Seat 5: Kingirls (86571, €6.00 bounty) [SB]
+Seat 6: NiCKOPeL (59902, €7.40 bounty) [BB]
+*** HOLE CARDS ***
+ouaksss: [Ac Ad]
+l_animal: [9c Qd]
+*** PRE-FLOP ***
+19:23:25 - ouaksss: Posts Ante 70
+19:23:25 - LaBikette: Posts Ante 70
+19:23:25 - mika34: Posts Ante 70
+19:23:25 - l_animal: Posts Ante 70
+19:23:25 - Kingirls: Posts Ante 70
+19:23:25 - NiCKOPeL: Posts Ante 70
+19:23:25 - Kingirls: Posts SB 350
+19:23:25 - NiCKOPeL: Posts BB 700
+19:23:28 - ouaksss: Raises to 2100
+19:23:29 - LaBikette: Folds
+19:23:30 - mika34: Folds
+19:23:39 - l_animal: Calls 2100
+19:23:39 - Kingirls: Folds
+19:23:39 - NiCKOPeL: Folds
+*** FLOP *** [As Th Qs]
+19:23:44 - ouaksss: Bets 2334
+19:23:50 - l_animal: Calls 2334
+*** TURN *** [As Th Qs 9h]
+19:23:54 - ouaksss: Bets 4318
+19:24:12 - l_animal: Raises to 16122 and is all-in
+19:24:15 - ouaksss: Calls 10545 and is all-in
+*** RIVER *** [As Th Qs 9h 8c]
+*** SHOWDOWN ***
+ouaksss shows [Ac Ad] (Three of a Kind) [As Ad Ac Qs Th]
+l_animal shows [9c Qd] (Two Pair) [Qs Qd 9h 9c As]
+*** SUMMARY ***
+ouaksss wins main pot of 40064
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCKSRHDBVK7JT9X6F7YC0Y8
+Date & Time: 2026-06-05 19:22:44 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 60
+Blinds: 300/600
+Total Pot: 9207
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (19427, €5.00 bounty)
+Seat 2: LaBikette (50294, €6.00 bounty)
+Seat 3: mika34 (25820, €5.00 bounty) [BTN]
+Seat 4: l_animal (20986, €6.00 bounty) [SB Hero]
+Seat 5: Kingirls (83511, €6.00 bounty) [BB]
+Seat 6: NiCKOPeL (59962, €7.40 bounty)
+*** HOLE CARDS ***
+l_animal: [8d 2c]
+*** PRE-FLOP ***
+19:22:44 - ouaksss: Posts Ante 60
+19:22:44 - LaBikette: Posts Ante 60
+19:22:44 - mika34: Posts Ante 60
+19:22:44 - l_animal: Posts Ante 60
+19:22:44 - Kingirls: Posts Ante 60
+19:22:44 - NiCKOPeL: Posts Ante 60
+19:22:44 - l_animal: Posts SB 300
+19:22:44 - Kingirls: Posts BB 600
+19:23:05 - NiCKOPeL: Folds
+19:23:05 - ouaksss: Folds
+19:23:05 - LaBikette: Folds
+19:23:06 - mika34: Calls 600
+19:23:06 - l_animal: Folds
+19:23:14 - Kingirls: Raises to 2460
+19:23:15 - mika34: Calls 1860
+*** FLOP *** [Js Jh Tc]
+19:23:20 - Kingirls: Bets 3627
+19:23:22 - mika34: Folds
+*** SUMMARY ***
+Kingirls wins main pot of 9207
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCKQJS2ZBGKZ6R8HHYFVNSY
+Date & Time: 2026-06-05 19:21:33 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 60
+Blinds: 300/600
+Total Pot: 6058
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (19487, €5.00 bounty)
+Seat 2: LaBikette (50354, €6.00 bounty) [BTN]
+Seat 3: mika34 (26480, €5.00 bounty) [SB]
+Seat 4: l_animal (22402, €6.00 bounty) [BB Hero]
+Seat 5: Kingirls (81255, €6.00 bounty)
+Seat 6: NiCKOPeL (60022, €7.40 bounty)
+*** HOLE CARDS ***
+l_animal: [Kd 9s]
+*** PRE-FLOP ***
+19:21:33 - ouaksss: Posts Ante 60
+19:21:33 - LaBikette: Posts Ante 60
+19:21:33 - mika34: Posts Ante 60
+19:21:33 - l_animal: Posts Ante 60
+19:21:33 - Kingirls: Posts Ante 60
+19:21:33 - NiCKOPeL: Posts Ante 60
+19:21:33 - mika34: Posts SB 300
+19:21:33 - l_animal: Posts BB 600
+19:21:36 - Kingirls: Calls 600
+19:22:00 - NiCKOPeL: Folds
+19:22:00 - ouaksss: Folds
+19:22:00 - LaBikette: Folds
+19:22:01 - mika34: Calls 300
+19:22:12 - l_animal: Checks
+*** FLOP *** [6d 6s 3s]
+19:22:15 - mika34: Checks
+19:22:19 - l_animal: Bets 756
+19:22:21 - Kingirls: Calls 756
+19:22:22 - mika34: Folds
+*** TURN *** [6d 6s 3s Th]
+19:22:26 - l_animal: Checks
+19:22:29 - Kingirls: Bets 2386
+19:22:39 - NiCKOPeL: Reconnected
+19:22:41 - l_animal: Folds
+*** SUMMARY ***
+Kingirls wins main pot of 6058
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCKMK518TQ620SZVGKVCCM7
+Date & Time: 2026-06-05 19:19:55 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 60
+Blinds: 300/600
+Total Pot: 14661
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (19547, €5.00 bounty) [BTN]
+Seat 2: LaBikette (50714, €6.00 bounty) [SB]
+Seat 3: mika34 (19880, €5.00 bounty) [BB]
+Seat 4: l_animal (26662, €6.00 bounty) [Hero]
+Seat 5: Kingirls (83115, €6.00 bounty)
+Seat 6: NiCKOPeL (60082, €7.40 bounty)
+*** HOLE CARDS ***
+l_animal: [8h As]
+*** PRE-FLOP ***
+19:19:55 - ouaksss: Posts Ante 60
+19:19:55 - LaBikette: Posts Ante 60
+19:19:55 - mika34: Posts Ante 60
+19:19:55 - l_animal: Posts Ante 60
+19:19:55 - Kingirls: Posts Ante 60
+19:19:55 - NiCKOPeL: Posts Ante 60
+19:19:55 - LaBikette: Posts SB 300
+19:19:55 - mika34: Posts BB 600
+19:20:03 - l_animal: Calls 600
+19:20:06 - Kingirls: Raises to 1800
+19:20:13 - NiCKOPeL: Folds
+19:20:13 - ouaksss: Folds
+19:20:21 - LaBikette: Folds
+19:20:23 - mika34: Calls 1200
+19:20:28 - l_animal: Calls 1200
+*** FLOP *** [6c 5d 2s]
+19:20:33 - mika34: Bets 900
+19:20:43 - l_animal: Calls 900
+19:20:48 - Kingirls: Folds
+*** TURN *** [6c 5d 2s 9d]
+19:20:53 - mika34: Bets 1500
+19:21:01 - l_animal: Calls 1500
+*** RIVER *** [6c 5d 2s 9d Kc]
+19:21:05 - mika34: Bets 3801
+19:21:29 - l_animal: Folds
+*** SUMMARY ***
+mika34 wins main pot of 14661
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCKKMFYM6YSZ2RT6D59GZ4N
+Date & Time: 2026-06-05 19:19:23 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 60
+Blinds: 300/600
+Total Pot: 3060
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (19907, €5.00 bounty) [SB]
+Seat 2: LaBikette (51374, €6.00 bounty) [BB]
+Seat 3: mika34 (19940, €5.00 bounty)
+Seat 4: l_animal (25462, €6.00 bounty) [Hero]
+Seat 5: Kingirls (83175, €6.00 bounty)
+Seat 6: NiCKOPeL (60142, €7.40 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [As 9c]
+*** PRE-FLOP ***
+19:19:23 - ouaksss: Posts Ante 60
+19:19:23 - LaBikette: Posts Ante 60
+19:19:23 - mika34: Posts Ante 60
+19:19:23 - l_animal: Posts Ante 60
+19:19:23 - Kingirls: Posts Ante 60
+19:19:23 - NiCKOPeL: Posts Ante 60
+19:19:23 - ouaksss: Posts SB 300
+19:19:23 - LaBikette: Posts BB 600
+19:19:26 - mika34: Folds
+19:19:28 - l_animal: Raises to 1800
+19:19:44 - Kingirls: Folds
+19:19:44 - NiCKOPeL: Folds
+19:19:48 - ouaksss: Folds
+19:19:51 - LaBikette: Folds
+*** SUMMARY ***
+l_animal wins main pot of 3060
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCKJ1MKGG5A203N7BZ4WGKV
+Date & Time: 2026-06-05 19:18:31 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 60
+Blinds: 300/600
+Total Pot: 16186
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (27730, €5.00 bounty) [BB]
+Seat 2: LaBikette (43011, €6.00 bounty)
+Seat 3: mika34 (20000, €5.00 bounty)
+Seat 4: l_animal (25522, €6.00 bounty) [Hero]
+Seat 5: Kingirls (83235, €6.00 bounty) [BTN]
+Seat 6: NiCKOPeL (60502, €7.40 bounty) [SB]
+*** HOLE CARDS ***
+ouaksss: [9c 6c]
+LaBikette: [As 9s]
+l_animal: [Tc 2s]
+*** PRE-FLOP ***
+19:18:31 - ouaksss: Posts Ante 60
+19:18:31 - LaBikette: Posts Ante 60
+19:18:31 - mika34: Posts Ante 60
+19:18:31 - l_animal: Posts Ante 60
+19:18:31 - Kingirls: Posts Ante 60
+19:18:31 - NiCKOPeL: Posts Ante 60
+19:18:31 - NiCKOPeL: Posts SB 300
+19:18:31 - ouaksss: Posts BB 600
+19:18:34 - LaBikette: Raises to 1200
+19:18:34 - mika34: Folds
+19:18:37 - l_animal: Folds
+19:18:37 - Kingirls: Folds
+19:18:46 - NiCKOPeL: Folds
+19:18:49 - ouaksss: Calls 600
+*** FLOP *** [3s 2h 9d]
+19:18:52 - ouaksss: Checks
+19:18:59 - LaBikette: Bets 1989
+19:19:02 - ouaksss: Calls 1989
+*** TURN *** [3s 2h 9d 5c]
+19:19:04 - ouaksss: Checks
+19:19:10 - LaBikette: Bets 4574
+19:19:13 - ouaksss: Calls 4574
+*** RIVER *** [3s 2h 9d 5c 2c]
+19:19:15 - ouaksss: Checks
+19:19:17 - LaBikette: Checks
+*** SHOWDOWN ***
+ouaksss shows [9c 6c] (Two Pair) [9d 9c 2h 2c 6c]
+LaBikette shows [As 9s] (Two Pair) [9s 9d 2h 2c As]
+*** SUMMARY ***
+LaBikette wins main pot of 16186
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCKGNJP8MGXRPTJ4RS33BSE
+Date & Time: 2026-06-05 19:17:46 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 60
+Blinds: 300/600
+Total Pot: 6075
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (27790, €5.00 bounty)
+Seat 2: LaBikette (43071, €6.00 bounty)
+Seat 4: l_animal (22882, €6.00 bounty) [BTN Hero]
+Seat 5: Kingirls (85095, €6.00 bounty) [SB]
+Seat 6: NiCKOPeL (61162, €7.40 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Qh Th]
+*** PRE-FLOP ***
+19:17:46 - ouaksss: Posts Ante 60
+19:17:46 - LaBikette: Posts Ante 60
+19:17:46 - l_animal: Posts Ante 60
+19:17:46 - Kingirls: Posts Ante 60
+19:17:46 - NiCKOPeL: Posts Ante 60
+19:17:46 - Kingirls: Posts SB 300
+19:17:46 - NiCKOPeL: Posts BB 600
+19:17:49 - ouaksss: Folds
+19:17:50 - LaBikette: Folds
+19:17:58 - l_animal: Raises to 1800
+19:18:00 - Kingirls: Calls 1500
+19:18:03 - NiCKOPeL: Folds
+*** FLOP *** [Ad 6h 9d]
+19:18:07 - Kingirls: Checks
+19:18:11 - l_animal: Checks
+*** TURN *** [Ad 6h 9d Tc]
+19:18:17 - Kingirls: Checks
+19:18:22 - l_animal: Bets 1575
+19:18:28 - Kingirls: Folds
+*** SUMMARY ***
+l_animal wins main pot of 6075
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCKEVYTCTQEJJ9R1ESBBMC2
+Date & Time: 2026-06-05 19:16:47 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 50
+Blinds: 250/500
+Total Pot: 35492
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (27840, €5.00 bounty)
+Seat 2: LaBikette (24975, €5.00 bounty) [BTN]
+Seat 3: Paduraru82 (17396, €5.00 bounty) [SB]
+Seat 4: l_animal (23432, €6.00 bounty) [BB Hero]
+Seat 5: Kingirls (85145, €6.00 bounty)
+Seat 6: NiCKOPeL (61212, €7.40 bounty)
+*** HOLE CARDS ***
+LaBikette: [Kh Qh]
+Paduraru82: [7h 7s]
+l_animal: [Jd 9h]
+*** PRE-FLOP ***
+19:16:47 - ouaksss: Posts Ante 50
+19:16:47 - LaBikette: Posts Ante 50
+19:16:47 - Paduraru82: Posts Ante 50
+19:16:47 - l_animal: Posts Ante 50
+19:16:47 - Kingirls: Posts Ante 50
+19:16:47 - NiCKOPeL: Posts Ante 50
+19:16:47 - Paduraru82: Posts SB 250
+19:16:47 - l_animal: Posts BB 500
+19:16:51 - Kingirls: Folds
+19:17:02 - NiCKOPeL: Folds
+19:17:06 - ouaksss: Folds
+19:17:10 - LaBikette: Raises to 1000
+19:17:14 - Paduraru82: Raises to 17346 and is all-in
+19:17:23 - l_animal: Folds
+19:17:25 - LaBikette: Calls 16346
+*** FLOP *** [3s 6c 3d]
+*** TURN *** [3s 6c 3d Qd]
+*** RIVER *** [3s 6c 3d Qd 8h]
+*** SHOWDOWN ***
+Paduraru82 shows [7h 7s] (Two Pair) [7s 7h 3s 3d Qd]
+LaBikette shows [Kh Qh] (Two Pair) [Qh Qd 3s 3d Kh]
+*** SUMMARY ***
+LaBikette wins main pot of 35492
+Paduraru82 finished 660th
+LaBikette wins €1.00 for eliminating Paduraru82 (x0.4), LaBikette own bounty increases from €5.00 to €6.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCKDR0F1QAFCNSYVJCQ16RZ
+Date & Time: 2026-06-05 19:16:10 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 50
+Blinds: 250/500
+Total Pot: 17396
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (27890, €5.00 bounty) [BTN]
+Seat 2: LaBikette (25525, €5.00 bounty) [SB]
+Seat 3: Paduraru82 (16646, €5.00 bounty) [BB]
+Seat 4: l_animal (23482, €6.00 bounty) [Hero]
+Seat 5: Kingirls (85195, €6.00 bounty)
+Seat 6: NiCKOPeL (61262, €7.40 bounty)
+*** HOLE CARDS ***
+l_animal: [3h 4h]
+*** PRE-FLOP ***
+19:16:10 - ouaksss: Posts Ante 50
+19:16:10 - LaBikette: Posts Ante 50
+19:16:10 - Paduraru82: Posts Ante 50
+19:16:10 - l_animal: Posts Ante 50
+19:16:10 - Kingirls: Posts Ante 50
+19:16:10 - NiCKOPeL: Posts Ante 50
+19:16:10 - LaBikette: Posts SB 250
+19:16:10 - Paduraru82: Posts BB 500
+19:16:19 - l_animal: Folds
+19:16:29 - Kingirls: Folds
+19:16:37 - NiCKOPeL: Folds
+19:16:37 - ouaksss: Folds
+19:16:39 - LaBikette: Calls 250
+19:16:41 - Paduraru82: Raises to 16596 and is all-in
+19:16:44 - LaBikette: Folds
+*** SUMMARY ***
+Paduraru82 wins main pot of 17396
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCKBD4SVZVB2ZQ27YTEYK8X
+Date & Time: 2026-06-05 19:14:54 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 50
+Blinds: 250/500
+Total Pot: 35442
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (28190, €5.00 bounty) [SB]
+Seat 2: LaBikette (41996, €5.00 bounty) [BB]
+Seat 3: Paduraru82 (16696, €5.00 bounty)
+Seat 4: l_animal (23532, €6.00 bounty) [Hero]
+Seat 5: Kingirls (66224, €6.00 bounty)
+Seat 6: NiCKOPeL (63362, €7.40 bounty) [BTN]
+*** HOLE CARDS ***
+LaBikette: [9c Ks]
+l_animal: [2h Th]
+Kingirls: [Qc Kc]
+*** PRE-FLOP ***
+19:14:54 - ouaksss: Posts Ante 50
+19:14:54 - LaBikette: Posts Ante 50
+19:14:54 - Paduraru82: Posts Ante 50
+19:14:54 - l_animal: Posts Ante 50
+19:14:54 - Kingirls: Posts Ante 50
+19:14:54 - NiCKOPeL: Posts Ante 50
+19:14:54 - ouaksss: Posts SB 250
+19:14:54 - LaBikette: Posts BB 500
+19:14:56 - Paduraru82: Folds
+19:15:01 - l_animal: Folds
+19:15:06 - Kingirls: Raises to 2050
+19:15:08 - NiCKOPeL: Calls 2050
+19:15:15 - ouaksss: Disconnected
+19:15:18 - ouaksss: Reconnected
+19:15:24 - ouaksss: Folds
+19:15:26 - LaBikette: Calls 1550
+*** FLOP *** [Kh Jc Kd]
+19:15:30 - LaBikette: Checks
+19:15:36 - Kingirls: Bets 4355
+19:15:40 - NiCKOPeL: Folds
+19:15:43 - LaBikette: Calls 4355
+*** TURN *** [Kh Jc Kd 6d]
+19:15:46 - LaBikette: Checks
+19:15:53 - Kingirls: Bets 10016
+19:15:58 - LaBikette: Calls 10016
+*** RIVER *** [Kh Jc Kd 6d Td]
+19:16:00 - LaBikette: Checks
+19:16:04 - Kingirls: Checks
+*** SHOWDOWN ***
+LaBikette shows [9c Ks] (Three of a Kind) [Ks Kh Kd Jc Td]
+Kingirls shows [Qc Kc] (Three of a Kind) [Kh Kd Kc Qc Jc]
+*** SUMMARY ***
+Kingirls wins main pot of 35442
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCK8RVYPVC9NADJQFKYS7W3
+Date & Time: 2026-06-05 19:13:27 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 50
+Blinds: 250/500
+Total Pot: 10865
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (28740, €5.00 bounty) [BB]
+Seat 2: LaBikette (42046, €5.00 bounty)
+Seat 3: Paduraru82 (16746, €5.00 bounty)
+Seat 4: l_animal (26937, €6.00 bounty) [Hero]
+Seat 5: Kingirls (58764, €6.00 bounty) [BTN]
+Seat 6: NiCKOPeL (66767, €7.40 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Kh Ad]
+Kingirls: [7h 7d]
+NiCKOPeL: [6c 5h]
+*** PRE-FLOP ***
+19:13:27 - ouaksss: Posts Ante 50
+19:13:27 - LaBikette: Posts Ante 50
+19:13:27 - Paduraru82: Posts Ante 50
+19:13:27 - l_animal: Posts Ante 50
+19:13:27 - Kingirls: Posts Ante 50
+19:13:27 - NiCKOPeL: Posts Ante 50
+19:13:27 - NiCKOPeL: Posts SB 250
+19:13:27 - ouaksss: Posts BB 500
+19:13:30 - LaBikette: Folds
+19:13:31 - Paduraru82: Folds
+19:13:35 - l_animal: Raises to 1500
+19:13:42 - Kingirls: Calls 1500
+19:13:44 - NiCKOPeL: Calls 1250
+19:14:04 - ouaksss: Sits out
+19:14:04 - ouaksss: Folds
+*** FLOP *** [9c 4h 8h]
+19:14:08 - NiCKOPeL: Checks
+19:14:18 - l_animal: Bets 1855
+19:14:20 - Kingirls: Calls 1855
+19:14:23 - NiCKOPeL: Calls 1855
+*** TURN *** [9c 4h 8h Jh]
+19:14:25 - NiCKOPeL: Checks
+19:14:30 - ouaksss: Sits in
+19:14:33 - l_animal: Checks
+19:14:37 - Kingirls: Checks
+*** RIVER *** [9c 4h 8h Jh 6d]
+19:14:40 - NiCKOPeL: Checks
+19:14:46 - l_animal: Checks
+19:14:48 - Kingirls: Checks
+*** SHOWDOWN ***
+NiCKOPeL shows [6c 5h] (Pair) [6d 6c Jh 9c 8h]
+l_animal shows [Kh Ad] (High Card) [Ad Kh Jh 9c 8h]
+Kingirls shows [7h 7d] (Pair) [7h 7d Jh 9c 8h]
+*** SUMMARY ***
+Kingirls wins main pot of 10865
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCK7EHA7Q7ZCQFVS2RBCQNR
+Date & Time: 2026-06-05 19:12:44 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 50
+Blinds: 250/500
+Total Pot: 17671
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (28790, €5.00 bounty)
+Seat 2: LaBikette (42096, €5.00 bounty)
+Seat 3: Paduraru82 (18296, €5.00 bounty)
+Seat 4: l_animal (30692, €6.00 bounty) [BTN Hero]
+Seat 5: Kingirls (51809, €6.00 bounty) [SB]
+Seat 6: NiCKOPeL (68317, €7.40 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Kh Qh]
+*** PRE-FLOP ***
+19:12:44 - ouaksss: Posts Ante 50
+19:12:44 - LaBikette: Posts Ante 50
+19:12:44 - Paduraru82: Posts Ante 50
+19:12:44 - l_animal: Posts Ante 50
+19:12:44 - Kingirls: Posts Ante 50
+19:12:44 - NiCKOPeL: Posts Ante 50
+19:12:44 - Kingirls: Posts SB 250
+19:12:44 - NiCKOPeL: Posts BB 500
+19:12:47 - ouaksss: Folds
+19:12:47 - LaBikette: Folds
+19:12:53 - Paduraru82: Calls 500
+19:12:54 - l_animal: Raises to 1500
+19:12:59 - Kingirls: Calls 1250
+19:13:00 - NiCKOPeL: Calls 1000
+19:13:03 - Paduraru82: Calls 1000
+*** FLOP *** [6h 4s 9s]
+19:13:09 - Kingirls: Bets 2205
+19:13:11 - NiCKOPeL: Folds
+19:13:12 - Paduraru82: Folds
+19:13:17 - l_animal: Calls 2205
+*** TURN *** [6h 4s 9s 5s]
+19:13:22 - Kingirls: Bets 6961
+19:13:24 - l_animal: Folds
+*** SUMMARY ***
+Kingirls wins main pot of 17671
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCK3N549A10Z3781VHRGW0P
+Date & Time: 2026-06-05 19:10:40 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 40
+Blinds: 200/400
+Total Pot: 6472
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (28830, €5.00 bounty)
+Seat 2: LaBikette (38580, €5.00 bounty)
+Seat 3: Paduraru82 (18336, €5.00 bounty) [BTN]
+Seat 4: l_animal (33648, €6.00 bounty) [SB Hero]
+Seat 5: Kingirls (52249, €6.00 bounty) [BB]
+Seat 6: NiCKOPeL (68357, €7.40 bounty)
+*** HOLE CARDS ***
+LaBikette: [Qh Th]
+l_animal: [2s Ad]
+*** PRE-FLOP ***
+19:10:40 - ouaksss: Posts Ante 40
+19:10:40 - LaBikette: Posts Ante 40
+19:10:40 - Paduraru82: Posts Ante 40
+19:10:40 - l_animal: Posts Ante 40
+19:10:40 - Kingirls: Posts Ante 40
+19:10:40 - NiCKOPeL: Posts Ante 40
+19:10:40 - l_animal: Posts SB 200
+19:10:40 - Kingirls: Posts BB 400
+19:11:01 - NiCKOPeL: Sits out
+19:11:01 - NiCKOPeL: Folds
+19:11:01 - ouaksss: Folds
+19:11:04 - LaBikette: Raises to 800
+19:11:19 - Paduraru82: Folds
+19:11:35 - l_animal: Calls 600
+19:11:46 - Kingirls: Folds
+*** FLOP *** [6s 8c 9s]
+19:11:55 - l_animal: Checks
+19:12:15 - LaBikette: Checks
+*** TURN *** [6s 8c 9s Td]
+19:12:24 - l_animal: Bets 784
+19:12:27 - LaBikette: Calls 784
+*** RIVER *** [6s 8c 9s Td Qc]
+19:12:35 - l_animal: Bets 1332
+19:12:38 - LaBikette: Calls 1332
+*** SHOWDOWN ***
+l_animal shows [2s Ad] (High Card) [Ad Qc Td 9s 8c]
+LaBikette shows [Qh Th] (Two Pair) [Qh Qc Th Td 9s]
+*** SUMMARY ***
+LaBikette wins main pot of 6472
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCK04EYN4SFVKEPBXGENGGS
+Date & Time: 2026-06-05 19:08:44 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 40
+Blinds: 200/400
+Total Pot: 8640
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (28870, €5.00 bounty)
+Seat 2: LaBikette (38620, €5.00 bounty) [BTN]
+Seat 3: Paduraru82 (18776, €5.00 bounty) [SB]
+Seat 4: l_animal (35528, €6.00 bounty) [BB Hero]
+Seat 5: Kingirls (49809, €6.00 bounty)
+Seat 6: NiCKOPeL (68397, €7.40 bounty)
+*** HOLE CARDS ***
+l_animal: [5c Ad]
+*** PRE-FLOP ***
+19:08:44 - ouaksss: Posts Ante 40
+19:08:44 - LaBikette: Posts Ante 40
+19:08:44 - Paduraru82: Posts Ante 40
+19:08:44 - l_animal: Posts Ante 40
+19:08:44 - Kingirls: Posts Ante 40
+19:08:44 - NiCKOPeL: Posts Ante 40
+19:08:44 - Paduraru82: Posts SB 200
+19:08:44 - l_animal: Posts BB 400
+19:08:47 - Kingirls: Calls 400
+19:08:54 - NiCKOPeL: Folds
+19:08:54 - ouaksss: Folds
+19:08:54 - LaBikette: Folds
+19:08:56 - Paduraru82: Calls 200
+19:09:11 - l_animal: Checks
+*** FLOP *** [7c Ks 6d]
+19:09:18 - Paduraru82: Checks
+19:09:28 - l_animal: Checks
+19:09:32 - Kingirls: Bets 1440
+19:09:48 - Paduraru82: Folds
+19:10:08 - l_animal: Calls 1440
+*** TURN *** [7c Ks 6d Kh]
+19:10:13 - l_animal: Checks
+19:10:16 - Kingirls: Bets 4320
+19:10:36 - l_animal: Sits out
+19:10:36 - l_animal: Folds
+*** SUMMARY ***
+Kingirls wins main pot of 8640
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCJXEW8Z4AWQJ2YFKFS1KZF
+Date & Time: 2026-06-05 19:07:17 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 40
+Blinds: 200/400
+Total Pot: 2840
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (29910, €5.00 bounty) [BTN]
+Seat 2: LaBikette (38860, €5.00 bounty) [SB]
+Seat 3: Paduraru82 (19216, €5.00 bounty) [BB]
+Seat 4: l_animal (35568, €6.00 bounty) [Hero]
+Seat 5: Kingirls (49849, €6.00 bounty)
+Seat 6: NiCKOPeL (66597, €7.40 bounty)
+*** HOLE CARDS ***
+ouaksss: [4h 5h]
+l_animal: [Ts 7s]
+NiCKOPeL: [9h Ah]
+*** PRE-FLOP ***
+19:07:17 - ouaksss: Posts Ante 40
+19:07:17 - LaBikette: Posts Ante 40
+19:07:17 - Paduraru82: Posts Ante 40
+19:07:17 - l_animal: Posts Ante 40
+19:07:17 - Kingirls: Posts Ante 40
+19:07:17 - NiCKOPeL: Posts Ante 40
+19:07:17 - LaBikette: Posts SB 200
+19:07:17 - Paduraru82: Posts BB 400
+19:07:37 - l_animal: Folds
+19:07:42 - Kingirls: Folds
+19:07:42 - NiCKOPeL: Calls 400
+19:07:46 - ouaksss: Calls 400
+19:08:01 - LaBikette: Folds
+19:08:06 - Paduraru82: Checks
+*** FLOP *** [Tc Td 8d]
+19:08:11 - Paduraru82: Checks
+19:08:22 - NiCKOPeL: Checks
+19:08:26 - ouaksss: Bets 600
+19:08:28 - Paduraru82: Folds
+19:08:30 - NiCKOPeL: Calls 600
+*** TURN *** [Tc Td 8d Ac]
+19:08:33 - NiCKOPeL: Checks
+19:08:35 - ouaksss: Checks
+*** RIVER *** [Tc Td 8d Ac 8s]
+19:08:37 - NiCKOPeL: Checks
+19:08:38 - ouaksss: Checks
+*** SHOWDOWN ***
+NiCKOPeL shows [9h Ah] (Two Pair) [Ah Ac Td Tc 9h]
+ouaksss shows [4h 5h] (Two Pair) [Td Tc 8s 8d Ac]
+*** SUMMARY ***
+NiCKOPeL wins main pot of 2840
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCJVQGMNFASCAAK6TQHGR57
+Date & Time: 2026-06-05 19:06:20 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 40
+Blinds: 200/400
+Total Pot: 29910
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (27310, €5.00 bounty) [SB]
+Seat 2: LaBikette (39300, €5.00 bounty) [BB]
+Seat 3: Paduraru82 (19656, €5.00 bounty)
+Seat 4: l_animal (35608, €6.00 bounty) [Hero]
+Seat 5: Kingirls (49889, €6.00 bounty)
+Seat 6: NiCKOPeL (68237, €7.40 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [2c 4d]
+*** PRE-FLOP ***
+19:06:20 - ouaksss: Posts Ante 40
+19:06:20 - LaBikette: Posts Ante 40
+19:06:20 - Paduraru82: Posts Ante 40
+19:06:20 - l_animal: Posts Ante 40
+19:06:20 - Kingirls: Posts Ante 40
+19:06:20 - NiCKOPeL: Posts Ante 40
+19:06:20 - ouaksss: Posts SB 200
+19:06:20 - LaBikette: Posts BB 400
+19:06:24 - Paduraru82: Calls 400
+19:06:30 - l_animal: Folds
+19:06:41 - Kingirls: Folds
+19:06:45 - NiCKOPeL: Raises to 1600
+19:06:50 - ouaksss: Raises to 27270 and is all-in
+19:07:01 - LaBikette: Folds
+19:07:01 - Paduraru82: Folds
+19:07:13 - NiCKOPeL: Folds
+*** SUMMARY ***
+ouaksss wins main pot of 29910
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCJS38RTV8CEGNXDRSPXQFY
+Date & Time: 2026-06-05 19:04:54 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 35
+Blinds: 175/350
+Total Pot: 5285
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (24510, €5.00 bounty) [BB]
+Seat 2: LaBikette (39335, €5.00 bounty)
+Seat 3: Paduraru82 (22141, €5.00 bounty)
+Seat 4: l_animal (35643, €6.00 bounty) [Hero]
+Seat 5: Kingirls (49924, €6.00 bounty) [BTN]
+Seat 6: NiCKOPeL (68447, €7.40 bounty) [SB]
+*** HOLE CARDS ***
+ouaksss: [8d Qs]
+Paduraru82: [9h Jh]
+l_animal: [5d Jd]
+*** PRE-FLOP ***
+19:04:54 - ouaksss: Posts Ante 35
+19:04:54 - LaBikette: Posts Ante 35
+19:04:54 - Paduraru82: Posts Ante 35
+19:04:54 - l_animal: Posts Ante 35
+19:04:54 - Kingirls: Posts Ante 35
+19:04:54 - NiCKOPeL: Posts Ante 35
+19:04:54 - NiCKOPeL: Posts SB 175
+19:04:54 - ouaksss: Posts BB 350
+19:04:56 - LaBikette: Folds
+19:05:02 - Paduraru82: Calls 350
+19:05:09 - l_animal: Folds
+19:05:22 - Kingirls: Folds
+19:05:42 - NiCKOPeL: Sits out
+19:05:42 - NiCKOPeL: Folds
+19:05:43 - ouaksss: Checks
+*** FLOP *** [Qd 7s Jc]
+19:05:49 - ouaksss: Bets 350
+19:05:55 - NiCKOPeL: Sits in
+19:05:59 - Paduraru82: Calls 350
+*** TURN *** [Qd 7s Jc 4c]
+19:06:04 - ouaksss: Bets 700
+19:06:06 - Paduraru82: Calls 700
+*** RIVER *** [Qd 7s Jc 4c 5s]
+19:06:13 - ouaksss: Bets 1050
+19:06:14 - Paduraru82: Calls 1050
+*** SHOWDOWN ***
+ouaksss shows [8d Qs] (Pair) [Qs Qd Jc 8d 7s]
+Paduraru82 shows [9h Jh] (Pair) [Jh Jc Qd 9h 7s]
+*** SUMMARY ***
+ouaksss wins main pot of 5285
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCJQJPA6JVRESYAP9T6MTPT
+Date & Time: 2026-06-05 19:04:04 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 35
+Blinds: 175/350
+Total Pot: 39335
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (24545, €5.00 bounty)
+Seat 2: LaBikette (19335, €5.00 bounty)
+Seat 3: Paduraru82 (22176, €5.00 bounty)
+Seat 4: l_animal (54978, €6.00 bounty) [BTN Hero]
+Seat 5: Kingirls (50134, €6.00 bounty) [SB]
+Seat 6: NiCKOPeL (68832, €7.40 bounty) [BB]
+*** HOLE CARDS ***
+LaBikette: [Ks Kh]
+l_animal: [8c 8h]
+*** PRE-FLOP ***
+19:04:04 - ouaksss: Posts Ante 35
+19:04:04 - LaBikette: Posts Ante 35
+19:04:04 - Paduraru82: Posts Ante 35
+19:04:04 - l_animal: Posts Ante 35
+19:04:04 - Kingirls: Posts Ante 35
+19:04:04 - NiCKOPeL: Posts Ante 35
+19:04:04 - Kingirls: Posts SB 175
+19:04:04 - NiCKOPeL: Posts BB 350
+19:04:06 - ouaksss: Folds
+19:04:10 - LaBikette: Raises to 700
+19:04:16 - NiCKOPeL: Sits in
+19:04:17 - Paduraru82: Folds
+19:04:21 - l_animal: Raises to 2100
+19:04:29 - Kingirls: Folds
+19:04:29 - NiCKOPeL: Folds
+19:04:39 - LaBikette: Raises to 19300 and is all-in
+19:04:42 - l_animal: Calls 17200
+*** FLOP *** [9d Ts 4h]
+*** TURN *** [9d Ts 4h 2h]
+*** RIVER *** [9d Ts 4h 2h 7s]
+*** SHOWDOWN ***
+LaBikette shows [Ks Kh] (Pair) [Ks Kh Ts 9d 7s]
+l_animal shows [8c 8h] (Pair) [8h 8c Ts 9d 7s]
+*** SUMMARY ***
+LaBikette wins main pot of 39335
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCJP094J6FWEPPEDD7T70DH
+Date & Time: 2026-06-05 19:03:12 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 35
+Blinds: 175/350
+Total Pot: 4270
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (25455, €5.00 bounty)
+Seat 2: LaBikette (19370, €5.00 bounty)
+Seat 3: Paduraru82 (22211, €5.00 bounty) [BTN]
+Seat 4: l_animal (55188, €6.00 bounty) [SB Hero]
+Seat 5: Kingirls (48909, €6.00 bounty) [BB]
+Seat 6: NiCKOPeL (68867, €7.40 bounty)
+*** HOLE CARDS ***
+l_animal: [5h 2s]
+*** PRE-FLOP ***
+19:03:12 - ouaksss: Posts Ante 35
+19:03:12 - LaBikette: Posts Ante 35
+19:03:12 - Paduraru82: Posts Ante 35
+19:03:12 - l_animal: Posts Ante 35
+19:03:12 - Kingirls: Posts Ante 35
+19:03:12 - NiCKOPeL: Posts Ante 35
+19:03:12 - l_animal: Posts SB 175
+19:03:12 - Kingirls: Posts BB 350
+19:03:34 - NiCKOPeL: Sits out
+19:03:34 - NiCKOPeL: Folds
+19:03:39 - ouaksss: Raises to 875
+19:03:39 - LaBikette: Folds
+19:03:49 - Paduraru82: Folds
+19:03:52 - l_animal: Folds
+19:03:56 - Kingirls: Raises to 3010
+19:04:01 - ouaksss: Folds
+*** SUMMARY ***
+Kingirls wins main pot of 4270
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCJM8AHFMBV2SN7KK2FQP34
+Date & Time: 2026-06-05 19:02:15 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 35
+Blinds: 175/350
+Total Pot: 6663
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (25490, €5.00 bounty)
+Seat 2: LaBikette (19405, €5.00 bounty) [BTN]
+Seat 3: Paduraru82 (22421, €5.00 bounty) [SB]
+Seat 4: l_animal (57142, €6.00 bounty) [BB Hero]
+Seat 5: Kingirls (46640, €6.00 bounty)
+Seat 6: NiCKOPeL (68902, €7.40 bounty)
+*** HOLE CARDS ***
+l_animal: [3d 3c]
+*** PRE-FLOP ***
+19:02:15 - ouaksss: Posts Ante 35
+19:02:15 - LaBikette: Posts Ante 35
+19:02:15 - Paduraru82: Posts Ante 35
+19:02:15 - l_animal: Posts Ante 35
+19:02:15 - Kingirls: Posts Ante 35
+19:02:15 - NiCKOPeL: Posts Ante 35
+19:02:15 - Paduraru82: Posts SB 175
+19:02:15 - l_animal: Posts BB 350
+19:02:24 - Kingirls: Raises to 1050
+19:02:24 - ouaksss: Sits in
+19:02:25 - NiCKOPeL: Folds
+19:02:26 - ouaksss: Folds
+19:02:28 - LaBikette: Folds
+19:02:28 - Paduraru82: Folds
+19:02:41 - l_animal: Calls 700
+*** FLOP *** [8h 5h Jd]
+19:02:58 - l_animal: Bets 869
+19:03:03 - Kingirls: Raises to 3309
+19:03:09 - l_animal: Folds
+*** SUMMARY ***
+Kingirls wins main pot of 6663
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCJHYP8WPKQZ4N0RYGXNTSK
+Date & Time: 2026-06-05 19:01:00 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 35
+Blinds: 175/350
+Total Pot: 3827
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (25525, €5.00 bounty) [BTN]
+Seat 2: LaBikette (19615, €5.00 bounty) [SB]
+Seat 3: Paduraru82 (22806, €5.00 bounty) [BB]
+Seat 4: l_animal (55392, €6.00 bounty) [Hero]
+Seat 5: Kingirls (47725, €6.00 bounty)
+Seat 6: NiCKOPeL (68937, €7.40 bounty)
+*** HOLE CARDS ***
+l_animal: [Qc 8c]
+*** PRE-FLOP ***
+19:01:00 - ouaksss: Posts Ante 35
+19:01:00 - LaBikette: Posts Ante 35
+19:01:00 - Paduraru82: Posts Ante 35
+19:01:00 - l_animal: Posts Ante 35
+19:01:00 - Kingirls: Posts Ante 35
+19:01:00 - NiCKOPeL: Posts Ante 35
+19:01:00 - LaBikette: Posts SB 175
+19:01:00 - Paduraru82: Posts BB 350
+19:01:09 - l_animal: Raises to 1050
+19:01:15 - Kingirls: Calls 1050
+19:01:21 - NiCKOPeL: Folds
+19:01:41 - ouaksss: Sits out
+19:01:41 - ouaksss: Folds
+19:01:41 - LaBikette: Folds
+19:01:44 - Paduraru82: Folds
+*** FLOP *** [Jc Th 9s]
+19:01:58 - l_animal: Checks
+19:02:02 - Kingirls: Checks
+*** TURN *** [Jc Th 9s 7h]
+19:02:08 - l_animal: Bets 992
+19:02:12 - Kingirls: Folds
+*** SUMMARY ***
+l_animal wins main pot of 3827
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCJ4ZPNE45KG23F4QMFRN91
+Date & Time: 2026-06-05 18:53:55 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 35
+Blinds: 175/350
+Total Pot: 3827
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (25735, €5.00 bounty) [SB]
+Seat 2: LaBikette (20000, €5.00 bounty) [BB]
+Seat 3: Paduraru82 (22841, €5.00 bounty)
+Seat 4: l_animal (53642, €6.00 bounty) [Hero]
+Seat 5: Kingirls (47760, €6.00 bounty)
+Seat 6: NiCKOPeL (70022, €7.40 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [8h Ks]
+*** PRE-FLOP ***
+18:53:55 - ouaksss: Posts Ante 35
+18:53:55 - LaBikette: Posts Ante 35
+18:53:55 - Paduraru82: Posts Ante 35
+18:53:55 - l_animal: Posts Ante 35
+18:53:55 - Kingirls: Posts Ante 35
+18:53:55 - NiCKOPeL: Posts Ante 35
+18:53:55 - ouaksss: Posts SB 175
+18:53:55 - LaBikette: Posts BB 350
+18:53:58 - Paduraru82: Folds
+18:54:07 - l_animal: Raises to 1050
+18:54:14 - Kingirls: Folds
+18:54:18 - NiCKOPeL: Calls 1050
+18:54:18 - ouaksss: Folds
+18:54:21 - LaBikette: Folds
+*** FLOP *** [3h Jd Ah]
+18:54:43 - l_animal: Sits out
+18:54:43 - l_animal: Checks
+18:54:44 - l_animal: Sits in
+18:54:48 - NiCKOPeL: Checks
+*** TURN *** [3h Jd Ah 6d]
+18:54:53 - l_animal: Checks
+18:54:58 - NiCKOPeL: Checks
+*** RIVER *** [3h Jd Ah 6d Kh]
+18:55:05 - l_animal: Bets 992
+18:55:06 - NiCKOPeL: Folds
+*** SUMMARY ***
+l_animal wins main pot of 3827
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCJ39Z7KDE36E1CDEADCP0S
+Date & Time: 2026-06-05 18:53:00 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 35
+Blinds: 175/350
+Total Pot: 14411
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (19645, €5.00 bounty) [BB]
+Seat 3: Paduraru82 (23226, €5.00 bounty)
+Seat 4: l_animal (54727, €6.00 bounty) [Hero]
+Seat 5: Kingirls (47795, €6.00 bounty) [BTN]
+Seat 6: NiCKOPeL (74607, €7.40 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [5c Qc]
+*** PRE-FLOP ***
+18:53:00 - ouaksss: Posts Ante 35
+18:53:00 - Paduraru82: Posts Ante 35
+18:53:00 - l_animal: Posts Ante 35
+18:53:00 - Kingirls: Posts Ante 35
+18:53:00 - NiCKOPeL: Posts Ante 35
+18:53:00 - NiCKOPeL: Posts SB 175
+18:53:00 - ouaksss: Posts BB 350
+18:53:04 - Paduraru82: Calls 350
+18:53:17 - l_animal: Raises to 1050
+18:53:17 - Kingirls: Folds
+18:53:20 - NiCKOPeL: Calls 875
+18:53:26 - ouaksss: Raises to 4550
+18:53:29 - Paduraru82: Folds
+18:53:40 - l_animal: Folds
+18:53:43 - NiCKOPeL: Calls 3500
+*** FLOP *** [6d Ts Kh]
+18:53:47 - NiCKOPeL: Checks
+18:53:50 - ouaksss: Bets 3736
+18:53:51 - NiCKOPeL: Folds
+*** SUMMARY ***
+ouaksss wins main pot of 14411
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCJ2HT22G737TG8Z27HBAWN
+Date & Time: 2026-06-05 18:52:35 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 30
+Blinds: 150/300
+Total Pot: 600
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (19675, €5.00 bounty)
+Seat 3: Paduraru82 (23256, €5.00 bounty)
+Seat 4: l_animal (54757, €6.00 bounty) [BTN Hero]
+Seat 5: Kingirls (47975, €6.00 bounty) [SB]
+Seat 6: NiCKOPeL (74337, €7.40 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [8h 3h]
+*** PRE-FLOP ***
+18:52:35 - ouaksss: Posts Ante 30
+18:52:35 - Paduraru82: Posts Ante 30
+18:52:35 - l_animal: Posts Ante 30
+18:52:35 - Kingirls: Posts Ante 30
+18:52:35 - NiCKOPeL: Posts Ante 30
+18:52:35 - Kingirls: Posts SB 150
+18:52:35 - NiCKOPeL: Posts BB 300
+18:52:40 - ouaksss: Folds
+18:52:41 - Paduraru82: Folds
+18:52:54 - l_animal: Folds
+18:52:56 - Kingirls: Folds
+*** SUMMARY ***
+NiCKOPeL wins main pot of 600
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCJ08MXV5Z41TVGSMRGM526
+Date & Time: 2026-06-05 18:51:20 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 30
+Blinds: 150/300
+Total Pot: 44780
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (19705, €5.00 bounty)
+Seat 2: MarlnSaSoeur (21280, €5.00 bounty)
+Seat 3: Paduraru82 (23286, €5.00 bounty) [BTN]
+Seat 4: l_animal (31257, €5.00 bounty) [SB Hero]
+Seat 5: Kingirls (49805, €6.00 bounty) [BB]
+Seat 6: NiCKOPeL (74667, €7.40 bounty)
+*** HOLE CARDS ***
+MarlnSaSoeur: [Kh As]
+l_animal: [9c 9d]
+*** PRE-FLOP ***
+18:51:20 - ouaksss: Posts Ante 30
+18:51:20 - MarlnSaSoeur: Posts Ante 30
+18:51:20 - Paduraru82: Posts Ante 30
+18:51:20 - l_animal: Posts Ante 30
+18:51:20 - Kingirls: Posts Ante 30
+18:51:20 - NiCKOPeL: Posts Ante 30
+18:51:20 - l_animal: Posts SB 150
+18:51:20 - Kingirls: Posts BB 300
+18:51:22 - NiCKOPeL: Calls 300
+18:51:31 - ouaksss: Folds
+18:51:33 - MarlnSaSoeur: Raises to 600
+18:51:33 - Paduraru82: Folds
+18:51:41 - l_animal: Raises to 1800
+18:51:43 - Kingirls: Calls 1500
+18:51:46 - NiCKOPeL: Folds
+18:51:54 - MarlnSaSoeur: Raises to 21250 and is all-in
+18:52:02 - l_animal: Raises to 31227 and is all-in
+18:52:14 - Kingirls: Folds
+*** FLOP *** [5d 9s 5s]
+*** TURN *** [5d 9s 5s 8s]
+*** RIVER *** [5d 9s 5s 8s Kd]
+*** SHOWDOWN ***
+l_animal shows [9c 9d] (Full House) [9s 9d 9c 5s 5d]
+MarlnSaSoeur shows [Kh As] (Two Pair) [Kh Kd 5s 5d As]
+*** SUMMARY ***
+l_animal wins main pot of 44780
+MarlnSaSoeur finished 769th
+l_animal wins €1.00 for eliminating MarlnSaSoeur (x0.4), l_animal own bounty increases from €5.00 to €6.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCHY3VNN4ZPT8M0E12FEGBZ
+Date & Time: 2026-06-05 18:50:10 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 30
+Blinds: 150/300
+Total Pot: 7112
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (19735, €5.00 bounty)
+Seat 2: MarlnSaSoeur (21310, €5.00 bounty) [BTN]
+Seat 3: Paduraru82 (19670, €5.00 bounty) [SB]
+Seat 4: l_animal (34753, €5.00 bounty) [BB Hero]
+Seat 5: Kingirls (49835, €6.00 bounty)
+Seat 6: NiCKOPeL (74697, €7.40 bounty)
+*** HOLE CARDS ***
+Paduraru82: [8d Td]
+l_animal: [9s 2s]
+*** PRE-FLOP ***
+18:50:10 - ouaksss: Posts Ante 30
+18:50:10 - MarlnSaSoeur: Posts Ante 30
+18:50:10 - Paduraru82: Posts Ante 30
+18:50:10 - l_animal: Posts Ante 30
+18:50:10 - Kingirls: Posts Ante 30
+18:50:10 - NiCKOPeL: Posts Ante 30
+18:50:10 - Paduraru82: Posts SB 150
+18:50:10 - l_animal: Posts BB 300
+18:50:15 - Kingirls: Folds
+18:50:18 - NiCKOPeL: Folds
+18:50:18 - ouaksss: Folds
+18:50:18 - MarlnSaSoeur: Folds
+18:50:20 - Paduraru82: Calls 150
+18:50:24 - l_animal: Checks
+*** FLOP *** [3h 5d 9d]
+18:50:28 - Paduraru82: Bets 300
+18:50:34 - l_animal: Raises to 1092
+18:50:36 - Paduraru82: Calls 792
+*** TURN *** [3h 5d 9d Kd]
+18:50:38 - Paduraru82: Checks
+18:50:56 - l_animal: Checks
+*** RIVER *** [3h 5d 9d Kd 3s]
+18:51:00 - Paduraru82: Checks
+18:51:07 - l_animal: Bets 1037
+18:51:08 - Paduraru82: Raises to 2074
+18:51:14 - l_animal: Calls 1037
+*** SHOWDOWN ***
+Paduraru82 shows [8d Td] (Flush) [Kd Td 9d 8d 5d]
+l_animal shows [9s 2s] (Two Pair) [9s 9d 3s 3h Kd]
+*** SUMMARY ***
+Paduraru82 wins main pot of 7112
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCHXG1JTXTBE4NTKJJB81RW
+Date & Time: 2026-06-05 18:49:49 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 30
+Blinds: 150/300
+Total Pot: 1530
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (19765, €5.00 bounty) [BTN]
+Seat 2: MarlnSaSoeur (20860, €5.00 bounty) [SB]
+Seat 3: Paduraru82 (20000, €5.00 bounty) [BB]
+Seat 4: l_animal (34783, €5.00 bounty) [Hero]
+Seat 5: Kingirls (49865, €6.00 bounty)
+Seat 6: NiCKOPeL (74727, €7.40 bounty)
+*** HOLE CARDS ***
+l_animal: [Qc 3s]
+*** PRE-FLOP ***
+18:49:49 - ouaksss: Posts Ante 30
+18:49:49 - MarlnSaSoeur: Posts Ante 30
+18:49:49 - Paduraru82: Posts Ante 30
+18:49:49 - l_animal: Posts Ante 30
+18:49:49 - Kingirls: Posts Ante 30
+18:49:49 - NiCKOPeL: Posts Ante 30
+18:49:49 - MarlnSaSoeur: Posts SB 150
+18:49:49 - Paduraru82: Posts BB 300
+18:49:56 - l_animal: Folds
+18:49:58 - Kingirls: Folds
+18:50:00 - NiCKOPeL: Folds
+18:50:00 - ouaksss: Folds
+18:50:02 - MarlnSaSoeur: Raises to 1050
+18:50:06 - Paduraru82: Folds
+*** SUMMARY ***
+MarlnSaSoeur wins main pot of 1530
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCHVN5GBP3H3THETRW62EP0
+Date & Time: 2026-06-05 18:48:49 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 30
+Blinds: 150/300
+Total Pot: 1050
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (19045, €5.00 bounty) [SB]
+Seat 2: MarlnSaSoeur (21190, €5.00 bounty) [BB]
+Seat 4: l_animal (34813, €5.00 bounty) [Hero]
+Seat 5: Kingirls (50195, €6.00 bounty)
+Seat 6: NiCKOPeL (74757, €7.40 bounty) [BTN]
+*** HOLE CARDS ***
+ouaksss: [Kh 2h]
+MarlnSaSoeur: [7c Kc]
+l_animal: [7h 9h]
+Kingirls: [Js 8h]
+*** PRE-FLOP ***
+18:48:49 - ouaksss: Posts Ante 30
+18:48:49 - MarlnSaSoeur: Posts Ante 30
+18:48:49 - l_animal: Posts Ante 30
+18:48:49 - Kingirls: Posts Ante 30
+18:48:49 - NiCKOPeL: Posts Ante 30
+18:48:49 - ouaksss: Posts SB 150
+18:48:49 - MarlnSaSoeur: Posts BB 300
+18:48:59 - l_animal: Folds
+18:49:01 - Kingirls: Calls 300
+18:49:03 - NiCKOPeL: Folds
+18:49:04 - ouaksss: Calls 150
+18:49:06 - MarlnSaSoeur: Checks
+*** FLOP *** [3c Qh 2d]
+18:49:08 - ouaksss: Checks
+18:49:10 - MarlnSaSoeur: Checks
+18:49:22 - Kingirls: Checks
+*** TURN *** [3c Qh 2d 9s]
+18:49:24 - ouaksss: Checks
+18:49:26 - MarlnSaSoeur: Checks
+18:49:31 - Kingirls: Checks
+*** RIVER *** [3c Qh 2d 9s 6c]
+18:49:33 - ouaksss: Checks
+18:49:35 - MarlnSaSoeur: Checks
+18:49:43 - Kingirls: Checks
+*** SHOWDOWN ***
+ouaksss shows [Kh 2h] (Pair) [2h 2d Kh Qh 9s]
+MarlnSaSoeur shows [7c Kc] (High Card) [Kc Qh 9s 7c 6c]
+Kingirls shows [Js 8h] (High Card) [Qh Js 9s 8h 6c]
+*** SUMMARY ***
+ouaksss wins main pot of 1050
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCHT0XY7F6TNJMFWBBJHBMX
+Date & Time: 2026-06-05 18:47:56 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 30
+Blinds: 150/300
+Total Pot: 6000
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (19975, €5.00 bounty) [BB]
+Seat 2: MarlnSaSoeur (21220, €5.00 bounty)
+Seat 4: l_animal (35743, €5.00 bounty) [Hero]
+Seat 5: Kingirls (48125, €6.00 bounty) [BTN]
+Seat 6: NiCKOPeL (74937, €7.40 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [2d 4d]
+*** PRE-FLOP ***
+18:47:56 - ouaksss: Posts Ante 30
+18:47:56 - MarlnSaSoeur: Posts Ante 30
+18:47:56 - l_animal: Posts Ante 30
+18:47:56 - Kingirls: Posts Ante 30
+18:47:56 - NiCKOPeL: Posts Ante 30
+18:47:56 - NiCKOPeL: Posts SB 150
+18:47:56 - ouaksss: Posts BB 300
+18:47:58 - MarlnSaSoeur: Folds
+18:48:07 - l_animal: Raises to 900
+18:48:18 - Kingirls: Calls 900
+18:48:18 - MarlnSaSoeur: Reconnected
+18:48:22 - NiCKOPeL: Folds
+18:48:28 - ouaksss: Calls 600
+*** FLOP *** [6c 8s 3c]
+18:48:31 - ouaksss: Checks
+18:48:38 - l_animal: Checks
+18:48:41 - Kingirls: Bets 3000
+18:48:43 - ouaksss: Folds
+18:48:46 - l_animal: Folds
+*** SUMMARY ***
+Kingirls wins main pot of 6000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCHR5WYR2SN4ZDMJSTQFCZ7
+Date & Time: 2026-06-05 18:46:55 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 25
+Blinds: 125/250
+Total Pot: 3593
+Rake: 0
+*** PLAYERS ***
+Seat 1: ouaksss (20000, €5.00 bounty)
+Seat 2: MarlnSaSoeur (19620, €5.00 bounty)
+Seat 4: l_animal (35768, €5.00 bounty) [BTN Hero]
+Seat 5: Kingirls (49400, €6.00 bounty) [SB]
+Seat 6: NiCKOPeL (75212, €7.40 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [3d 2c]
+*** PRE-FLOP ***
+18:46:55 - ouaksss: Posts Ante 25
+18:46:55 - MarlnSaSoeur: Posts Ante 25
+18:46:55 - l_animal: Posts Ante 25
+18:46:55 - Kingirls: Posts Ante 25
+18:46:55 - NiCKOPeL: Posts Ante 25
+18:46:55 - Kingirls: Posts SB 125
+18:46:55 - NiCKOPeL: Posts BB 250
+18:46:57 - ouaksss: Folds
+18:46:59 - MarlnSaSoeur: Raises to 500
+18:47:18 - l_animal: Folds
+18:47:31 - Kingirls: Raises to 1250
+18:47:34 - NiCKOPeL: Folds
+18:47:36 - MarlnSaSoeur: Calls 750
+*** FLOP *** [4d Jd 9d]
+18:47:44 - Kingirls: Checks
+18:47:49 - MarlnSaSoeur: Bets 718
+18:47:52 - Kingirls: Folds
+*** SUMMARY ***
+MarlnSaSoeur wins main pot of 3593
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCHQQWKYPZMKRCHVSWFG32E
+Date & Time: 2026-06-05 18:46:41 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 25
+Blinds: 125/250
+Total Pot: 1100
+Rake: 0
+*** PLAYERS ***
+Seat 2: MarlnSaSoeur (19645, €5.00 bounty) [BTN]
+Seat 4: l_animal (35443, €5.00 bounty) [SB Hero]
+Seat 5: Kingirls (49675, €6.00 bounty) [BB]
+Seat 6: NiCKOPeL (75237, €7.40 bounty)
+*** HOLE CARDS ***
+l_animal: [Ks Qh]
+*** PRE-FLOP ***
+18:46:41 - MarlnSaSoeur: Posts Ante 25
+18:46:41 - l_animal: Posts Ante 25
+18:46:41 - Kingirls: Posts Ante 25
+18:46:41 - NiCKOPeL: Posts Ante 25
+18:46:41 - l_animal: Posts SB 125
+18:46:41 - Kingirls: Posts BB 250
+18:46:43 - NiCKOPeL: Folds
+18:46:48 - MarlnSaSoeur: Folds
+18:46:50 - l_animal: Raises to 750
+18:46:52 - Kingirls: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1100
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCHP1TW4B5G5RCR47JTSPQC
+Date & Time: 2026-06-05 18:45:45 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 25
+Blinds: 125/250
+Total Pot: 41339
+Rake: 0
+*** PLAYERS ***
+Seat 1: toulouzinc (20007, €5.00 bounty) [SB]
+Seat 2: MarlnSaSoeur (19920, €5.00 bounty) [BB]
+Seat 4: l_animal (35468, €5.00 bounty) [Hero]
+Seat 5: Kingirls (28343, €5.00 bounty)
+Seat 6: NiCKOPeL (76262, €7.40 bounty) [BTN]
+*** HOLE CARDS ***
+toulouzinc: [Ad Ts]
+l_animal: [Th 2c]
+Kingirls: [Ac Jc]
+*** PRE-FLOP ***
+18:45:45 - toulouzinc: Posts Ante 25
+18:45:45 - MarlnSaSoeur: Posts Ante 25
+18:45:45 - l_animal: Posts Ante 25
+18:45:45 - Kingirls: Posts Ante 25
+18:45:45 - NiCKOPeL: Posts Ante 25
+18:45:45 - toulouzinc: Posts SB 125
+18:45:45 - MarlnSaSoeur: Posts BB 250
+18:45:59 - l_animal: Folds
+18:46:08 - NiCKOPeL: Sits in
+18:46:09 - Kingirls: Raises to 1000
+18:46:11 - NiCKOPeL: Calls 1000
+18:46:14 - toulouzinc: Raises to 19982 and is all-in
+18:46:15 - MarlnSaSoeur: Folds
+18:46:17 - Kingirls: Raises to 28318 and is all-in
+18:46:19 - NiCKOPeL: Folds
+*** FLOP *** [5c 3h Ks]
+*** TURN *** [5c 3h Ks 7h]
+*** RIVER *** [5c 3h Ks 7h Qh]
+*** SHOWDOWN ***
+toulouzinc shows [Ad Ts] (High Card) [Ad Ks Qh Ts 7h]
+Kingirls shows [Ac Jc] (High Card) [Ac Ks Qh Jc 7h]
+*** SUMMARY ***
+Kingirls wins main pot of 41339
+toulouzinc finished 798th
+Kingirls wins €1.00 for eliminating toulouzinc (x0.4), Kingirls own bounty increases from €5.00 to €6.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCHMSH7MX504QK479YHFJ9R
+Date & Time: 2026-06-05 18:45:04 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 25
+Blinds: 125/250
+Total Pot: 500
+Rake: 0
+*** PLAYERS ***
+Seat 1: toulouzinc (19782, €5.00 bounty) [BB]
+Seat 2: MarlnSaSoeur (19945, €5.00 bounty)
+Seat 4: l_animal (35493, €5.00 bounty) [Hero]
+Seat 5: Kingirls (28368, €5.00 bounty) [BTN]
+Seat 6: NiCKOPeL (76412, €7.40 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [8d 2d]
+*** PRE-FLOP ***
+18:45:04 - toulouzinc: Posts Ante 25
+18:45:04 - MarlnSaSoeur: Posts Ante 25
+18:45:04 - l_animal: Posts Ante 25
+18:45:04 - Kingirls: Posts Ante 25
+18:45:04 - NiCKOPeL: Posts Ante 25
+18:45:04 - NiCKOPeL: Posts SB 125
+18:45:04 - toulouzinc: Posts BB 250
+18:45:08 - MarlnSaSoeur: Folds
+18:45:22 - l_animal: Folds
+18:45:22 - Kingirls: Folds
+18:45:42 - NiCKOPeL: Sits out
+18:45:42 - NiCKOPeL: Folds
+*** SUMMARY ***
+toulouzinc wins main pot of 500
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCHJ21MNX9Y23DAYRX1BFTK
+Date & Time: 2026-06-05 18:43:35 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 25
+Blinds: 125/250
+Total Pot: 19945
+Rake: 0
+*** PLAYERS ***
+Seat 1: toulouzinc (19807, €5.00 bounty)
+Seat 2: MarlnSaSoeur (8267, €5.00 bounty)
+Seat 4: l_animal (37186, €5.00 bounty) [BTN Hero]
+Seat 5: Kingirls (30061, €5.00 bounty) [SB]
+Seat 6: NiCKOPeL (84679, €7.40 bounty) [BB]
+*** HOLE CARDS ***
+MarlnSaSoeur: [Qd Ts]
+l_animal: [7h Jc]
+NiCKOPeL: [4h Jd]
+*** PRE-FLOP ***
+18:43:35 - toulouzinc: Posts Ante 25
+18:43:35 - MarlnSaSoeur: Posts Ante 25
+18:43:35 - l_animal: Posts Ante 25
+18:43:35 - Kingirls: Posts Ante 25
+18:43:35 - NiCKOPeL: Posts Ante 25
+18:43:35 - Kingirls: Posts SB 125
+18:43:35 - NiCKOPeL: Posts BB 250
+18:43:37 - toulouzinc: Folds
+18:43:40 - MarlnSaSoeur: Raises to 500
+18:43:57 - l_animal: Calls 500
+18:44:01 - Kingirls: Calls 375
+18:44:03 - NiCKOPeL: Calls 250
+*** FLOP *** [Ad Jh Kh]
+18:44:09 - Kingirls: Checks
+18:44:11 - NiCKOPeL: Checks
+18:44:15 - MarlnSaSoeur: Bets 1168
+18:44:25 - l_animal: Calls 1168
+18:44:28 - Kingirls: Calls 1168
+18:44:30 - NiCKOPeL: Calls 1168
+*** TURN *** [Ad Jh Kh 4d]
+18:44:34 - Kingirls: Checks
+18:44:38 - NiCKOPeL: Bets 6797
+18:44:43 - MarlnSaSoeur: Calls 6574 and is all-in
+18:44:50 - l_animal: Folds
+18:44:56 - Kingirls: Folds
+*** RIVER *** [Ad Jh Kh 4d Kc]
+*** SHOWDOWN ***
+NiCKOPeL shows [4h Jd] (Two Pair) [Kh Kc Jh Jd Ad]
+MarlnSaSoeur shows [Qd Ts] (Straight) [Ad Kh Qd Jh Ts]
+*** SUMMARY ***
+MarlnSaSoeur wins main pot of 19945
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCHFK7NPBNWRT3RWHQAVYWZ
+Date & Time: 2026-06-05 18:42:14 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 25
+Blinds: 125/250
+Total Pot: 78005
+Rake: 0
+*** PLAYERS ***
+Seat 1: toulouzinc (19832, €5.00 bounty)
+Seat 2: MarlnSaSoeur (8292, €5.00 bounty)
+Seat 3: Bu2z33 (38190, €7.00 bounty) [BTN]
+Seat 4: l_animal (37336, €5.00 bounty) [SB Hero]
+Seat 5: Kingirls (31486, €5.00 bounty) [BB]
+Seat 6: NiCKOPeL (44864, €6.00 bounty)
+*** HOLE CARDS ***
+Bu2z33: [Td As]
+l_animal: [Kd 6s]
+NiCKOPeL: [Qc Qh]
+*** PRE-FLOP ***
+18:42:14 - toulouzinc: Posts Ante 25
+18:42:14 - MarlnSaSoeur: Posts Ante 25
+18:42:14 - Bu2z33: Posts Ante 25
+18:42:14 - l_animal: Posts Ante 25
+18:42:14 - Kingirls: Posts Ante 25
+18:42:14 - NiCKOPeL: Posts Ante 25
+18:42:14 - l_animal: Posts SB 125
+18:42:14 - Kingirls: Posts BB 250
+18:42:20 - NiCKOPeL: Raises to 1400
+18:42:23 - toulouzinc: Folds
+18:42:27 - MarlnSaSoeur: Folds
+18:42:30 - Bu2z33: Calls 1400
+18:42:46 - l_animal: Folds
+18:42:48 - Kingirls: Calls 1150
+*** FLOP *** [Tc 4d 5h]
+18:42:53 - Kingirls: Checks
+18:43:00 - NiCKOPeL: Bets 5475
+18:43:02 - Bu2z33: Calls 5475
+18:43:07 - Kingirls: Folds
+*** TURN *** [Tc 4d 5h 5d]
+18:43:12 - NiCKOPeL: Bets 15425
+18:43:13 - Bu2z33: Calls 15425
+*** RIVER *** [Tc 4d 5h 5d 2s]
+18:43:17 - NiCKOPeL: Bets 22539 and is all-in
+18:43:18 - Bu2z33: Calls 15865 and is all-in
+*** SHOWDOWN ***
+NiCKOPeL shows [Qc Qh] (Two Pair) [Qh Qc 5h 5d Tc]
+Bu2z33 shows [Td As] (Two Pair) [Td Tc 5h 5d As]
+*** SUMMARY ***
+NiCKOPeL wins main pot of 78005
+Bu2z33 finished 814th
+NiCKOPeL wins €1.40 for eliminating Bu2z33 (x0.4), NiCKOPeL own bounty increases from €6.00 to €7.40
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCHE89MA03YA974K7C7QPJV
+Date & Time: 2026-06-05 18:41:30 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 25
+Blinds: 125/250
+Total Pot: 3135
+Rake: 0
+*** PLAYERS ***
+Seat 1: toulouzinc (20357, €5.00 bounty)
+Seat 2: MarlnSaSoeur (8317, €5.00 bounty) [BTN]
+Seat 3: Bu2z33 (36815, €7.00 bounty) [SB]
+Seat 4: l_animal (37611, €5.00 bounty) [BB Hero]
+Seat 5: Kingirls (32011, €5.00 bounty)
+Seat 6: NiCKOPeL (44889, €6.00 bounty)
+*** HOLE CARDS ***
+l_animal: [Jd 8c]
+*** PRE-FLOP ***
+18:41:30 - toulouzinc: Posts Ante 25
+18:41:30 - MarlnSaSoeur: Posts Ante 25
+18:41:30 - Bu2z33: Posts Ante 25
+18:41:30 - l_animal: Posts Ante 25
+18:41:30 - Kingirls: Posts Ante 25
+18:41:30 - NiCKOPeL: Posts Ante 25
+18:41:30 - Bu2z33: Posts SB 125
+18:41:30 - l_animal: Posts BB 250
+18:41:35 - Kingirls: Raises to 500
+18:41:35 - NiCKOPeL: Folds
+18:41:39 - toulouzinc: Calls 500
+18:41:39 - MarlnSaSoeur: Folds
+18:41:42 - Bu2z33: Calls 375
+18:41:52 - l_animal: Folds
+*** FLOP *** [7d 6d 7s]
+18:41:56 - Bu2z33: Bets 1235
+18:42:04 - Kingirls: Folds
+18:42:10 - toulouzinc: Folds
+*** SUMMARY ***
+Bu2z33 wins main pot of 3135
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCHBPR8YMBWGQH0M3FKP67P
+Date & Time: 2026-06-05 18:40:06 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 20357
+Rake: 0
+*** PLAYERS ***
+Seat 1: toulouzinc (9165, €5.00 bounty) [BTN]
+Seat 2: MarlnSaSoeur (8537, €5.00 bounty) [SB]
+Seat 3: Bu2z33 (45980, €7.00 bounty) [BB]
+Seat 4: l_animal (37631, €5.00 bounty) [Hero]
+Seat 5: Kingirls (33778, €5.00 bounty)
+Seat 6: NiCKOPeL (44909, €6.00 bounty)
+*** HOLE CARDS ***
+toulouzinc: [Kc 3d]
+Bu2z33: [7h Ah]
+l_animal: [Th 9d]
+*** PRE-FLOP ***
+18:40:06 - toulouzinc: Posts Ante 20
+18:40:06 - MarlnSaSoeur: Posts Ante 20
+18:40:06 - Bu2z33: Posts Ante 20
+18:40:06 - l_animal: Posts Ante 20
+18:40:06 - Kingirls: Posts Ante 20
+18:40:06 - NiCKOPeL: Posts Ante 20
+18:40:06 - MarlnSaSoeur: Posts SB 100
+18:40:06 - Bu2z33: Posts BB 200
+18:40:11 - Bu2z33: Reconnected
+18:40:24 - l_animal: Folds
+18:40:27 - Kingirls: Calls 200
+18:40:27 - NiCKOPeL: Folds
+18:40:28 - toulouzinc: Calls 200
+18:40:31 - MarlnSaSoeur: Calls 100
+18:40:31 - Bu2z33: Disconnected
+18:40:31 - Bu2z33: Sits out
+18:40:31 - Bu2z33: Checks
+*** FLOP *** [Ks Ac Qc]
+18:40:36 - MarlnSaSoeur: Checks
+18:40:36 - Bu2z33: Disconnected
+18:40:37 - Bu2z33: Reconnected
+18:40:37 - Bu2z33: Sits in
+18:40:41 - Bu2z33: Bets 598
+18:40:46 - Kingirls: Calls 598
+18:40:48 - toulouzinc: Calls 598
+18:40:52 - MarlnSaSoeur: Folds
+*** TURN *** [Ks Ac Qc 2c]
+18:40:55 - Bu2z33: Bets 949
+18:41:09 - Kingirls: Calls 949
+18:41:10 - toulouzinc: Calls 949
+*** RIVER *** [Ks Ac Qc 2c 3s]
+18:41:13 - Bu2z33: Bets 1946
+18:41:15 - Kingirls: Folds
+18:41:22 - toulouzinc: Raises to 7398 and is all-in
+18:41:23 - Bu2z33: Calls 5452
+*** SHOWDOWN ***
+Bu2z33 shows [7h Ah] (Pair) [Ah Ac Ks Qc 7h]
+toulouzinc shows [Kc 3d] (Two Pair) [Ks Kc 3s 3d Ac]
+*** SUMMARY ***
+toulouzinc wins main pot of 20357
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCH9BASZK0BK0KD2VNJ03PE
+Date & Time: 2026-06-05 18:38:49 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 5760
+Rake: 0
+*** PLAYERS ***
+Seat 1: toulouzinc (11705, €5.00 bounty) [SB]
+Seat 2: MarlnSaSoeur (5317, €5.00 bounty) [BB]
+Seat 3: Bu2z33 (46000, €7.00 bounty)
+Seat 4: l_animal (38251, €5.00 bounty) [Hero]
+Seat 5: Kingirls (33798, €5.00 bounty)
+Seat 6: NiCKOPeL (44929, €6.00 bounty) [BTN]
+*** HOLE CARDS ***
+toulouzinc: [Qh 4c]
+MarlnSaSoeur: [Ad 8h]
+l_animal: [3h 3c]
+*** PRE-FLOP ***
+18:38:49 - toulouzinc: Posts Ante 20
+18:38:49 - MarlnSaSoeur: Posts Ante 20
+18:38:49 - Bu2z33: Posts Ante 20
+18:38:49 - l_animal: Posts Ante 20
+18:38:49 - Kingirls: Posts Ante 20
+18:38:49 - NiCKOPeL: Posts Ante 20
+18:38:49 - toulouzinc: Posts SB 100
+18:38:49 - MarlnSaSoeur: Posts BB 200
+18:38:50 - Bu2z33: Disconnected
+18:38:52 - Bu2z33: Folds
+18:39:04 - l_animal: Raises to 600
+18:39:04 - Kingirls: Folds
+18:39:07 - NiCKOPeL: Folds
+18:39:08 - toulouzinc: Calls 500
+18:39:12 - MarlnSaSoeur: Calls 400
+*** FLOP *** [Jc Jh Ac]
+18:39:18 - toulouzinc: Checks
+18:39:20 - MarlnSaSoeur: Checks
+18:39:23 - l_animal: Checks
+*** TURN *** [Jc Jh Ac Qd]
+18:39:39 - Bu2z33: Reconnected
+18:39:39 - Bu2z33: Sits in
+18:39:41 - toulouzinc: Bets 1920
+18:39:49 - MarlnSaSoeur: Calls 1920
+18:39:49 - l_animal: Folds
+*** RIVER *** [Jc Jh Ac Qd 3s]
+18:39:55 - toulouzinc: Checks
+18:40:00 - MarlnSaSoeur: Checks
+*** SHOWDOWN ***
+toulouzinc shows [Qh 4c] (Two Pair) [Qh Qd Jh Jc Ac]
+MarlnSaSoeur shows [Ad 8h] (Two Pair) [Ad Ac Jh Jc Qd]
+*** SUMMARY ***
+MarlnSaSoeur wins main pot of 5760
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCH62669B5DQEPNYJP4Z2WQ
+Date & Time: 2026-06-05 18:37:02 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 5537
+Rake: 0
+*** PLAYERS ***
+Seat 1: toulouzinc (13666, €5.00 bounty) [BB]
+Seat 2: MarlnSaSoeur (5337, €5.00 bounty)
+Seat 3: Bu2z33 (46020, €7.00 bounty)
+Seat 4: l_animal (36110, €5.00 bounty) [Hero]
+Seat 5: Kingirls (33818, €5.00 bounty) [BTN]
+Seat 6: NiCKOPeL (45049, €6.00 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Js As]
+*** PRE-FLOP ***
+18:37:02 - toulouzinc: Posts Ante 20
+18:37:02 - MarlnSaSoeur: Posts Ante 20
+18:37:02 - Bu2z33: Posts Ante 20
+18:37:02 - l_animal: Posts Ante 20
+18:37:02 - Kingirls: Posts Ante 20
+18:37:02 - NiCKOPeL: Posts Ante 20
+18:37:02 - NiCKOPeL: Posts SB 100
+18:37:02 - toulouzinc: Posts BB 200
+18:37:16 - MarlnSaSoeur: Folds
+18:37:16 - Bu2z33: Disconnected
+18:37:17 - Bu2z33: Folds
+18:37:24 - l_animal: Raises to 600
+18:37:24 - Kingirls: Folds
+18:37:25 - NiCKOPeL: Folds
+18:37:40 - toulouzinc: Calls 400
+*** FLOP *** [Ad 9c 3h]
+18:37:43 - toulouzinc: Checks
+18:37:48 - l_animal: Bets 497
+18:37:59 - toulouzinc: Calls 497
+*** TURN *** [Ad 9c 3h Kd]
+18:38:01 - toulouzinc: Checks
+18:38:10 - l_animal: Bets 844
+18:38:15 - toulouzinc: Calls 844
+*** RIVER *** [Ad 9c 3h Kd 8d]
+18:38:19 - toulouzinc: Checks
+18:38:38 - l_animal: Bets 1435
+18:38:46 - toulouzinc: Folds
+*** SUMMARY ***
+l_animal wins main pot of 5537
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCH4FFZSE33RA9FWH0Z2MSV
+Date & Time: 2026-06-05 18:36:10 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 1020
+Rake: 0
+*** PLAYERS ***
+Seat 1: toulouzinc (13686, €5.00 bounty)
+Seat 2: MarlnSaSoeur (5357, €5.00 bounty)
+Seat 3: Bu2z33 (46040, €7.00 bounty)
+Seat 4: l_animal (35710, €5.00 bounty) [BTN Hero]
+Seat 5: Kingirls (33938, €5.00 bounty) [SB]
+Seat 6: NiCKOPeL (45269, €6.00 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [5d 5s]
+*** PRE-FLOP ***
+18:36:10 - toulouzinc: Posts Ante 20
+18:36:10 - MarlnSaSoeur: Posts Ante 20
+18:36:10 - Bu2z33: Posts Ante 20
+18:36:10 - l_animal: Posts Ante 20
+18:36:10 - Kingirls: Posts Ante 20
+18:36:10 - NiCKOPeL: Posts Ante 20
+18:36:10 - Kingirls: Posts SB 100
+18:36:10 - NiCKOPeL: Posts BB 200
+18:36:13 - toulouzinc: Folds
+18:36:13 - MarlnSaSoeur: Folds
+18:36:15 - Bu2z33: Disconnected
+18:36:55 - Bu2z33: Sits out
+18:36:55 - Bu2z33: Folds
+18:36:58 - l_animal: Raises to 600
+18:36:58 - Kingirls: Folds
+18:36:58 - NiCKOPeL: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1020
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCH3BP6Q837KCBEFN6D9GPW
+Date & Time: 2026-06-05 18:35:33 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 46040
+Rake: 0
+*** PLAYERS ***
+Seat 1: toulouzinc (20000, €5.00 bounty)
+Seat 2: MarlnSaSoeur (5377, €5.00 bounty)
+Seat 3: Bu2z33 (39346, €7.00 bounty) [BTN]
+Seat 4: l_animal (35830, €5.00 bounty) [SB Hero]
+Seat 5: Kingirls (34158, €5.00 bounty) [BB]
+Seat 6: NiCKOPeL (45289, €6.00 bounty)
+*** HOLE CARDS ***
+l_animal: [Kh 3d]
+*** PRE-FLOP ***
+18:35:33 - toulouzinc: Posts Ante 20
+18:35:33 - MarlnSaSoeur: Posts Ante 20
+18:35:33 - Bu2z33: Posts Ante 20
+18:35:33 - l_animal: Posts Ante 20
+18:35:33 - Kingirls: Posts Ante 20
+18:35:33 - NiCKOPeL: Posts Ante 20
+18:35:33 - l_animal: Posts SB 100
+18:35:33 - Kingirls: Posts BB 200
+18:35:39 - NiCKOPeL: Folds
+18:35:40 - toulouzinc: Calls 200
+18:35:40 - MarlnSaSoeur: Folds
+18:35:41 - Bu2z33: Calls 200
+18:35:43 - l_animal: Folds
+18:35:43 - Kingirls: Checks
+*** FLOP *** [4s As 2d]
+18:35:48 - Kingirls: Checks
+18:35:49 - toulouzinc: Checks
+18:35:51 - Bu2z33: Bets 533
+18:35:52 - Kingirls: Folds
+18:35:54 - toulouzinc: Calls 533
+*** TURN *** [4s As 2d Qc]
+18:35:56 - toulouzinc: Checks
+18:35:58 - Bu2z33: Bets 1225
+18:35:58 - toulouzinc: Calls 1225
+*** RIVER *** [4s As 2d Qc 5h]
+18:36:03 - toulouzinc: Bets 4336
+18:36:04 - Bu2z33: Raises to 37368 and is all-in
+18:36:06 - toulouzinc: Folds
+*** SUMMARY ***
+Bu2z33 wins main pot of 46040
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCH1R1417467H0X4CFCFWMS
+Date & Time: 2026-06-05 18:34:40 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 2835
+Rake: 0
+*** PLAYERS ***
+Seat 2: MarlnSaSoeur (5597, €5.00 bounty) [BTN]
+Seat 3: Bu2z33 (37866, €7.00 bounty) [SB]
+Seat 4: l_animal (36450, €5.00 bounty) [BB Hero]
+Seat 5: Kingirls (34178, €5.00 bounty)
+Seat 6: NiCKOPeL (45909, €6.00 bounty)
+*** HOLE CARDS ***
+l_animal: [Ac 9d]
+*** PRE-FLOP ***
+18:34:40 - MarlnSaSoeur: Posts Ante 20
+18:34:40 - Bu2z33: Posts Ante 20
+18:34:40 - l_animal: Posts Ante 20
+18:34:40 - Kingirls: Posts Ante 20
+18:34:40 - NiCKOPeL: Posts Ante 20
+18:34:40 - Bu2z33: Posts SB 100
+18:34:40 - l_animal: Posts BB 200
+18:34:44 - Kingirls: Folds
+18:34:44 - NiCKOPeL: Calls 200
+18:34:48 - MarlnSaSoeur: Calls 200
+18:34:53 - Bu2z33: Calls 100
+18:34:58 - l_animal: Raises to 600
+18:34:59 - NiCKOPeL: Calls 400
+18:35:01 - MarlnSaSoeur: Folds
+18:35:05 - Bu2z33: Calls 400
+*** FLOP *** [3h Js Ks]
+18:35:10 - Bu2z33: Bets 735
+18:35:28 - l_animal: Folds
+18:35:30 - NiCKOPeL: Folds
+*** SUMMARY ***
+Bu2z33 wins main pot of 2835
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCGZYXA7956KDM4DVY1HVXK
+Date & Time: 2026-06-05 18:33:42 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 45909
+Rake: 0
+*** PLAYERS ***
+Seat 1: bruno171717 (8029, €5.00 bounty) [BTN]
+Seat 2: MarlnSaSoeur (5717, €5.00 bounty) [SB]
+Seat 3: Bu2z33 (56726, €7.00 bounty) [BB]
+Seat 4: l_animal (36470, €5.00 bounty) [Hero]
+Seat 5: Kingirls (34198, €5.00 bounty)
+Seat 6: NiCKOPeL (18860, €5.00 bounty)
+*** HOLE CARDS ***
+bruno171717: [Kd 8d]
+Bu2z33: [Ts 8s]
+l_animal: [Jc 2c]
+NiCKOPeL: [6s 6c]
+*** PRE-FLOP ***
+18:33:42 - bruno171717: Posts Ante 20
+18:33:42 - MarlnSaSoeur: Posts Ante 20
+18:33:42 - Bu2z33: Posts Ante 20
+18:33:42 - l_animal: Posts Ante 20
+18:33:42 - Kingirls: Posts Ante 20
+18:33:42 - NiCKOPeL: Posts Ante 20
+18:33:42 - MarlnSaSoeur: Posts SB 100
+18:33:42 - Bu2z33: Posts BB 200
+18:33:51 - l_animal: Folds
+18:33:51 - Kingirls: Folds
+18:33:56 - NiCKOPeL: Raises to 900
+18:33:57 - bruno171717: Raises to 1600
+18:33:57 - MarlnSaSoeur: Folds
+18:34:01 - Bu2z33: Calls 1400
+18:34:08 - NiCKOPeL: Raises to 18840 and is all-in
+18:34:12 - bruno171717: Calls 6409 and is all-in
+18:34:18 - Bu2z33: Calls 17240
+*** FLOP *** [9s 6h 5c]
+*** TURN *** [9s 6h 5c Qd]
+*** RIVER *** [9s 6h 5c Qd Td]
+*** SHOWDOWN ***
+Bu2z33 shows [Ts 8s] (Pair) [Ts Td Qd 9s 8s]
+NiCKOPeL shows [6s 6c] (Three of a Kind) [6s 6h 6c Qd Td]
+bruno171717 shows [Kd 8d] (High Card) [Kd Qd Td 9s 8d]
+*** SUMMARY ***
+NiCKOPeL wins main pot of 24247
+NiCKOPeL wins 1st side pot of 21662
+bruno171717 finished 842th
+NiCKOPeL wins €1.00 for eliminating bruno171717 (x0.4), NiCKOPeL own bounty increases from €5.00 to €6.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCGY0G56DM1CJ53XV65NZYE
+Date & Time: 2026-06-05 18:32:38 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 820
+Rake: 0
+*** PLAYERS ***
+Seat 1: bruno171717 (8149, €5.00 bounty) [SB]
+Seat 2: MarlnSaSoeur (5117, €5.00 bounty) [BB]
+Seat 3: Bu2z33 (56946, €7.00 bounty)
+Seat 4: l_animal (36490, €5.00 bounty) [Hero]
+Seat 5: Kingirls (34418, €5.00 bounty)
+Seat 6: NiCKOPeL (18880, €5.00 bounty) [BTN]
+*** HOLE CARDS ***
+MarlnSaSoeur: [Th Js]
+Bu2z33: [As 3c]
+l_animal: [9d 7c]
+Kingirls: [Ts Kd]
+*** PRE-FLOP ***
+18:32:38 - bruno171717: Posts Ante 20
+18:32:38 - MarlnSaSoeur: Posts Ante 20
+18:32:38 - Bu2z33: Posts Ante 20
+18:32:38 - l_animal: Posts Ante 20
+18:32:38 - Kingirls: Posts Ante 20
+18:32:38 - NiCKOPeL: Posts Ante 20
+18:32:38 - bruno171717: Posts SB 100
+18:32:38 - MarlnSaSoeur: Posts BB 200
+18:32:40 - Bu2z33: Calls 200
+18:32:53 - l_animal: Folds
+18:32:55 - Bu2z33: Reconnected
+18:32:57 - Kingirls: Calls 200
+18:33:01 - NiCKOPeL: Folds
+18:33:01 - bruno171717: Folds
+18:33:05 - MarlnSaSoeur: Checks
+*** FLOP *** [8s 8d 6h]
+18:33:11 - MarlnSaSoeur: Checks
+18:33:12 - Bu2z33: Checks
+18:33:16 - Kingirls: Checks
+*** TURN *** [8s 8d 6h Jh]
+18:33:22 - MarlnSaSoeur: Checks
+18:33:23 - Bu2z33: Checks
+18:33:24 - Kingirls: Checks
+*** RIVER *** [8s 8d 6h Jh 5h]
+18:33:31 - MarlnSaSoeur: Checks
+18:33:33 - Bu2z33: Checks
+18:33:36 - Kingirls: Checks
+*** SHOWDOWN ***
+MarlnSaSoeur shows [Th Js] (Two Pair) [Js Jh 8s 8d Th]
+Bu2z33 shows [As 3c] (Pair) [8s 8d As Jh 6h]
+Kingirls shows [Ts Kd] (Pair) [8s 8d Kd Jh Ts]
+*** SUMMARY ***
+MarlnSaSoeur wins main pot of 820
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCGXH10YD34KZ6RQW0GMVXN
+Date & Time: 2026-06-05 18:32:22 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 1020
+Rake: 0
+*** PLAYERS ***
+Seat 1: bruno171717 (8369, €5.00 bounty) [BB]
+Seat 2: MarlnSaSoeur (5137, €5.00 bounty)
+Seat 3: Bu2z33 (56546, €7.00 bounty)
+Seat 4: l_animal (36510, €5.00 bounty) [Hero]
+Seat 5: Kingirls (34438, €5.00 bounty) [BTN]
+Seat 6: NiCKOPeL (19000, €5.00 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [4h 7c]
+*** PRE-FLOP ***
+18:32:22 - bruno171717: Posts Ante 20
+18:32:22 - MarlnSaSoeur: Posts Ante 20
+18:32:22 - Bu2z33: Posts Ante 20
+18:32:22 - l_animal: Posts Ante 20
+18:32:22 - Kingirls: Posts Ante 20
+18:32:22 - NiCKOPeL: Posts Ante 20
+18:32:22 - NiCKOPeL: Posts SB 100
+18:32:22 - bruno171717: Posts BB 200
+18:32:24 - MarlnSaSoeur: Folds
+18:32:27 - Bu2z33: Raises to 600
+18:32:32 - l_animal: Folds
+18:32:34 - Kingirls: Folds
+18:32:34 - NiCKOPeL: Folds
+18:32:34 - bruno171717: Folds
+*** SUMMARY ***
+Bu2z33 wins main pot of 1020
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCGSQ8QECSWVDWHP00B9QV4
+Date & Time: 2026-06-05 18:30:17 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 36510
+Rake: 0
+*** PLAYERS ***
+Seat 1: bruno171717 (8389, €5.00 bounty)
+Seat 2: MarlnSaSoeur (23202, €5.00 bounty)
+Seat 3: Bu2z33 (56566, €7.00 bounty)
+Seat 4: l_animal (18065, €5.00 bounty) [BTN Hero]
+Seat 5: Kingirls (34558, €5.00 bounty) [SB]
+Seat 6: NiCKOPeL (19220, €5.00 bounty) [BB]
+*** HOLE CARDS ***
+MarlnSaSoeur: [8d Kd]
+l_animal: [As 6h]
+*** PRE-FLOP ***
+18:30:17 - bruno171717: Posts Ante 20
+18:30:17 - MarlnSaSoeur: Posts Ante 20
+18:30:17 - Bu2z33: Posts Ante 20
+18:30:17 - l_animal: Posts Ante 20
+18:30:17 - Kingirls: Posts Ante 20
+18:30:17 - NiCKOPeL: Posts Ante 20
+18:30:17 - Kingirls: Posts SB 100
+18:30:17 - NiCKOPeL: Posts BB 200
+18:30:19 - bruno171717: Folds
+18:30:21 - MarlnSaSoeur: Raises to 400
+18:30:23 - Bu2z33: Folds
+18:30:29 - l_animal: Raises to 1200
+18:30:31 - Kingirls: Folds
+18:30:49 - NiCKOPeL: Folds
+18:30:52 - MarlnSaSoeur: Calls 800
+*** FLOP *** [4s 3d 7c]
+18:31:04 - MarlnSaSoeur: Checks
+18:31:18 - l_animal: Bets 987
+18:31:25 - MarlnSaSoeur: Raises to 2874
+18:31:33 - l_animal: Calls 1887
+*** TURN *** [4s 3d 7c 5s]
+18:31:41 - MarlnSaSoeur: Bets 2827
+18:31:55 - l_animal: Calls 2827
+*** RIVER *** [4s 3d 7c 5s Qs]
+18:32:12 - MarlnSaSoeur: Bets 14222
+18:32:15 - l_animal: Calls 11144 and is all-in
+*** SHOWDOWN ***
+MarlnSaSoeur shows [8d Kd] (High Card) [Kd Qs 8d 7c 5s]
+l_animal shows [As 6h] (Straight) [7c 6h 5s 4s 3d]
+*** SUMMARY ***
+l_animal wins main pot of 36510
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCGRJJHXGPXKS5YWG59NSBY
+Date & Time: 2026-06-05 18:29:40 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 56566
+Rake: 0
+*** PLAYERS ***
+Seat 1: bruno171717 (36482, €5.00 bounty)
+Seat 2: MarlnSaSoeur (23222, €5.00 bounty)
+Seat 3: Bu2z33 (28093, €7.00 bounty) [BTN]
+Seat 4: l_animal (18185, €5.00 bounty) [SB Hero]
+Seat 5: Kingirls (34778, €5.00 bounty) [BB]
+Seat 6: NiCKOPeL (19240, €5.00 bounty)
+*** HOLE CARDS ***
+bruno171717: [Tc Td]
+Bu2z33: [Jc Ac]
+l_animal: [7d 8s]
+*** PRE-FLOP ***
+18:29:40 - bruno171717: Posts Ante 20
+18:29:40 - MarlnSaSoeur: Posts Ante 20
+18:29:40 - Bu2z33: Posts Ante 20
+18:29:40 - l_animal: Posts Ante 20
+18:29:40 - Kingirls: Posts Ante 20
+18:29:40 - NiCKOPeL: Posts Ante 20
+18:29:40 - l_animal: Posts SB 100
+18:29:40 - Kingirls: Posts BB 200
+18:29:44 - NiCKOPeL: Folds
+18:29:48 - bruno171717: Raises to 4400
+18:29:50 - MarlnSaSoeur: Folds
+18:29:51 - Bu2z33: Raises to 28073 and is all-in
+18:29:57 - l_animal: Folds
+18:29:57 - Kingirls: Folds
+18:30:05 - bruno171717: Calls 23673
+*** FLOP *** [2c 8h Qd]
+*** TURN *** [2c 8h Qd 9c]
+*** RIVER *** [2c 8h Qd 9c Ad]
+*** SHOWDOWN ***
+bruno171717 shows [Tc Td] (Pair) [Td Tc Ad Qd 9c]
+Bu2z33 shows [Jc Ac] (Pair) [Ad Ac Qd Jc 9c]
+*** SUMMARY ***
+Bu2z33 wins main pot of 56566
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCGPH6YJ72ZWSGTHBXDP2PK
+Date & Time: 2026-06-05 18:28:33 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 2654
+Rake: 0
+*** PLAYERS ***
+Seat 1: bruno171717 (36502, €5.00 bounty)
+Seat 2: MarlnSaSoeur (23242, €5.00 bounty) [BTN]
+Seat 3: Bu2z33 (29380, €7.00 bounty) [SB]
+Seat 4: l_animal (16818, €5.00 bounty) [BB Hero]
+Seat 5: Kingirls (34798, €5.00 bounty)
+Seat 6: NiCKOPeL (19260, €5.00 bounty)
+*** HOLE CARDS ***
+Bu2z33: [9h Ts]
+l_animal: [Jc Ks]
+*** PRE-FLOP ***
+18:28:33 - bruno171717: Posts Ante 20
+18:28:33 - MarlnSaSoeur: Posts Ante 20
+18:28:33 - Bu2z33: Posts Ante 20
+18:28:33 - l_animal: Posts Ante 20
+18:28:33 - Kingirls: Posts Ante 20
+18:28:33 - NiCKOPeL: Posts Ante 20
+18:28:33 - Bu2z33: Posts SB 100
+18:28:33 - l_animal: Posts BB 200
+18:28:38 - Kingirls: Folds
+18:28:40 - NiCKOPeL: Folds
+18:28:43 - bruno171717: Folds
+18:28:45 - MarlnSaSoeur: Folds
+18:28:46 - Bu2z33: Raises to 400
+18:29:02 - l_animal: Calls 200
+*** FLOP *** [Kc 3d 4c]
+18:29:06 - Bu2z33: Checks
+18:29:14 - l_animal: Checks
+*** TURN *** [Kc 3d 4c Th]
+18:29:19 - Bu2z33: Checks
+18:29:25 - l_animal: Bets 321
+18:29:26 - Bu2z33: Calls 321
+*** RIVER *** [Kc 3d 4c Th Ah]
+18:29:29 - Bu2z33: Checks
+18:29:33 - l_animal: Bets 546
+18:29:34 - Bu2z33: Calls 546
+*** SHOWDOWN ***
+Bu2z33 shows [9h Ts] (Pair) [Ts Th Ah Kc 9h]
+l_animal shows [Jc Ks] (Pair) [Ks Kc Ah Jc Th]
+*** SUMMARY ***
+l_animal wins main pot of 2654
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCGM3E9Z0AMEET2EPKS2ZV2
+Date & Time: 2026-06-05 18:27:13 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 10220
+Rake: 0
+*** PLAYERS ***
+Seat 1: bruno171717 (33302, €5.00 bounty) [BTN]
+Seat 2: MarlnSaSoeur (23362, €5.00 bounty) [SB]
+Seat 3: Bu2z33 (30400, €7.00 bounty) [BB]
+Seat 4: l_animal (17838, €5.00 bounty) [Hero]
+Seat 5: Kingirls (35818, €5.00 bounty)
+Seat 6: NiCKOPeL (19280, €5.00 bounty)
+*** HOLE CARDS ***
+l_animal: [4c As]
+*** PRE-FLOP ***
+18:27:13 - bruno171717: Posts Ante 20
+18:27:13 - MarlnSaSoeur: Posts Ante 20
+18:27:13 - Bu2z33: Posts Ante 20
+18:27:13 - l_animal: Posts Ante 20
+18:27:13 - Kingirls: Posts Ante 20
+18:27:13 - NiCKOPeL: Posts Ante 20
+18:27:13 - MarlnSaSoeur: Posts SB 100
+18:27:13 - Bu2z33: Posts BB 200
+18:27:18 - l_animal: Raises to 600
+18:27:20 - Kingirls: Calls 600
+18:27:22 - NiCKOPeL: Folds
+18:27:24 - bruno171717: Raises to 1000
+18:27:27 - Bu2z33: Reconnected
+18:27:33 - MarlnSaSoeur: Folds
+18:27:35 - Bu2z33: Calls 800
+18:27:47 - l_animal: Calls 400
+18:27:49 - Kingirls: Calls 400
+*** FLOP *** [Kc 2s Qh]
+18:27:54 - Bu2z33: Checks
+18:27:58 - l_animal: Checks
+18:27:59 - Kingirls: Checks
+18:28:04 - bruno171717: Checks
+*** TURN *** [Kc 2s Qh 8h]
+18:28:07 - Bu2z33: Checks
+18:28:09 - l_animal: Checks
+18:28:11 - Kingirls: Checks
+18:28:13 - bruno171717: Checks
+*** RIVER *** [Kc 2s Qh 8h 8c]
+18:28:16 - Bu2z33: Checks
+18:28:20 - l_animal: Checks
+18:28:21 - Kingirls: Checks
+18:28:26 - bruno171717: Bets 6000
+18:28:27 - Bu2z33: Folds
+18:28:28 - l_animal: Folds
+18:28:29 - Kingirls: Folds
+*** SUMMARY ***
+bruno171717 wins main pot of 10220
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCGJWNF9701EA63X1TDTX29
+Date & Time: 2026-06-05 18:26:33 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 17838
+Rake: 0
+*** PLAYERS ***
+Seat 1: bruno171717 (33422, €5.00 bounty) [SB]
+Seat 2: MarlnSaSoeur (23582, €5.00 bounty) [BB]
+Seat 3: Bu2z33 (39129, €7.00 bounty)
+Seat 4: l_animal (8729, €5.00 bounty) [Hero]
+Seat 5: Kingirls (35838, €5.00 bounty)
+Seat 6: NiCKOPeL (19300, €5.00 bounty) [BTN]
+*** HOLE CARDS ***
+Bu2z33: [3s Ad]
+l_animal: [5s 5c]
+*** PRE-FLOP ***
+18:26:33 - bruno171717: Posts Ante 20
+18:26:33 - MarlnSaSoeur: Posts Ante 20
+18:26:33 - Bu2z33: Posts Ante 20
+18:26:33 - l_animal: Posts Ante 20
+18:26:33 - Kingirls: Posts Ante 20
+18:26:33 - NiCKOPeL: Posts Ante 20
+18:26:33 - bruno171717: Posts SB 100
+18:26:33 - MarlnSaSoeur: Posts BB 200
+18:26:36 - Bu2z33: Raises to 400
+18:26:37 - l_animal: Raises to 1200
+18:26:39 - Kingirls: Folds
+18:26:47 - NiCKOPeL: Folds
+18:26:51 - bruno171717: Folds
+18:26:55 - MarlnSaSoeur: Folds
+18:26:59 - Bu2z33: Raises to 39109 and is all-in
+18:27:01 - l_animal: Calls 7509 and is all-in
+*** FLOP *** [8s 8d 5h]
+*** TURN *** [8s 8d 5h Qd]
+*** RIVER *** [8s 8d 5h Qd Jc]
+*** SHOWDOWN ***
+Bu2z33 shows [3s Ad] (Pair) [8s 8d Ad Qd Jc]
+l_animal shows [5s 5c] (Full House) [8s 8d 5s 5h 5c]
+*** SUMMARY ***
+l_animal wins main pot of 17838
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCGH1PP5X45R0RMZAX7FX0H
+Date & Time: 2026-06-05 18:25:33 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 1489
+Rake: 0
+*** PLAYERS ***
+Seat 1: bruno171717 (33642, €5.00 bounty) [BB]
+Seat 2: MarlnSaSoeur (22882, €5.00 bounty)
+Seat 3: Bu2z33 (39149, €7.00 bounty)
+Seat 4: l_animal (8749, €5.00 bounty) [Hero]
+Seat 5: Kingirls (35858, €5.00 bounty) [BTN]
+Seat 6: NiCKOPeL (19720, €5.00 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [2c Jd]
+*** PRE-FLOP ***
+18:25:33 - bruno171717: Posts Ante 20
+18:25:33 - MarlnSaSoeur: Posts Ante 20
+18:25:33 - Bu2z33: Posts Ante 20
+18:25:33 - l_animal: Posts Ante 20
+18:25:33 - Kingirls: Posts Ante 20
+18:25:33 - NiCKOPeL: Posts Ante 20
+18:25:33 - NiCKOPeL: Posts SB 100
+18:25:33 - bruno171717: Posts BB 200
+18:25:35 - MarlnSaSoeur: Raises to 400
+18:25:38 - Bu2z33: Folds
+18:25:39 - l_animal: Folds
+18:25:56 - Kingirls: Folds
+18:26:01 - NiCKOPeL: Calls 300
+18:26:01 - bruno171717: Folds
+*** FLOP *** [7c Kc Ts]
+18:26:23 - NiCKOPeL: Sits out
+18:26:23 - NiCKOPeL: Checks
+18:26:28 - MarlnSaSoeur: Bets 369
+18:26:30 - NiCKOPeL: Folds
+*** SUMMARY ***
+MarlnSaSoeur wins main pot of 1489
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCGD9Y90QHBXK1ZW7AX7E2T
+Date & Time: 2026-06-05 18:23:30 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 33642
+Rake: 0
+*** PLAYERS ***
+Seat 1: bruno171717 (16431, €5.00 bounty)
+Seat 2: MarlnSaSoeur (22902, €5.00 bounty)
+Seat 3: Bu2z33 (39569, €7.00 bounty)
+Seat 4: l_animal (25180, €5.00 bounty) [BTN Hero]
+Seat 5: Kingirls (35978, €5.00 bounty) [SB]
+Seat 6: NiCKOPeL (19940, €5.00 bounty) [BB]
+*** HOLE CARDS ***
+bruno171717: [8s 7h]
+l_animal: [9c Js]
+*** PRE-FLOP ***
+18:23:30 - bruno171717: Posts Ante 20
+18:23:30 - MarlnSaSoeur: Posts Ante 20
+18:23:30 - Bu2z33: Posts Ante 20
+18:23:30 - l_animal: Posts Ante 20
+18:23:30 - Kingirls: Posts Ante 20
+18:23:30 - NiCKOPeL: Posts Ante 20
+18:23:30 - Kingirls: Posts SB 100
+18:23:30 - NiCKOPeL: Posts BB 200
+18:23:33 - bruno171717: Raises to 400
+18:23:40 - MarlnSaSoeur: Folds
+18:23:41 - Bu2z33: Calls 400
+18:23:53 - Bu2z33: Reconnected
+18:23:55 - l_animal: Calls 400
+18:23:55 - Kingirls: Folds
+18:24:15 - NiCKOPeL: Sits out
+18:24:15 - NiCKOPeL: Folds
+*** FLOP *** [9s 5c 6d]
+18:24:20 - NiCKOPeL: Sits in
+18:24:29 - bruno171717: Bets 1053
+18:24:29 - Bu2z33: Folds
+18:24:42 - l_animal: Calls 1053
+*** TURN *** [9s 5c 6d Qc]
+18:24:47 - bruno171717: Bets 2421
+18:25:07 - l_animal: Calls 2421
+*** RIVER *** [9s 5c 6d Qc Ts]
+18:25:16 - bruno171717: Bets 12537 and is all-in
+18:25:26 - l_animal: Calls 12537
+*** SHOWDOWN ***
+bruno171717 shows [8s 7h] (Straight) [Ts 9s 8s 7h 6d]
+l_animal shows [9c Js] (Pair) [9s 9c Qc Js Ts]
+*** SUMMARY ***
+bruno171717 wins main pot of 33642
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCGAMFQSBACAAJEKMS86DCN
+Date & Time: 2026-06-05 18:22:03 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 35978
+Rake: 0
+*** PLAYERS ***
+Seat 1: bruno171717 (19320, €5.00 bounty)
+Seat 2: MarlnSaSoeur (23422, €5.00 bounty)
+Seat 3: Bu2z33 (51858, €7.00 bounty) [BTN]
+Seat 4: l_animal (25300, €5.00 bounty) [SB Hero]
+Seat 5: Kingirls (20140, €5.00 bounty) [BB]
+Seat 6: NiCKOPeL (19960, €5.00 bounty)
+*** HOLE CARDS ***
+l_animal: [2s 3d]
+*** PRE-FLOP ***
+18:22:03 - bruno171717: Posts Ante 20
+18:22:03 - MarlnSaSoeur: Posts Ante 20
+18:22:03 - Bu2z33: Posts Ante 20
+18:22:03 - l_animal: Posts Ante 20
+18:22:03 - Kingirls: Posts Ante 20
+18:22:03 - NiCKOPeL: Posts Ante 20
+18:22:03 - l_animal: Posts SB 100
+18:22:03 - Kingirls: Posts BB 200
+18:22:24 - NiCKOPeL: Sits out
+18:22:24 - NiCKOPeL: Folds
+18:22:26 - bruno171717: Raises to 500
+18:22:28 - NiCKOPeL: Sits in
+18:22:29 - MarlnSaSoeur: Calls 500
+18:22:30 - Bu2z33: Calls 500
+18:22:35 - l_animal: Folds
+18:22:37 - Kingirls: Calls 300
+*** FLOP *** [5h Ah Ks]
+18:22:40 - Kingirls: Checks
+18:22:43 - bruno171717: Bets 777
+18:22:52 - MarlnSaSoeur: Folds
+18:22:53 - Bu2z33: Calls 777
+18:22:54 - Kingirls: Calls 777
+*** TURN *** [5h Ah Ks 5c]
+18:22:57 - Kingirls: Checks
+18:23:01 - bruno171717: Bets 1592
+18:23:03 - Bu2z33: Calls 1592
+18:23:05 - Kingirls: Calls 1592
+*** RIVER *** [5h Ah Ks 5c 5s]
+18:23:11 - Kingirls: Checks
+18:23:14 - bruno171717: Checks
+18:23:17 - Bu2z33: Bets 9400
+18:23:21 - Kingirls: Raises to 17251 and is all-in
+18:23:23 - bruno171717: Folds
+18:23:27 - Bu2z33: Folds
+*** SUMMARY ***
+Kingirls wins main pot of 35978
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCG8J3HVH19RGWVCYA7YGVW
+Date & Time: 2026-06-05 18:20:55 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 1755
+Rake: 0
+*** PLAYERS ***
+Seat 1: bruno171717 (19340, €5.00 bounty)
+Seat 2: MarlnSaSoeur (22522, €5.00 bounty) [BTN]
+Seat 3: Bu2z33 (52278, €7.00 bounty) [SB]
+Seat 4: l_animal (25720, €5.00 bounty) [BB Hero]
+Seat 5: Kingirls (20160, €5.00 bounty)
+Seat 6: NiCKOPeL (19980, €5.00 bounty)
+*** HOLE CARDS ***
+l_animal: [Qh 7s]
+*** PRE-FLOP ***
+18:20:55 - bruno171717: Posts Ante 20
+18:20:55 - MarlnSaSoeur: Posts Ante 20
+18:20:55 - Bu2z33: Posts Ante 20
+18:20:55 - l_animal: Posts Ante 20
+18:20:55 - Kingirls: Posts Ante 20
+18:20:55 - NiCKOPeL: Posts Ante 20
+18:20:55 - Bu2z33: Posts SB 100
+18:20:55 - l_animal: Posts BB 200
+18:20:59 - Kingirls: Folds
+18:21:19 - NiCKOPeL: Sits out
+18:21:19 - NiCKOPeL: Folds
+18:21:19 - bruno171717: Folds
+18:21:22 - MarlnSaSoeur: Raises to 400
+18:21:24 - Bu2z33: Calls 300
+18:21:31 - NiCKOPeL: Sits in
+18:21:36 - l_animal: Calls 200
+*** FLOP *** [8d Th Tc]
+18:21:41 - Bu2z33: Checks
+18:21:42 - l_animal: Checks
+18:21:57 - MarlnSaSoeur: Bets 435
+18:21:58 - Bu2z33: Folds
+18:21:59 - l_animal: Folds
+*** SUMMARY ***
+MarlnSaSoeur wins main pot of 1755
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCG5Z7XFY636RDA7TRMQ41X
+Date & Time: 2026-06-05 18:19:30 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 12760
+Rake: 0
+*** PLAYERS ***
+Seat 1: bruno171717 (19360, €5.00 bounty) [BTN]
+Seat 2: MarlnSaSoeur (23142, €5.00 bounty) [SB]
+Seat 3: Bu2z33 (58318, €7.00 bounty) [BB]
+Seat 4: l_animal (19000, €5.00 bounty) [Hero]
+Seat 5: Kingirls (20180, €5.00 bounty)
+Seat 6: NiCKOPeL (20000, €5.00 bounty)
+*** HOLE CARDS ***
+Bu2z33: [Ah 7c]
+l_animal: [Qh Qs]
+*** PRE-FLOP ***
+18:19:30 - bruno171717: Posts Ante 20
+18:19:30 - MarlnSaSoeur: Posts Ante 20
+18:19:30 - Bu2z33: Posts Ante 20
+18:19:30 - l_animal: Posts Ante 20
+18:19:30 - Kingirls: Posts Ante 20
+18:19:30 - NiCKOPeL: Posts Ante 20
+18:19:30 - MarlnSaSoeur: Posts SB 100
+18:19:30 - Bu2z33: Posts BB 200
+18:19:37 - l_animal: Raises to 600
+18:19:38 - Kingirls: Folds
+18:19:44 - NiCKOPeL: Folds
+18:19:44 - bruno171717: Folds
+18:19:59 - MarlnSaSoeur: Calls 500
+18:20:00 - Bu2z33: Calls 400
+*** FLOP *** [3c 7h Kd]
+18:20:05 - MarlnSaSoeur: Checks
+18:20:07 - Bu2z33: Checks
+18:20:18 - l_animal: Bets 672
+18:20:21 - MarlnSaSoeur: Folds
+18:20:23 - Bu2z33: Calls 672
+*** TURN *** [3c 7h Kd 3s]
+18:20:27 - Bu2z33: Checks
+18:20:42 - l_animal: Bets 1142
+18:20:44 - Bu2z33: Calls 1142
+*** RIVER *** [3c 7h Kd 3s 2s]
+18:20:47 - Bu2z33: Bets 3606
+18:20:49 - l_animal: Calls 3606
+*** SHOWDOWN ***
+Bu2z33 shows [Ah 7c] (Two Pair) [7h 7c 3s 3c Ah]
+l_animal shows [Qh Qs] (Two Pair) [Qs Qh 3s 3c Kd]
+*** SUMMARY ***
+l_animal wins main pot of 12760
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCG4CDPV4HQNRGHV4Z80ZBD
+Date & Time: 2026-06-05 18:18:38 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 1575
+Rake: 0
+*** PLAYERS ***
+Seat 1: bruno171717 (19780, €5.00 bounty) [SB]
+Seat 2: MarlnSaSoeur (22662, €5.00 bounty) [BB]
+Seat 3: Bu2z33 (58338, €7.00 bounty)
+Seat 4: l_animal (19020, €5.00 bounty) [Hero]
+Seat 5: Kingirls (20200, €5.00 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Tc 5h]
+*** PRE-FLOP ***
+18:18:38 - bruno171717: Posts Ante 20
+18:18:38 - MarlnSaSoeur: Posts Ante 20
+18:18:38 - Bu2z33: Posts Ante 20
+18:18:38 - l_animal: Posts Ante 20
+18:18:38 - Kingirls: Posts Ante 20
+18:18:38 - bruno171717: Posts SB 100
+18:18:38 - MarlnSaSoeur: Posts BB 200
+18:18:40 - Bu2z33: Folds
+18:18:47 - l_animal: Folds
+18:18:53 - Kingirls: Folds
+18:18:53 - bruno171717: Calls 100
+18:18:55 - MarlnSaSoeur: Checks
+*** FLOP *** [4c 6s 7c]
+18:18:59 - bruno171717: Checks
+18:19:02 - MarlnSaSoeur: Bets 200
+18:19:08 - bruno171717: Calls 200
+*** TURN *** [4c 6s 7c 6c]
+18:19:12 - bruno171717: Checks
+18:19:14 - MarlnSaSoeur: Checks
+*** RIVER *** [4c 6s 7c 6c Ts]
+18:19:17 - bruno171717: Checks
+18:19:24 - MarlnSaSoeur: Bets 675
+18:19:27 - bruno171717: Folds
+*** SUMMARY ***
+MarlnSaSoeur wins main pot of 1575
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCG30N892AEW2SS8H4PS8SK
+Date & Time: 2026-06-05 18:17:53 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 3200
+Rake: 0
+*** PLAYERS ***
+Seat 1: bruno171717 (20000, €5.00 bounty) [BB]
+Seat 2: MarlnSaSoeur (21682, €5.00 bounty)
+Seat 3: Bu2z33 (58358, €7.00 bounty)
+Seat 4: l_animal (19640, €5.00 bounty) [BTN Hero]
+Seat 5: Kingirls (20320, €5.00 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [6s 7s]
+*** PRE-FLOP ***
+18:17:53 - bruno171717: Posts Ante 20
+18:17:53 - MarlnSaSoeur: Posts Ante 20
+18:17:53 - Bu2z33: Posts Ante 20
+18:17:53 - l_animal: Posts Ante 20
+18:17:53 - Kingirls: Posts Ante 20
+18:17:53 - Kingirls: Posts SB 100
+18:17:53 - bruno171717: Posts BB 200
+18:17:56 - MarlnSaSoeur: Raises to 400
+18:17:58 - Bu2z33: Folds
+18:18:05 - l_animal: Raises to 600
+18:18:05 - Kingirls: Folds
+18:18:05 - bruno171717: Folds
+18:18:07 - MarlnSaSoeur: Calls 200
+*** FLOP *** [Ac Td Qc]
+18:18:11 - MarlnSaSoeur: Checks
+18:18:18 - l_animal: Checks
+*** TURN *** [Ac Td Qc 5c]
+18:18:28 - MarlnSaSoeur: Bets 1600
+18:18:35 - l_animal: Folds
+*** SUMMARY ***
+MarlnSaSoeur wins main pot of 3200
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCG1A4N0J3G5DZ0CTB2623N
+Date & Time: 2026-06-05 18:16:57 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 580
+Rake: 0
+*** PLAYERS ***
+Seat 2: MarlnSaSoeur (21702, €5.00 bounty)
+Seat 3: Bu2z33 (58578, €7.00 bounty) [BTN]
+Seat 4: l_animal (19760, €5.00 bounty) [SB Hero]
+Seat 5: Kingirls (19960, €5.00 bounty) [BB]
+*** HOLE CARDS ***
+Bu2z33: [Kd 5d]
+l_animal: [4h 3h]
+Kingirls: [4d 7h]
+*** PRE-FLOP ***
+18:16:57 - MarlnSaSoeur: Posts Ante 20
+18:16:57 - Bu2z33: Posts Ante 20
+18:16:57 - l_animal: Posts Ante 20
+18:16:57 - Kingirls: Posts Ante 20
+18:16:57 - l_animal: Posts SB 100
+18:16:57 - Kingirls: Posts BB 200
+18:16:59 - MarlnSaSoeur: Folds
+18:17:02 - Bu2z33: Calls 200
+18:17:13 - l_animal: Folds
+18:17:15 - Kingirls: Checks
+*** FLOP *** [4s As 2d]
+18:17:35 - Kingirls: Checks
+18:17:36 - Bu2z33: Checks
+*** TURN *** [4s As 2d Js]
+18:17:39 - Kingirls: Checks
+18:17:41 - Bu2z33: Checks
+*** RIVER *** [4s As 2d Js Jd]
+18:17:46 - Kingirls: Checks
+18:17:47 - Bu2z33: Checks
+*** SHOWDOWN ***
+Kingirls shows [4d 7h] (Two Pair) [Js Jd 4s 4d As]
+Bu2z33 shows [Kd 5d] (Pair) [Js Jd As Kd 5d]
+*** SUMMARY ***
+Kingirls wins main pot of 580
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCFYTWVSV1GH8SAEZR12DZY
+Date & Time: 2026-06-05 18:15:36 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 56256
+Rake: 0
+*** PLAYERS ***
+Seat 1: gaet62670 (18038, €5.00 bounty)
+Seat 2: MarlnSaSoeur (21722, €5.00 bounty) [BTN]
+Seat 3: Bu2z33 (21301, €5.00 bounty) [SB]
+Seat 4: l_animal (19980, €5.00 bounty) [BB Hero]
+Seat 5: Kingirls (19980, €5.00 bounty)
+Seat 6: Twingo (18979, €5.00 bounty)
+*** HOLE CARDS ***
+gaet62670: [4c 5d]
+Bu2z33: [Qd Ac]
+l_animal: [3c 9d]
+Twingo: [2d Qh]
+*** PRE-FLOP ***
+18:15:36 - gaet62670: Posts Ante 20
+18:15:36 - MarlnSaSoeur: Posts Ante 20
+18:15:36 - Bu2z33: Posts Ante 20
+18:15:36 - l_animal: Posts Ante 20
+18:15:36 - Kingirls: Posts Ante 20
+18:15:36 - Twingo: Posts Ante 20
+18:15:36 - Bu2z33: Posts SB 100
+18:15:36 - l_animal: Posts BB 200
+18:15:48 - Kingirls: Folds
+18:15:53 - Twingo: Calls 200
+18:15:53 - gaet62670: Calls 200
+18:15:55 - MarlnSaSoeur: Folds
+18:15:57 - Bu2z33: Raises to 600
+18:15:57 - l_animal: Folds
+18:16:03 - Twingo: Calls 400
+18:16:08 - gaet62670: Calls 400
+*** FLOP *** [7c Qs 6h]
+18:16:15 - Bu2z33: Bets 1378
+18:16:18 - Twingo: Raises to 2800
+18:16:20 - gaet62670: Calls 2800
+18:16:22 - Bu2z33: Raises to 20681 and is all-in
+18:16:25 - Twingo: Calls 15559 and is all-in
+18:16:27 - gaet62670: Calls 14618 and is all-in
+*** TURN *** [7c Qs 6h 9h]
+*** RIVER *** [7c Qs 6h 9h 6d]
+*** SHOWDOWN ***
+Bu2z33 shows [Qd Ac] (Two Pair) [Qs Qd 6h 6d Ac]
+Twingo shows [2d Qh] (Two Pair) [Qs Qh 6h 6d 9h]
+gaet62670 shows [4c 5d] (Pair) [6h 6d Qs 9h 7c]
+*** SUMMARY ***
+Bu2z33 wins main pot of 54374
+Bu2z33 wins 1st side pot of 1882
+gaet62670 finished 904th
+Twingo finished 903th
+Bu2z33 wins €1.00 for eliminating Twingo (x0.4), Bu2z33 own bounty increases from €5.00 to €6.00
+Bu2z33 wins €1.00 for eliminating gaet62670 (x0.4), Bu2z33 own bounty increases from €6.00 to €7.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #145 - ALL I-NEED
+Game ID: 01KS81DYMF237NXXH93HZ3YMTR
+Buy In: 10.00€
+Hand ID: 01KTCFXBRXN757QV28DBXDHBJF
+Date & Time: 2026-06-05 18:14:48 (UTC)
+Table ID: 01KTCFTMD1J785F5N6416FF5HQ
+Ante: 20
+Blinds: 100/200
+Total Pot: 3831
+Rake: 0
+*** PLAYERS ***
+Seat 1: gaet62670 (18058, €5.00 bounty) [BTN]
+Seat 2: MarlnSaSoeur (21942, €5.00 bounty) [SB]
+Seat 3: Bu2z33 (20000, €5.00 bounty) [BB]
+Seat 4: l_animal (20000, €5.00 bounty) [Hero]
+Seat 5: Kingirls (20000, €5.00 bounty)
+Seat 6: Twingo (20000, €5.00 bounty)
+*** HOLE CARDS ***
+l_animal: [6h Qs]
+*** PRE-FLOP ***
+18:14:48 - gaet62670: Posts Ante 20
+18:14:48 - MarlnSaSoeur: Posts Ante 20
+18:14:48 - Bu2z33: Posts Ante 20
+18:14:48 - l_animal: Posts Ante 20
+18:14:48 - Kingirls: Posts Ante 20
+18:14:48 - Twingo: Posts Ante 20
+18:14:48 - MarlnSaSoeur: Posts SB 100
+18:14:48 - Bu2z33: Posts BB 200
+18:14:56 - l_animal: Folds
+18:15:01 - Kingirls: Folds
+18:15:05 - Twingo: Calls 200
+18:15:05 - gaet62670: Folds
+18:15:07 - MarlnSaSoeur: Calls 100
+18:15:08 - Bu2z33: Checks
+*** FLOP *** [Jh 4d 3h]
+18:15:12 - MarlnSaSoeur: Checks
+18:15:13 - Bu2z33: Checks
+18:15:14 - Twingo: Bets 200
+18:15:18 - MarlnSaSoeur: Folds
+18:15:19 - Bu2z33: Calls 200
+*** TURN *** [Jh 4d 3h 9d]
+18:15:22 - Bu2z33: Checks
+18:15:23 - Twingo: Bets 200
+18:15:25 - Bu2z33: Raises to 601
+18:15:29 - Twingo: Calls 401
+*** RIVER *** [Jh 4d 3h 9d Qh]
+18:15:32 - Bu2z33: Bets 1509
+18:15:33 - Twingo: Folds
+*** SUMMARY ***
+Bu2z33 wins main pot of 3831

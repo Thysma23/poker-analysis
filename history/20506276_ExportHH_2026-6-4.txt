@@ -1,0 +1,176 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01KTA0QVETG8K2GV3SS1H7EXJ9
+Hand ID: 01KTA4F0BRT5NB7EE52DGDK2MH
+Date & Time: 2026-06-04 20:16:14 (UTC)
+Table ID: 01KTA0QVETERKG44Q6Y1Z5XT89
+Blinds: €0.05/€0.10
+Total Pot: €12.25
+Rake: €0.67
+*** PLAYERS ***
+Seat 1: clford (€9.96)
+Seat 2: l_animal (€6.10) [Hero]
+Seat 3: martine65 (€10.58) [BTN]
+Seat 4: zianiVP (€13.63) [SB]
+Seat 5: Je t attends (€11.17) [BB]
+Seat 6: SAWADEE (€10.27)
+*** HOLE CARDS ***
+l_animal: [Kh 7d]
+Je t attends: [Qc Tc]
+*** PRE-FLOP ***
+20:16:14 - zianiVP: Posts SB €0.05
+20:16:14 - Je t attends: Posts BB €0.10
+20:16:18 - SAWADEE: Folds
+20:16:19 - clford: Folds
+20:16:24 - l_animal: Raises to €0.30
+20:16:26 - martine65: Folds
+20:16:33 - zianiVP: Folds
+20:16:42 - Je t attends: Calls €0.20
+*** FLOP *** [Qh 7h Ts]
+20:16:47 - Je t attends: Checks
+20:16:49 - l_animal: Bets €0.22
+20:16:57 - Je t attends: Raises to €0.59
+20:16:59 - l_animal: Calls €0.37
+*** TURN *** [Qh 7h Ts 6d]
+20:17:11 - Je t attends: Bets €1.83
+20:17:14 - l_animal: Raises to €4.75
+20:17:19 - Je t attends: Raises to €7.67
+20:17:21 - l_animal: Calls €0.46 and is all-in
+*** RIVER *** [Qh 7h Ts 6d 4s]
+*** SHOWDOWN ***
+Je t attends shows [Qc Tc] (Two Pair) [Qh Qc Ts Tc 7h]
+l_animal shows [Kh 7d] (Pair) [7h 7d Kh Qh Ts]
+*** SUMMARY ***
+Je t attends wins main pot of €11.58
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01KTA0QVETG8K2GV3SS1H7EXJ9
+Hand ID: 01KTA4DA4KPBK4G21PJET17E7X
+Date & Time: 2026-06-04 20:15:19 (UTC)
+Table ID: 01KTA0QVETERKG44Q6Y1Z5XT89
+Blinds: €0.05/€0.10
+Total Pot: €14.01
+Rake: €0.38
+*** PLAYERS ***
+Seat 1: clford (€9.96)
+Seat 2: l_animal (€9.60) [BTN Hero]
+Seat 3: martine65 (€10.63) [SB]
+Seat 4: zianiVP (€10.46) [BB]
+Seat 5: Je t attends (€11.17)
+Seat 6: SAWADEE (€10.27)
+*** HOLE CARDS ***
+l_animal: [Qd 6c]
+*** PRE-FLOP ***
+20:15:19 - martine65: Posts SB €0.05
+20:15:19 - zianiVP: Posts BB €0.10
+20:15:21 - Je t attends: Folds
+20:15:25 - SAWADEE: Folds
+20:15:30 - clford: Folds
+20:15:33 - l_animal: Raises to €0.30
+20:15:37 - martine65: Folds
+20:15:40 - zianiVP: Raises to €1.20
+20:15:45 - l_animal: Calls €0.90
+*** FLOP *** [Ah 8c 7c]
+20:15:50 - zianiVP: Checks
+20:15:54 - l_animal: Bets €0.85
+20:15:55 - zianiVP: Calls €0.85
+*** TURN *** [Ah 8c 7c 3s]
+20:15:57 - zianiVP: Checks
+20:16:00 - l_animal: Bets €1.45
+20:16:02 - zianiVP: Calls €1.45
+*** RIVER *** [Ah 8c 7c 3s Ac]
+20:16:05 - zianiVP: Bets €6.96 and is all-in
+20:16:11 - l_animal: Folds
+*** SUMMARY ***
+zianiVP wins main pot of €13.63
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01KTA0QVETG8K2GV3SS1H7EXJ9
+Hand ID: 01KTA4CNC9PTABE8P70NXCREBD
+Date & Time: 2026-06-04 20:14:57 (UTC)
+Table ID: 01KTA0QVETERKG44Q6Y1Z5XT89
+Blinds: €0.05/€0.10
+Total Pot: €1.20
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: clford (€9.96) [BTN]
+Seat 2: l_animal (€9.90) [SB Hero]
+Seat 3: martine65 (€10.33) [BB]
+Seat 4: zianiVP (€10.46)
+Seat 5: Je t attends (€11.17)
+Seat 6: SAWADEE (€10.27)
+*** HOLE CARDS ***
+l_animal: [8d Js]
+*** PRE-FLOP ***
+20:14:57 - l_animal: Posts SB €0.05
+20:14:57 - martine65: Posts BB €0.10
+20:15:00 - zianiVP: Folds
+20:15:04 - Je t attends: Folds
+20:15:04 - SAWADEE: Folds
+20:15:04 - clford: Folds
+20:15:08 - l_animal: Raises to €0.30
+20:15:11 - martine65: Raises to €0.90
+20:15:15 - l_animal: Folds
+*** SUMMARY ***
+martine65 wins main pot of €1.20
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01KTA0QVETG8K2GV3SS1H7EXJ9
+Hand ID: 01KTA4AP6QJGF1MP70H2XQHEJJ
+Date & Time: 2026-06-04 20:13:53 (UTC)
+Table ID: 01KTA0QVETERKG44Q6Y1Z5XT89
+Blinds: €0.05/€0.10
+Total Pot: €1.97
+Rake: €0.07
+*** PLAYERS ***
+Seat 1: clford (€10.46) [SB]
+Seat 2: l_animal (€10.00) [BB Hero]
+Seat 3: martine65 (€10.58)
+Seat 4: zianiVP (€10.46)
+Seat 5: Je t attends (€10.39)
+Seat 6: SAWADEE (€10.27) [BTN]
+*** HOLE CARDS ***
+l_animal: [2h 5s]
+*** PRE-FLOP ***
+20:13:53 - clford: Posts SB €0.05
+20:13:53 - l_animal: Posts BB €0.10
+20:13:58 - martine65: Raises to €0.25
+20:14:03 - zianiVP: Folds
+20:14:07 - Je t attends: Calls €0.25
+20:14:12 - SAWADEE: Folds
+20:14:13 - clford: Calls €0.20
+20:14:13 - l_animal: Folds
+*** FLOP *** [6c Jd 6h]
+20:14:22 - clford: Checks
+20:14:29 - martine65: Checks
+20:14:31 - martine65: Sits in
+20:14:37 - Je t attends: Bets €0.25
+20:14:38 - clford: Calls €0.25
+20:14:41 - martine65: Folds
+*** TURN *** [6c Jd 6h 9s]
+20:14:44 - clford: Checks
+20:14:53 - Je t attends: Bets €0.62
+20:14:54 - clford: Folds
+*** SUMMARY ***
+Je t attends wins main pot of €1.90

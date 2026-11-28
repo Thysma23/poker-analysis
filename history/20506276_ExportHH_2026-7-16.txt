@@ -1,0 +1,1361 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5PEE1PA9P9RFD6A7Z5MEX
+Date & Time: 2026-07-16 19:15:45 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 125/250
+Total Pot: 616
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (308) [BB]
+Seat 3: l_animal (1192) [BTN SB Hero]
+*** HOLE CARDS ***
+didias: [2s 4h]
+l_animal: [6h Qc]
+*** PRE-FLOP ***
+19:15:45 - l_animal: Posts SB 125
+19:15:45 - didias: Posts BB 250
+19:15:48 - l_animal: Raises to 750
+19:15:49 - didias: Calls 58 and is all-in
+*** FLOP *** [Kc Qs Ks]
+*** TURN *** [Kc Qs Ks 3s]
+*** RIVER *** [Kc Qs Ks 3s Ad]
+*** SHOWDOWN ***
+didias shows [2s 4h] (Pair) [Ks Kc Ad Qs 4h]
+l_animal shows [6h Qc] (Two Pair) [Ks Kc Qs Qc Ad]
+*** SUMMARY ***
+l_animal wins main pot of 616
+l_animal finished 1st and wins 6.00 EUR
+didias finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5P87Y1BJBPGT0Q7EKSE2V
+Date & Time: 2026-07-16 19:15:39 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 100/200
+Total Pot: 300
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (408) [BTN SB]
+Seat 3: l_animal (1092) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [6s Jd]
+*** PRE-FLOP ***
+19:15:39 - didias: Posts SB 100
+19:15:39 - l_animal: Posts BB 200
+19:15:42 - didias: Folds
+*** SUMMARY ***
+l_animal wins main pot of 300
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5P11WGA2D1NAQ6JCMKRH8
+Date & Time: 2026-07-16 19:15:32 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 100/200
+Total Pot: 800
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (608) [BB]
+Seat 3: l_animal (892) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [8d Ks]
+*** PRE-FLOP ***
+19:15:32 - l_animal: Posts SB 100
+19:15:32 - didias: Posts BB 200
+19:15:34 - l_animal: Raises to 600
+19:15:36 - didias: Folds
+*** SUMMARY ***
+l_animal wins main pot of 800
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5NDVCJ22ZKJ2FE3SBA7WZ
+Date & Time: 2026-07-16 19:15:12 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 100/200
+Total Pot: 600
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (408) [BTN SB]
+Seat 3: l_animal (1092) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [3d Qh]
+*** PRE-FLOP ***
+19:15:12 - didias: Posts SB 100
+19:15:12 - l_animal: Posts BB 200
+19:15:15 - didias: Calls 100
+19:15:16 - l_animal: Checks
+*** FLOP *** [Kh 6h 7d]
+19:15:19 - l_animal: Checks
+19:15:21 - didias: Bets 200
+19:15:28 - l_animal: Folds
+*** SUMMARY ***
+didias wins main pot of 600
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5MT5M18WEHJC2VFVTYSHA
+Date & Time: 2026-07-16 19:14:52 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 100/200
+Total Pot: 1092
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (808) [BB]
+Seat 3: l_animal (692) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [2c Qd]
+*** PRE-FLOP ***
+19:14:52 - l_animal: Posts SB 100
+19:14:52 - didias: Posts BB 200
+19:14:54 - l_animal: Raises to 400
+19:14:55 - didias: Calls 200
+*** FLOP *** [4h 8c 8s]
+19:14:58 - didias: Checks
+19:15:00 - l_animal: Checks
+*** TURN *** [4h 8c 8s 4s]
+19:15:02 - didias: Checks
+19:15:03 - l_animal: Checks
+*** RIVER *** [4h 8c 8s 4s 7d]
+19:15:06 - didias: Checks
+19:15:07 - l_animal: Bets 292 and is all-in
+19:15:09 - didias: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1092
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5MJAWASN6Y4601ZAXBYMC
+Date & Time: 2026-07-16 19:14:44 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 80/160
+Total Pot: 692
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (968) [BTN SB]
+Seat 3: l_animal (532) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [Kd Qh]
+*** PRE-FLOP ***
+19:14:44 - didias: Posts SB 80
+19:14:44 - l_animal: Posts BB 160
+19:14:45 - didias: Calls 80
+19:14:47 - l_animal: Raises to 532 and is all-in
+19:14:48 - didias: Folds
+*** SUMMARY ***
+l_animal wins main pot of 692
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5M2TBRG1VGZ4RHDZNPMNX
+Date & Time: 2026-07-16 19:14:28 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 80/160
+Total Pot: 968
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (568) [BB]
+Seat 3: l_animal (932) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [8h 9d]
+*** PRE-FLOP ***
+19:14:28 - l_animal: Posts SB 80
+19:14:28 - didias: Posts BB 160
+19:14:35 - l_animal: Raises to 400
+19:14:37 - didias: Raises to 568 and is all-in
+19:14:40 - l_animal: Folds
+*** SUMMARY ***
+didias wins main pot of 968
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5KWJ4P5J2WDN6CMJ752XR
+Date & Time: 2026-07-16 19:14:21 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 80/160
+Total Pot: 240
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (648) [BTN SB]
+Seat 3: l_animal (852) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [Qc 7h]
+*** PRE-FLOP ***
+19:14:21 - didias: Posts SB 80
+19:14:21 - l_animal: Posts BB 160
+19:14:24 - didias: Folds
+*** SUMMARY ***
+l_animal wins main pot of 240
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5KAJN56B91NKPPVQBZHW9
+Date & Time: 2026-07-16 19:14:03 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 80/160
+Total Pot: 648
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (324) [BB]
+Seat 3: l_animal (1176) [BTN SB Hero]
+*** HOLE CARDS ***
+didias: [6s Ad]
+l_animal: [Qd Ts]
+*** PRE-FLOP ***
+19:14:03 - l_animal: Posts SB 80
+19:14:03 - didias: Posts BB 160
+19:14:07 - l_animal: Raises to 320
+19:14:09 - didias: Raises to 324 and is all-in
+19:14:10 - l_animal: Calls 4
+*** FLOP *** [4h Ac 2h]
+*** TURN *** [4h Ac 2h 3c]
+*** RIVER *** [4h Ac 2h 3c Th]
+*** SHOWDOWN ***
+didias shows [6s Ad] (Pair) [Ad Ac Th 6s 4h]
+l_animal shows [Qd Ts] (Pair) [Ts Th Ac Qd 4h]
+*** SUMMARY ***
+didias wins main pot of 648
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5JHJCK32E0G1GKE05EMQW
+Date & Time: 2026-07-16 19:13:37 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 60/120
+Total Pot: 720
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (684) [BTN SB]
+Seat 3: l_animal (816) [BB Hero]
+*** HOLE CARDS ***
+didias: [Ks 3s]
+l_animal: [Qs Kc]
+*** PRE-FLOP ***
+19:13:37 - didias: Posts SB 60
+19:13:37 - l_animal: Posts BB 120
+19:13:40 - didias: Calls 60
+19:13:41 - l_animal: Raises to 360
+19:13:42 - didias: Calls 240
+*** FLOP *** [Ac 5c 9s]
+19:13:49 - l_animal: Checks
+19:13:50 - didias: Checks
+*** TURN *** [Ac 5c 9s 6h]
+19:13:52 - l_animal: Checks
+19:13:53 - didias: Checks
+*** RIVER *** [Ac 5c 9s 6h 7d]
+19:13:56 - l_animal: Checks
+19:13:57 - didias: Checks
+*** SHOWDOWN ***
+l_animal shows [Qs Kc] (High Card) [Ac Kc Qs 9s 7d]
+didias shows [Ks 3s] (High Card) [Ac Ks 9s 7d 6h]
+*** SUMMARY ***
+l_animal wins main pot of 720
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5J9CB5BTSNE11G00ZXFPQ
+Date & Time: 2026-07-16 19:13:29 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 60/120
+Total Pot: 180
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (624) [BB]
+Seat 3: l_animal (876) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [3c 5c]
+*** PRE-FLOP ***
+19:13:29 - l_animal: Posts SB 60
+19:13:29 - didias: Posts BB 120
+19:13:34 - l_animal: Folds
+*** SUMMARY ***
+didias wins main pot of 180
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5HNMMM1VM05RB9KW7JWQV
+Date & Time: 2026-07-16 19:13:09 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 60/120
+Total Pot: 240
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (744) [BTN SB]
+Seat 3: l_animal (756) [BB Hero]
+*** HOLE CARDS ***
+didias: [8s Jd]
+l_animal: [8d 2d]
+*** PRE-FLOP ***
+19:13:09 - didias: Posts SB 60
+19:13:09 - l_animal: Posts BB 120
+19:13:12 - didias: Calls 60
+19:13:12 - l_animal: Checks
+*** FLOP *** [2h Qc Ts]
+19:13:15 - l_animal: Checks
+19:13:16 - didias: Checks
+*** TURN *** [2h Qc Ts Kh]
+19:13:18 - l_animal: Checks
+19:13:20 - didias: Checks
+*** RIVER *** [2h Qc Ts Kh 3d]
+19:13:22 - l_animal: Checks
+19:13:23 - didias: Checks
+*** SHOWDOWN ***
+l_animal shows [8d 2d] (Pair) [2h 2d Kh Qc Ts]
+didias shows [8s Jd] (High Card) [Kh Qc Jd Ts 8s]
+*** SUMMARY ***
+l_animal wins main pot of 240
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5HGWMAEB523NSYD66BKBN
+Date & Time: 2026-07-16 19:13:04 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 60/120
+Total Pot: 180
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (684) [BB]
+Seat 3: l_animal (816) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [9c 3s]
+*** PRE-FLOP ***
+19:13:04 - l_animal: Posts SB 60
+19:13:04 - didias: Posts BB 120
+19:13:05 - l_animal: Folds
+*** SUMMARY ***
+didias wins main pot of 180
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5HA7R3TKMBJG5FNDTKXMW
+Date & Time: 2026-07-16 19:12:57 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 60/120
+Total Pot: 180
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (744) [BTN SB]
+Seat 3: l_animal (756) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [8s 6h]
+*** PRE-FLOP ***
+19:12:57 - didias: Posts SB 60
+19:12:57 - l_animal: Posts BB 120
+19:13:01 - didias: Folds
+*** SUMMARY ***
+l_animal wins main pot of 180
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5GH9N6D52M69JMJFAH9EC
+Date & Time: 2026-07-16 19:12:32 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 50/100
+Total Pot: 600
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (1044) [BB]
+Seat 3: l_animal (456) [BTN SB Hero]
+*** HOLE CARDS ***
+didias: [6h Jh]
+l_animal: [Jc Ad]
+*** PRE-FLOP ***
+19:12:32 - l_animal: Posts SB 50
+19:12:32 - didias: Posts BB 100
+19:12:34 - l_animal: Raises to 300
+19:12:37 - didias: Calls 200
+*** FLOP *** [3s Ts 5d]
+19:12:40 - didias: Checks
+19:12:43 - l_animal: Checks
+*** TURN *** [3s Ts 5d 4s]
+19:12:45 - didias: Checks
+19:12:47 - l_animal: Checks
+*** RIVER *** [3s Ts 5d 4s 8h]
+19:12:50 - didias: Checks
+19:12:51 - l_animal: Checks
+*** SHOWDOWN ***
+didias shows [6h Jh] (High Card) [Jh Ts 8h 6h 5d]
+l_animal shows [Jc Ad] (High Card) [Ad Jc Ts 8h 5d]
+*** SUMMARY ***
+l_animal wins main pot of 600
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5G8T8A76RPYEK2HKWW0FV
+Date & Time: 2026-07-16 19:12:23 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 50/100
+Total Pot: 456
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (1144) [BTN SB]
+Seat 3: l_animal (356) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [9d 8s]
+*** PRE-FLOP ***
+19:12:23 - didias: Posts SB 50
+19:12:23 - l_animal: Posts BB 100
+19:12:26 - didias: Calls 50
+19:12:27 - l_animal: Raises to 356 and is all-in
+19:12:28 - didias: Folds
+*** SUMMARY ***
+l_animal wins main pot of 456
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5G45JAHGV4TXDRJ18B9T6
+Date & Time: 2026-07-16 19:12:18 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 50/100
+Total Pot: 150
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (1094) [BB]
+Seat 3: l_animal (406) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [5h 2d]
+*** PRE-FLOP ***
+19:12:18 - l_animal: Posts SB 50
+19:12:18 - didias: Posts BB 100
+19:12:20 - l_animal: Folds
+*** SUMMARY ***
+didias wins main pot of 150
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5FHMJQR3S0M4NCBTH61VB
+Date & Time: 2026-07-16 19:11:59 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 50/100
+Total Pot: 200
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (994) [BTN SB]
+Seat 3: l_animal (506) [BB Hero]
+*** HOLE CARDS ***
+didias: [2s Ac]
+l_animal: [9s 2h]
+*** PRE-FLOP ***
+19:11:59 - didias: Posts SB 50
+19:11:59 - l_animal: Posts BB 100
+19:12:01 - didias: Calls 50
+19:12:02 - l_animal: Checks
+*** FLOP *** [7d 7h Js]
+19:12:04 - l_animal: Checks
+19:12:05 - didias: Checks
+*** TURN *** [7d 7h Js 8h]
+19:12:08 - l_animal: Checks
+19:12:09 - didias: Checks
+*** RIVER *** [7d 7h Js 8h 3d]
+19:12:11 - l_animal: Checks
+19:12:12 - didias: Checks
+*** SHOWDOWN ***
+l_animal shows [9s 2h] (Pair) [7h 7d Js 9s 8h]
+didias shows [2s Ac] (Pair) [7h 7d Ac Js 8h]
+*** SUMMARY ***
+didias wins main pot of 200
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5FCE4MHFJT7A55CYMXC5F
+Date & Time: 2026-07-16 19:11:54 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 50/100
+Total Pot: 150
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (944) [BB]
+Seat 3: l_animal (556) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [4c Th]
+*** PRE-FLOP ***
+19:11:54 - l_animal: Posts SB 50
+19:11:54 - didias: Posts BB 100
+19:11:56 - l_animal: Folds
+*** SUMMARY ***
+didias wins main pot of 150
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5EQ9EX6QXWHBH2YFNJVXB
+Date & Time: 2026-07-16 19:11:32 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 40/80
+Total Pot: 556
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (1222) [BTN SB]
+Seat 3: l_animal (278) [BB Hero]
+*** HOLE CARDS ***
+didias: [2h Ac]
+l_animal: [9d 4h]
+*** PRE-FLOP ***
+19:11:32 - didias: Posts SB 40
+19:11:32 - l_animal: Posts BB 80
+19:11:34 - didias: Calls 40
+19:11:35 - l_animal: Checks
+*** FLOP *** [4s Th Qc]
+19:11:39 - l_animal: Checks
+19:11:42 - didias: Bets 160
+19:11:43 - l_animal: Raises to 198 and is all-in
+19:11:44 - didias: Calls 38
+*** TURN *** [4s Th Qc 6s]
+*** RIVER *** [4s Th Qc 6s 5d]
+*** SHOWDOWN ***
+l_animal shows [9d 4h] (Pair) [4s 4h Qc Th 9d]
+didias shows [2h Ac] (High Card) [Ac Qc Th 6s 5d]
+*** SUMMARY ***
+l_animal wins main pot of 556
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5E7JTM3DJEWYBT6YKV1XG
+Date & Time: 2026-07-16 19:11:16 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 40/80
+Total Pot: 1222
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (611) [BB]
+Seat 3: l_animal (889) [BTN SB Hero]
+*** HOLE CARDS ***
+didias: [6s 6d]
+l_animal: [Ac Td]
+*** PRE-FLOP ***
+19:11:16 - l_animal: Posts SB 40
+19:11:16 - didias: Posts BB 80
+19:11:18 - l_animal: Raises to 240
+19:11:19 - didias: Raises to 611 and is all-in
+19:11:20 - l_animal: Calls 371
+*** FLOP *** [4d 5d 5s]
+*** TURN *** [4d 5d 5s 8s]
+*** RIVER *** [4d 5d 5s 8s 7s]
+*** SHOWDOWN ***
+didias shows [6s 6d] (Straight) [8s 7s 6s 5d 4d]
+l_animal shows [Ac Td] (Pair) [5s 5d Ac Td 8s]
+*** SUMMARY ***
+didias wins main pot of 1222
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5DM7ZJK9H25AZ2GAQ9DVF
+Date & Time: 2026-07-16 19:10:56 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 40/80
+Total Pot: 889
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (891) [BTN SB]
+Seat 3: l_animal (609) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [Ks Js]
+*** PRE-FLOP ***
+19:10:56 - didias: Posts SB 40
+19:10:56 - l_animal: Posts BB 80
+19:11:00 - didias: Calls 40
+19:11:03 - l_animal: Raises to 280
+19:11:04 - didias: Calls 200
+*** FLOP *** [5c 5h 4d]
+19:11:11 - l_animal: Bets 329 and is all-in
+19:11:13 - didias: Folds
+*** SUMMARY ***
+l_animal wins main pot of 889
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5D0WNS1AG856SJCDSKBJR
+Date & Time: 2026-07-16 19:10:36 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 30/60
+Total Pot: 609
+Rake: 0
+*** PLAYERS ***
+Seat 2: didias (1071) [BB]
+Seat 3: l_animal (429) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [9s Ah]
+*** PRE-FLOP ***
+19:10:36 - l_animal: Posts SB 30
+19:10:36 - didias: Posts BB 60
+19:10:40 - l_animal: Raises to 180
+19:10:42 - didias: Calls 120
+*** FLOP *** [Jd Jh 8c]
+19:10:45 - didias: Checks
+19:10:46 - l_animal: Checks
+*** TURN *** [Jd Jh 8c Ac]
+19:10:49 - didias: Checks
+19:10:52 - l_animal: Bets 249 and is all-in
+19:10:53 - didias: Folds
+*** SUMMARY ***
+l_animal wins main pot of 609
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5CA6VTG1VXXM0AX36AXQA
+Date & Time: 2026-07-16 19:10:13 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 30/60
+Total Pot: 856
+Rake: 0
+*** PLAYERS ***
+Seat 1: setoum (368) [BB]
+Seat 2: didias (583) [BTN]
+Seat 3: l_animal (549) [SB Hero]
+*** HOLE CARDS ***
+setoum: [7h 9c]
+didias: [8s 8h]
+l_animal: [Qs 7d]
+*** PRE-FLOP ***
+19:10:13 - l_animal: Posts SB 30
+19:10:13 - setoum: Posts BB 60
+19:10:15 - didias: Raises to 120
+19:10:20 - l_animal: Calls 90
+19:10:22 - setoum: Raises to 368 and is all-in
+19:10:24 - didias: Calls 248
+19:10:25 - l_animal: Folds
+*** FLOP *** [3c Jh Ts]
+*** TURN *** [3c Jh Ts Td]
+*** RIVER *** [3c Jh Ts Td 5c]
+*** SHOWDOWN ***
+setoum shows [7h 9c] (Pair) [Ts Td Jh 9c 7h]
+didias shows [8s 8h] (Two Pair) [Ts Td 8s 8h Jh]
+*** SUMMARY ***
+didias wins main pot of 856
+setoum finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5C2NBQVT72VC0D7DN20XH
+Date & Time: 2026-07-16 19:10:05 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 30/60
+Total Pot: 90
+Rake: 0
+*** PLAYERS ***
+Seat 1: setoum (368) [BTN]
+Seat 2: didias (613) [SB]
+Seat 3: l_animal (519) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [9d 9h]
+*** PRE-FLOP ***
+19:10:05 - didias: Posts SB 30
+19:10:05 - l_animal: Posts BB 60
+19:10:10 - setoum: Folds
+19:10:10 - didias: Folds
+*** SUMMARY ***
+l_animal wins main pot of 90
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5BD163QA4MJ7G9GEXMZ5E
+Date & Time: 2026-07-16 19:09:43 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 20/40
+Total Pot: 887
+Rake: 0
+*** PLAYERS ***
+Seat 1: setoum (357) [SB]
+Seat 2: didias (970) [BB]
+Seat 3: l_animal (173) [BTN Hero]
+*** HOLE CARDS ***
+setoum: [Tc Js]
+didias: [Qs Kc]
+l_animal: [Qh 5h]
+*** PRE-FLOP ***
+19:09:43 - setoum: Posts SB 20
+19:09:43 - didias: Posts BB 40
+19:09:45 - l_animal: Raises to 173 and is all-in
+19:09:47 - setoum: Raises to 306
+19:09:50 - didias: Calls 266
+*** FLOP *** [2h 7h Jh]
+19:09:54 - setoum: Bets 51 and is all-in
+19:09:55 - didias: Calls 51
+*** TURN *** [2h 7h Jh 9d]
+*** RIVER *** [2h 7h Jh 9d 7s]
+*** SHOWDOWN ***
+setoum shows [Tc Js] (Two Pair) [Js Jh 7s 7h Tc]
+didias shows [Qs Kc] (Pair) [7s 7h Kc Qs Jh]
+l_animal shows [Qh 5h] (Flush) [Qh Jh 7h 5h 2h]
+*** SUMMARY ***
+l_animal wins main pot of 519
+setoum wins 1st side pot of 368
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP5AR8CNJ8ZAH8BS320X1F5
+Date & Time: 2026-07-16 19:09:22 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 20/40
+Total Pot: 970
+Rake: 0
+*** PLAYERS ***
+Seat 1: setoum (397) [BB]
+Seat 2: didias (465) [BTN]
+Seat 3: l_animal (638) [SB Hero]
+*** HOLE CARDS ***
+didias: [Jc Qs]
+l_animal: [Kd Ad]
+*** PRE-FLOP ***
+19:09:22 - l_animal: Posts SB 20
+19:09:22 - setoum: Posts BB 40
+19:09:24 - didias: Raises to 80
+19:09:27 - l_animal: Raises to 240
+19:09:28 - setoum: Folds
+19:09:29 - didias: Calls 160
+*** FLOP *** [Jd 9d 3h]
+19:09:32 - l_animal: Bets 398 and is all-in
+19:09:33 - didias: Calls 225 and is all-in
+*** TURN *** [Jd 9d 3h 6s]
+*** RIVER *** [Jd 9d 3h 6s 8h]
+*** SHOWDOWN ***
+l_animal shows [Kd Ad] (High Card) [Ad Kd Jd 9d 8h]
+didias shows [Jc Qs] (Pair) [Jd Jc Qs 9d 8h]
+*** SUMMARY ***
+didias wins main pot of 970
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP59VPFZ7RAZF7JQCXHEMJR
+Date & Time: 2026-07-16 19:08:53 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 20/40
+Total Pot: 638
+Rake: 0
+*** PLAYERS ***
+Seat 1: setoum (696) [BTN]
+Seat 2: didias (505) [SB]
+Seat 3: l_animal (299) [BB Hero]
+*** HOLE CARDS ***
+setoum: [9h Ts]
+l_animal: [Th Qs]
+*** PRE-FLOP ***
+19:08:53 - didias: Posts SB 20
+19:08:53 - l_animal: Posts BB 40
+19:08:56 - setoum: Calls 40
+19:08:57 - didias: Calls 20
+19:09:00 - l_animal: Raises to 120
+19:09:02 - setoum: Calls 80
+19:09:05 - didias: Folds
+*** FLOP *** [7s 3s 3c]
+19:09:09 - l_animal: Checks
+19:09:11 - setoum: Bets 576 and is all-in
+19:09:12 - l_animal: Calls 179 and is all-in
+*** TURN *** [7s 3s 3c 9d]
+*** RIVER *** [7s 3s 3c 9d Qc]
+*** SHOWDOWN ***
+l_animal shows [Th Qs] (Two Pair) [Qs Qc 3s 3c Th]
+setoum shows [9h Ts] (Two Pair) [9h 9d 3s 3c Qc]
+*** SUMMARY ***
+l_animal wins main pot of 638
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP59F3YDJTYT1D514XPBG1J
+Date & Time: 2026-07-16 19:08:40 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 15/30
+Total Pot: 696
+Rake: 0
+*** PLAYERS ***
+Seat 1: setoum (666) [SB]
+Seat 2: didias (535) [BB]
+Seat 3: l_animal (299) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [5c Jh]
+*** PRE-FLOP ***
+19:08:40 - setoum: Posts SB 15
+19:08:40 - didias: Posts BB 30
+19:08:44 - l_animal: Folds
+19:08:47 - setoum: Raises to 666 and is all-in
+19:08:49 - didias: Folds
+*** SUMMARY ***
+setoum wins main pot of 696
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP58J5401SYA6Q5CNF1A02A
+Date & Time: 2026-07-16 19:08:10 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 15/30
+Total Pot: 535
+Rake: 0
+*** PLAYERS ***
+Seat 1: setoum (926) [BB]
+Seat 2: didias (260) [BTN]
+Seat 3: l_animal (314) [SB Hero]
+*** HOLE CARDS ***
+setoum: [9d 5c]
+didias: [4d Kc]
+l_animal: [2c 7s]
+*** PRE-FLOP ***
+19:08:10 - l_animal: Posts SB 15
+19:08:10 - setoum: Posts BB 30
+19:08:12 - didias: Calls 30
+19:08:12 - l_animal: Folds
+19:08:14 - setoum: Checks
+*** FLOP *** [Th Kd 8h]
+19:08:17 - setoum: Checks
+19:08:19 - didias: Bets 30
+19:08:22 - setoum: Calls 30
+*** TURN *** [Th Kd 8h 5s]
+19:08:28 - setoum: Bets 87
+19:08:30 - didias: Raises to 200 and is all-in
+19:08:31 - setoum: Calls 113
+*** RIVER *** [Th Kd 8h 5s Qs]
+*** SHOWDOWN ***
+setoum shows [9d 5c] (Pair) [5s 5c Kd Qs Th]
+didias shows [4d Kc] (Pair) [Kd Kc Qs Th 8h]
+*** SUMMARY ***
+didias wins main pot of 535
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP578KRMBVY0DJQCGDVYH60
+Date & Time: 2026-07-16 19:07:28 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 10/20
+Total Pot: 552
+Rake: 0
+*** PLAYERS ***
+Seat 1: setoum (610) [BTN]
+Seat 2: didias (340) [SB]
+Seat 3: l_animal (550) [BB Hero]
+*** HOLE CARDS ***
+setoum: [Kd 6s]
+l_animal: [Kc 9d]
+*** PRE-FLOP ***
+19:07:28 - didias: Posts SB 10
+19:07:28 - l_animal: Posts BB 20
+19:07:30 - setoum: Calls 20
+19:07:31 - didias: Calls 10
+19:07:33 - l_animal: Raises to 80
+19:07:35 - setoum: Calls 60
+19:07:36 - didias: Calls 60
+*** FLOP *** [3s Jc 6c]
+19:07:39 - didias: Checks
+19:07:47 - l_animal: Bets 156
+19:07:51 - setoum: Calls 156
+19:07:51 - didias: Folds
+*** TURN *** [3s Jc 6c 5s]
+19:07:54 - l_animal: Checks
+19:07:55 - setoum: Checks
+*** RIVER *** [3s Jc 6c 5s Th]
+19:08:03 - l_animal: Checks
+19:08:04 - setoum: Checks
+*** SHOWDOWN ***
+l_animal shows [Kc 9d] (High Card) [Kc Jc Th 9d 6c]
+setoum shows [Kd 6s] (Pair) [6s 6c Kd Jc Th]
+*** SUMMARY ***
+setoum wins main pot of 552
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP56R74HSSJ00BWAGNP16T9
+Date & Time: 2026-07-16 19:07:11 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 10/20
+Total Pot: 346
+Rake: 0
+*** PLAYERS ***
+Seat 1: setoum (620) [SB]
+Seat 2: didias (440) [BB]
+Seat 3: l_animal (440) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [8c Kd]
+*** PRE-FLOP ***
+19:07:11 - setoum: Posts SB 10
+19:07:11 - didias: Posts BB 20
+19:07:13 - l_animal: Raises to 60
+19:07:16 - setoum: Folds
+19:07:18 - didias: Raises to 100
+19:07:19 - l_animal: Calls 40
+*** FLOP *** [2d 5h 8d]
+19:07:22 - didias: Checks
+19:07:23 - l_animal: Bets 136
+19:07:24 - didias: Folds
+*** SUMMARY ***
+l_animal wins main pot of 346
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP55DC9VQ2RC49Y4V6XR7GP
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KXP55T95MDZMQWNNNT4EGMK1
+Date & Time: 2026-07-16 19:06:40 (UTC)
+Table ID: 01KXP55DCMG2D97AMDR6VGDWK7
+Blinds: 10/20
+Total Pot: 180
+Rake: 0
+*** PLAYERS ***
+Seat 1: setoum (500) [BB]
+Seat 2: didias (500) [BTN]
+Seat 3: l_animal (500) [SB Hero]
+*** HOLE CARDS ***
+setoum: [Ac Jc]
+didias: [Js 8c]
+l_animal: [8h Qd]
+*** PRE-FLOP ***
+19:06:40 - l_animal: Posts SB 10
+19:06:40 - setoum: Posts BB 20
+19:06:42 - didias: Calls 20
+19:06:44 - l_animal: Raises to 60
+19:06:46 - setoum: Calls 40
+19:06:46 - didias: Calls 40
+*** FLOP *** [2d 6d 9h]
+19:06:51 - l_animal: Checks
+19:06:53 - setoum: Checks
+19:06:54 - didias: Checks
+*** TURN *** [2d 6d 9h 4s]
+19:06:58 - l_animal: Checks
+19:06:59 - setoum: Checks
+19:07:00 - didias: Checks
+*** RIVER *** [2d 6d 9h 4s 4d]
+19:07:02 - l_animal: Checks
+19:07:04 - setoum: Checks
+19:07:05 - didias: Checks
+*** SHOWDOWN ***
+l_animal shows [8h Qd] (Pair) [4s 4d Qd 9h 8h]
+setoum shows [Ac Jc] (Pair) [4s 4d Ac Jc 9h]
+didias shows [Js 8c] (Pair) [4s 4d Js 9h 8c]
+*** SUMMARY ***
+setoum wins main pot of 180
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP529MYQDKK0C0P7DPM44Z4
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01KXP54A4CAS9BD4ASQPTDJEAP
+Date & Time: 2026-07-16 19:05:51 (UTC)
+Table ID: 01KXP529NCJG69FV5NV2TGGQ8S
+Blinds: 10/20
+Total Pot: 890
+Rake: 0
+*** PLAYERS ***
+Seat 1: ReyskapE (470) [SB]
+Seat 2: ray12 (590) [BB]
+Seat 3: l_animal (440) [BTN Hero]
+*** HOLE CARDS ***
+ray12: [Ah Js]
+l_animal: [6s Jc]
+*** PRE-FLOP ***
+19:05:51 - ReyskapE: Posts SB 10
+19:05:51 - ray12: Posts BB 20
+19:05:54 - l_animal: Raises to 60
+19:05:54 - ReyskapE: Folds
+19:05:56 - ray12: Raises to 100
+19:05:58 - l_animal: Calls 40
+*** FLOP *** [Kh 9c 2c]
+19:06:02 - ray12: Bets 20
+19:06:04 - l_animal: Raises to 175
+19:06:06 - ray12: Raises to 330
+19:06:07 - l_animal: Raises to 340 and is all-in
+19:06:11 - ray12: Calls 10
+*** TURN *** [Kh 9c 2c Jd]
+*** RIVER *** [Kh 9c 2c Jd 7d]
+*** SHOWDOWN ***
+ray12 shows [Ah Js] (Pair) [Js Jd Ah Kh 9c]
+l_animal shows [6s Jc] (Pair) [Jd Jc Kh 9c 7d]
+*** SUMMARY ***
+ray12 wins main pot of 890
+l_animal finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP529MYQDKK0C0P7DPM44Z4
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01KXP53TT0K0NT4GM84RDQ5NA8
+Date & Time: 2026-07-16 19:05:35 (UTC)
+Table ID: 01KXP529NCJG69FV5NV2TGGQ8S
+Blinds: 10/20
+Total Pot: 80
+Rake: 0
+*** PLAYERS ***
+Seat 1: ReyskapE (490) [BB]
+Seat 2: ray12 (590) [BTN]
+Seat 3: l_animal (420) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [2c Ah]
+*** PRE-FLOP ***
+19:05:35 - l_animal: Posts SB 10
+19:05:35 - ReyskapE: Posts BB 20
+19:05:39 - ray12: Folds
+19:05:40 - l_animal: Raises to 60
+19:05:48 - ReyskapE: Folds
+*** SUMMARY ***
+l_animal wins main pot of 80
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP529MYQDKK0C0P7DPM44Z4
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01KXP52XVJVQJNKQD60N1YBD4H
+Date & Time: 2026-07-16 19:05:06 (UTC)
+Table ID: 01KXP529NCJG69FV5NV2TGGQ8S
+Blinds: 10/20
+Total Pot: 320
+Rake: 0
+*** PLAYERS ***
+Seat 1: ReyskapE (490) [BTN]
+Seat 2: ray12 (510) [SB]
+Seat 3: l_animal (500) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [8c Tc]
+*** PRE-FLOP ***
+19:05:06 - ray12: Posts SB 10
+19:05:06 - l_animal: Posts BB 20
+19:05:07 - ReyskapE: Folds
+19:05:10 - ray12: Calls 10
+19:05:13 - l_animal: Raises to 80
+19:05:20 - ray12: Calls 60
+*** FLOP *** [Jh Qd 7s]
+19:05:24 - ray12: Bets 160
+19:05:32 - l_animal: Folds
+*** SUMMARY ***
+ray12 wins main pot of 320
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KXP529MYQDKK0C0P7DPM44Z4
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01KXP52PGAG50MS0JEJC4RR2H6
+Date & Time: 2026-07-16 19:04:58 (UTC)
+Table ID: 01KXP529NCJG69FV5NV2TGGQ8S
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: ReyskapE (500) [SB]
+Seat 2: ray12 (500) [BB]
+Seat 3: l_animal (500) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [4c 6c]
+*** PRE-FLOP ***
+19:04:58 - ReyskapE: Posts SB 10
+19:04:58 - ray12: Posts BB 20
+19:05:01 - l_animal: Folds
+19:05:02 - ReyskapE: Folds
+*** SUMMARY ***
+ray12 wins main pot of 30

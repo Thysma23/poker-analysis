@@ -1,0 +1,3909 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M32K2CN084BYWTCDBP6BGTP7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M32K6FH6Q6Z244C1XM354YZE
+Date & Time: 2026-09-21 18:21:04 (UTC)
+Table ID: 01M32K2CNDJT0TP8GPKERCCAPQ
+Blinds: 15/30
+Total Pot: 495
+Rake: 0
+*** PLAYERS ***
+Seat 1: gangster (380) [SB]
+Seat 2: tanguytang (955) [BB]
+Seat 3: l_animal (165) [BTN Hero]
+*** HOLE CARDS ***
+gangster: [5s 8s]
+l_animal: [3c Ks]
+*** PRE-FLOP ***
+18:21:04 - gangster: Posts SB 15
+18:21:04 - tanguytang: Posts BB 30
+18:21:14 - l_animal: Raises to 165 and is all-in
+18:21:16 - gangster: Calls 150
+18:21:19 - tanguytang: Calls 135
+*** FLOP *** [4h 5h 9c]
+18:21:22 - gangster: Bets 30
+18:21:24 - tanguytang: Folds
+*** TURN *** [4h 5h 9c 7s]
+*** RIVER *** [4h 5h 9c 7s 5c]
+*** SHOWDOWN ***
+gangster shows [5s 8s] (Three of a Kind) [5s 5h 5c 9c 8s]
+l_animal shows [3c Ks] (Pair) [5h 5c Ks 9c 7s]
+*** SUMMARY ***
+gangster wins main pot of 495
+l_animal finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M32K2CN084BYWTCDBP6BGTP7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M32K5N4NT3FC18HJDHMGB832
+Date & Time: 2026-09-21 18:20:37 (UTC)
+Table ID: 01M32K2CNDJT0TP8GPKERCCAPQ
+Blinds: 15/30
+Total Pot: 75
+Rake: 0
+*** PLAYERS ***
+Seat 1: gangster (410) [BB]
+Seat 2: tanguytang (910) [BTN]
+Seat 3: l_animal (180) [SB Hero]
+*** HOLE CARDS ***
+gangster: [5c Ts]
+tanguytang: [Js Ad]
+l_animal: [5h 4c]
+*** PRE-FLOP ***
+18:20:37 - l_animal: Posts SB 15
+18:20:37 - gangster: Posts BB 30
+18:20:40 - tanguytang: Calls 30
+18:20:41 - l_animal: Folds
+18:20:43 - gangster: Checks
+*** FLOP *** [Kd Qs 2d]
+18:20:46 - gangster: Checks
+18:20:50 - tanguytang: Checks
+*** TURN *** [Kd Qs 2d 2h]
+18:20:53 - gangster: Checks
+18:20:55 - tanguytang: Checks
+*** RIVER *** [Kd Qs 2d 2h 7c]
+18:20:58 - gangster: Checks
+18:20:58 - tanguytang: Checks
+*** SHOWDOWN ***
+gangster shows [5c Ts] (Pair) [2h 2d Kd Qs Ts]
+tanguytang shows [Js Ad] (Pair) [2h 2d Ad Kd Qs]
+*** SUMMARY ***
+tanguytang wins main pot of 75
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M32K2CN084BYWTCDBP6BGTP7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M32K4ATVBQ21FBKCR15702XS
+Date & Time: 2026-09-21 18:19:54 (UTC)
+Table ID: 01M32K2CNDJT0TP8GPKERCCAPQ
+Blinds: 10/20
+Total Pot: 180
+Rake: 0
+*** PLAYERS ***
+Seat 1: gangster (470) [BTN]
+Seat 2: tanguytang (970) [SB]
+Seat 3: l_animal (60) [BB Hero]
+*** HOLE CARDS ***
+gangster: [4d Ah]
+tanguytang: [Jc Kh]
+l_animal: [2c 8s]
+*** PRE-FLOP ***
+18:19:54 - tanguytang: Posts SB 10
+18:19:54 - l_animal: Posts BB 20
+18:19:56 - gangster: Calls 20
+18:19:58 - tanguytang: Calls 10
+18:20:06 - l_animal: Raises to 60 and is all-in
+18:20:08 - gangster: Calls 40
+18:20:12 - tanguytang: Calls 40
+*** FLOP *** [2d Th 6d]
+18:20:17 - tanguytang: Checks
+18:20:18 - gangster: Checks
+*** TURN *** [2d Th 6d Tc]
+18:20:22 - tanguytang: Checks
+18:20:23 - gangster: Checks
+*** RIVER *** [2d Th 6d Tc Ts]
+18:20:29 - tanguytang: Checks
+18:20:31 - gangster: Checks
+*** SHOWDOWN ***
+tanguytang shows [Jc Kh] (Three of a Kind) [Ts Th Tc Kh Jc]
+l_animal shows [2c 8s] (Full House) [Ts Th Tc 2d 2c]
+gangster shows [4d Ah] (Three of a Kind) [Ts Th Tc Ah 6d]
+*** SUMMARY ***
+l_animal wins main pot of 180
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M32K2CN084BYWTCDBP6BGTP7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M32K37WQBM20VKBJH6X4B306
+Date & Time: 2026-09-21 18:19:18 (UTC)
+Table ID: 01M32K2CNDJT0TP8GPKERCCAPQ
+Blinds: 10/20
+Total Pot: 970
+Rake: 0
+*** PLAYERS ***
+Seat 1: gangster (480) [SB]
+Seat 2: tanguytang (480) [BB]
+Seat 3: l_animal (540) [BTN Hero]
+*** HOLE CARDS ***
+tanguytang: [7d 8c]
+l_animal: [6h Kd]
+*** PRE-FLOP ***
+18:19:18 - gangster: Posts SB 10
+18:19:18 - tanguytang: Posts BB 20
+18:19:26 - l_animal: Raises to 60
+18:19:28 - gangster: Folds
+18:19:29 - tanguytang: Calls 40
+*** FLOP *** [9d Ts Kh]
+18:19:32 - tanguytang: Bets 20
+18:19:36 - l_animal: Raises to 123
+18:19:37 - tanguytang: Calls 103
+*** TURN *** [9d Ts Kh Jc]
+18:19:40 - tanguytang: Bets 297 and is all-in
+18:19:46 - l_animal: Calls 297
+*** RIVER *** [9d Ts Kh Jc Tc]
+*** SHOWDOWN ***
+tanguytang shows [7d 8c] (Straight) [Jc Ts 9d 8c 7d]
+l_animal shows [6h Kd] (Two Pair) [Kh Kd Ts Tc Jc]
+*** SUMMARY ***
+tanguytang wins main pot of 970
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M32K2CN084BYWTCDBP6BGTP7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M32K2SGRC2MXY7ANXSER9F97
+Date & Time: 2026-09-21 18:19:04 (UTC)
+Table ID: 01M32K2CNDJT0TP8GPKERCCAPQ
+Blinds: 10/20
+Total Pot: 540
+Rake: 0
+*** PLAYERS ***
+Seat 1: gangster (500) [BB]
+Seat 2: tanguytang (500) [BTN]
+Seat 3: l_animal (500) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [9d 9c]
+*** PRE-FLOP ***
+18:19:04 - l_animal: Posts SB 10
+18:19:04 - gangster: Posts BB 20
+18:19:06 - tanguytang: Calls 20
+18:19:09 - l_animal: Raises to 500 and is all-in
+18:19:11 - gangster: Folds
+18:19:15 - tanguytang: Folds
+*** SUMMARY ***
+l_animal wins main pot of 540
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32JYTQ6NBNMM7M8NQ7S0599
+Date & Time: 2026-09-21 18:16:54 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 120
+Blinds: 600/1200
+Total Pot: 225201
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (185162, €3.75 bounty) [BB]
+Seat 2: l_animal (81111, €2.50 bounty) [Hero]
+Seat 3: FLebrune (54250, €2.50 bounty)
+Seat 4: zzr (82348, €2.50 bounty)
+Seat 5: Lonary (62019, €3.75 bounty) [BTN]
+Seat 6: AAAKKKQQQ31 (74683, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+M45TH0: [Ad Js]
+l_animal: [6d 6c]
+Lonary: [Kh Td]
+*** PRE-FLOP ***
+18:16:54 - M45TH0: Posts Ante 120
+18:16:54 - l_animal: Posts Ante 120
+18:16:54 - FLebrune: Posts Ante 120
+18:16:54 - zzr: Posts Ante 120
+18:16:54 - Lonary: Posts Ante 120
+18:16:54 - AAAKKKQQQ31: Posts Ante 120
+18:16:54 - AAAKKKQQQ31: Posts SB 600
+18:16:54 - M45TH0: Posts BB 1200
+18:17:04 - l_animal: Raises to 3600
+18:17:06 - FLebrune: Folds
+18:17:13 - zzr: Folds
+18:17:15 - Lonary: Raises to 61899 and is all-in
+18:17:15 - AAAKKKQQQ31: Folds
+18:17:17 - M45TH0: Calls 60699
+18:17:30 - l_animal: Raises to 80991 and is all-in
+18:17:32 - M45TH0: Calls 19092
+*** FLOP *** [Ac 8d Jd]
+*** TURN *** [Ac 8d Jd Jc]
+*** RIVER *** [Ac 8d Jd Jc 2h]
+*** SHOWDOWN ***
+M45TH0 shows [Ad Js] (Full House) [Ad Ac Js Jd Jc]
+l_animal shows [6d 6c] (Two Pair) [Jd Jc 6d 6c Ac]
+Lonary shows [Kh Td] (Pair) [Jd Jc Ac Kh Td]
+*** SUMMARY ***
+M45TH0 wins main pot of 187017
+M45TH0 wins 1st side pot of 38184
+l_animal finished 896th
+Lonary finished 897th
+M45TH0 wins €1.88 for eliminating Lonary (x1), M45TH0 own bounty increases from €3.75 to €5.62
+M45TH0 wins €1.25 for eliminating l_animal (x1), M45TH0 own bounty increases from €5.62 to €6.87
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32JXWECS5JF5DPN25HR0N3E
+Date & Time: 2026-09-21 18:16:23 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 120
+Blinds: 600/1200
+Total Pot: 62019
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (186482, €3.75 bounty)
+Seat 2: l_animal (86031, €2.50 bounty) [Hero]
+Seat 3: FLebrune (54370, €2.50 bounty)
+Seat 4: zzr (87268, €2.50 bounty) [BTN]
+Seat 5: Lonary (49419, €3.75 bounty) [SB]
+Seat 6: AAAKKKQQQ31 (76003, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [As 8c]
+*** PRE-FLOP ***
+18:16:23 - M45TH0: Posts Ante 120
+18:16:23 - l_animal: Posts Ante 120
+18:16:23 - FLebrune: Posts Ante 120
+18:16:23 - zzr: Posts Ante 120
+18:16:23 - Lonary: Posts Ante 120
+18:16:23 - AAAKKKQQQ31: Posts Ante 120
+18:16:23 - Lonary: Posts SB 600
+18:16:23 - AAAKKKQQQ31: Posts BB 1200
+18:16:26 - M45TH0: Calls 1200
+18:16:30 - l_animal: Raises to 4800
+18:16:30 - FLebrune: Folds
+18:16:34 - zzr: Calls 4800
+18:16:36 - Lonary: Raises to 49299 and is all-in
+18:16:36 - AAAKKKQQQ31: Folds
+18:16:36 - M45TH0: Folds
+18:16:41 - Lonary: Reconnected
+18:16:44 - l_animal: Folds
+18:16:50 - zzr: Folds
+*** SUMMARY ***
+Lonary wins main pot of 62019
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32JWX5PS5ZX5HT8S1Z538T2
+Date & Time: 2026-09-21 18:15:51 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 120
+Blinds: 600/1200
+Total Pot: 49419
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (186602, €3.75 bounty)
+Seat 2: l_animal (86151, €2.50 bounty) [Hero]
+Seat 3: FLebrune (54490, €2.50 bounty) [BTN]
+Seat 4: zzr (88588, €2.50 bounty) [SB]
+Seat 5: Lonary (47619, €3.75 bounty) [BB]
+Seat 6: AAAKKKQQQ31 (76123, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Jd 3s]
+*** PRE-FLOP ***
+18:15:51 - M45TH0: Posts Ante 120
+18:15:51 - l_animal: Posts Ante 120
+18:15:51 - FLebrune: Posts Ante 120
+18:15:51 - zzr: Posts Ante 120
+18:15:51 - Lonary: Posts Ante 120
+18:15:51 - AAAKKKQQQ31: Posts Ante 120
+18:15:51 - zzr: Posts SB 600
+18:15:51 - Lonary: Posts BB 1200
+18:15:51 - l_animal: Sits in
+18:15:53 - AAAKKKQQQ31: Folds
+18:15:53 - M45TH0: Folds
+18:16:06 - l_animal: Folds
+18:16:08 - FLebrune: Folds
+18:16:15 - zzr: Calls 600
+18:16:17 - Lonary: Raises to 47499 and is all-in
+18:16:19 - zzr: Folds
+*** SUMMARY ***
+Lonary wins main pot of 49419
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32JTQN8GF70EC462096ZZFV
+Date & Time: 2026-09-21 18:14:40 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 120
+Blinds: 600/1200
+Total Pot: 15684
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (186722, €3.75 bounty)
+Seat 2: l_animal (92853, €2.50 bounty) [BTN Hero]
+Seat 3: FLebrune (55210, €2.50 bounty) [SB]
+Seat 4: zzr (80806, €2.50 bounty) [BB]
+Seat 5: Lonary (47739, €3.75 bounty)
+Seat 6: AAAKKKQQQ31 (76243, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [4c Tc]
+*** PRE-FLOP ***
+18:14:40 - M45TH0: Posts Ante 120
+18:14:40 - l_animal: Posts Ante 120
+18:14:40 - FLebrune: Posts Ante 120
+18:14:40 - zzr: Posts Ante 120
+18:14:40 - Lonary: Posts Ante 120
+18:14:40 - AAAKKKQQQ31: Posts Ante 120
+18:14:40 - FLebrune: Posts SB 600
+18:14:40 - zzr: Posts BB 1200
+18:14:41 - Lonary: Disconnected
+18:14:41 - Lonary: Sits out
+18:14:41 - Lonary: Folds
+18:14:47 - AAAKKKQQQ31: Folds
+18:14:49 - M45TH0: Folds
+18:15:01 - l_animal: Raises to 3600
+18:15:01 - Lonary: Reconnected
+18:15:01 - Lonary: Sits in
+18:15:02 - FLebrune: Folds
+18:15:03 - zzr: Calls 2400
+*** FLOP *** [7h Jd Th]
+18:15:07 - zzr: Checks
+18:15:15 - l_animal: Bets 2982
+18:15:20 - zzr: Calls 2982
+*** TURN *** [7h Jd Th Ts]
+18:15:22 - zzr: Checks
+18:15:35 - Lonary: Reconnected
+18:15:42 - l_animal: Sits out
+18:15:42 - l_animal: Checks
+*** RIVER *** [7h Jd Th Ts 8c]
+18:15:46 - zzr: Bets 1200
+18:15:47 - l_animal: Folds
+*** SUMMARY ***
+zzr wins main pot of 15684
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32JRCSFJZ5JM0ZQWN094626
+Date & Time: 2026-09-21 18:13:23 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 120
+Blinds: 600/1200
+Total Pot: 44520
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (167522, €3.75 bounty) [BTN]
+Seat 2: l_animal (95373, €2.50 bounty) [SB Hero]
+Seat 3: FLebrune (69130, €2.50 bounty) [BB]
+Seat 4: zzr (82126, €2.50 bounty)
+Seat 5: Lonary (47859, €3.75 bounty)
+Seat 6: AAAKKKQQQ31 (77563, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [5d Kc]
+*** PRE-FLOP ***
+18:13:23 - M45TH0: Posts Ante 120
+18:13:23 - l_animal: Posts Ante 120
+18:13:23 - FLebrune: Posts Ante 120
+18:13:23 - zzr: Posts Ante 120
+18:13:23 - Lonary: Posts Ante 120
+18:13:23 - AAAKKKQQQ31: Posts Ante 120
+18:13:23 - l_animal: Posts SB 600
+18:13:23 - FLebrune: Posts BB 1200
+18:13:25 - zzr: Calls 1200
+18:13:25 - Lonary: Disconnected
+18:13:26 - Lonary: Folds
+18:13:27 - AAAKKKQQQ31: Calls 1200
+18:13:29 - M45TH0: Raises to 2400
+18:13:45 - l_animal: Calls 1800
+18:13:54 - FLebrune: Raises to 13800
+18:13:57 - zzr: Folds
+18:13:57 - AAAKKKQQQ31: Folds
+18:13:59 - M45TH0: Calls 11400
+18:14:07 - Lonary: Reconnected
+18:14:07 - Lonary: Sits in
+18:14:08 - l_animal: Folds
+*** FLOP *** [9h Qd Ac]
+18:14:28 - FLebrune: Checks
+18:14:30 - M45TH0: Bets 11400
+18:14:36 - FLebrune: Folds
+*** SUMMARY ***
+M45TH0 wins main pot of 44520
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32JPZ8WER0ZBAYXH5D92G4F
+Date & Time: 2026-09-21 18:12:36 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 120
+Blinds: 600/1200
+Total Pot: 7440
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (168242, €3.75 bounty) [SB]
+Seat 2: l_animal (92973, €2.50 bounty) [BB Hero]
+Seat 3: FLebrune (69250, €2.50 bounty)
+Seat 4: zzr (83446, €2.50 bounty)
+Seat 5: Lonary (47979, €3.75 bounty)
+Seat 6: AAAKKKQQQ31 (77683, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Tc 5h]
+*** PRE-FLOP ***
+18:12:36 - M45TH0: Posts Ante 120
+18:12:36 - l_animal: Posts Ante 120
+18:12:36 - FLebrune: Posts Ante 120
+18:12:36 - zzr: Posts Ante 120
+18:12:36 - Lonary: Posts Ante 120
+18:12:36 - AAAKKKQQQ31: Posts Ante 120
+18:12:36 - M45TH0: Posts SB 600
+18:12:36 - l_animal: Posts BB 1200
+18:12:41 - FLebrune: Folds
+18:12:45 - zzr: Calls 1200
+18:12:45 - Lonary: Disconnected
+18:12:45 - Lonary: Sits out
+18:12:45 - Lonary: Folds
+18:12:46 - AAAKKKQQQ31: Folds
+18:12:47 - M45TH0: Folds
+18:12:52 - l_animal: Checks
+*** FLOP *** [8s 5s Ts]
+18:13:12 - l_animal: Bets 3720
+18:13:19 - zzr: Folds
+*** SUMMARY ***
+l_animal wins main pot of 7440
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32JM57MDZB0XZ6TPYXBX1H6
+Date & Time: 2026-09-21 18:11:04 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 120
+Blinds: 600/1200
+Total Pot: 77683
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (169562, €3.75 bounty) [BB]
+Seat 2: l_animal (99509, €2.50 bounty) [Hero]
+Seat 3: FLebrune (69370, €2.50 bounty)
+Seat 4: zzr (84766, €2.50 bounty)
+Seat 5: Lonary (48099, €3.75 bounty) [BTN]
+Seat 6: AAAKKKQQQ31 (68267, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [9s 6s]
+*** PRE-FLOP ***
+18:11:04 - M45TH0: Posts Ante 120
+18:11:04 - l_animal: Posts Ante 120
+18:11:04 - FLebrune: Posts Ante 120
+18:11:04 - zzr: Posts Ante 120
+18:11:04 - Lonary: Posts Ante 120
+18:11:04 - AAAKKKQQQ31: Posts Ante 120
+18:11:04 - AAAKKKQQQ31: Posts SB 600
+18:11:04 - M45TH0: Posts BB 1200
+18:11:15 - l_animal: Calls 1200
+18:11:15 - FLebrune: Folds
+18:11:18 - zzr: Calls 1200
+18:11:18 - Lonary: Disconnected
+18:11:18 - Lonary: Sits out
+18:11:18 - Lonary: Folds
+18:11:20 - AAAKKKQQQ31: Calls 600
+18:11:22 - M45TH0: Checks
+*** FLOP *** [6c 5h 7s]
+18:11:25 - AAAKKKQQQ31: Checks
+18:11:27 - M45TH0: Checks
+18:11:38 - l_animal: Bets 1932
+18:11:41 - zzr: Folds
+18:11:42 - AAAKKKQQQ31: Calls 1932
+18:11:43 - M45TH0: Disconnected
+18:11:54 - M45TH0: Reconnected
+18:11:58 - M45TH0: Folds
+*** TURN *** [6c 5h 7s 2h]
+18:12:00 - AAAKKKQQQ31: Checks
+18:12:02 - Lonary: Reconnected
+18:12:02 - Lonary: Sits in
+18:12:11 - l_animal: Bets 3284
+18:12:13 - AAAKKKQQQ31: Raises to 65015 and is all-in
+18:12:20 - M45TH0: Reconnected
+18:12:33 - l_animal: Sits out
+18:12:33 - l_animal: Folds
+*** SUMMARY ***
+AAAKKKQQQ31 wins main pot of 77683
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32JH0Y7FKY3XCC96DGVHF5H
+Date & Time: 2026-09-21 18:09:21 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 100
+Blinds: 500/1000
+Total Pot: 99509
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (169662, €3.75 bounty)
+Seat 2: l_animal (75468, €2.50 bounty) [Hero]
+Seat 3: FLebrune (69470, €2.50 bounty)
+Seat 4: zzr (84866, €2.50 bounty) [BTN]
+Seat 5: Lonary (48699, €3.75 bounty) [SB]
+Seat 6: AAAKKKQQQ31 (91408, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Ad 7s]
+*** PRE-FLOP ***
+18:09:21 - M45TH0: Posts Ante 100
+18:09:21 - l_animal: Posts Ante 100
+18:09:21 - FLebrune: Posts Ante 100
+18:09:21 - zzr: Posts Ante 100
+18:09:21 - Lonary: Posts Ante 100
+18:09:21 - AAAKKKQQQ31: Posts Ante 100
+18:09:21 - Lonary: Posts SB 500
+18:09:21 - AAAKKKQQQ31: Posts BB 1000
+18:09:22 - M45TH0: Disconnected
+18:09:29 - M45TH0: Reconnected
+18:09:30 - Lonary: Reconnected
+18:09:31 - M45TH0: Folds
+18:09:47 - l_animal: Raises to 3000
+18:10:06 - FLebrune: Folds
+18:10:06 - zzr: Folds
+18:10:06 - Lonary: Disconnected
+18:10:06 - Lonary: Sits out
+18:10:06 - Lonary: Folds
+18:10:08 - AAAKKKQQQ31: Calls 2000
+*** FLOP *** [2s 7h Td]
+18:10:11 - AAAKKKQQQ31: Checks
+18:10:16 - l_animal: Bets 2484
+18:10:16 - Lonary: Reconnected
+18:10:16 - Lonary: Sits in
+18:10:17 - AAAKKKQQQ31: Calls 2484
+*** TURN *** [2s 7h Td 2d]
+18:10:20 - AAAKKKQQQ31: Checks
+18:10:22 - M45TH0: Reconnected
+18:10:31 - Lonary: Reconnected
+18:10:34 - l_animal: Bets 4223
+18:10:35 - AAAKKKQQQ31: Calls 4223
+*** RIVER *** [2s 7h Td 2d 7c]
+18:10:41 - Lonary: Reconnected
+18:10:41 - AAAKKKQQQ31: Bets 13334
+18:10:56 - Lonary: Reconnected
+18:10:59 - l_animal: Raises to 65661 and is all-in
+18:11:01 - AAAKKKQQQ31: Folds
+*** SUMMARY ***
+l_animal wins main pot of 99509
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32JEN6KM3V8CTW3XT2PT1KM
+Date & Time: 2026-09-21 18:08:04 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 100
+Blinds: 500/1000
+Total Pot: 23110
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (169762, €3.75 bounty)
+Seat 2: l_animal (63968, €2.50 bounty) [Hero]
+Seat 3: FLebrune (69570, €2.50 bounty) [BTN]
+Seat 4: zzr (90966, €2.50 bounty) [SB]
+Seat 5: Lonary (49799, €3.75 bounty) [BB]
+Seat 6: AAAKKKQQQ31 (95508, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [As Th]
+*** PRE-FLOP ***
+18:08:04 - M45TH0: Posts Ante 100
+18:08:04 - l_animal: Posts Ante 100
+18:08:04 - FLebrune: Posts Ante 100
+18:08:04 - zzr: Posts Ante 100
+18:08:04 - Lonary: Posts Ante 100
+18:08:04 - AAAKKKQQQ31: Posts Ante 100
+18:08:04 - zzr: Posts SB 500
+18:08:04 - Lonary: Posts BB 1000
+18:08:04 - Lonary: Reconnected
+18:08:07 - AAAKKKQQQ31: Calls 1000
+18:08:13 - M45TH0: Folds
+18:08:29 - l_animal: Raises to 4000
+18:08:29 - FLebrune: Folds
+18:08:37 - zzr: Calls 3500
+18:08:37 - Lonary: Disconnected
+18:08:37 - Lonary: Sits out
+18:08:37 - Lonary: Folds
+18:08:39 - AAAKKKQQQ31: Calls 3000
+*** FLOP *** [Ah Kh Tc]
+18:08:44 - zzr: Bets 1000
+18:08:45 - AAAKKKQQQ31: Folds
+18:08:55 - Lonary: Reconnected
+18:08:55 - Lonary: Sits in
+18:08:59 - l_animal: Calls 1000
+*** TURN *** [Ah Kh Tc 5s]
+18:09:02 - zzr: Bets 1000
+18:09:06 - l_animal: Raises to 6510
+18:09:18 - zzr: Folds
+*** SUMMARY ***
+l_animal wins main pot of 23110
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32JCNZ5SEQDA3ZR7HJZXBTJ
+Date & Time: 2026-09-21 18:06:59 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 100
+Blinds: 500/1000
+Total Pot: 3100
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (169862, €3.75 bounty)
+Seat 2: l_animal (64068, €2.50 bounty) [BTN Hero]
+Seat 3: FLebrune (70170, €2.50 bounty) [SB]
+Seat 4: zzr (92066, €2.50 bounty) [BB]
+Seat 5: Lonary (49899, €3.75 bounty)
+Seat 6: AAAKKKQQQ31 (93508, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [8s 6c]
+zzr: [2h 6h]
+AAAKKKQQQ31: [2d Kc]
+*** PRE-FLOP ***
+18:06:59 - M45TH0: Posts Ante 100
+18:06:59 - l_animal: Posts Ante 100
+18:06:59 - FLebrune: Posts Ante 100
+18:06:59 - zzr: Posts Ante 100
+18:06:59 - Lonary: Posts Ante 100
+18:06:59 - AAAKKKQQQ31: Posts Ante 100
+18:06:59 - FLebrune: Posts SB 500
+18:06:59 - zzr: Posts BB 1000
+18:07:01 - Lonary: Folds
+18:07:03 - AAAKKKQQQ31: Calls 1000
+18:07:07 - M45TH0: Folds
+18:07:15 - l_animal: Folds
+18:07:21 - FLebrune: Folds
+18:07:21 - zzr: Checks
+*** FLOP *** [Th Jh 3s]
+18:07:25 - zzr: Checks
+18:07:29 - AAAKKKQQQ31: Checks
+*** TURN *** [Th Jh 3s 8d]
+18:07:31 - zzr: Checks
+18:07:42 - Lonary: Reconnected
+18:07:48 - AAAKKKQQQ31: Checks
+*** RIVER *** [Th Jh 3s 8d Kd]
+18:07:51 - zzr: Checks
+18:07:58 - AAAKKKQQQ31: Checks
+*** SHOWDOWN ***
+zzr shows [2h 6h] (High Card) [Kd Jh Th 8d 6h]
+AAAKKKQQQ31 shows [2d Kc] (Pair) [Kd Kc Jh Th 8d]
+*** SUMMARY ***
+AAAKKKQQQ31 wins main pot of 3100
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32JBTAVR0D6BEDBXQSHZS43
+Date & Time: 2026-09-21 18:06:31 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 100
+Blinds: 500/1000
+Total Pot: 49899
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (169962, €3.75 bounty) [BTN]
+Seat 2: l_animal (64668, €2.50 bounty) [SB Hero]
+Seat 3: FLebrune (71270, €2.50 bounty) [BB]
+Seat 4: zzr (93166, €2.50 bounty)
+Seat 5: Lonary (46899, €3.75 bounty)
+Seat 6: AAAKKKQQQ31 (93608, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [3c 6c]
+*** PRE-FLOP ***
+18:06:31 - M45TH0: Posts Ante 100
+18:06:31 - l_animal: Posts Ante 100
+18:06:31 - FLebrune: Posts Ante 100
+18:06:31 - zzr: Posts Ante 100
+18:06:31 - Lonary: Posts Ante 100
+18:06:31 - AAAKKKQQQ31: Posts Ante 100
+18:06:31 - l_animal: Posts SB 500
+18:06:31 - FLebrune: Posts BB 1000
+18:06:34 - zzr: Calls 1000
+18:06:35 - Lonary: Raises to 46799 and is all-in
+18:06:36 - AAAKKKQQQ31: Folds
+18:06:36 - M45TH0: Folds
+18:06:38 - l_animal: Folds
+18:06:56 - FLebrune: Folds
+18:06:56 - zzr: Folds
+*** SUMMARY ***
+Lonary wins main pot of 49899
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32JAE5XNKTT3QD2W0H7838G
+Date & Time: 2026-09-21 18:05:46 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 100
+Blinds: 500/1000
+Total Pot: 93608
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (170562, €3.75 bounty) [SB]
+Seat 2: l_animal (65768, €2.50 bounty) [BB Hero]
+Seat 3: FLebrune (71370, €2.50 bounty)
+Seat 4: zzr (94266, €2.50 bounty)
+Seat 5: Lonary (92253, €3.75 bounty)
+Seat 6: AAAKKKQQQ31 (45354, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [9d 5h]
+Lonary: [7c Kh]
+AAAKKKQQQ31: [Qd Ah]
+*** PRE-FLOP ***
+18:05:46 - M45TH0: Posts Ante 100
+18:05:46 - l_animal: Posts Ante 100
+18:05:46 - FLebrune: Posts Ante 100
+18:05:46 - zzr: Posts Ante 100
+18:05:46 - Lonary: Posts Ante 100
+18:05:46 - AAAKKKQQQ31: Posts Ante 100
+18:05:46 - M45TH0: Posts SB 500
+18:05:46 - l_animal: Posts BB 1000
+18:05:49 - Lonary: Reconnected
+18:05:49 - Lonary: Sits in
+18:05:51 - FLebrune: Folds
+18:05:59 - zzr: Calls 1000
+18:06:05 - Lonary: Raises to 5100
+18:06:08 - AAAKKKQQQ31: Calls 5100
+18:06:08 - M45TH0: Folds
+18:06:11 - l_animal: Folds
+18:06:15 - zzr: Folds
+*** FLOP *** [4c Ac 3c]
+18:06:18 - Lonary: Bets 13300
+18:06:20 - AAAKKKQQQ31: Raises to 40154 and is all-in
+18:06:21 - Lonary: Calls 26854
+*** TURN *** [4c Ac 3c Qh]
+*** RIVER *** [4c Ac 3c Qh 7s]
+*** SHOWDOWN ***
+Lonary shows [7c Kh] (Pair) [7s 7c Ac Kh Qh]
+AAAKKKQQQ31 shows [Qd Ah] (Two Pair) [Ah Ac Qh Qd 7s]
+*** SUMMARY ***
+AAAKKKQQQ31 wins main pot of 93608
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32J7YTBK8FRWV7E8PR1A62W
+Date & Time: 2026-09-21 18:04:24 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 100
+Blinds: 500/1000
+Total Pot: 26600
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (171662, €3.75 bounty) [BB]
+Seat 2: l_animal (65868, €2.50 bounty) [Hero]
+Seat 3: FLebrune (71470, €2.50 bounty)
+Seat 4: zzr (94366, €2.50 bounty)
+Seat 5: Lonary (93353, €3.75 bounty) [BTN]
+Seat 6: AAAKKKQQQ31 (42854, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [3c 8s]
+*** PRE-FLOP ***
+18:04:24 - M45TH0: Posts Ante 100
+18:04:24 - l_animal: Posts Ante 100
+18:04:24 - FLebrune: Posts Ante 100
+18:04:24 - zzr: Posts Ante 100
+18:04:24 - Lonary: Posts Ante 100
+18:04:24 - AAAKKKQQQ31: Posts Ante 100
+18:04:24 - AAAKKKQQQ31: Posts SB 500
+18:04:24 - M45TH0: Posts BB 1000
+18:04:27 - Lonary: Reconnected
+18:04:27 - Lonary: Sits in
+18:04:30 - l_animal: Folds
+18:04:59 - Lonary: Reconnected
+18:05:00 - FLebrune: Sits out
+18:05:00 - FLebrune: Folds
+18:05:00 - zzr: Folds
+18:05:00 - Lonary: Calls 1000
+18:05:02 - FLebrune: Sits in
+18:05:03 - AAAKKKQQQ31: Calls 500
+18:05:05 - M45TH0: Checks
+*** FLOP *** [2s 5s Qs]
+18:05:09 - AAAKKKQQQ31: Checks
+18:05:16 - M45TH0: Checks
+18:05:16 - Lonary: Disconnected
+18:05:16 - Lonary: Sits out
+18:05:16 - Lonary: Checks
+*** TURN *** [2s 5s Qs Ah]
+18:05:19 - AAAKKKQQQ31: Checks
+18:05:22 - M45TH0: Checks
+18:05:22 - Lonary: Disconnected
+18:05:24 - Lonary: Checks
+*** RIVER *** [2s 5s Qs Ah 9s]
+18:05:27 - Lonary: Reconnected
+18:05:27 - Lonary: Sits in
+18:05:39 - AAAKKKQQQ31: Bets 23000
+18:05:42 - M45TH0: Folds
+18:05:42 - Lonary: Disconnected
+18:05:42 - Lonary: Sits out
+18:05:42 - Lonary: Folds
+*** SUMMARY ***
+AAAKKKQQQ31 wins main pot of 26600
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32J75G72FA8QH2KAJRA6XBR
+Date & Time: 2026-09-21 18:03:58 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 100
+Blinds: 500/1000
+Total Pot: 7100
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (171762, €3.75 bounty)
+Seat 2: l_animal (63868, €2.50 bounty) [Hero]
+Seat 3: FLebrune (71570, €2.50 bounty)
+Seat 4: zzr (94466, €2.50 bounty) [BTN]
+Seat 5: Lonary (93953, €3.75 bounty) [SB]
+Seat 6: AAAKKKQQQ31 (43954, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [As Ad]
+*** PRE-FLOP ***
+18:03:58 - M45TH0: Posts Ante 100
+18:03:58 - l_animal: Posts Ante 100
+18:03:58 - FLebrune: Posts Ante 100
+18:03:58 - zzr: Posts Ante 100
+18:03:58 - Lonary: Posts Ante 100
+18:03:58 - AAAKKKQQQ31: Posts Ante 100
+18:03:58 - Lonary: Posts SB 500
+18:03:58 - AAAKKKQQQ31: Posts BB 1000
+18:04:02 - M45TH0: Folds
+18:04:10 - l_animal: Raises to 5000
+18:04:14 - FLebrune: Folds
+18:04:21 - zzr: Folds
+18:04:21 - Lonary: Disconnected
+18:04:21 - Lonary: Sits out
+18:04:21 - Lonary: Folds
+18:04:21 - AAAKKKQQQ31: Folds
+*** SUMMARY ***
+l_animal wins main pot of 7100
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32J49ASAAFNHFPKA7WX10EJ
+Date & Time: 2026-09-21 18:02:24 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 80
+Blinds: 400/800
+Total Pot: 26568
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (175842, €3.75 bounty)
+Seat 2: l_animal (68748, €2.50 bounty) [Hero]
+Seat 3: FLebrune (71650, €2.50 bounty) [BTN]
+Seat 4: zzr (79666, €2.50 bounty) [SB]
+Seat 5: Lonary (94833, €3.75 bounty) [BB]
+Seat 6: AAAKKKQQQ31 (48834, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [9c Th]
+*** PRE-FLOP ***
+18:02:24 - M45TH0: Posts Ante 80
+18:02:24 - l_animal: Posts Ante 80
+18:02:24 - FLebrune: Posts Ante 80
+18:02:24 - zzr: Posts Ante 80
+18:02:24 - Lonary: Posts Ante 80
+18:02:24 - AAAKKKQQQ31: Posts Ante 80
+18:02:24 - zzr: Posts SB 400
+18:02:24 - Lonary: Posts BB 800
+18:02:26 - AAAKKKQQQ31: Calls 800
+18:02:28 - M45TH0: Calls 800
+18:02:34 - Lonary: Reconnected
+18:02:47 - l_animal: Raises to 4000
+18:02:47 - FLebrune: Folds
+18:02:50 - zzr: Calls 3600
+18:02:50 - Lonary: Disconnected
+18:02:50 - Lonary: Sits out
+18:02:50 - Lonary: Folds
+18:02:51 - AAAKKKQQQ31: Calls 3200
+18:02:53 - M45TH0: Calls 3200
+*** FLOP *** [4s 7s 2c]
+18:02:58 - zzr: Checks
+18:02:59 - AAAKKKQQQ31: Checks
+18:03:01 - M45TH0: Checks
+18:03:15 - l_animal: Checks
+*** TURN *** [4s 7s 2c 5s]
+18:03:18 - zzr: Bets 800
+18:03:19 - AAAKKKQQQ31: Calls 800
+18:03:30 - M45TH0: Folds
+18:03:39 - l_animal: Calls 800
+*** RIVER *** [4s 7s 2c 5s 3h]
+18:03:40 - Lonary: Reconnected
+18:03:40 - Lonary: Sits in
+18:03:51 - zzr: Bets 6888
+18:03:52 - AAAKKKQQQ31: Folds
+18:03:55 - l_animal: Folds
+*** SUMMARY ***
+zzr wins main pot of 26568
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32J1Q0QFJQAX2YPXYW3XR89
+Date & Time: 2026-09-21 18:01:00 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 80
+Blinds: 400/800
+Total Pot: 35303
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (176722, €3.75 bounty)
+Seat 2: l_animal (52720, €2.50 bounty) [BTN Hero]
+Seat 3: FLebrune (72130, €2.50 bounty) [SB]
+Seat 4: zzr (90174, €2.50 bounty) [BB]
+Seat 5: Lonary (94913, €3.75 bounty)
+Seat 6: AAAKKKQQQ31 (52914, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Qc 7s]
+*** PRE-FLOP ***
+18:01:00 - M45TH0: Posts Ante 80
+18:01:00 - l_animal: Posts Ante 80
+18:01:00 - FLebrune: Posts Ante 80
+18:01:00 - zzr: Posts Ante 80
+18:01:00 - Lonary: Posts Ante 80
+18:01:00 - AAAKKKQQQ31: Posts Ante 80
+18:01:00 - FLebrune: Posts SB 400
+18:01:00 - zzr: Posts BB 800
+18:01:01 - Lonary: Disconnected
+18:01:01 - Lonary: Sits out
+18:01:01 - Lonary: Folds
+18:01:04 - Lonary: Reconnected
+18:01:04 - Lonary: Sits in
+18:01:05 - AAAKKKQQQ31: Calls 800
+18:01:11 - M45TH0: Calls 800
+18:01:28 - l_animal: Raises to 4000
+18:01:30 - FLebrune: Folds
+18:01:32 - Lonary: Reconnected
+18:01:37 - zzr: Calls 3200
+18:01:42 - AAAKKKQQQ31: Calls 3200
+18:01:42 - M45TH0: Folds
+*** FLOP *** [8s 7d 6h]
+18:01:46 - zzr: Bets 800
+18:01:48 - AAAKKKQQQ31: Folds
+18:02:01 - l_animal: Raises to 5628
+18:02:03 - zzr: Calls 4828
+*** TURN *** [8s 7d 6h As]
+18:02:07 - zzr: Bets 800
+18:02:15 - l_animal: Raises to 9567
+18:02:21 - zzr: Folds
+*** SUMMARY ***
+l_animal wins main pot of 35303
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32HNYQYWPNMTA9MMNJBFEK2
+Date & Time: 2026-09-21 17:54:34 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 80
+Blinds: 400/800
+Total Pot: 7680
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (176802, €3.75 bounty) [BTN]
+Seat 2: l_animal (49120, €2.50 bounty) [SB Hero]
+Seat 3: FLebrune (73010, €2.50 bounty) [BB]
+Seat 4: zzr (91054, €2.50 bounty)
+Seat 5: Lonary (95793, €3.75 bounty)
+Seat 6: AAAKKKQQQ31 (53794, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Js Kc]
+*** PRE-FLOP ***
+17:54:34 - M45TH0: Posts Ante 80
+17:54:34 - l_animal: Posts Ante 80
+17:54:34 - FLebrune: Posts Ante 80
+17:54:34 - zzr: Posts Ante 80
+17:54:34 - Lonary: Posts Ante 80
+17:54:34 - AAAKKKQQQ31: Posts Ante 80
+17:54:34 - l_animal: Posts SB 400
+17:54:34 - FLebrune: Posts BB 800
+17:54:54 - zzr: Calls 800
+17:54:54 - Lonary: Calls 800
+17:54:56 - AAAKKKQQQ31: Calls 800
+17:54:56 - M45TH0: Folds
+17:55:09 - l_animal: Raises to 4000
+17:55:11 - FLebrune: Folds
+17:55:18 - zzr: Folds
+17:55:18 - Lonary: Disconnected
+17:55:18 - Lonary: Sits out
+17:55:18 - Lonary: Folds
+17:55:18 - AAAKKKQQQ31: Folds
+*** SUMMARY ***
+l_animal wins main pot of 7680
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32HNJ64YHZDPZ35RHA1170H
+Date & Time: 2026-09-21 17:54:22 (UTC)
+Table ID: 01M32ER6N4ZBJWYA8P7T5ZBCHX
+Ante: 80
+Blinds: 400/800
+Total Pot: 4960
+Rake: 0
+*** PLAYERS ***
+Seat 1: M45TH0 (177282, €3.75 bounty) [SB]
+Seat 2: l_animal (50000, €2.50 bounty) [BB Hero]
+Seat 3: FLebrune (73090, €2.50 bounty)
+Seat 4: zzr (91134, €2.50 bounty)
+Seat 5: Lonary (94193, €3.75 bounty)
+Seat 6: AAAKKKQQQ31 (53874, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Td 3c]
+*** PRE-FLOP ***
+17:54:22 - M45TH0: Posts Ante 80
+17:54:22 - l_animal: Posts Ante 80
+17:54:22 - FLebrune: Posts Ante 80
+17:54:22 - zzr: Posts Ante 80
+17:54:22 - Lonary: Posts Ante 80
+17:54:22 - AAAKKKQQQ31: Posts Ante 80
+17:54:22 - M45TH0: Posts SB 400
+17:54:22 - l_animal: Posts BB 800
+17:54:27 - FLebrune: Folds
+17:54:27 - zzr: Folds
+17:54:29 - Lonary: Raises to 3280
+17:54:31 - AAAKKKQQQ31: Folds
+17:54:31 - M45TH0: Folds
+17:54:31 - l_animal: Folds
+*** SUMMARY ***
+Lonary wins main pot of 4960
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32HGSQHVXDD6W4NS2CDHK61
+Date & Time: 2026-09-21 17:51:45 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 80
+Blinds: 400/800
+Total Pot: 119165
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (37537, €2.50 bounty) [BB Hero]
+Seat 2: chapa (96506, €3.75 bounty)
+Seat 3: cheetoos (40494, €2.50 bounty)
+Seat 4: Kovalskii (82584, €2.50 bounty)
+Seat 5: malouco44 (43506, €2.50 bounty) [BTN]
+Seat 6: jean kulki13 (84872, €3.00 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [5d Ad]
+chapa: [Ks Ts]
+cheetoos: [9d 9s]
+*** PRE-FLOP ***
+17:51:45 - l_animal: Posts Ante 80
+17:51:45 - chapa: Posts Ante 80
+17:51:45 - cheetoos: Posts Ante 80
+17:51:45 - Kovalskii: Posts Ante 80
+17:51:45 - malouco44: Posts Ante 80
+17:51:45 - jean kulki13: Posts Ante 80
+17:51:45 - jean kulki13: Posts SB 400
+17:51:45 - l_animal: Posts BB 800
+17:51:47 - chapa: Calls 800
+17:51:50 - cheetoos: Raises to 40414 and is all-in
+17:52:20 - Kovalskii: Sits out
+17:52:20 - Kovalskii: Folds
+17:52:20 - malouco44: Folds
+17:52:20 - jean kulki13: Folds
+17:52:21 - Kovalskii: Sits in
+17:52:39 - l_animal: Calls 36657 and is all-in
+17:52:39 - chapa: Calls 39614
+*** FLOP *** [Qs 2c Jc]
+*** TURN *** [Qs 2c Jc 8c]
+*** RIVER *** [Qs 2c Jc 8c 5s]
+*** SHOWDOWN ***
+chapa shows [Ks Ts] (High Card) [Ks Qs Jc Ts 8c]
+cheetoos shows [9d 9s] (Pair) [9s 9d Qs Jc 8c]
+l_animal shows [5d Ad] (Pair) [5s 5d Ad Qs Jc]
+*** SUMMARY ***
+cheetoos wins main pot of 113251
+cheetoos wins 1st side pot of 5914
+l_animal finished 1067th
+cheetoos wins €0.50 for eliminating l_animal (x0.4), cheetoos own bounty increases from €2.50 to €3.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32HEGPTS3M940A4RFFZNCVY
+Date & Time: 2026-09-21 17:50:31 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 80
+Blinds: 400/800
+Total Pot: 22680
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (37617, €2.50 bounty) [Hero]
+Seat 2: chapa (83866, €3.75 bounty)
+Seat 3: cheetoos (44654, €2.50 bounty)
+Seat 4: Kovalskii (82664, €2.50 bounty) [BTN]
+Seat 5: malouco44 (47666, €2.50 bounty) [SB]
+Seat 6: jean kulki13 (89032, €3.00 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Qs 4c]
+*** PRE-FLOP ***
+17:50:31 - l_animal: Posts Ante 80
+17:50:31 - chapa: Posts Ante 80
+17:50:31 - cheetoos: Posts Ante 80
+17:50:31 - Kovalskii: Posts Ante 80
+17:50:31 - malouco44: Posts Ante 80
+17:50:31 - jean kulki13: Posts Ante 80
+17:50:31 - malouco44: Posts SB 400
+17:50:31 - jean kulki13: Posts BB 800
+17:50:34 - l_animal: Folds
+17:50:35 - chapa: Calls 800
+17:50:37 - cheetoos: Raises to 4080
+17:50:49 - Kovalskii: Folds
+17:50:51 - malouco44: Calls 3680
+17:50:53 - jean kulki13: Calls 3280
+17:50:53 - chapa: Calls 3280
+*** FLOP *** [7s 6c 3h]
+17:50:56 - malouco44: Checks
+17:50:56 - jean kulki13: Checks
+17:51:02 - chapa: Checks
+17:51:21 - cheetoos: Checks
+*** TURN *** [7s 6c 3h 6h]
+17:51:25 - malouco44: Checks
+17:51:25 - jean kulki13: Checks
+17:51:29 - chapa: Checks
+17:51:31 - cheetoos: Checks
+*** RIVER *** [7s 6c 3h 6h 7d]
+17:51:36 - malouco44: Checks
+17:51:36 - jean kulki13: Checks
+17:51:39 - chapa: Bets 5880
+17:51:40 - cheetoos: Folds
+17:51:42 - malouco44: Folds
+17:51:42 - jean kulki13: Folds
+*** SUMMARY ***
+chapa wins main pot of 22680
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32HC4WH5JD25P9FMSABRCK7
+Date & Time: 2026-09-21 17:49:13 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 70
+Blinds: 350/700
+Total Pot: 30561
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (37687, €2.50 bounty) [Hero]
+Seat 2: chapa (66701, €3.75 bounty)
+Seat 3: cheetoos (58050, €2.50 bounty) [BTN]
+Seat 4: Kovalskii (83084, €2.50 bounty) [SB]
+Seat 5: malouco44 (50875, €2.50 bounty) [BB]
+Seat 6: jean kulki13 (89102, €3.00 bounty)
+*** HOLE CARDS ***
+l_animal: [6d 8h]
+chapa: [Kc 8c]
+cheetoos: [Jd 7s]
+*** PRE-FLOP ***
+17:49:13 - l_animal: Posts Ante 70
+17:49:13 - chapa: Posts Ante 70
+17:49:13 - cheetoos: Posts Ante 70
+17:49:13 - Kovalskii: Posts Ante 70
+17:49:13 - malouco44: Posts Ante 70
+17:49:13 - jean kulki13: Posts Ante 70
+17:49:13 - Kovalskii: Posts SB 350
+17:49:13 - malouco44: Posts BB 700
+17:49:14 - Kovalskii: Sits in
+17:49:14 - jean kulki13: Folds
+17:49:21 - l_animal: Folds
+17:49:22 - chapa: Calls 700
+17:49:26 - cheetoos: Calls 700
+17:49:35 - Kovalskii: Folds
+17:49:41 - malouco44: Checks
+*** FLOP *** [Jc 5h Kh]
+17:49:51 - malouco44: Checks
+17:49:52 - chapa: Checks
+17:49:56 - cheetoos: Bets 700
+17:49:58 - malouco44: Calls 700
+17:49:58 - chapa: Calls 700
+*** TURN *** [Jc 5h Kh 2c]
+17:50:04 - malouco44: Checks
+17:50:05 - chapa: Checks
+17:50:07 - cheetoos: Bets 1739
+17:50:12 - malouco44: Calls 1739
+17:50:12 - chapa: Calls 1739
+*** RIVER *** [Jc 5h Kh 2c 6h]
+17:50:20 - malouco44: Checks
+17:50:20 - chapa: Checks
+17:50:22 - cheetoos: Bets 10187
+17:50:25 - malouco44: Folds
+17:50:25 - chapa: Calls 10187
+*** SHOWDOWN ***
+chapa shows [Kc 8c] (Pair) [Kh Kc Jc 8c 6h]
+cheetoos shows [Jd 7s] (Pair) [Jd Jc Kh 7s 6h]
+*** SUMMARY ***
+chapa wins main pot of 30561
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32HAH7H0MSHQKR8Q79VVFJ3
+Date & Time: 2026-09-21 17:48:20 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 70
+Blinds: 350/700
+Total Pot: 3220
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (37757, €2.50 bounty) [Hero]
+Seat 2: chapa (66771, €3.75 bounty) [BTN]
+Seat 3: cheetoos (56300, €2.50 bounty) [SB]
+Seat 4: Kovalskii (83854, €2.50 bounty) [BB]
+Seat 5: malouco44 (50945, €2.50 bounty)
+Seat 6: jean kulki13 (89872, €3.00 bounty)
+*** HOLE CARDS ***
+l_animal: [6h 5c]
+*** PRE-FLOP ***
+17:48:20 - l_animal: Posts Ante 70
+17:48:20 - chapa: Posts Ante 70
+17:48:20 - cheetoos: Posts Ante 70
+17:48:20 - Kovalskii: Posts Ante 70
+17:48:20 - malouco44: Posts Ante 70
+17:48:20 - jean kulki13: Posts Ante 70
+17:48:20 - cheetoos: Posts SB 350
+17:48:20 - Kovalskii: Posts BB 700
+17:48:22 - malouco44: Folds
+17:48:22 - jean kulki13: Calls 700
+17:48:34 - l_animal: Folds
+17:48:34 - chapa: Folds
+17:48:36 - cheetoos: Calls 350
+17:48:39 - Kovalskii: Checks
+*** FLOP *** [3h Qc 3c]
+17:48:43 - cheetoos: Checks
+17:48:47 - Kovalskii: Checks
+17:48:47 - jean kulki13: Checks
+*** TURN *** [3h Qc 3c 9c]
+17:48:50 - cheetoos: Bets 700
+17:49:10 - Kovalskii: Sits out
+17:49:10 - Kovalskii: Folds
+17:49:10 - jean kulki13: Folds
+*** SUMMARY ***
+cheetoos wins main pot of 3220
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32H9CZR2DKF7WBDNF8E9DE6
+Date & Time: 2026-09-21 17:47:43 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 70
+Blinds: 350/700
+Total Pot: 56300
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (42027, €2.50 bounty) [BTN Hero]
+Seat 2: chapa (67191, €3.75 bounty) [SB]
+Seat 3: cheetoos (50000, €2.50 bounty) [BB]
+Seat 4: Kovalskii (83924, €2.50 bounty)
+Seat 5: malouco44 (52415, €2.50 bounty)
+Seat 6: jean kulki13 (89942, €3.00 bounty)
+*** HOLE CARDS ***
+l_animal: [Qc 8h]
+*** PRE-FLOP ***
+17:47:43 - l_animal: Posts Ante 70
+17:47:43 - chapa: Posts Ante 70
+17:47:43 - cheetoos: Posts Ante 70
+17:47:43 - Kovalskii: Posts Ante 70
+17:47:43 - malouco44: Posts Ante 70
+17:47:43 - jean kulki13: Posts Ante 70
+17:47:43 - chapa: Posts SB 350
+17:47:43 - cheetoos: Posts BB 700
+17:47:53 - Kovalskii: Folds
+17:47:54 - malouco44: Raises to 1400
+17:47:56 - jean kulki13: Folds
+17:48:10 - l_animal: Raises to 4200
+17:48:10 - chapa: Folds
+17:48:12 - cheetoos: Raises to 49930 and is all-in
+17:48:14 - malouco44: Folds
+17:48:17 - l_animal: Folds
+*** SUMMARY ***
+cheetoos wins main pot of 56300
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32H7YMYAQGRPJTH8Y8X6TSE
+Date & Time: 2026-09-21 17:46:56 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 70
+Blinds: 350/700
+Total Pot: 9638
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (42447, €2.50 bounty) [SB Hero]
+Seat 2: chapa (67961, €3.75 bounty) [BB]
+Seat 4: Kovalskii (83994, €2.50 bounty)
+Seat 5: malouco44 (48215, €2.50 bounty)
+Seat 6: jean kulki13 (92882, €3.00 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Tc 5c]
+*** PRE-FLOP ***
+17:46:56 - l_animal: Posts Ante 70
+17:46:56 - chapa: Posts Ante 70
+17:46:56 - Kovalskii: Posts Ante 70
+17:46:56 - malouco44: Posts Ante 70
+17:46:56 - jean kulki13: Posts Ante 70
+17:46:56 - l_animal: Posts SB 350
+17:46:56 - chapa: Posts BB 700
+17:47:09 - Kovalskii: Folds
+17:47:10 - malouco44: Raises to 1400
+17:47:13 - jean kulki13: Calls 1400
+17:47:26 - l_animal: Folds
+17:47:26 - chapa: Folds
+*** FLOP *** [Jh 7s 9h]
+17:47:31 - malouco44: Bets 1470
+17:47:34 - jean kulki13: Calls 1470
+*** TURN *** [Jh 7s 9h 3c]
+17:47:38 - malouco44: Bets 2498
+17:47:40 - jean kulki13: Folds
+*** SUMMARY ***
+malouco44 wins main pot of 9638
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32H616KWNF3E2JRGEHMP9ZB
+Date & Time: 2026-09-21 17:45:53 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 70
+Blinds: 350/700
+Total Pot: 29095
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (43217, €2.50 bounty) [BB Hero]
+Seat 2: chapa (68031, €3.75 bounty)
+Seat 3: allinn (9395, €2.50 bounty)
+Seat 4: Kovalskii (93389, €2.50 bounty)
+Seat 5: malouco44 (48285, €2.50 bounty) [BTN]
+Seat 6: jean kulki13 (73182, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [9s 6d]
+allinn: [Ac Qs]
+jean kulki13: [5c 5s]
+*** PRE-FLOP ***
+17:45:53 - l_animal: Posts Ante 70
+17:45:53 - chapa: Posts Ante 70
+17:45:53 - allinn: Posts Ante 70
+17:45:53 - Kovalskii: Posts Ante 70
+17:45:53 - malouco44: Posts Ante 70
+17:45:53 - jean kulki13: Posts Ante 70
+17:45:53 - jean kulki13: Posts SB 350
+17:45:53 - l_animal: Posts BB 700
+17:45:54 - chapa: Folds
+17:45:57 - allinn: Raises to 9325 and is all-in
+17:46:06 - Kovalskii: Calls 9325
+17:46:06 - malouco44: Folds
+17:46:09 - jean kulki13: Calls 8975
+17:46:09 - l_animal: Folds
+*** FLOP *** [9c 5d 4d]
+17:46:12 - jean kulki13: Checks
+17:46:32 - Kovalskii: Sits out
+17:46:32 - Kovalskii: Checks
+*** TURN *** [9c 5d 4d 8h]
+17:46:34 - Kovalskii: Sits in
+17:46:35 - jean kulki13: Bets 63787 and is all-in
+17:46:38 - Kovalskii: Folds
+*** RIVER *** [9c 5d 4d 8h 6h]
+*** SHOWDOWN ***
+jean kulki13 shows [5c 5s] (Three of a Kind) [5s 5d 5c 9c 8h]
+allinn shows [Ac Qs] (High Card) [Ac Qs 9c 8h 6h]
+*** SUMMARY ***
+jean kulki13 wins main pot of 29095
+allinn finished 1112th
+jean kulki13 wins €0.50 for eliminating allinn (x0.4), jean kulki13 own bounty increases from €2.50 to €3.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32H3Z8RCPEXBZFH13MMNG18
+Date & Time: 2026-09-21 17:44:45 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 70
+Blinds: 350/700
+Total Pot: 11907
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (43287, €2.50 bounty) [Hero]
+Seat 2: chapa (70201, €3.75 bounty)
+Seat 3: allinn (11565, €2.50 bounty)
+Seat 4: Kovalskii (93459, €2.50 bounty) [BTN]
+Seat 5: malouco44 (41635, €2.50 bounty) [SB]
+Seat 6: jean kulki13 (75352, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Jd 7h]
+*** PRE-FLOP ***
+17:44:45 - l_animal: Posts Ante 70
+17:44:45 - chapa: Posts Ante 70
+17:44:45 - allinn: Posts Ante 70
+17:44:45 - Kovalskii: Posts Ante 70
+17:44:45 - malouco44: Posts Ante 70
+17:44:45 - jean kulki13: Posts Ante 70
+17:44:45 - malouco44: Posts SB 350
+17:44:45 - jean kulki13: Posts BB 700
+17:44:55 - l_animal: Folds
+17:44:56 - chapa: Calls 700
+17:44:56 - allinn: Calls 700
+17:45:15 - Kovalskii: Folds
+17:45:17 - malouco44: Raises to 2100
+17:45:20 - jean kulki13: Calls 1400
+17:45:20 - chapa: Calls 1400
+17:45:22 - allinn: Calls 1400
+*** FLOP *** [7c 6c 2d]
+17:45:27 - malouco44: Bets 3087
+17:45:30 - jean kulki13: Folds
+17:45:30 - chapa: Folds
+17:45:49 - allinn: Folds
+*** SUMMARY ***
+malouco44 wins main pot of 11907
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32H14WZM7KK45DNAKAGS4JN
+Date & Time: 2026-09-21 17:43:13 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 70
+Blinds: 350/700
+Total Pot: 6664
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (43357, €2.50 bounty) [Hero]
+Seat 2: chapa (70971, €3.75 bounty)
+Seat 3: allinn (13707, €2.50 bounty) [BTN]
+Seat 4: Kovalskii (88937, €2.50 bounty) [SB]
+Seat 5: malouco44 (42405, €2.50 bounty) [BB]
+Seat 6: jean kulki13 (76122, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Jc 5s]
+allinn: [Ad 2s]
+Kovalskii: [4h Tc]
+*** PRE-FLOP ***
+17:43:13 - l_animal: Posts Ante 70
+17:43:13 - chapa: Posts Ante 70
+17:43:13 - allinn: Posts Ante 70
+17:43:13 - Kovalskii: Posts Ante 70
+17:43:13 - malouco44: Posts Ante 70
+17:43:13 - jean kulki13: Posts Ante 70
+17:43:13 - Kovalskii: Posts SB 350
+17:43:13 - malouco44: Posts BB 700
+17:43:19 - jean kulki13: Calls 700
+17:43:32 - l_animal: Folds
+17:43:32 - chapa: Calls 700
+17:43:32 - allinn: Calls 700
+17:43:37 - Kovalskii: Calls 350
+17:43:39 - malouco44: Checks
+*** FLOP *** [9h 9d 3d]
+17:43:51 - Kovalskii: Checks
+17:43:53 - malouco44: Checks
+17:43:53 - jean kulki13: Checks
+17:43:54 - chapa: Checks
+17:43:55 - allinn: Checks
+*** TURN *** [9h 9d 3d 4d]
+17:44:06 - Kovalskii: Checks
+17:44:07 - malouco44: Checks
+17:44:07 - jean kulki13: Checks
+17:44:07 - chapa: Checks
+17:44:09 - allinn: Bets 1372
+17:44:20 - Kovalskii: Calls 1372
+17:44:23 - malouco44: Folds
+17:44:23 - jean kulki13: Folds
+17:44:23 - chapa: Folds
+*** RIVER *** [9h 9d 3d 4d 8c]
+17:44:37 - Kovalskii: Checks
+17:44:39 - allinn: Checks
+*** SHOWDOWN ***
+Kovalskii shows [4h Tc] (Two Pair) [9h 9d 4h 4d Tc]
+allinn shows [Ad 2s] (Pair) [9h 9d Ad 8c 4d]
+*** SUMMARY ***
+Kovalskii wins main pot of 6664
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32GY15H6N2N8Y1431RQPNT2
+Date & Time: 2026-09-21 17:41:30 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 60
+Blinds: 300/600
+Total Pot: 13707
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (43417, €2.50 bounty) [Hero]
+Seat 2: chapa (73035, €3.75 bounty) [BTN]
+Seat 3: allinn (9399, €2.50 bounty) [SB]
+Seat 4: Kovalskii (91001, €2.50 bounty) [BB]
+Seat 5: malouco44 (42465, €2.50 bounty)
+Seat 6: jean kulki13 (76182, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [4d Ts]
+*** PRE-FLOP ***
+17:41:30 - l_animal: Posts Ante 60
+17:41:30 - chapa: Posts Ante 60
+17:41:30 - allinn: Posts Ante 60
+17:41:30 - Kovalskii: Posts Ante 60
+17:41:30 - malouco44: Posts Ante 60
+17:41:30 - jean kulki13: Posts Ante 60
+17:41:30 - allinn: Posts SB 300
+17:41:30 - Kovalskii: Posts BB 600
+17:41:33 - malouco44: Folds
+17:41:50 - jean kulki13: Folds
+17:41:53 - l_animal: Folds
+17:41:55 - chapa: Calls 600
+17:41:55 - allinn: Calls 300
+17:42:11 - Kovalskii: Checks
+*** FLOP *** [Ah 6h 4s]
+17:42:27 - allinn: Checks
+17:42:35 - Kovalskii: Checks
+17:42:36 - chapa: Checks
+*** TURN *** [Ah 6h 4s Qc]
+17:42:43 - allinn: Bets 1404
+17:42:47 - Kovalskii: Calls 1404
+17:42:47 - chapa: Calls 1404
+*** RIVER *** [Ah 6h 4s Qc 7h]
+17:42:51 - allinn: Bets 7335 and is all-in
+17:43:09 - Kovalskii: Folds
+17:43:09 - chapa: Folds
+*** SUMMARY ***
+allinn wins main pot of 13707
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32GW1BA16PP3AA4DTCV26XP
+Date & Time: 2026-09-21 17:40:25 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 60
+Blinds: 300/600
+Total Pot: 11107
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (43477, €2.50 bounty) [BTN Hero]
+Seat 2: chapa (75681, €3.75 bounty) [SB]
+Seat 3: allinn (10659, €2.50 bounty) [BB]
+Seat 4: Kovalskii (91061, €2.50 bounty)
+Seat 5: malouco44 (38379, €2.50 bounty)
+Seat 6: jean kulki13 (76242, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [2d 4c]
+*** PRE-FLOP ***
+17:40:25 - l_animal: Posts Ante 60
+17:40:25 - chapa: Posts Ante 60
+17:40:25 - allinn: Posts Ante 60
+17:40:25 - Kovalskii: Posts Ante 60
+17:40:25 - malouco44: Posts Ante 60
+17:40:25 - jean kulki13: Posts Ante 60
+17:40:25 - chapa: Posts SB 300
+17:40:25 - allinn: Posts BB 600
+17:40:35 - Kovalskii: Folds
+17:40:37 - malouco44: Raises to 1200
+17:40:37 - jean kulki13: Folds
+17:40:37 - l_animal: Folds
+17:40:41 - chapa: Calls 900
+17:40:54 - allinn: Calls 600
+*** FLOP *** [4s 8c Jh]
+17:40:58 - chapa: Checks
+17:41:06 - allinn: Checks
+17:41:10 - malouco44: Bets 1386
+17:41:12 - chapa: Calls 1386
+17:41:20 - allinn: Folds
+*** TURN *** [4s 8c Jh Qc]
+17:41:23 - chapa: Checks
+17:41:25 - malouco44: Bets 4375
+17:41:27 - chapa: Folds
+*** SUMMARY ***
+malouco44 wins main pot of 11107
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32GTW04245WJN6MY7R9NV86
+Date & Time: 2026-09-21 17:39:47 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 60
+Blinds: 300/600
+Total Pot: 2460
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (43837, €2.50 bounty) [SB Hero]
+Seat 2: chapa (76341, €3.75 bounty) [BB]
+Seat 3: allinn (10719, €2.50 bounty)
+Seat 4: Kovalskii (91121, €2.50 bounty)
+Seat 5: malouco44 (37179, €2.50 bounty)
+Seat 6: jean kulki13 (76302, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [6h 5c]
+*** PRE-FLOP ***
+17:39:47 - l_animal: Posts Ante 60
+17:39:47 - chapa: Posts Ante 60
+17:39:47 - allinn: Posts Ante 60
+17:39:47 - Kovalskii: Posts Ante 60
+17:39:47 - malouco44: Posts Ante 60
+17:39:47 - jean kulki13: Posts Ante 60
+17:39:47 - l_animal: Posts SB 300
+17:39:47 - chapa: Posts BB 600
+17:39:49 - allinn: Folds
+17:40:08 - Kovalskii: Folds
+17:40:19 - malouco44: Raises to 1200
+17:40:19 - jean kulki13: Folds
+17:40:19 - l_animal: Folds
+17:40:22 - chapa: Folds
+*** SUMMARY ***
+malouco44 wins main pot of 2460
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32GQBTV94XN5HHYZKRFR0M5
+Date & Time: 2026-09-21 17:37:52 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 60
+Blinds: 300/600
+Total Pot: 37179
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (51660, €2.50 bounty) [BB Hero]
+Seat 2: chapa (76401, €3.75 bounty)
+Seat 3: allinn (10779, €2.50 bounty)
+Seat 4: Kovalskii (91181, €2.50 bounty)
+Seat 5: malouco44 (28816, €2.50 bounty) [BTN]
+Seat 6: jean kulki13 (76662, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Kd 8c]
+*** PRE-FLOP ***
+17:37:52 - l_animal: Posts Ante 60
+17:37:52 - chapa: Posts Ante 60
+17:37:52 - allinn: Posts Ante 60
+17:37:52 - Kovalskii: Posts Ante 60
+17:37:52 - malouco44: Posts Ante 60
+17:37:52 - jean kulki13: Posts Ante 60
+17:37:52 - jean kulki13: Posts SB 300
+17:37:52 - l_animal: Posts BB 600
+17:37:54 - chapa: Folds
+17:37:54 - allinn: Folds
+17:38:01 - Kovalskii: Folds
+17:38:03 - malouco44: Raises to 1200
+17:38:03 - jean kulki13: Folds
+17:38:10 - allinn: Reconnected
+17:38:17 - l_animal: Calls 600
+*** FLOP *** [Td Qd Js]
+17:38:20 - allinn: Reconnected
+17:38:39 - l_animal: Checks
+17:38:41 - allinn: Reconnected
+17:38:41 - malouco44: Bets 1989
+17:38:51 - allinn: Reconnected
+17:38:54 - l_animal: Calls 1989
+*** TURN *** [Td Qd Js 4s]
+17:39:03 - l_animal: Checks
+17:39:05 - malouco44: Bets 4574
+17:39:22 - l_animal: Calls 4574
+*** RIVER *** [Td Qd Js 4s Jh]
+17:39:36 - allinn: Reconnected
+17:39:37 - l_animal: Checks
+17:39:39 - malouco44: Bets 20993 and is all-in
+17:39:43 - l_animal: Folds
+*** SUMMARY ***
+malouco44 wins main pot of 37179
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32GMQ8V0HPJGHQF597Y2W2Z
+Date & Time: 2026-09-21 17:36:25 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 60
+Blinds: 300/600
+Total Pot: 12852
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (43314, €2.50 bounty) [Hero]
+Seat 2: chapa (76461, €3.75 bounty)
+Seat 3: allinn (12639, €2.50 bounty)
+Seat 4: Kovalskii (91241, €2.50 bounty) [BTN]
+Seat 5: malouco44 (30676, €2.50 bounty) [SB]
+Seat 6: jean kulki13 (81168, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [2c 2h]
+jean kulki13: [Jh 9h]
+*** PRE-FLOP ***
+17:36:25 - l_animal: Posts Ante 60
+17:36:25 - chapa: Posts Ante 60
+17:36:25 - allinn: Posts Ante 60
+17:36:25 - Kovalskii: Posts Ante 60
+17:36:25 - malouco44: Posts Ante 60
+17:36:25 - jean kulki13: Posts Ante 60
+17:36:25 - malouco44: Posts SB 300
+17:36:25 - jean kulki13: Posts BB 600
+17:36:39 - l_animal: Raises to 1800
+17:36:39 - chapa: Folds
+17:36:41 - allinn: Calls 1800
+17:36:43 - Kovalskii: Folds
+17:36:44 - malouco44: Calls 1500
+17:36:46 - jean kulki13: Calls 1200
+*** FLOP *** [4d As 5h]
+17:36:54 - malouco44: Checks
+17:36:54 - jean kulki13: Checks
+17:37:09 - l_animal: Checks
+17:37:09 - allinn: Checks
+*** TURN *** [4d As 5h Ah]
+17:37:14 - malouco44: Checks
+17:37:14 - jean kulki13: Checks
+17:37:18 - l_animal: Bets 2646
+17:37:18 - allinn: Folds
+17:37:24 - malouco44: Folds
+17:37:27 - jean kulki13: Calls 2646
+*** RIVER *** [4d As 5h Ah Tc]
+17:37:29 - jean kulki13: Checks
+17:37:46 - l_animal: Checks
+*** SHOWDOWN ***
+jean kulki13 shows [Jh 9h] (Pair) [As Ah Jh Tc 9h]
+l_animal shows [2c 2h] (Two Pair) [As Ah 2h 2c Tc]
+*** SUMMARY ***
+l_animal wins main pot of 12852
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32GKRBBRQPM71NFN3X3CXJ1
+Date & Time: 2026-09-21 17:35:54 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 11039
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (43364, €2.50 bounty) [Hero]
+Seat 2: chapa (76511, €3.75 bounty)
+Seat 3: allinn (16189, €2.50 bounty) [BTN]
+Seat 4: Kovalskii (86491, €2.50 bounty) [SB]
+Seat 5: malouco44 (31226, €2.50 bounty) [BB]
+Seat 6: jean kulki13 (81718, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7c 3h]
+*** PRE-FLOP ***
+17:35:54 - l_animal: Posts Ante 50
+17:35:54 - chapa: Posts Ante 50
+17:35:54 - allinn: Posts Ante 50
+17:35:54 - Kovalskii: Posts Ante 50
+17:35:54 - malouco44: Posts Ante 50
+17:35:54 - jean kulki13: Posts Ante 50
+17:35:54 - Kovalskii: Posts SB 250
+17:35:54 - malouco44: Posts BB 500
+17:35:55 - jean kulki13: Calls 500
+17:35:56 - l_animal: Folds
+17:35:57 - chapa: Folds
+17:35:57 - allinn: Calls 500
+17:36:05 - Kovalskii: Raises to 3500
+17:36:10 - malouco44: Folds
+17:36:10 - jean kulki13: Folds
+17:36:10 - allinn: Calls 3000
+*** FLOP *** [8s Kd Qd]
+17:36:21 - Kovalskii: Bets 2739
+17:36:22 - allinn: Folds
+*** SUMMARY ***
+Kovalskii wins main pot of 11039
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32GJ1DB9PJ7XB98ZKG3VEGM
+Date & Time: 2026-09-21 17:34:57 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 16189
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (43914, €2.50 bounty) [Hero]
+Seat 2: chapa (76561, €3.75 bounty) [BTN]
+Seat 3: allinn (14439, €2.50 bounty) [SB]
+Seat 4: Kovalskii (87041, €2.50 bounty) [BB]
+Seat 5: malouco44 (31276, €2.50 bounty)
+Seat 6: jean kulki13 (82268, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Jh Tc]
+*** PRE-FLOP ***
+17:34:57 - l_animal: Posts Ante 50
+17:34:57 - chapa: Posts Ante 50
+17:34:57 - allinn: Posts Ante 50
+17:34:57 - Kovalskii: Posts Ante 50
+17:34:57 - malouco44: Posts Ante 50
+17:34:57 - jean kulki13: Posts Ante 50
+17:34:57 - allinn: Posts SB 250
+17:34:57 - Kovalskii: Posts BB 500
+17:35:08 - malouco44: Folds
+17:35:09 - jean kulki13: Calls 500
+17:35:28 - l_animal: Calls 500
+17:35:28 - chapa: Folds
+17:35:36 - allinn: Raises to 14389 and is all-in
+17:35:40 - Kovalskii: Folds
+17:35:40 - jean kulki13: Folds
+17:35:50 - l_animal: Folds
+*** SUMMARY ***
+allinn wins main pot of 16189
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32GGQG4XAD4980KZGK31ZBA
+Date & Time: 2026-09-21 17:34:15 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 82268
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (43964, €2.50 bounty) [BTN Hero]
+Seat 2: chapa (76861, €3.75 bounty) [SB]
+Seat 3: allinn (14989, €2.50 bounty) [BB]
+Seat 4: Kovalskii (87091, €2.50 bounty)
+Seat 5: malouco44 (31326, €2.50 bounty)
+Seat 6: jean kulki13 (81268, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Th 8d]
+*** PRE-FLOP ***
+17:34:15 - l_animal: Posts Ante 50
+17:34:15 - chapa: Posts Ante 50
+17:34:15 - allinn: Posts Ante 50
+17:34:15 - Kovalskii: Posts Ante 50
+17:34:15 - malouco44: Posts Ante 50
+17:34:15 - jean kulki13: Posts Ante 50
+17:34:15 - chapa: Posts SB 250
+17:34:15 - allinn: Posts BB 500
+17:34:31 - allinn: Reconnected
+17:34:34 - Kovalskii: Folds
+17:34:38 - malouco44: Folds
+17:34:47 - jean kulki13: Raises to 81218 and is all-in
+17:34:49 - l_animal: Folds
+17:34:50 - chapa: Folds
+17:34:50 - allinn: Disconnected
+17:34:52 - allinn: Reconnected
+17:34:54 - allinn: Folds
+*** SUMMARY ***
+jean kulki13 wins main pot of 82268
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32GG36PAAFKZZ85F18EBJYC
+Date & Time: 2026-09-21 17:33:54 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 2050
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (44264, €2.50 bounty) [SB Hero]
+Seat 2: chapa (75861, €3.75 bounty) [BB]
+Seat 3: allinn (15539, €2.50 bounty)
+Seat 4: Kovalskii (87141, €2.50 bounty)
+Seat 5: malouco44 (31376, €2.50 bounty)
+Seat 6: jean kulki13 (81318, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [6h 8h]
+*** PRE-FLOP ***
+17:33:54 - l_animal: Posts Ante 50
+17:33:54 - chapa: Posts Ante 50
+17:33:54 - allinn: Posts Ante 50
+17:33:54 - Kovalskii: Posts Ante 50
+17:33:54 - malouco44: Posts Ante 50
+17:33:54 - jean kulki13: Posts Ante 50
+17:33:54 - l_animal: Posts SB 250
+17:33:54 - chapa: Posts BB 500
+17:33:55 - allinn: Calls 500
+17:34:03 - Kovalskii: Folds
+17:34:04 - malouco44: Folds
+17:34:04 - jean kulki13: Folds
+17:34:04 - l_animal: Folds
+17:34:05 - chapa: Checks
+*** FLOP *** [6s 4c 5h]
+17:34:08 - chapa: Checks
+17:34:08 - allinn: Checks
+*** TURN *** [6s 4c 5h 7d]
+17:34:10 - chapa: Bets 500
+17:34:11 - allinn: Folds
+*** SUMMARY ***
+chapa wins main pot of 2050
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32GEJSEX6G9XT49DRCCN3QX
+Date & Time: 2026-09-21 17:33:04 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 27704
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (44814, €2.50 bounty) [BB Hero]
+Seat 2: chapa (69659, €3.75 bounty)
+Seat 3: allinn (20791, €2.50 bounty)
+Seat 4: Kovalskii (87191, €2.50 bounty)
+Seat 5: malouco44 (31426, €2.50 bounty) [BTN]
+Seat 6: jean kulki13 (81618, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [2s 8s]
+*** PRE-FLOP ***
+17:33:04 - l_animal: Posts Ante 50
+17:33:04 - chapa: Posts Ante 50
+17:33:04 - allinn: Posts Ante 50
+17:33:04 - Kovalskii: Posts Ante 50
+17:33:04 - malouco44: Posts Ante 50
+17:33:04 - jean kulki13: Posts Ante 50
+17:33:04 - jean kulki13: Posts SB 250
+17:33:04 - l_animal: Posts BB 500
+17:33:06 - chapa: Calls 500
+17:33:08 - allinn: Calls 500
+17:33:09 - Kovalskii: Folds
+17:33:09 - malouco44: Folds
+17:33:09 - jean kulki13: Folds
+17:33:11 - l_animal: Checks
+*** FLOP *** [6d 5c Js]
+17:33:15 - l_animal: Checks
+17:33:16 - chapa: Checks
+17:33:17 - allinn: Bets 2050
+17:33:19 - l_animal: Folds
+17:33:23 - chapa: Calls 2050
+*** TURN *** [6d 5c Js 4d]
+17:33:25 - chapa: Checks
+17:33:26 - allinn: Bets 2152
+17:33:32 - chapa: Calls 2152
+*** RIVER *** [6d 5c Js 4d 3h]
+17:33:35 - chapa: Checks
+17:33:37 - allinn: Bets 500
+17:33:46 - chapa: Raises to 16750
+17:33:50 - allinn: Folds
+*** SUMMARY ***
+chapa wins main pot of 27704
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32GD7QK77PS15FR73GVJKB4
+Date & Time: 2026-09-21 17:32:20 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 7155
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (41064, €2.50 bounty) [Hero]
+Seat 2: chapa (69709, €3.75 bounty)
+Seat 3: allinn (22341, €2.50 bounty)
+Seat 4: Kovalskii (87241, €2.50 bounty) [BTN]
+Seat 5: malouco44 (32976, €2.50 bounty) [SB]
+Seat 6: jean kulki13 (82168, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Kc Qh]
+*** PRE-FLOP ***
+17:32:20 - l_animal: Posts Ante 50
+17:32:20 - chapa: Posts Ante 50
+17:32:20 - allinn: Posts Ante 50
+17:32:20 - Kovalskii: Posts Ante 50
+17:32:20 - malouco44: Posts Ante 50
+17:32:20 - jean kulki13: Posts Ante 50
+17:32:20 - malouco44: Posts SB 250
+17:32:20 - jean kulki13: Posts BB 500
+17:32:25 - l_animal: Raises to 1500
+17:32:25 - chapa: Folds
+17:32:31 - allinn: Calls 1500
+17:32:34 - Kovalskii: Folds
+17:32:36 - malouco44: Calls 1250
+17:32:36 - jean kulki13: Folds
+*** FLOP *** [7s Jc Ad]
+17:32:39 - malouco44: Checks
+17:32:43 - allinn: Reconnected
+17:32:52 - l_animal: Bets 1855
+17:32:52 - allinn: Disconnected
+17:32:57 - allinn: Reconnected
+17:32:58 - allinn: Folds
+17:33:01 - malouco44: Folds
+*** SUMMARY ***
+l_animal wins main pot of 7155
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32GB5J14DMQBPGRBNGFS6B7
+Date & Time: 2026-09-21 17:31:12 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 82168
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (41114, €2.50 bounty) [Hero]
+Seat 2: chapa (69759, €3.75 bounty)
+Seat 3: allinn (22891, €2.50 bounty) [BTN]
+Seat 4: Kovalskii (87791, €2.50 bounty) [SB]
+Seat 5: malouco44 (33526, €2.50 bounty) [BB]
+Seat 6: jean kulki13 (80418, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7s 2c]
+*** PRE-FLOP ***
+17:31:12 - l_animal: Posts Ante 50
+17:31:12 - chapa: Posts Ante 50
+17:31:12 - allinn: Posts Ante 50
+17:31:12 - Kovalskii: Posts Ante 50
+17:31:12 - malouco44: Posts Ante 50
+17:31:12 - jean kulki13: Posts Ante 50
+17:31:12 - Kovalskii: Posts SB 250
+17:31:12 - malouco44: Posts BB 500
+17:31:15 - jean kulki13: Calls 500
+17:31:20 - l_animal: Folds
+17:31:20 - chapa: Folds
+17:31:25 - allinn: Calls 500
+17:31:27 - Kovalskii: Calls 250
+17:31:31 - malouco44: Checks
+*** FLOP *** [4s 5d Kc]
+17:31:35 - Kovalskii: Checks
+17:31:36 - malouco44: Checks
+17:31:37 - jean kulki13: Checks
+17:31:40 - allinn: Checks
+*** TURN *** [4s 5d Kc 3s]
+17:31:54 - Kovalskii: Checks
+17:31:56 - malouco44: Checks
+17:31:56 - jean kulki13: Checks
+17:32:01 - allinn: Checks
+*** RIVER *** [4s 5d Kc 3s 3h]
+17:32:04 - Kovalskii: Checks
+17:32:07 - malouco44: Checks
+17:32:10 - jean kulki13: Bets 79868 and is all-in
+17:32:12 - allinn: Folds
+17:32:15 - Kovalskii: Folds
+17:32:17 - malouco44: Folds
+*** SUMMARY ***
+jean kulki13 wins main pot of 82168
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32G8AMW9BN224XKTPKZ4JYD
+Date & Time: 2026-09-21 17:29:39 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 17608
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (41164, €2.50 bounty) [Hero]
+Seat 2: chapa (69809, €3.75 bounty) [BTN]
+Seat 3: allinn (23941, €2.50 bounty) [SB]
+Seat 4: Kovalskii (87191, €2.50 bounty) [BB]
+Seat 5: malouco44 (32926, €2.50 bounty)
+Seat 6: jean kulki13 (80468, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [5d 8d]
+Kovalskii: [Ad 6c]
+malouco44: [As 7s]
+*** PRE-FLOP ***
+17:29:39 - l_animal: Posts Ante 50
+17:29:39 - chapa: Posts Ante 50
+17:29:39 - allinn: Posts Ante 50
+17:29:39 - Kovalskii: Posts Ante 50
+17:29:39 - malouco44: Posts Ante 50
+17:29:39 - jean kulki13: Posts Ante 50
+17:29:39 - allinn: Posts SB 250
+17:29:39 - Kovalskii: Posts BB 500
+17:29:42 - malouco44: Raises to 1000
+17:29:42 - jean kulki13: Folds
+17:29:50 - l_animal: Folds
+17:29:50 - chapa: Folds
+17:29:51 - allinn: Calls 750
+17:29:57 - Kovalskii: Calls 500
+*** FLOP *** [2h Kc 2s]
+17:30:04 - allinn: Checks
+17:30:14 - Kovalskii: Checks
+17:30:16 - malouco44: Checks
+*** TURN *** [2h Kc 2s Ac]
+17:30:20 - allinn: Checks
+17:30:34 - Kovalskii: Bets 2178
+17:30:37 - malouco44: Calls 2178
+17:30:42 - allinn: Folds
+*** RIVER *** [2h Kc 2s Ac 3d]
+17:30:59 - Kovalskii: Checks
+17:31:02 - malouco44: Bets 4976
+17:31:06 - Kovalskii: Calls 4976
+*** SHOWDOWN ***
+Kovalskii shows [Ad 6c] (Two Pair) [Ad Ac 2s 2h Kc]
+malouco44 shows [As 7s] (Two Pair) [As Ac 2s 2h Kc]
+*** SUMMARY ***
+Kovalskii wins main pot of 8804
+malouco44 wins main pot of 8804
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32G5QQ4ADQYPA0GXD270SZ9
+Date & Time: 2026-09-21 17:28:14 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 4550
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (40939, €2.50 bounty) [BTN Hero]
+Seat 2: chapa (70109, €3.75 bounty) [SB]
+Seat 3: allinn (23716, €2.50 bounty) [BB]
+Seat 4: Kovalskii (87241, €2.50 bounty)
+Seat 5: malouco44 (32976, €2.50 bounty)
+Seat 6: jean kulki13 (80518, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [3s Qd]
+allinn: [Jc 9c]
+*** PRE-FLOP ***
+17:28:14 - l_animal: Posts Ante 50
+17:28:14 - chapa: Posts Ante 50
+17:28:14 - allinn: Posts Ante 50
+17:28:14 - Kovalskii: Posts Ante 50
+17:28:14 - malouco44: Posts Ante 50
+17:28:14 - jean kulki13: Posts Ante 50
+17:28:14 - chapa: Posts SB 250
+17:28:14 - allinn: Posts BB 500
+17:28:19 - Kovalskii: Folds
+17:28:19 - malouco44: Folds
+17:28:19 - jean kulki13: Folds
+17:28:33 - l_animal: Raises to 1500
+17:28:33 - chapa: Folds
+17:28:35 - allinn: Calls 1000
+*** FLOP *** [As 8c Td]
+17:28:57 - allinn: Sits out
+17:28:57 - allinn: Checks
+17:28:58 - l_animal: Bets 500
+17:28:58 - allinn: Sits in
+17:29:00 - allinn: Calls 500
+*** TURN *** [As 8c Td 8h]
+17:29:05 - allinn: Checks
+17:29:17 - l_animal: Checks
+*** RIVER *** [As 8c Td 8h Ts]
+17:29:21 - allinn: Checks
+17:29:33 - l_animal: Checks
+*** SHOWDOWN ***
+allinn shows [Jc 9c] (Two Pair) [Ts Td 8h 8c As]
+l_animal shows [3s Qd] (Two Pair) [Ts Td 8h 8c As]
+*** SUMMARY ***
+l_animal wins main pot of 2275
+allinn wins main pot of 2275
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32G2MV6TD89E7PGMPYQZPM8
+Date & Time: 2026-09-21 17:26:33 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 29614
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (41239, €2.50 bounty) [SB Hero]
+Seat 2: chapa (70659, €3.75 bounty) [BB]
+Seat 3: allinn (23766, €2.50 bounty)
+Seat 4: Kovalskii (71209, €2.50 bounty)
+Seat 5: malouco44 (34526, €2.50 bounty)
+Seat 6: jean kulki13 (94100, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [2h 4d]
+Kovalskii: [Kh Jc]
+jean kulki13: [6c Tc]
+*** PRE-FLOP ***
+17:26:33 - l_animal: Posts Ante 50
+17:26:33 - chapa: Posts Ante 50
+17:26:33 - allinn: Posts Ante 50
+17:26:33 - Kovalskii: Posts Ante 50
+17:26:33 - malouco44: Posts Ante 50
+17:26:33 - jean kulki13: Posts Ante 50
+17:26:33 - l_animal: Posts SB 250
+17:26:33 - chapa: Posts BB 500
+17:26:54 - allinn: Sits out
+17:26:54 - allinn: Folds
+17:26:57 - Kovalskii: Raises to 1500
+17:27:06 - malouco44: Calls 1500
+17:27:06 - jean kulki13: Calls 1500
+17:27:06 - allinn: Sits in
+17:27:08 - l_animal: Folds
+17:27:08 - chapa: Folds
+*** FLOP *** [Td 5c 4c]
+17:27:16 - Kovalskii: Checks
+17:27:18 - malouco44: Checks
+17:27:19 - jean kulki13: Checks
+*** TURN *** [Td 5c 4c Kd]
+17:27:25 - Kovalskii: Bets 3663
+17:27:27 - malouco44: Folds
+17:27:29 - jean kulki13: Calls 3663
+*** RIVER *** [Td 5c 4c Kd 5d]
+17:27:51 - Kovalskii: Sits out
+17:27:51 - Kovalskii: Checks
+17:27:52 - jean kulki13: Bets 8369
+17:27:53 - Kovalskii: Sits in
+17:28:08 - Kovalskii: Calls 8369
+*** SHOWDOWN ***
+Kovalskii shows [Kh Jc] (Two Pair) [Kh Kd 5d 5c Jc]
+jean kulki13 shows [6c Tc] (Two Pair) [Td Tc 5d 5c Kd]
+*** SUMMARY ***
+Kovalskii wins main pot of 29614
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32FXR8X3602SGRF78P1J4XP
+Date & Time: 2026-09-21 17:23:53 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 55800
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (68289, €2.50 bounty) [BB Hero]
+Seat 2: chapa (70709, €3.75 bounty)
+Seat 3: allinn (23816, €2.50 bounty)
+Seat 4: Kovalskii (42459, €2.50 bounty)
+Seat 5: malouco44 (34576, €2.50 bounty) [BTN]
+Seat 6: jean kulki13 (95650, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Qc Th]
+Kovalskii: [As Ts]
+*** PRE-FLOP ***
+17:23:53 - l_animal: Posts Ante 50
+17:23:53 - chapa: Posts Ante 50
+17:23:53 - allinn: Posts Ante 50
+17:23:53 - Kovalskii: Posts Ante 50
+17:23:53 - malouco44: Posts Ante 50
+17:23:53 - jean kulki13: Posts Ante 50
+17:23:53 - jean kulki13: Posts SB 250
+17:23:53 - l_animal: Posts BB 500
+17:23:55 - chapa: Folds
+17:24:15 - allinn: Sits out
+17:24:15 - allinn: Folds
+17:24:17 - allinn: Sits in
+17:24:21 - Kovalskii: Raises to 1500
+17:24:21 - malouco44: Folds
+17:24:27 - jean kulki13: Calls 1250
+17:24:37 - l_animal: Calls 1000
+*** FLOP *** [Qs 2h Js]
+17:24:40 - jean kulki13: Checks
+17:24:47 - l_animal: Bets 1680
+17:25:00 - Kovalskii: Raises to 5500
+17:25:01 - jean kulki13: Folds
+17:25:15 - l_animal: Calls 3820
+*** TURN *** [Qs 2h Js Jd]
+17:25:24 - l_animal: Checks
+17:25:32 - Kovalskii: Checks
+*** RIVER *** [Qs 2h Js Jd 5s]
+17:25:51 - l_animal: Bets 5530
+17:26:05 - Kovalskii: Raises to 20000
+17:26:27 - l_animal: Calls 14470
+*** SHOWDOWN ***
+l_animal shows [Qc Th] (Two Pair) [Qs Qc Js Jd Th]
+Kovalskii shows [As Ts] (Flush) [As Qs Js Ts 5s]
+*** SUMMARY ***
+Kovalskii wins main pot of 55800
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32FV2WPPFY31HABSCE6KD0P
+Date & Time: 2026-09-21 17:22:25 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 38663
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (68339, €2.50 bounty) [Hero]
+Seat 2: chapa (44717, €3.75 bounty)
+Seat 3: allinn (36487, €2.50 bounty)
+Seat 4: Kovalskii (42509, €2.50 bounty) [BTN]
+Seat 5: malouco44 (47247, €2.50 bounty) [SB]
+Seat 6: jean kulki13 (96200, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Qc 2h]
+chapa: [Kc 3c]
+allinn: [Js Td]
+malouco44: [Qh Ah]
+*** PRE-FLOP ***
+17:22:25 - l_animal: Posts Ante 50
+17:22:25 - chapa: Posts Ante 50
+17:22:25 - allinn: Posts Ante 50
+17:22:25 - Kovalskii: Posts Ante 50
+17:22:25 - malouco44: Posts Ante 50
+17:22:25 - jean kulki13: Posts Ante 50
+17:22:25 - malouco44: Posts SB 250
+17:22:25 - jean kulki13: Posts BB 500
+17:22:33 - l_animal: Folds
+17:22:34 - chapa: Calls 500
+17:22:34 - allinn: Calls 500
+17:22:40 - Kovalskii: Folds
+17:22:45 - malouco44: Raises to 2800
+17:22:45 - jean kulki13: Folds
+17:22:46 - chapa: Calls 2300
+17:23:04 - allinn: Calls 2300
+*** FLOP *** [Kh 4d 2c]
+17:23:09 - malouco44: Bets 3220
+17:23:10 - chapa: Calls 3220
+17:23:17 - allinn: Calls 3220
+*** TURN *** [Kh 4d 2c Jc]
+17:23:21 - malouco44: Bets 6601
+17:23:22 - chapa: Calls 6601
+17:23:40 - allinn: Calls 6601
+*** RIVER *** [Kh 4d 2c Jc 7s]
+17:23:44 - malouco44: Checks
+17:23:45 - chapa: Checks
+17:23:47 - allinn: Checks
+*** SHOWDOWN ***
+malouco44 shows [Qh Ah] (High Card) [Ah Kh Qh Jc 7s]
+chapa shows [Kc 3c] (Pair) [Kh Kc Jc 7s 4d]
+allinn shows [Js Td] (Pair) [Js Jc Kh Td 7s]
+*** SUMMARY ***
+chapa wins main pot of 38663
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32FQSXZHCDYH9AVK128XYAN
+Date & Time: 2026-09-21 17:20:38 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 21092
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (55693, €2.50 bounty) [Hero]
+Seat 2: chapa (53163, €3.75 bounty)
+Seat 3: allinn (38037, €2.50 bounty) [BTN]
+Seat 4: Kovalskii (44059, €2.50 bounty) [SB]
+Seat 5: malouco44 (47797, €2.50 bounty) [BB]
+Seat 6: jean kulki13 (96750, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Kc Qd]
+chapa: [Js Kd]
+*** PRE-FLOP ***
+17:20:38 - l_animal: Posts Ante 50
+17:20:38 - chapa: Posts Ante 50
+17:20:38 - allinn: Posts Ante 50
+17:20:38 - Kovalskii: Posts Ante 50
+17:20:38 - malouco44: Posts Ante 50
+17:20:38 - jean kulki13: Posts Ante 50
+17:20:38 - Kovalskii: Posts SB 250
+17:20:38 - malouco44: Posts BB 500
+17:20:41 - jean kulki13: Calls 500
+17:20:46 - l_animal: Raises to 1500
+17:20:48 - chapa: Calls 1500
+17:20:52 - allinn: Calls 1500
+17:20:58 - Kovalskii: Calls 1250
+17:21:08 - malouco44: Folds
+17:21:08 - jean kulki13: Folds
+*** FLOP *** [2s 6s Th]
+17:21:12 - Kovalskii: Checks
+17:21:25 - l_animal: Bets 2554
+17:21:27 - chapa: Calls 2554
+17:21:47 - allinn: Sits out
+17:21:47 - allinn: Folds
+17:21:48 - allinn: Sits in
+17:21:50 - Kovalskii: Folds
+*** TURN *** [2s 6s Th 9d]
+17:22:04 - l_animal: Checks
+17:22:07 - chapa: Checks
+*** RIVER *** [2s 6s Th 9d Kh]
+17:22:18 - l_animal: Bets 4342
+17:22:19 - chapa: Calls 4342
+*** SHOWDOWN ***
+l_animal shows [Kc Qd] (Pair) [Kh Kc Qd Th 9d]
+chapa shows [Js Kd] (Pair) [Kh Kd Js Th 9d]
+*** SUMMARY ***
+l_animal wins main pot of 21092
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32FQ4XJVZ2QSYPKKDK0GSM3
+Date & Time: 2026-09-21 17:20:16 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 55693
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (54693, €2.50 bounty) [Hero]
+Seat 2: chapa (53213, €3.75 bounty) [BTN]
+Seat 3: allinn (38337, €2.50 bounty) [SB]
+Seat 4: Kovalskii (44609, €2.50 bounty) [BB]
+Seat 5: malouco44 (47847, €2.50 bounty)
+Seat 6: jean kulki13 (96800, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [3d 3c]
+*** PRE-FLOP ***
+17:20:16 - l_animal: Posts Ante 50
+17:20:16 - chapa: Posts Ante 50
+17:20:16 - allinn: Posts Ante 50
+17:20:16 - Kovalskii: Posts Ante 50
+17:20:16 - malouco44: Posts Ante 50
+17:20:16 - jean kulki13: Posts Ante 50
+17:20:16 - allinn: Posts SB 250
+17:20:16 - Kovalskii: Posts BB 500
+17:20:21 - malouco44: Folds
+17:20:21 - jean kulki13: Folds
+17:20:22 - l_animal: Raises to 54643 and is all-in
+17:20:27 - chapa: Folds
+17:20:27 - allinn: Folds
+17:20:34 - Kovalskii: Folds
+*** SUMMARY ***
+l_animal wins main pot of 55693
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32FMP7W9ZFWHJ69YFEM0TXQ
+Date & Time: 2026-09-21 17:18:56 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 4792
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (52693, €2.50 bounty) [BTN Hero]
+Seat 2: chapa (53513, €3.75 bounty) [SB]
+Seat 3: allinn (39887, €2.50 bounty) [BB]
+Seat 4: Kovalskii (44659, €2.50 bounty)
+Seat 5: malouco44 (47897, €2.50 bounty)
+Seat 6: jean kulki13 (96850, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Js 7s]
+*** PRE-FLOP ***
+17:18:56 - l_animal: Posts Ante 50
+17:18:56 - chapa: Posts Ante 50
+17:18:56 - allinn: Posts Ante 50
+17:18:56 - Kovalskii: Posts Ante 50
+17:18:56 - malouco44: Posts Ante 50
+17:18:56 - jean kulki13: Posts Ante 50
+17:18:56 - chapa: Posts SB 250
+17:18:56 - allinn: Posts BB 500
+17:19:04 - Kovalskii: Folds
+17:19:05 - malouco44: Folds
+17:19:05 - jean kulki13: Folds
+17:19:07 - l_animal: Raises to 1500
+17:19:07 - chapa: Folds
+17:19:19 - allinn: Calls 1000
+*** FLOP *** [2c 4c Jd]
+17:19:41 - allinn: Sits out
+17:19:41 - allinn: Checks
+17:19:42 - allinn: Sits in
+17:19:53 - l_animal: Bets 1242
+17:20:13 - allinn: Folds
+*** SUMMARY ***
+l_animal wins main pot of 4792
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32FJQY4EW2PSXMZ185H1YAX
+Date & Time: 2026-09-21 17:17:52 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 15196
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (52993, €2.50 bounty) [SB Hero]
+Seat 2: chapa (44690, €3.75 bounty) [BB]
+Seat 3: allinn (41937, €2.50 bounty)
+Seat 4: Kovalskii (51032, €2.50 bounty)
+Seat 5: malouco44 (47947, €2.50 bounty)
+Seat 6: jean kulki13 (96900, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [7d 3d]
+chapa: [Ks 8c]
+Kovalskii: [Jc Kh]
+*** PRE-FLOP ***
+17:17:52 - l_animal: Posts Ante 50
+17:17:52 - chapa: Posts Ante 50
+17:17:52 - allinn: Posts Ante 50
+17:17:52 - Kovalskii: Posts Ante 50
+17:17:52 - malouco44: Posts Ante 50
+17:17:52 - jean kulki13: Posts Ante 50
+17:17:52 - l_animal: Posts SB 250
+17:17:52 - chapa: Posts BB 500
+17:18:08 - allinn: Calls 500
+17:18:18 - Kovalskii: Raises to 2000
+17:18:20 - malouco44: Folds
+17:18:20 - jean kulki13: Folds
+17:18:20 - l_animal: Folds
+17:18:20 - chapa: Calls 1500
+17:18:20 - allinn: Calls 1500
+*** FLOP *** [Js 7s 8d]
+17:18:23 - chapa: Checks
+17:18:24 - allinn: Checks
+17:18:32 - Kovalskii: Bets 4323
+17:18:33 - chapa: Calls 4323
+17:18:37 - allinn: Folds
+*** TURN *** [Js 7s 8d 4s]
+17:18:41 - chapa: Checks
+17:18:45 - Kovalskii: Checks
+*** RIVER *** [Js 7s 8d 4s Qs]
+17:18:48 - chapa: Checks
+17:18:50 - Kovalskii: Checks
+*** SHOWDOWN ***
+chapa shows [Ks 8c] (Flush) [Ks Qs Js 7s 4s]
+Kovalskii shows [Jc Kh] (Pair) [Js Jc Kh Qs 8d]
+*** SUMMARY ***
+chapa wins main pot of 15196
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32FGKDGRZVPK4WXZXE42X6J
+Date & Time: 2026-09-21 17:16:42 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 29394
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (53543, €2.50 bounty) [BB Hero]
+Seat 2: chapa (50252, €3.75 bounty)
+Seat 3: allinn (44987, €2.50 bounty)
+Seat 4: Kovalskii (41520, €2.50 bounty)
+Seat 5: malouco44 (47997, €2.50 bounty) [BTN]
+Seat 6: jean kulki13 (97200, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Jh 7c]
+*** PRE-FLOP ***
+17:16:42 - l_animal: Posts Ante 50
+17:16:42 - chapa: Posts Ante 50
+17:16:42 - allinn: Posts Ante 50
+17:16:42 - Kovalskii: Posts Ante 50
+17:16:42 - malouco44: Posts Ante 50
+17:16:42 - jean kulki13: Posts Ante 50
+17:16:42 - jean kulki13: Posts SB 250
+17:16:42 - l_animal: Posts BB 500
+17:16:44 - chapa: Calls 500
+17:16:44 - allinn: Calls 500
+17:16:51 - Kovalskii: Raises to 3000
+17:16:51 - malouco44: Folds
+17:16:54 - jean kulki13: Folds
+17:16:56 - l_animal: Folds
+17:16:56 - chapa: Calls 2500
+17:16:59 - allinn: Calls 2500
+*** FLOP *** [4h Ks 4s]
+17:17:03 - chapa: Checks
+17:17:14 - allinn: Checks
+17:17:20 - Kovalskii: Bets 2512
+17:17:21 - chapa: Calls 2512
+17:17:23 - allinn: Folds
+*** TURN *** [4h Ks 4s 7s]
+17:17:28 - chapa: Checks
+17:17:33 - Kovalskii: Checks
+*** RIVER *** [4h Ks 4s 7s 4d]
+17:17:39 - chapa: Checks
+17:17:45 - Kovalskii: Bets 14320
+17:17:49 - chapa: Folds
+*** SUMMARY ***
+Kovalskii wins main pot of 29394
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32FEDBQKFBESKDF87ST828R
+Date & Time: 2026-09-21 17:15:30 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 10100
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (53593, €2.50 bounty) [Hero]
+Seat 2: chapa (52302, €3.75 bounty)
+Seat 3: allinn (41987, €2.50 bounty)
+Seat 4: Kovalskii (41570, €2.50 bounty) [BTN]
+Seat 5: malouco44 (48297, €2.50 bounty) [SB]
+Seat 6: jean kulki13 (97750, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [5d 7s]
+*** PRE-FLOP ***
+17:15:30 - l_animal: Posts Ante 50
+17:15:30 - chapa: Posts Ante 50
+17:15:30 - allinn: Posts Ante 50
+17:15:30 - Kovalskii: Posts Ante 50
+17:15:30 - malouco44: Posts Ante 50
+17:15:30 - jean kulki13: Posts Ante 50
+17:15:30 - malouco44: Posts SB 250
+17:15:30 - jean kulki13: Posts BB 500
+17:15:33 - l_animal: Folds
+17:15:34 - chapa: Calls 500
+17:15:34 - allinn: Calls 500
+17:15:54 - Kovalskii: Sits out
+17:15:54 - Kovalskii: Folds
+17:15:56 - malouco44: Folds
+17:15:56 - jean kulki13: Checks
+*** FLOP *** [Kh 8s 9c]
+17:15:56 - Kovalskii: Sits in
+17:16:09 - jean kulki13: Checks
+17:16:11 - chapa: Bets 500
+17:16:29 - allinn: Calls 500
+17:16:29 - jean kulki13: Folds
+*** TURN *** [Kh 8s 9c 8c]
+17:16:31 - chapa: Bets 500
+17:16:33 - allinn: Calls 500
+*** RIVER *** [Kh 8s 9c 8c 4d]
+17:16:35 - chapa: Bets 500
+17:16:37 - allinn: Raises to 5550
+17:16:38 - chapa: Folds
+*** SUMMARY ***
+allinn wins main pot of 10100
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32FCK6VTNN4NYTT70AYE6W5
+Date & Time: 2026-09-21 17:14:31 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 12426
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (53643, €2.50 bounty) [Hero]
+Seat 2: chapa (53602, €3.75 bounty)
+Seat 3: allinn (47350, €2.50 bounty) [BTN]
+Seat 4: Kovalskii (41870, €2.50 bounty) [SB]
+Seat 5: malouco44 (41234, €2.50 bounty) [BB]
+Seat 6: jean kulki13 (97800, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [9h 3d]
+allinn: [Qd Qs]
+malouco44: [5c Tc]
+*** PRE-FLOP ***
+17:14:31 - l_animal: Posts Ante 50
+17:14:31 - chapa: Posts Ante 50
+17:14:31 - allinn: Posts Ante 50
+17:14:31 - Kovalskii: Posts Ante 50
+17:14:31 - malouco44: Posts Ante 50
+17:14:31 - jean kulki13: Posts Ante 50
+17:14:31 - Kovalskii: Posts SB 250
+17:14:31 - malouco44: Posts BB 500
+17:14:32 - jean kulki13: Folds
+17:14:33 - l_animal: Folds
+17:14:34 - chapa: Calls 500
+17:14:36 - allinn: Calls 500
+17:14:56 - Kovalskii: Sits out
+17:14:56 - Kovalskii: Folds
+17:14:58 - Kovalskii: Sits in
+17:14:58 - malouco44: Checks
+*** FLOP *** [Ts 5d 2h]
+17:15:02 - malouco44: Checks
+17:15:02 - chapa: Checks
+17:15:07 - allinn: Bets 750
+17:15:10 - malouco44: Calls 750
+17:15:11 - chapa: Calls 750
+*** TURN *** [Ts 5d 2h 4d]
+17:15:14 - malouco44: Checks
+17:15:14 - chapa: Checks
+17:15:15 - allinn: Bets 1505
+17:15:17 - malouco44: Calls 1505
+17:15:17 - chapa: Folds
+*** RIVER *** [Ts 5d 2h 4d 6s]
+17:15:20 - malouco44: Checks
+17:15:23 - allinn: Bets 2558
+17:15:24 - malouco44: Calls 2558
+*** SHOWDOWN ***
+malouco44 shows [5c Tc] (Two Pair) [Ts Tc 5d 5c 6s]
+allinn shows [Qd Qs] (Pair) [Qs Qd Ts 6s 5d]
+*** SUMMARY ***
+malouco44 wins main pot of 12426
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32F9XXZ761TZJYPSKBY8N1F
+Date & Time: 2026-09-21 17:13:03 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 2429
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (53693, €2.50 bounty) [Hero]
+Seat 2: chapa (52352, €3.75 bounty) [BTN]
+Seat 3: allinn (47900, €2.50 bounty) [SB]
+Seat 4: Kovalskii (42420, €2.50 bounty) [BB]
+Seat 5: malouco44 (41284, €2.50 bounty)
+Seat 6: jean kulki13 (97850, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7d 3d]
+*** PRE-FLOP ***
+17:13:03 - l_animal: Posts Ante 50
+17:13:03 - chapa: Posts Ante 50
+17:13:03 - allinn: Posts Ante 50
+17:13:03 - Kovalskii: Posts Ante 50
+17:13:03 - malouco44: Posts Ante 50
+17:13:03 - jean kulki13: Posts Ante 50
+17:13:03 - allinn: Posts SB 250
+17:13:03 - Kovalskii: Posts BB 500
+17:13:05 - malouco44: Folds
+17:13:05 - jean kulki13: Folds
+17:13:06 - l_animal: Folds
+17:13:07 - chapa: Calls 500
+17:13:24 - allinn: Calls 250
+17:13:27 - Kovalskii: Checks
+*** FLOP *** [Jd As Qc]
+17:13:45 - allinn: Checks
+17:13:51 - Kovalskii: Checks
+17:13:52 - chapa: Bets 629
+17:14:12 - allinn: Sits out
+17:14:12 - allinn: Folds
+17:14:16 - allinn: Sits in
+17:14:27 - Kovalskii: Folds
+*** SUMMARY ***
+chapa wins main pot of 2429
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32F705T8R3P2SXSGM4PFDQ3
+Date & Time: 2026-09-21 17:11:27 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 52352
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (53743, €2.50 bounty) [BTN Hero]
+Seat 2: chapa (47957, €3.75 bounty) [SB]
+Seat 3: allinn (48950, €2.50 bounty) [BB]
+Seat 4: Kovalskii (42470, €2.50 bounty)
+Seat 5: malouco44 (44479, €2.50 bounty)
+Seat 6: jean kulki13 (97900, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [3d 6d]
+*** PRE-FLOP ***
+17:11:27 - l_animal: Posts Ante 50
+17:11:27 - chapa: Posts Ante 50
+17:11:27 - allinn: Posts Ante 50
+17:11:27 - Kovalskii: Posts Ante 50
+17:11:27 - malouco44: Posts Ante 50
+17:11:27 - jean kulki13: Posts Ante 50
+17:11:27 - chapa: Posts SB 250
+17:11:27 - allinn: Posts BB 500
+17:11:34 - Kovalskii: Folds
+17:11:36 - malouco44: Raises to 1000
+17:11:36 - jean kulki13: Folds
+17:11:36 - l_animal: Folds
+17:11:38 - chapa: Calls 750
+17:11:42 - allinn: Calls 500
+*** FLOP *** [Ac 9h Ts]
+17:11:45 - chapa: Checks
+17:11:58 - allinn: Checks
+17:12:01 - malouco44: Checks
+*** TURN *** [Ac 9h Ts 2c]
+17:12:04 - chapa: Checks
+17:12:22 - allinn: Checks
+17:12:24 - malouco44: Checks
+*** RIVER *** [Ac 9h Ts 2c 6h]
+17:12:27 - chapa: Checks
+17:12:37 - allinn: Checks
+17:12:40 - malouco44: Bets 2145
+17:12:44 - chapa: Raises to 46907 and is all-in
+17:12:58 - allinn: Folds
+17:13:00 - malouco44: Folds
+*** SUMMARY ***
+chapa wins main pot of 52352
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32F50E7QWJP1HFZ129Z21VA
+Date & Time: 2026-09-21 17:10:22 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 5550
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (54043, €2.50 bounty) [SB Hero]
+Seat 2: chapa (50007, €3.75 bounty) [BB]
+Seat 3: allinn (50000, €2.50 bounty)
+Seat 4: Kovalskii (42520, €2.50 bounty)
+Seat 5: malouco44 (40979, €2.50 bounty)
+Seat 6: jean kulki13 (97950, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Tc 5h]
+chapa: [5c Kd]
+malouco44: [Ac 7s]
+*** PRE-FLOP ***
+17:10:22 - l_animal: Posts Ante 50
+17:10:22 - chapa: Posts Ante 50
+17:10:22 - allinn: Posts Ante 50
+17:10:22 - Kovalskii: Posts Ante 50
+17:10:22 - malouco44: Posts Ante 50
+17:10:22 - jean kulki13: Posts Ante 50
+17:10:22 - l_animal: Posts SB 250
+17:10:22 - chapa: Posts BB 500
+17:10:25 - allinn: Calls 500
+17:10:38 - Kovalskii: Folds
+17:10:40 - malouco44: Raises to 1000
+17:10:41 - jean kulki13: Folds
+17:10:41 - l_animal: Folds
+17:10:43 - chapa: Calls 500
+17:10:45 - allinn: Calls 500
+*** FLOP *** [As 2s Ks]
+17:10:48 - chapa: Checks
+17:10:51 - allinn: Checks
+17:10:54 - malouco44: Checks
+*** TURN *** [As 2s Ks 8c]
+17:10:56 - chapa: Bets 500
+17:11:14 - allinn: Folds
+17:11:16 - malouco44: Calls 500
+*** RIVER *** [As 2s Ks 8c 9d]
+17:11:20 - chapa: Bets 500
+17:11:21 - malouco44: Calls 500
+*** SHOWDOWN ***
+chapa shows [5c Kd] (Pair) [Ks Kd As 9d 8c]
+malouco44 shows [Ac 7s] (Pair) [As Ac Ks 9d 8c]
+*** SUMMARY ***
+malouco44 wins main pot of 5550
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32F3Q5FXG8R0VFQRX601ZJR
+Date & Time: 2026-09-21 17:09:40 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 3250
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (54593, €2.50 bounty) [BB Hero]
+Seat 2: chapa (47807, €3.75 bounty)
+Seat 4: Kovalskii (42570, €2.50 bounty)
+Seat 5: malouco44 (41529, €2.50 bounty) [BTN]
+Seat 6: jean kulki13 (99000, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [2d 6s]
+chapa: [2s Qs]
+jean kulki13: [Th 8s]
+*** PRE-FLOP ***
+17:09:40 - l_animal: Posts Ante 50
+17:09:40 - chapa: Posts Ante 50
+17:09:40 - Kovalskii: Posts Ante 50
+17:09:40 - malouco44: Posts Ante 50
+17:09:40 - jean kulki13: Posts Ante 50
+17:09:40 - jean kulki13: Posts SB 250
+17:09:40 - l_animal: Posts BB 500
+17:09:42 - chapa: Calls 500
+17:09:48 - Kovalskii: Folds
+17:09:50 - malouco44: Calls 500
+17:09:50 - jean kulki13: Calls 250
+17:09:50 - l_animal: Checks
+*** FLOP *** [Ts Jh Kd]
+17:09:53 - jean kulki13: Checks
+17:09:54 - l_animal: Checks
+17:09:55 - chapa: Checks
+17:09:57 - malouco44: Checks
+*** TURN *** [Ts Jh Kd Js]
+17:10:02 - jean kulki13: Checks
+17:10:02 - l_animal: Checks
+17:10:03 - chapa: Bets 500
+17:10:05 - malouco44: Folds
+17:10:12 - jean kulki13: Calls 500
+17:10:13 - l_animal: Folds
+*** RIVER *** [Ts Jh Kd Js 9d]
+17:10:15 - jean kulki13: Checks
+17:10:16 - chapa: Checks
+*** SHOWDOWN ***
+jean kulki13 shows [Th 8s] (Two Pair) [Js Jh Ts Th Kd]
+chapa shows [2s Qs] (Straight) [Kd Qs Jh Ts 9d]
+*** SUMMARY ***
+chapa wins main pot of 3250
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32F1Y85A83JM1HQ9QF6ED8Y
+Date & Time: 2026-09-21 17:08:41 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 17900
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (54643, €2.50 bounty) [Hero]
+Seat 2: chapa (49357, €3.75 bounty)
+Seat 3: Oups33 (55521, €2.50 bounty)
+Seat 4: Kovalskii (46850, €2.50 bounty) [BTN]
+Seat 5: malouco44 (43079, €2.50 bounty) [SB]
+Seat 6: jean kulki13 (100550, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Qh 8d]
+*** PRE-FLOP ***
+17:08:41 - l_animal: Posts Ante 50
+17:08:41 - chapa: Posts Ante 50
+17:08:41 - Oups33: Posts Ante 50
+17:08:41 - Kovalskii: Posts Ante 50
+17:08:41 - malouco44: Posts Ante 50
+17:08:41 - jean kulki13: Posts Ante 50
+17:08:41 - malouco44: Posts SB 250
+17:08:41 - jean kulki13: Posts BB 500
+17:08:46 - l_animal: Folds
+17:08:47 - chapa: Calls 500
+17:08:49 - Oups33: Raises to 1500
+17:08:52 - Kovalskii: Calls 1500
+17:08:55 - malouco44: Calls 1250
+17:08:59 - jean kulki13: Calls 1000
+17:09:00 - chapa: Calls 1000
+*** FLOP *** [Ts As 7d]
+17:09:04 - malouco44: Checks
+17:09:04 - jean kulki13: Checks
+17:09:06 - chapa: Checks
+17:09:08 - Oups33: Bets 2730
+17:09:19 - Kovalskii: Calls 2730
+17:09:22 - malouco44: Folds
+17:09:22 - jean kulki13: Folds
+17:09:24 - chapa: Folds
+*** TURN *** [Ts As 7d Tc]
+17:09:27 - Oups33: Bets 4640
+17:09:36 - Kovalskii: Folds
+*** SUMMARY ***
+Oups33 wins main pot of 17900
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32F113XGBEA0D309RK5ZX16
+Date & Time: 2026-09-21 17:08:12 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 55521
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (54693, €2.50 bounty) [Hero]
+Seat 2: chapa (49407, €3.75 bounty)
+Seat 3: Oups33 (54021, €2.50 bounty) [BTN]
+Seat 4: Kovalskii (47150, €2.50 bounty) [SB]
+Seat 5: malouco44 (43629, €2.50 bounty) [BB]
+Seat 6: jean kulki13 (101100, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [6c 2s]
+*** PRE-FLOP ***
+17:08:12 - l_animal: Posts Ante 50
+17:08:12 - chapa: Posts Ante 50
+17:08:12 - Oups33: Posts Ante 50
+17:08:12 - Kovalskii: Posts Ante 50
+17:08:12 - malouco44: Posts Ante 50
+17:08:12 - jean kulki13: Posts Ante 50
+17:08:12 - Kovalskii: Posts SB 250
+17:08:12 - malouco44: Posts BB 500
+17:08:13 - jean kulki13: Calls 500
+17:08:16 - l_animal: Folds
+17:08:16 - chapa: Folds
+17:08:18 - Oups33: Raises to 53971 and is all-in
+17:08:36 - Kovalskii: Folds
+17:08:38 - malouco44: Folds
+17:08:38 - jean kulki13: Folds
+*** SUMMARY ***
+Oups33 wins main pot of 55521
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32F04C50X6F8Q1T54ME0H9Y
+Date & Time: 2026-09-21 17:07:42 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 101100
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (54743, €2.50 bounty) [Hero]
+Seat 2: chapa (49457, €3.75 bounty) [BTN]
+Seat 3: Oups33 (104221, €2.50 bounty) [SB]
+Seat 4: Kovalskii (47700, €2.50 bounty) [BB]
+Seat 5: malouco44 (43679, €2.50 bounty)
+Seat 6: jean kulki13 (50200, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7s 4d]
+Oups33: [2h Kh]
+jean kulki13: [Ad As]
+*** PRE-FLOP ***
+17:07:42 - l_animal: Posts Ante 50
+17:07:42 - chapa: Posts Ante 50
+17:07:42 - Oups33: Posts Ante 50
+17:07:42 - Kovalskii: Posts Ante 50
+17:07:42 - malouco44: Posts Ante 50
+17:07:42 - jean kulki13: Posts Ante 50
+17:07:42 - Oups33: Posts SB 250
+17:07:42 - Kovalskii: Posts BB 500
+17:07:44 - malouco44: Folds
+17:07:48 - jean kulki13: Raises to 50150 and is all-in
+17:07:48 - l_animal: Folds
+17:07:48 - chapa: Folds
+17:07:56 - Oups33: Calls 49900
+17:08:00 - Kovalskii: Folds
+*** FLOP *** [Ah 8h 6s]
+*** TURN *** [Ah 8h 6s Qd]
+*** RIVER *** [Ah 8h 6s Qd 2d]
+*** SHOWDOWN ***
+Oups33 shows [2h Kh] (Pair) [2h 2d Ah Kh Qd]
+jean kulki13 shows [Ad As] (Three of a Kind) [As Ah Ad Qd 8h]
+*** SUMMARY ***
+jean kulki13 wins main pot of 101100
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32EY88VCX90Y17984TC3EG2
+Date & Time: 2026-09-21 17:06:41 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 14592
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (56293, €2.50 bounty) [BTN Hero]
+Seat 2: chapa (49757, €3.75 bounty) [SB]
+Seat 3: Oups33 (95950, €2.50 bounty) [BB]
+Seat 4: Kovalskii (47750, €2.50 bounty)
+Seat 5: malouco44 (50000, €2.50 bounty)
+Seat 6: jean kulki13 (50250, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Js Kc]
+Oups33: [8s 5s]
+malouco44: [Qs Ad]
+*** PRE-FLOP ***
+17:06:41 - l_animal: Posts Ante 50
+17:06:41 - chapa: Posts Ante 50
+17:06:41 - Oups33: Posts Ante 50
+17:06:41 - Kovalskii: Posts Ante 50
+17:06:41 - malouco44: Posts Ante 50
+17:06:41 - jean kulki13: Posts Ante 50
+17:06:41 - chapa: Posts SB 250
+17:06:41 - Oups33: Posts BB 500
+17:06:57 - Kovalskii: Folds
+17:07:00 - malouco44: Raises to 1500
+17:07:00 - jean kulki13: Folds
+17:07:06 - l_animal: Calls 1500
+17:07:06 - chapa: Folds
+17:07:09 - Oups33: Calls 1000
+*** FLOP *** [7c 9h 5c]
+17:07:14 - Oups33: Checks
+17:07:17 - malouco44: Bets 1767
+17:07:19 - l_animal: Folds
+17:07:20 - Oups33: Calls 1767
+*** TURN *** [7c 9h 5c 2d]
+17:07:24 - Oups33: Checks
+17:07:26 - malouco44: Bets 3004
+17:07:28 - Oups33: Calls 3004
+*** RIVER *** [7c 9h 5c 2d 4c]
+17:07:35 - Oups33: Checks
+17:07:36 - malouco44: Checks
+*** SHOWDOWN ***
+Oups33 shows [8s 5s] (Pair) [5s 5c 9h 8s 7c]
+malouco44 shows [Qs Ad] (High Card) [Ad Qs 9h 7c 5c]
+*** SUMMARY ***
+Oups33 wins main pot of 14592
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32EXCM330VCQ251D56KVA5R
+Date & Time: 2026-09-21 17:06:12 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 1500
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (56593, €2.50 bounty) [SB Hero]
+Seat 2: chapa (50307, €3.75 bounty) [BB]
+Seat 3: Oups33 (96000, €2.50 bounty)
+Seat 4: Kovalskii (47800, €2.50 bounty)
+Seat 6: jean kulki13 (49300, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Td 6d]
+chapa: [7s 3s]
+jean kulki13: [Ac 2s]
+*** PRE-FLOP ***
+17:06:12 - l_animal: Posts Ante 50
+17:06:12 - chapa: Posts Ante 50
+17:06:12 - Oups33: Posts Ante 50
+17:06:12 - Kovalskii: Posts Ante 50
+17:06:12 - jean kulki13: Posts Ante 50
+17:06:12 - l_animal: Posts SB 250
+17:06:12 - chapa: Posts BB 500
+17:06:15 - Oups33: Folds
+17:06:18 - chapa: Reconnected
+17:06:19 - Kovalskii: Folds
+17:06:19 - jean kulki13: Calls 500
+17:06:21 - l_animal: Folds
+17:06:22 - chapa: Checks
+*** FLOP *** [4s Js Tc]
+17:06:25 - chapa: Checks
+17:06:25 - jean kulki13: Checks
+*** TURN *** [4s Js Tc 8c]
+17:06:28 - chapa: Checks
+17:06:29 - jean kulki13: Checks
+*** RIVER *** [4s Js Tc 8c Qc]
+17:06:35 - chapa: Checks
+17:06:35 - jean kulki13: Checks
+*** SHOWDOWN ***
+chapa shows [7s 3s] (High Card) [Qc Js Tc 8c 7s]
+jean kulki13 shows [Ac 2s] (High Card) [Ac Qc Js Tc 8c]
+*** SUMMARY ***
+jean kulki13 wins main pot of 1500
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32EVBCJRNHSV3RNHR3BMVAV
+Date & Time: 2026-09-21 17:05:05 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 17300
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (58143, €2.50 bounty) [Hero]
+Seat 2: chapa (40557, €2.50 bounty)
+Seat 3: Oups33 (96050, €2.50 bounty)
+Seat 4: Kovalskii (47850, €2.50 bounty) [BTN]
+Seat 5: SaveFin (7550, €2.50 bounty) [SB]
+Seat 6: jean kulki13 (49850, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [8d Kc]
+chapa: [8h Qd]
+SaveFin: [4d 2d]
+*** PRE-FLOP ***
+17:05:05 - l_animal: Posts Ante 50
+17:05:05 - chapa: Posts Ante 50
+17:05:05 - Oups33: Posts Ante 50
+17:05:05 - Kovalskii: Posts Ante 50
+17:05:05 - SaveFin: Posts Ante 50
+17:05:05 - jean kulki13: Posts Ante 50
+17:05:05 - SaveFin: Posts SB 250
+17:05:05 - jean kulki13: Posts BB 500
+17:05:17 - l_animal: Raises to 1500
+17:05:18 - chapa: Calls 1500
+17:05:27 - Oups33: Folds
+17:05:29 - Kovalskii: Folds
+17:05:32 - SaveFin: Raises to 7500 and is all-in
+17:05:34 - jean kulki13: Folds
+17:05:50 - l_animal: Folds
+17:05:51 - chapa: Calls 6000
+*** FLOP *** [6c Qc 5d]
+*** TURN *** [6c Qc 5d 5h]
+*** RIVER *** [6c Qc 5d 5h Qh]
+*** SHOWDOWN ***
+SaveFin shows [4d 2d] (Two Pair) [Qh Qc 5h 5d 6c]
+chapa shows [8h Qd] (Full House) [Qh Qd Qc 5h 5d]
+*** SUMMARY ***
+chapa wins main pot of 17300
+SaveFin finished 1358th
+chapa wins €1.25 for eliminating SaveFin (x1), chapa own bounty increases from €2.50 to €3.75
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32ESP3KCX2JNGET2CSR7EH8
+Date & Time: 2026-09-21 17:04:11 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 65693
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (59493, €2.50 bounty) [Hero]
+Seat 2: chapa (42107, €2.50 bounty)
+Seat 3: Oups33 (97600, €2.50 bounty) [BTN]
+Seat 4: Kovalskii (49400, €2.50 bounty) [SB]
+Seat 5: SaveFin (1500, €2.50 bounty) [BB]
+Seat 6: jean kulki13 (49900, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Kd As]
+SaveFin: [5s 9s]
+*** PRE-FLOP ***
+17:04:11 - l_animal: Posts Ante 50
+17:04:11 - chapa: Posts Ante 50
+17:04:11 - Oups33: Posts Ante 50
+17:04:11 - Kovalskii: Posts Ante 50
+17:04:11 - SaveFin: Posts Ante 50
+17:04:11 - jean kulki13: Posts Ante 50
+17:04:11 - Kovalskii: Posts SB 250
+17:04:11 - SaveFin: Posts BB 500
+17:04:12 - jean kulki13: Folds
+17:04:15 - l_animal: Raises to 1500
+17:04:16 - chapa: Calls 1500
+17:04:27 - Oups33: Calls 1500
+17:04:36 - Kovalskii: Calls 1250
+17:04:36 - SaveFin: Calls 950 and is all-in
+*** FLOP *** [2c 8d Kc]
+17:04:44 - Kovalskii: Checks
+17:04:50 - l_animal: Bets 57943 and is all-in
+17:04:53 - chapa: Folds
+17:04:53 - Oups33: Folds
+17:04:55 - Kovalskii: Folds
+*** TURN *** [2c 8d Kc 7s]
+*** RIVER *** [2c 8d Kc 7s 6c]
+*** SHOWDOWN ***
+l_animal shows [Kd As] (Pair) [Kd Kc As 8d 7s]
+SaveFin shows [5s 9s] (Straight) [9s 8d 7s 6c 5s]
+*** SUMMARY ***
+SaveFin wins main pot of 7550
+l_animal wins 1st side pot of 58143
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32ERVJ6B6FV5425JJE94FAJ
+Date & Time: 2026-09-21 17:03:44 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 97600
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (59543, €2.50 bounty) [Hero]
+Seat 2: chapa (42157, €2.50 bounty) [BTN]
+Seat 3: Oups33 (48450, €2.50 bounty) [SB]
+Seat 4: Kovalskii (49950, €2.50 bounty) [BB]
+Seat 5: SaveFin (49950, €2.50 bounty)
+Seat 6: jean kulki13 (49950, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [4d Qs]
+Oups33: [Jc Jh]
+SaveFin: [Kd Qc]
+*** PRE-FLOP ***
+17:03:44 - l_animal: Posts Ante 50
+17:03:44 - chapa: Posts Ante 50
+17:03:44 - Oups33: Posts Ante 50
+17:03:44 - Kovalskii: Posts Ante 50
+17:03:44 - SaveFin: Posts Ante 50
+17:03:44 - jean kulki13: Posts Ante 50
+17:03:44 - Oups33: Posts SB 250
+17:03:44 - Kovalskii: Posts BB 500
+17:03:48 - SaveFin: Raises to 49900 and is all-in
+17:03:50 - jean kulki13: Folds
+17:03:52 - l_animal: Folds
+17:03:53 - chapa: Folds
+17:03:55 - Oups33: Calls 48150 and is all-in
+17:03:59 - Kovalskii: Folds
+*** FLOP *** [Kh Ad 2c]
+*** TURN *** [Kh Ad 2c 7c]
+*** RIVER *** [Kh Ad 2c 7c Jd]
+*** SHOWDOWN ***
+Oups33 shows [Jc Jh] (Three of a Kind) [Jh Jd Jc Ad Kh]
+SaveFin shows [Kd Qc] (Pair) [Kh Kd Ad Qc Jd]
+*** SUMMARY ***
+Oups33 wins main pot of 97600
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32EQB1JN7H4F18QRY08DT2Z
+Date & Time: 2026-09-21 17:02:54 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 6800
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (62093, €2.50 bounty) [BTN Hero]
+Seat 2: chapa (37907, €2.50 bounty) [SB]
+Seat 3: Oups33 (50000, €2.50 bounty) [BB]
+Seat 4: Kovalskii (50000, €2.50 bounty)
+Seat 5: SaveFin (50000, €2.50 bounty)
+Seat 6: jean kulki13 (50000, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [5c Kh]
+chapa: [Qc Td]
+*** PRE-FLOP ***
+17:02:54 - l_animal: Posts Ante 50
+17:02:54 - chapa: Posts Ante 50
+17:02:54 - Oups33: Posts Ante 50
+17:02:54 - Kovalskii: Posts Ante 50
+17:02:54 - SaveFin: Posts Ante 50
+17:02:54 - jean kulki13: Posts Ante 50
+17:02:54 - chapa: Posts SB 250
+17:02:54 - Oups33: Posts BB 500
+17:03:12 - Kovalskii: Folds
+17:03:12 - SaveFin: Folds
+17:03:12 - jean kulki13: Folds
+17:03:19 - l_animal: Raises to 1500
+17:03:20 - chapa: Calls 1250
+17:03:24 - Oups33: Calls 1000
+*** FLOP *** [Th 9d 6h]
+17:03:27 - chapa: Checks
+17:03:28 - Oups33: Checks
+17:03:29 - l_animal: Checks
+*** TURN *** [Th 9d 6h Jh]
+17:03:32 - chapa: Bets 500
+17:03:33 - Oups33: Folds
+17:03:34 - l_animal: Calls 500
+*** RIVER *** [Th 9d 6h Jh 3c]
+17:03:37 - chapa: Bets 500
+17:03:38 - l_animal: Calls 500
+*** SHOWDOWN ***
+chapa shows [Qc Td] (Pair) [Th Td Qc Jh 9d]
+l_animal shows [5c Kh] (High Card) [Kh Jh Th 9d 6h]
+*** SUMMARY ***
+chapa wins main pot of 6800
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32EPD0T8241B2B0PF4P4MSN
+Date & Time: 2026-09-21 17:02:23 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 15228
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (54479, €2.50 bounty) [BB Hero]
+Seat 2: chapa (45521, €2.50 bounty) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [9c As]
+chapa: [2s 4s]
+*** PRE-FLOP ***
+17:02:23 - l_animal: Posts Ante 50
+17:02:23 - chapa: Posts Ante 50
+17:02:23 - chapa: Posts SB 250
+17:02:23 - l_animal: Posts BB 500
+17:02:26 - chapa: Calls 250
+17:02:32 - l_animal: Raises to 1500
+17:02:33 - chapa: Calls 1000
+*** FLOP *** [Jh 9s 4d]
+17:02:37 - l_animal: Bets 1085
+17:02:38 - chapa: Calls 1085
+*** TURN *** [Jh 9s 4d 5d]
+17:02:41 - l_animal: Bets 1844
+17:02:42 - chapa: Calls 1844
+*** RIVER *** [Jh 9s 4d 5d Td]
+17:02:47 - l_animal: Bets 3135
+17:02:48 - chapa: Calls 3135
+*** SHOWDOWN ***
+l_animal shows [9c As] (Pair) [9s 9c As Jh Td]
+chapa shows [2s 4s] (Pair) [4s 4d Jh Td 9s]
+*** SUMMARY ***
+l_animal wins main pot of 15228
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: MINI IT'S TIIIIIIIME
+Game ID: 01M30M6B00RE5GHWAAQVNEZ3CN
+Buy In: 5.00€
+Hand ID: 01M32ENE4W4DK8MK0QR161A515
+Date & Time: 2026-09-21 17:01:52 (UTC)
+Table ID: 01M32ENBY0TR9SJ5PDGAQYXTF0
+Ante: 50
+Blinds: 250/500
+Total Pot: 8958
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (50000, €2.50 bounty) [BTN SB Hero]
+Seat 2: chapa (50000, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [2d Ad]
+chapa: [5s Qs]
+*** PRE-FLOP ***
+17:01:52 - l_animal: Posts Ante 50
+17:01:52 - chapa: Posts Ante 50
+17:01:52 - l_animal: Posts SB 250
+17:01:52 - chapa: Posts BB 500
+17:01:55 - l_animal: Raises to 1500
+17:01:57 - chapa: Calls 1000
+*** FLOP *** [3h 6c 3s]
+17:02:00 - chapa: Checks
+17:02:03 - l_animal: Bets 1085
+17:02:04 - chapa: Calls 1085
+*** TURN *** [3h 6c 3s 4h]
+17:02:07 - chapa: Checks
+17:02:09 - l_animal: Bets 1844
+17:02:09 - chapa: Calls 1844
+*** RIVER *** [3h 6c 3s 4h Kc]
+17:02:16 - chapa: Checks
+17:02:17 - l_animal: Checks
+*** SHOWDOWN ***
+chapa shows [5s Qs] (Pair) [3s 3h Kc Qs 6c]
+l_animal shows [2d Ad] (Pair) [3s 3h Ad Kc 6c]
+*** SUMMARY ***
+l_animal wins main pot of 8958

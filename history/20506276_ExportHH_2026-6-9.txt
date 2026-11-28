@@ -1,0 +1,1261 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTQ3WM5BY1ANS4KC7APMWPW4
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTQ417B4YGV8A9FFD1B4W5FF
+Date & Time: 2026-06-09 21:18:50 (UTC)
+Table ID: 01KTQ3WM5PVCMAQ2CNXPS0NP69
+Blinds: 20/40
+Total Pot: 1105
+Rake: 0
+*** PLAYERS ***
+Seat 1: cartuk921 (460) [BTN]
+Seat 2: CSruben (855) [SB]
+Seat 3: l_animal (185) [BB Hero]
+*** HOLE CARDS ***
+cartuk921: [5c Tc]
+CSruben: [3d 7d]
+l_animal: [Ac 4s]
+*** PRE-FLOP ***
+21:18:50 - CSruben: Posts SB 20
+21:18:50 - l_animal: Posts BB 40
+21:18:52 - cartuk921: Calls 40
+21:18:52 - CSruben: Calls 20
+21:19:01 - l_animal: Raises to 120
+21:19:01 - cartuk921: Disconnected
+21:19:05 - cartuk921: Reconnected
+21:19:06 - cartuk921: Calls 80
+21:19:06 - CSruben: Calls 80
+*** FLOP *** [3h 3c Th]
+21:19:09 - CSruben: Checks
+21:19:11 - l_animal: Bets 65 and is all-in
+21:19:12 - cartuk921: Raises to 340 and is all-in
+21:19:13 - CSruben: Calls 340
+*** TURN *** [3h 3c Th 8c]
+*** RIVER *** [3h 3c Th 8c 4h]
+*** SHOWDOWN ***
+CSruben shows [3d 7d] (Three of a Kind) [3h 3d 3c Th 8c]
+cartuk921 shows [5c Tc] (Two Pair) [Th Tc 3h 3c 8c]
+l_animal shows [Ac 4s] (Two Pair) [4s 4h 3h 3c Ac]
+*** SUMMARY ***
+CSruben wins main pot of 555
+CSruben wins 1st side pot of 550
+CSruben finished 1st and wins 6.00 EUR
+cartuk921 finished 2nd
+l_animal finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTQ3WM5BY1ANS4KC7APMWPW4
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTQ41180DGJ3SR8Y7CQ4R1J6
+Date & Time: 2026-06-09 21:18:44 (UTC)
+Table ID: 01KTQ3WM5PVCMAQ2CNXPS0NP69
+Blinds: 20/40
+Total Pot: 460
+Rake: 0
+*** PLAYERS ***
+Seat 1: cartuk921 (420) [SB]
+Seat 2: CSruben (895) [BB]
+Seat 3: l_animal (185) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [7c 3s]
+*** PRE-FLOP ***
+21:18:44 - cartuk921: Posts SB 20
+21:18:44 - CSruben: Posts BB 40
+21:18:45 - l_animal: Folds
+21:18:47 - cartuk921: Raises to 420 and is all-in
+21:18:47 - CSruben: Folds
+*** SUMMARY ***
+cartuk921 wins main pot of 460
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTQ3WM5BY1ANS4KC7APMWPW4
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTQ40EZGMEZC9N5A7YWENA1M
+Date & Time: 2026-06-09 21:18:25 (UTC)
+Table ID: 01KTQ3WM5PVCMAQ2CNXPS0NP69
+Blinds: 15/30
+Total Pot: 370
+Rake: 0
+*** PLAYERS ***
+Seat 1: cartuk921 (450) [BB]
+Seat 2: CSruben (880) [BTN]
+Seat 3: l_animal (170) [SB Hero]
+*** HOLE CARDS ***
+CSruben: [Kh 7h]
+l_animal: [Kc 4d]
+*** PRE-FLOP ***
+21:18:25 - l_animal: Posts SB 15
+21:18:25 - cartuk921: Posts BB 30
+21:18:27 - CSruben: Raises to 105
+21:18:28 - l_animal: Raises to 170 and is all-in
+21:18:32 - cartuk921: Folds
+21:18:32 - CSruben: Calls 65
+*** FLOP *** [9h Ah Ad]
+*** TURN *** [9h Ah Ad 7s]
+*** RIVER *** [9h Ah Ad 7s 9d]
+*** SHOWDOWN ***
+l_animal shows [Kc 4d] (Two Pair) [Ah Ad 9h 9d Kc]
+CSruben shows [Kh 7h] (Two Pair) [Ah Ad 9h 9d Kh]
+*** SUMMARY ***
+CSruben wins main pot of 185
+l_animal wins main pot of 185
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTQ3WM5BY1ANS4KC7APMWPW4
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTQ3Z5H4HGWED0HWXX4SM1X4
+Date & Time: 2026-06-09 21:17:43 (UTC)
+Table ID: 01KTQ3WM5PVCMAQ2CNXPS0NP69
+Blinds: 15/30
+Total Pot: 880
+Rake: 0
+*** PLAYERS ***
+Seat 1: cartuk921 (450) [BTN]
+Seat 2: CSruben (440) [SB]
+Seat 3: l_animal (610) [BB Hero]
+*** HOLE CARDS ***
+CSruben: [5s Qs]
+l_animal: [Js 7d]
+*** PRE-FLOP ***
+21:17:43 - CSruben: Posts SB 15
+21:17:43 - l_animal: Posts BB 30
+21:17:44 - cartuk921: Folds
+21:17:57 - CSruben: Calls 15
+21:17:58 - l_animal: Raises to 90
+21:18:01 - CSruben: Calls 60
+*** FLOP *** [As 8s 4s]
+21:18:08 - CSruben: Bets 45
+21:18:13 - l_animal: Raises to 204
+21:18:14 - CSruben: Raises to 350 and is all-in
+21:18:15 - l_animal: Calls 146
+*** TURN *** [As 8s 4s 8h]
+*** RIVER *** [As 8s 4s 8h Ts]
+*** SHOWDOWN ***
+CSruben shows [5s Qs] (Flush) [As Qs Ts 8s 5s]
+l_animal shows [Js 7d] (Flush) [As Js Ts 8s 4s]
+*** SUMMARY ***
+CSruben wins main pot of 880
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTQ3WM5BY1ANS4KC7APMWPW4
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTQ3YFYYA1YWQ6A6EQDP7EHM
+Date & Time: 2026-06-09 21:17:21 (UTC)
+Table ID: 01KTQ3WM5PVCMAQ2CNXPS0NP69
+Blinds: 10/20
+Total Pot: 243
+Rake: 0
+*** PLAYERS ***
+Seat 1: cartuk921 (510) [SB]
+Seat 2: CSruben (500) [BB]
+Seat 3: l_animal (490) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [Td Ks]
+*** PRE-FLOP ***
+21:17:21 - cartuk921: Posts SB 10
+21:17:21 - CSruben: Posts BB 20
+21:17:23 - l_animal: Raises to 60
+21:17:23 - CSruben: Sits in
+21:17:24 - cartuk921: Calls 50
+21:17:25 - CSruben: Calls 40
+*** FLOP *** [Kd 5h 7d]
+21:17:28 - cartuk921: Checks
+21:17:32 - CSruben: Checks
+21:17:34 - l_animal: Bets 63
+21:17:37 - cartuk921: Folds
+21:17:39 - CSruben: Folds
+*** SUMMARY ***
+l_animal wins main pot of 243
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTQ3WM5BY1ANS4KC7APMWPW4
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTQ3Y9T3KKTPK7QRMRVR6VBF
+Date & Time: 2026-06-09 21:17:14 (UTC)
+Table ID: 01KTQ3WM5PVCMAQ2CNXPS0NP69
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: cartuk921 (500) [BB]
+Seat 2: CSruben (500) [BTN]
+Seat 3: l_animal (500) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [4d 5s]
+*** PRE-FLOP ***
+21:17:14 - l_animal: Posts SB 10
+21:17:14 - cartuk921: Posts BB 20
+21:17:16 - CSruben: Folds
+21:17:17 - l_animal: Folds
+*** SUMMARY ***
+cartuk921 wins main pot of 30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTQ3WM5BY1ANS4KC7APMWPW4
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTQ3Y3J5SDSGBYN4JSJA2ZND
+Date & Time: 2026-06-09 21:17:08 (UTC)
+Table ID: 01KTQ3WM5PVCMAQ2CNXPS0NP69
+Blinds: 10/20
+Total Pot: 500
+Rake: 0
+*** PLAYERS ***
+Seat 1: cartuk921 (470) [BTN]
+Seat 2: CSruben (510) [SB]
+Seat 3: l_animal (520) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [Td 4d]
+*** PRE-FLOP ***
+21:17:08 - CSruben: Posts SB 10
+21:17:08 - l_animal: Posts BB 20
+21:17:10 - cartuk921: Raises to 470 and is all-in
+21:17:10 - CSruben: Folds
+21:17:11 - l_animal: Folds
+*** SUMMARY ***
+cartuk921 wins main pot of 500
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTQ3WM5BY1ANS4KC7APMWPW4
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTQ3XWM74EWCPVV2CA0740AA
+Date & Time: 2026-06-09 21:17:01 (UTC)
+Table ID: 01KTQ3WM5PVCMAQ2CNXPS0NP69
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: cartuk921 (480) [SB]
+Seat 2: CSruben (500) [BB]
+Seat 3: l_animal (520) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [2d 5s]
+*** PRE-FLOP ***
+21:17:01 - cartuk921: Posts SB 10
+21:17:01 - CSruben: Posts BB 20
+21:17:03 - l_animal: Folds
+21:17:05 - cartuk921: Folds
+*** SUMMARY ***
+CSruben wins main pot of 30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTQ3WM5BY1ANS4KC7APMWPW4
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTQ3X8M1FJ4AZZSBX4EM7P1E
+Date & Time: 2026-06-09 21:16:40 (UTC)
+Table ID: 01KTQ3WM5PVCMAQ2CNXPS0NP69
+Blinds: 10/20
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 1: cartuk921 (500) [BB]
+Seat 2: CSruben (500) [BTN]
+Seat 3: l_animal (500) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [6s Tc]
+*** PRE-FLOP ***
+21:16:40 - l_animal: Posts SB 10
+21:16:40 - cartuk921: Posts BB 20
+21:16:56 - CSruben: Sits out
+21:16:56 - CSruben: Folds
+21:16:58 - l_animal: Raises to 40
+21:16:58 - cartuk921: Folds
+*** SUMMARY ***
+l_animal wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2SH4C15ZVGKRFW6NHXZHK
+Date & Time: 2026-06-09 11:37:55 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 60/120
+Total Pot: 1088
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (544) [BB Hero]
+Seat 3: mhsc34 (956) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [7c 8d]
+mhsc34: [Kh Ad]
+*** PRE-FLOP ***
+11:37:55 - mhsc34: Posts SB 60
+11:37:55 - l_animal: Posts BB 120
+11:37:59 - mhsc34: Raises to 360
+11:38:01 - l_animal: Raises to 544 and is all-in
+11:38:02 - mhsc34: Calls 184
+*** FLOP *** [9h Ah Ac]
+*** TURN *** [9h Ah Ac 5s]
+*** RIVER *** [9h Ah Ac 5s Ts]
+*** SHOWDOWN ***
+l_animal shows [7c 8d] (Pair) [Ah Ac Ts 9h 8d]
+mhsc34 shows [Kh Ad] (Three of a Kind) [Ah Ad Ac Kh Ts]
+*** SUMMARY ***
+mhsc34 wins main pot of 1088
+mhsc34 finished 1st and wins 6.00 EUR
+l_animal finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2S8BZM6P79HCH4M312ABM
+Date & Time: 2026-06-09 11:37:46 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 60/120
+Total Pot: 480
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (424) [BTN SB Hero]
+Seat 3: mhsc34 (1076) [BB]
+*** HOLE CARDS ***
+l_animal: [As 5s]
+*** PRE-FLOP ***
+11:37:46 - l_animal: Posts SB 60
+11:37:46 - mhsc34: Posts BB 120
+11:37:49 - l_animal: Raises to 360
+11:37:52 - mhsc34: Folds
+*** SUMMARY ***
+l_animal wins main pot of 480
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2S1TJSN2YMGDAF8TKTCHH
+Date & Time: 2026-06-09 11:37:39 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 50/100
+Total Pot: 150
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (374) [BB Hero]
+Seat 3: mhsc34 (1126) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [Jd 2s]
+*** PRE-FLOP ***
+11:37:39 - mhsc34: Posts SB 50
+11:37:39 - l_animal: Posts BB 100
+11:37:43 - mhsc34: Folds
+*** SUMMARY ***
+l_animal wins main pot of 150
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2RF3S54FTXFK78KX4DQTX
+Date & Time: 2026-06-09 11:37:20 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 50/100
+Total Pot: 1126
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (674) [BTN SB Hero]
+Seat 3: mhsc34 (826) [BB]
+*** HOLE CARDS ***
+l_animal: [8s 5h]
+*** PRE-FLOP ***
+11:37:20 - l_animal: Posts SB 50
+11:37:20 - mhsc34: Posts BB 100
+11:37:23 - l_animal: Raises to 300
+11:37:26 - mhsc34: Raises to 826 and is all-in
+11:37:36 - l_animal: Folds
+*** SUMMARY ***
+mhsc34 wins main pot of 1126
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2R9PHV6DXKY91ASD9PQY8
+Date & Time: 2026-06-09 11:37:15 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 50/100
+Total Pot: 150
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (624) [BB Hero]
+Seat 3: mhsc34 (876) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [8d Jd]
+*** PRE-FLOP ***
+11:37:15 - mhsc34: Posts SB 50
+11:37:15 - l_animal: Posts BB 100
+11:37:17 - mhsc34: Folds
+*** SUMMARY ***
+l_animal wins main pot of 150
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2R4NKRBXDEGRR740HNCJ2
+Date & Time: 2026-06-09 11:37:10 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 50/100
+Total Pot: 150
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (674) [BTN SB Hero]
+Seat 3: mhsc34 (826) [BB]
+*** HOLE CARDS ***
+l_animal: [6c 2d]
+*** PRE-FLOP ***
+11:37:10 - l_animal: Posts SB 50
+11:37:10 - mhsc34: Posts BB 100
+11:37:11 - l_animal: Folds
+*** SUMMARY ***
+mhsc34 wins main pot of 150
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2QZ5N5BKVYZD2C5D5SAX7
+Date & Time: 2026-06-09 11:37:04 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 50/100
+Total Pot: 150
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (624) [BB Hero]
+Seat 3: mhsc34 (876) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [Qh 3c]
+*** PRE-FLOP ***
+11:37:04 - mhsc34: Posts SB 50
+11:37:04 - l_animal: Posts BB 100
+11:37:06 - mhsc34: Folds
+*** SUMMARY ***
+l_animal wins main pot of 150
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2QF55MDCYSZJHHDPPBW7X
+Date & Time: 2026-06-09 11:36:48 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 50/100
+Total Pot: 876
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (824) [BTN SB Hero]
+Seat 3: mhsc34 (676) [BB]
+*** HOLE CARDS ***
+l_animal: [5d 8d]
+*** PRE-FLOP ***
+11:36:48 - l_animal: Posts SB 50
+11:36:48 - mhsc34: Posts BB 100
+11:36:50 - l_animal: Raises to 200
+11:36:53 - mhsc34: Raises to 676 and is all-in
+11:37:01 - l_animal: Folds
+*** SUMMARY ***
+mhsc34 wins main pot of 876
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2PYDDTTVVTN7YK322DM9N
+Date & Time: 2026-06-09 11:36:30 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 40/80
+Total Pot: 648
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (1064) [BB Hero]
+Seat 3: mhsc34 (436) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [3h Qc]
+*** PRE-FLOP ***
+11:36:30 - mhsc34: Posts SB 40
+11:36:30 - l_animal: Posts BB 80
+11:36:33 - mhsc34: Raises to 240
+11:36:37 - l_animal: Calls 160
+*** FLOP *** [Ah 4d 9h]
+11:36:41 - l_animal: Checks
+11:36:42 - mhsc34: Bets 168
+11:36:44 - l_animal: Folds
+*** SUMMARY ***
+mhsc34 wins main pot of 648
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2PPA0BT1TWP6RZMAGA977
+Date & Time: 2026-06-09 11:36:22 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 40/80
+Total Pot: 320
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (984) [BTN SB Hero]
+Seat 3: mhsc34 (516) [BB]
+*** HOLE CARDS ***
+l_animal: [Ad 2s]
+*** PRE-FLOP ***
+11:36:22 - l_animal: Posts SB 40
+11:36:22 - mhsc34: Posts BB 80
+11:36:25 - l_animal: Raises to 240
+11:36:27 - mhsc34: Folds
+*** SUMMARY ***
+l_animal wins main pot of 320
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2PFHVMYPFMA5KD7PK7HGV
+Date & Time: 2026-06-09 11:36:15 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 40/80
+Total Pot: 120
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (944) [BB Hero]
+Seat 3: mhsc34 (556) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [7s 6c]
+*** PRE-FLOP ***
+11:36:15 - mhsc34: Posts SB 40
+11:36:15 - l_animal: Posts BB 80
+11:36:19 - mhsc34: Folds
+*** SUMMARY ***
+l_animal wins main pot of 120
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2P84DTYJJ71GPHMYFXM0S
+Date & Time: 2026-06-09 11:36:08 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 40/80
+Total Pot: 320
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (864) [BTN SB Hero]
+Seat 3: mhsc34 (636) [BB]
+*** HOLE CARDS ***
+l_animal: [9d 7c]
+*** PRE-FLOP ***
+11:36:08 - l_animal: Posts SB 40
+11:36:08 - mhsc34: Posts BB 80
+11:36:10 - l_animal: Raises to 240
+11:36:12 - mhsc34: Folds
+*** SUMMARY ***
+l_animal wins main pot of 320
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2NZ50RGC6JFMXD47K4HHK
+Date & Time: 2026-06-09 11:35:58 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 40/80
+Total Pot: 636
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (944) [BB Hero]
+Seat 3: mhsc34 (556) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [9s Qh]
+*** PRE-FLOP ***
+11:35:58 - mhsc34: Posts SB 40
+11:35:58 - l_animal: Posts BB 80
+11:36:01 - mhsc34: Raises to 556 and is all-in
+11:36:04 - l_animal: Folds
+*** SUMMARY ***
+mhsc34 wins main pot of 636
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2NAMS2PXQ5QSV1K78AB8J
+Date & Time: 2026-06-09 11:35:37 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 30/60
+Total Pot: 396
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (824) [BTN SB Hero]
+Seat 3: mhsc34 (676) [BB]
+*** HOLE CARDS ***
+l_animal: [5c 3c]
+*** PRE-FLOP ***
+11:35:37 - l_animal: Posts SB 30
+11:35:37 - mhsc34: Posts BB 60
+11:35:47 - l_animal: Raises to 120
+11:35:48 - mhsc34: Calls 60
+*** FLOP *** [Jc 5h 2d]
+11:35:52 - mhsc34: Checks
+11:35:53 - l_animal: Bets 156
+11:35:55 - mhsc34: Folds
+*** SUMMARY ***
+l_animal wins main pot of 396
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2MS06JDXQZZG49DS69YZ4
+Date & Time: 2026-06-09 11:35:19 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 30/60
+Total Pot: 676
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (1004) [BB Hero]
+Seat 3: mhsc34 (496) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [Th 7d]
+*** PRE-FLOP ***
+11:35:19 - mhsc34: Posts SB 30
+11:35:19 - l_animal: Posts BB 60
+11:35:25 - mhsc34: Raises to 180
+11:35:27 - l_animal: Calls 120
+*** FLOP *** [2d 8s Qh]
+11:35:30 - l_animal: Checks
+11:35:33 - mhsc34: Bets 316 and is all-in
+11:35:34 - l_animal: Folds
+*** SUMMARY ***
+mhsc34 wins main pot of 676
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2MDTAAH5FDYEFS01QAQQT
+Date & Time: 2026-06-09 11:35:08 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 30/60
+Total Pot: 240
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (944) [BTN SB Hero]
+Seat 3: mhsc34 (556) [BB]
+*** HOLE CARDS ***
+l_animal: [Jd 9s]
+*** PRE-FLOP ***
+11:35:08 - l_animal: Posts SB 30
+11:35:08 - mhsc34: Posts BB 60
+11:35:13 - l_animal: Raises to 180
+11:35:16 - mhsc34: Folds
+*** SUMMARY ***
+l_animal wins main pot of 240
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2M4AG65ENRX79JG9ZA14B
+Date & Time: 2026-06-09 11:34:58 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 30/60
+Total Pot: 90
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (914) [BB Hero]
+Seat 3: mhsc34 (586) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [3h 6s]
+*** PRE-FLOP ***
+11:34:58 - mhsc34: Posts SB 30
+11:34:58 - l_animal: Posts BB 60
+11:35:05 - mhsc34: Folds
+*** SUMMARY ***
+l_animal wins main pot of 90
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2KRA0BS0APRKFXYQ670QW
+Date & Time: 2026-06-09 11:34:46 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 30/60
+Total Pot: 180
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (854) [BTN SB Hero]
+Seat 3: mhsc34 (646) [BB]
+*** HOLE CARDS ***
+l_animal: [9c 4s]
+*** PRE-FLOP ***
+11:34:46 - l_animal: Posts SB 30
+11:34:46 - mhsc34: Posts BB 60
+11:34:53 - l_animal: Raises to 120
+11:34:55 - mhsc34: Folds
+*** SUMMARY ***
+l_animal wins main pot of 180
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2KJG320ZVWKZB59QMPM8M
+Date & Time: 2026-06-09 11:34:40 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 20/40
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (834) [BB Hero]
+Seat 3: mhsc34 (666) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [2h Jd]
+*** PRE-FLOP ***
+11:34:40 - mhsc34: Posts SB 20
+11:34:40 - l_animal: Posts BB 40
+11:34:42 - mhsc34: Folds
+*** SUMMARY ***
+l_animal wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2J7BS3SCXPZ6KR01JG464
+Date & Time: 2026-06-09 11:33:56 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 20/40
+Total Pot: 666
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (1110) [BTN SB Hero]
+Seat 3: mhsc34 (390) [BB]
+*** HOLE CARDS ***
+l_animal: [7c Qs]
+*** PRE-FLOP ***
+11:33:56 - l_animal: Posts SB 20
+11:33:56 - mhsc34: Posts BB 40
+11:34:01 - l_animal: Raises to 120
+11:34:06 - mhsc34: Calls 80
+*** FLOP *** [6h 4h 6d]
+11:34:11 - mhsc34: Checks
+11:34:14 - l_animal: Checks
+*** TURN *** [6h 4h 6d 8h]
+11:34:20 - mhsc34: Checks
+11:34:23 - l_animal: Bets 156
+11:34:27 - mhsc34: Calls 156
+*** RIVER *** [6h 4h 6d 8h Th]
+11:34:32 - mhsc34: Bets 114 and is all-in
+11:34:37 - l_animal: Folds
+*** SUMMARY ***
+mhsc34 wins main pot of 666
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2HZZA2JM56H2E80Q03HJA
+Date & Time: 2026-06-09 11:33:48 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 20/40
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (1090) [BB Hero]
+Seat 3: mhsc34 (410) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [2h 8d]
+*** PRE-FLOP ***
+11:33:48 - mhsc34: Posts SB 20
+11:33:48 - l_animal: Posts BB 40
+11:33:52 - mhsc34: Folds
+*** SUMMARY ***
+l_animal wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2HCVGN03EDYKJHVJ6CM5C
+Date & Time: 2026-06-09 11:33:29 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 15/30
+Total Pot: 297
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (1000) [BTN SB Hero]
+Seat 3: mhsc34 (500) [BB]
+*** HOLE CARDS ***
+l_animal: [4c Qh]
+*** PRE-FLOP ***
+11:33:29 - l_animal: Posts SB 15
+11:33:29 - mhsc34: Posts BB 30
+11:33:32 - l_animal: Raises to 90
+11:33:37 - mhsc34: Calls 60
+*** FLOP *** [Ac 8h Ah]
+11:33:41 - mhsc34: Checks
+11:33:43 - l_animal: Bets 117
+11:33:45 - mhsc34: Folds
+*** SUMMARY ***
+l_animal wins main pot of 297
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2GYMBZ3DKKA155J59HBA9
+Date & Time: 2026-06-09 11:33:14 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 15/30
+Total Pot: 120
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (970) [BB Hero]
+Seat 3: mhsc34 (530) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [Qs 5d]
+*** PRE-FLOP ***
+11:33:14 - mhsc34: Posts SB 15
+11:33:14 - l_animal: Posts BB 30
+11:33:19 - mhsc34: Calls 15
+11:33:23 - l_animal: Raises to 90
+11:33:25 - mhsc34: Folds
+*** SUMMARY ***
+l_animal wins main pot of 120
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2GHAQHZGRM885A5X7CKDF
+Date & Time: 2026-06-09 11:33:00 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 15/30
+Total Pot: 530
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (1060) [BTN SB Hero]
+Seat 3: mhsc34 (440) [BB]
+*** HOLE CARDS ***
+l_animal: [3d Qh]
+*** PRE-FLOP ***
+11:33:00 - l_animal: Posts SB 15
+11:33:00 - mhsc34: Posts BB 30
+11:33:04 - l_animal: Raises to 90
+11:33:08 - mhsc34: Raises to 440 and is all-in
+11:33:11 - l_animal: Folds
+*** SUMMARY ***
+mhsc34 wins main pot of 530
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2G0WSK32D6RR0NSXF89TN
+Date & Time: 2026-06-09 11:32:44 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 15/30
+Total Pot: 120
+Rake: 0
+*** PLAYERS ***
+Seat 1: B4IFURU18 (60) [SB]
+Seat 2: l_animal (1000) [BB Hero]
+Seat 3: mhsc34 (440) [BTN]
+*** HOLE CARDS ***
+B4IFURU18: [Jd 6s]
+l_animal: [Kd Qs]
+*** PRE-FLOP ***
+11:32:44 - B4IFURU18: Posts SB 15
+11:32:44 - l_animal: Posts BB 30
+11:32:46 - mhsc34: Folds
+11:32:48 - B4IFURU18: Raises to 60 and is all-in
+11:32:49 - l_animal: Calls 30
+*** FLOP *** [5c 2h Ad]
+*** TURN *** [5c 2h Ad Jh]
+*** RIVER *** [5c 2h Ad Jh Kh]
+*** SHOWDOWN ***
+B4IFURU18 shows [Jd 6s] (Pair) [Jh Jd Ad Kh 6s]
+l_animal shows [Kd Qs] (Pair) [Kh Kd Ad Qs Jh]
+*** SUMMARY ***
+l_animal wins main pot of 120
+B4IFURU18 finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2F90R00S7W2RB974N1EGX
+Date & Time: 2026-06-09 11:32:19 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 10/20
+Total Pot: 1000
+Rake: 0
+*** PLAYERS ***
+Seat 1: B4IFURU18 (530) [BB]
+Seat 2: l_animal (470) [BTN Hero]
+Seat 3: mhsc34 (500) [SB]
+*** HOLE CARDS ***
+B4IFURU18: [Ad Qd]
+l_animal: [2d 2h]
+*** PRE-FLOP ***
+11:32:19 - mhsc34: Posts SB 10
+11:32:19 - B4IFURU18: Posts BB 20
+11:32:23 - l_animal: Raises to 60
+11:32:25 - mhsc34: Calls 50
+11:32:28 - B4IFURU18: Raises to 530 and is all-in
+11:32:29 - l_animal: Calls 410 and is all-in
+11:32:32 - mhsc34: Folds
+*** FLOP *** [Jd 9s 8s]
+*** TURN *** [Jd 9s 8s 3c]
+*** RIVER *** [Jd 9s 8s 3c Jh]
+*** SHOWDOWN ***
+B4IFURU18 shows [Ad Qd] (Pair) [Jh Jd Ad Qd 9s]
+l_animal shows [2d 2h] (Two Pair) [Jh Jd 2h 2d 9s]
+*** SUMMARY ***
+l_animal wins main pot of 1000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2EVCDFXYEH5ABN8NPENT6
+Date & Time: 2026-06-09 11:32:05 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 10/20
+Total Pot: 70
+Rake: 0
+*** PLAYERS ***
+Seat 1: B4IFURU18 (500) [BTN]
+Seat 2: l_animal (480) [SB Hero]
+Seat 3: mhsc34 (520) [BB]
+*** HOLE CARDS ***
+l_animal: [9d 4c]
+*** PRE-FLOP ***
+11:32:05 - l_animal: Posts SB 10
+11:32:05 - mhsc34: Posts BB 20
+11:32:12 - B4IFURU18: Raises to 40
+11:32:12 - l_animal: Folds
+11:32:16 - mhsc34: Folds
+*** SUMMARY ***
+B4IFURU18 wins main pot of 70
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2EFDA73Q0QKAJ8MTVD9XD
+Date & Time: 2026-06-09 11:31:53 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 10/20
+Total Pot: 90
+Rake: 0
+*** PLAYERS ***
+Seat 1: B4IFURU18 (510) [SB]
+Seat 2: l_animal (500) [BB Hero]
+Seat 3: mhsc34 (490) [BTN]
+*** HOLE CARDS ***
+l_animal: [Jd 2s]
+*** PRE-FLOP ***
+11:31:53 - B4IFURU18: Posts SB 10
+11:31:53 - l_animal: Posts BB 20
+11:31:56 - mhsc34: Raises to 60
+11:32:02 - B4IFURU18: Folds
+11:32:02 - l_animal: Folds
+*** SUMMARY ***
+mhsc34 wins main pot of 90
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTP2DHGC04Q9QNRC4BHX2KMQ
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTP2E6S525PQFS3ZE5TPFTQC
+Date & Time: 2026-06-09 11:31:44 (UTC)
+Table ID: 01KTP2DHGRGZY5257RKKJF8VZ9
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: B4IFURU18 (500) [BB]
+Seat 2: l_animal (500) [BTN Hero]
+Seat 3: mhsc34 (500) [SB]
+*** HOLE CARDS ***
+l_animal: [5c 9h]
+*** PRE-FLOP ***
+11:31:44 - mhsc34: Posts SB 10
+11:31:44 - B4IFURU18: Posts BB 20
+11:31:46 - l_animal: Folds
+11:31:50 - mhsc34: Folds
+*** SUMMARY ***
+B4IFURU18 wins main pot of 30

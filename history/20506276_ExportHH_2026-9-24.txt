@@ -1,0 +1,3819 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3MVYQAXARKT92MX418H74
+Date & Time: 2026-09-24 16:23:14 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 40/80
+Total Pot: 880
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (860) [BTN]
+Seat 2: l_animal (400) [SB Hero]
+Seat 3: limps852 (240) [BB]
+*** HOLE CARDS ***
+mickey621381: [8c Js]
+l_animal: [As 7c]
+*** PRE-FLOP ***
+16:23:14 - l_animal: Posts SB 40
+16:23:14 - limps852: Posts BB 80
+16:23:16 - mickey621381: Calls 80
+16:23:18 - l_animal: Raises to 320
+16:23:18 - limps852: Folds
+16:23:19 - mickey621381: Calls 240
+*** FLOP *** [5h Jh Ah]
+16:23:23 - l_animal: Bets 80 and is all-in
+16:23:24 - mickey621381: Calls 80
+*** TURN *** [5h Jh Ah 6s]
+*** RIVER *** [5h Jh Ah 6s Jc]
+*** SHOWDOWN ***
+l_animal shows [As 7c] (Two Pair) [As Ah Jh Jc 7c]
+mickey621381 shows [8c Js] (Three of a Kind) [Js Jh Jc Ah 8c]
+*** SUMMARY ***
+mickey621381 wins main pot of 880
+l_animal finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3M78GK8KWACJSCD8DXG2D
+Date & Time: 2026-09-24 16:22:53 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 30/60
+Total Pot: 648
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (620) [SB]
+Seat 2: l_animal (640) [BB Hero]
+Seat 3: limps852 (240) [BTN]
+*** HOLE CARDS ***
+l_animal: [Qs Th]
+*** PRE-FLOP ***
+16:22:53 - mickey621381: Posts SB 30
+16:22:53 - l_animal: Posts BB 60
+16:22:54 - limps852: Folds
+16:22:55 - mickey621381: Calls 30
+16:22:58 - l_animal: Raises to 180
+16:22:59 - mickey621381: Calls 120
+*** FLOP *** [8h 3c 6c]
+16:23:02 - mickey621381: Bets 60
+16:23:05 - l_animal: Calls 60
+*** TURN *** [8h 3c 6c 6d]
+16:23:08 - mickey621381: Bets 168
+16:23:11 - l_animal: Folds
+*** SUMMARY ***
+mickey621381 wins main pot of 648
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3KZAHXWR5DPCAYS75HQ9D
+Date & Time: 2026-09-24 16:22:45 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 30/60
+Total Pot: 90
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (590) [BB]
+Seat 2: l_animal (640) [BTN Hero]
+Seat 3: limps852 (270) [SB]
+*** HOLE CARDS ***
+l_animal: [9d 5c]
+*** PRE-FLOP ***
+16:22:45 - limps852: Posts SB 30
+16:22:45 - mickey621381: Posts BB 60
+16:22:49 - l_animal: Folds
+16:22:50 - limps852: Folds
+*** SUMMARY ***
+mickey621381 wins main pot of 90
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3KDR8PMA0WB2GXHCGFGD7
+Date & Time: 2026-09-24 16:22:27 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 30/60
+Total Pot: 210
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (500) [BTN]
+Seat 2: l_animal (670) [SB Hero]
+Seat 3: limps852 (330) [BB]
+*** HOLE CARDS ***
+l_animal: [Kh 2s]
+*** PRE-FLOP ***
+16:22:27 - l_animal: Posts SB 30
+16:22:27 - limps852: Posts BB 60
+16:22:29 - mickey621381: Calls 60
+16:22:37 - l_animal: Folds
+16:22:38 - limps852: Checks
+*** FLOP *** [4d 7c 2d]
+16:22:40 - limps852: Checks
+16:22:41 - mickey621381: Bets 60
+16:22:41 - limps852: Folds
+*** SUMMARY ***
+mickey621381 wins main pot of 210
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3K0N8GM44X1AGM9B6WG9R
+Date & Time: 2026-09-24 16:22:13 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 30/60
+Total Pot: 500
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (440) [SB]
+Seat 2: l_animal (730) [BB Hero]
+Seat 3: limps852 (330) [BTN]
+*** HOLE CARDS ***
+l_animal: [Kd 6d]
+*** PRE-FLOP ***
+16:22:13 - mickey621381: Posts SB 30
+16:22:13 - l_animal: Posts BB 60
+16:22:15 - limps852: Folds
+16:22:16 - mickey621381: Raises to 440 and is all-in
+16:22:23 - l_animal: Folds
+*** SUMMARY ***
+mickey621381 wins main pot of 500
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3JTBVVQ422G9VFK14NMGH
+Date & Time: 2026-09-24 16:22:07 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 20/40
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (420) [BB]
+Seat 2: l_animal (730) [BTN Hero]
+Seat 3: limps852 (350) [SB]
+*** HOLE CARDS ***
+l_animal: [Qd 3s]
+*** PRE-FLOP ***
+16:22:07 - limps852: Posts SB 20
+16:22:07 - mickey621381: Posts BB 40
+16:22:10 - l_animal: Folds
+16:22:10 - limps852: Folds
+*** SUMMARY ***
+mickey621381 wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3HT64EY7PRTQWJQ7QE7NG
+Date & Time: 2026-09-24 16:21:34 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 20/40
+Total Pot: 840
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (400) [BTN]
+Seat 2: l_animal (710) [SB Hero]
+Seat 3: limps852 (390) [BB]
+*** HOLE CARDS ***
+mickey621381: [7h 8h]
+l_animal: [7d 8c]
+*** PRE-FLOP ***
+16:21:34 - l_animal: Posts SB 20
+16:21:34 - limps852: Posts BB 40
+16:21:36 - mickey621381: Calls 40
+16:21:37 - l_animal: Raises to 120
+16:21:38 - limps852: Folds
+16:21:39 - mickey621381: Calls 80
+*** FLOP *** [9s 6d Js]
+16:21:46 - l_animal: Bets 98
+16:21:48 - mickey621381: Raises to 196
+16:21:49 - l_animal: Calls 98
+*** TURN *** [9s 6d Js Qs]
+16:21:52 - l_animal: Checks
+16:21:53 - mickey621381: Bets 40
+16:21:57 - l_animal: Raises to 100
+16:21:59 - mickey621381: Calls 44 and is all-in
+*** RIVER *** [9s 6d Js Qs Qh]
+*** SHOWDOWN ***
+l_animal shows [7d 8c] (Pair) [Qs Qh Js 9s 8c]
+mickey621381 shows [7h 8h] (Pair) [Qs Qh Js 9s 8h]
+*** SUMMARY ***
+mickey621381 wins main pot of 420
+l_animal wins main pot of 420
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3GNAC9N94REBSXJM1PKHN
+Date & Time: 2026-09-24 16:20:56 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 15/30
+Total Pot: 360
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (580) [SB]
+Seat 2: l_animal (530) [BB Hero]
+Seat 3: limps852 (390) [BTN]
+*** HOLE CARDS ***
+mickey621381: [7h Jc]
+l_animal: [2s 3s]
+*** PRE-FLOP ***
+16:20:56 - mickey621381: Posts SB 15
+16:20:56 - l_animal: Posts BB 30
+16:20:58 - limps852: Folds
+16:20:59 - mickey621381: Calls 15
+16:21:00 - l_animal: Checks
+*** FLOP *** [Kd Ts 7s]
+16:21:03 - mickey621381: Bets 30
+16:21:10 - l_animal: Calls 30
+*** TURN *** [Kd Ts 7s 3d]
+16:21:13 - mickey621381: Checks
+16:21:15 - l_animal: Checks
+*** RIVER *** [Kd Ts 7s 3d 3h]
+16:21:17 - mickey621381: Checks
+16:21:27 - l_animal: Bets 120
+16:21:28 - mickey621381: Calls 120
+*** SHOWDOWN ***
+mickey621381 shows [7h Jc] (Two Pair) [7s 7h 3h 3d Kd]
+l_animal shows [2s 3s] (Three of a Kind) [3s 3h 3d Kd Ts]
+*** SUMMARY ***
+l_animal wins main pot of 360
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3GG2PH477G45MEVT77E7D
+Date & Time: 2026-09-24 16:20:51 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 15/30
+Total Pot: 45
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (565) [BB]
+Seat 2: l_animal (530) [BTN Hero]
+Seat 3: limps852 (405) [SB]
+*** HOLE CARDS ***
+l_animal: [3c 6d]
+*** PRE-FLOP ***
+16:20:51 - limps852: Posts SB 15
+16:20:51 - mickey621381: Posts BB 30
+16:20:52 - l_animal: Folds
+16:20:53 - limps852: Folds
+*** SUMMARY ***
+mickey621381 wins main pot of 45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3G4XA8WWCCZQQMW76KKST
+Date & Time: 2026-09-24 16:20:39 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 15/30
+Total Pot: 120
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (565) [BTN]
+Seat 2: l_animal (500) [SB Hero]
+Seat 3: limps852 (435) [BB]
+*** HOLE CARDS ***
+l_animal: [Qs 8s]
+*** PRE-FLOP ***
+16:20:39 - l_animal: Posts SB 15
+16:20:39 - limps852: Posts BB 30
+16:20:42 - mickey621381: Folds
+16:20:47 - l_animal: Raises to 90
+16:20:48 - limps852: Folds
+*** SUMMARY ***
+l_animal wins main pot of 120
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3FWFHHF3A98E86JS6EQ7R
+Date & Time: 2026-09-24 16:20:31 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 15/30
+Total Pot: 565
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (535) [SB]
+Seat 2: l_animal (530) [BB Hero]
+Seat 3: limps852 (435) [BTN]
+*** HOLE CARDS ***
+l_animal: [Tc 8h]
+*** PRE-FLOP ***
+16:20:31 - mickey621381: Posts SB 15
+16:20:31 - l_animal: Posts BB 30
+16:20:32 - limps852: Folds
+16:20:34 - mickey621381: Raises to 535 and is all-in
+16:20:36 - l_animal: Folds
+*** SUMMARY ***
+mickey621381 wins main pot of 565
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3FGBM6QMTTM3CYHXJFVC3
+Date & Time: 2026-09-24 16:20:18 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 15/30
+Total Pot: 45
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (520) [BB]
+Seat 2: l_animal (530) [BTN Hero]
+Seat 3: limps852 (450) [SB]
+*** HOLE CARDS ***
+l_animal: [9h 3h]
+*** PRE-FLOP ***
+16:20:18 - limps852: Posts SB 15
+16:20:18 - mickey621381: Posts BB 30
+16:20:27 - l_animal: Folds
+16:20:27 - limps852: Folds
+*** SUMMARY ***
+mickey621381 wins main pot of 45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3F5M98RF9F3VHQZCCEMSH
+Date & Time: 2026-09-24 16:20:07 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 10/20
+Total Pot: 70
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (490) [BTN]
+Seat 2: l_animal (540) [SB Hero]
+Seat 3: limps852 (470) [BB]
+*** HOLE CARDS ***
+l_animal: [9d 7c]
+*** PRE-FLOP ***
+16:20:07 - l_animal: Posts SB 10
+16:20:07 - limps852: Posts BB 20
+16:20:10 - mickey621381: Calls 20
+16:20:10 - l_animal: Folds
+16:20:11 - limps852: Checks
+*** FLOP *** [Qc 3s 8s]
+16:20:14 - limps852: Checks
+16:20:15 - mickey621381: Bets 20
+16:20:15 - limps852: Folds
+*** SUMMARY ***
+mickey621381 wins main pot of 70
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3EV715J5Y621WC16SA1EX
+Date & Time: 2026-09-24 16:19:57 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 10/20
+Total Pot: 100
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (510) [SB]
+Seat 2: l_animal (520) [BB Hero]
+Seat 3: limps852 (470) [BTN]
+*** HOLE CARDS ***
+l_animal: [6c Ac]
+*** PRE-FLOP ***
+16:19:57 - mickey621381: Posts SB 10
+16:19:57 - l_animal: Posts BB 20
+16:19:58 - limps852: Folds
+16:19:59 - mickey621381: Calls 10
+16:20:02 - l_animal: Raises to 80
+16:20:04 - mickey621381: Folds
+*** SUMMARY ***
+l_animal wins main pot of 100
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3ENWMG30964HAPJX6YCX6
+Date & Time: 2026-09-24 16:19:51 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (500) [BB]
+Seat 2: l_animal (520) [BTN Hero]
+Seat 3: limps852 (480) [SB]
+*** HOLE CARDS ***
+l_animal: [8c 4h]
+*** PRE-FLOP ***
+16:19:51 - limps852: Posts SB 10
+16:19:51 - mickey621381: Posts BB 20
+16:19:53 - l_animal: Folds
+16:19:53 - limps852: Folds
+*** SUMMARY ***
+mickey621381 wins main pot of 30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A3CYFPZK2EY5PCCS6GVDSA
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3DK90VCPAJ1KN0DZXDHG3
+Date & Time: 2026-09-24 16:19:16 (UTC)
+Table ID: 01M3A3CYG13GQDB3F28D406056
+Blinds: 10/20
+Total Pot: 80
+Rake: 0
+*** PLAYERS ***
+Seat 1: mickey621381 (500) [BTN]
+Seat 2: l_animal (500) [SB Hero]
+Seat 3: limps852 (500) [BB]
+*** HOLE CARDS ***
+l_animal: [4h 2h]
+*** PRE-FLOP ***
+16:19:16 - l_animal: Posts SB 10
+16:19:16 - limps852: Posts BB 20
+16:19:19 - mickey621381: Folds
+16:19:33 - l_animal: Raises to 60
+16:19:48 - limps852: Sits out
+16:19:48 - limps852: Folds
+*** SUMMARY ***
+l_animal wins main pot of 80
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A39N29XFW57E5QY18G5MQM
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3B8CPZ8E6Y5ZZCKB16Z08
+Date & Time: 2026-09-24 16:17:59 (UTC)
+Table ID: 01M3A39N2M6GEG9C889VYBPDNA
+Blinds: 10/20
+Total Pot: 1470
+Rake: 0
+*** PLAYERS ***
+Seat 1: Fox22 (530) [SB]
+Seat 2: leighost (500) [BB]
+Seat 3: l_animal (470) [BTN Hero]
+*** HOLE CARDS ***
+Fox22: [Jc Ah]
+leighost: [Jh Js]
+l_animal: [7h 8c]
+*** PRE-FLOP ***
+16:17:59 - Fox22: Posts SB 10
+16:17:59 - leighost: Posts BB 20
+16:18:09 - l_animal: Raises to 60
+16:18:12 - Fox22: Raises to 530 and is all-in
+16:18:14 - leighost: Calls 480 and is all-in
+16:18:22 - l_animal: Calls 410 and is all-in
+*** FLOP *** [6c Kd 2c]
+*** TURN *** [6c Kd 2c 9h]
+*** RIVER *** [6c Kd 2c 9h 3h]
+*** SHOWDOWN ***
+Fox22 shows [Jc Ah] (High Card) [Ah Kd Jc 9h 6c]
+leighost shows [Jh Js] (Pair) [Js Jh Kd 9h 6c]
+l_animal shows [7h 8c] (High Card) [Kd 9h 8c 7h 6c]
+*** SUMMARY ***
+leighost wins main pot of 1410
+leighost wins 1st side pot of 60
+l_animal finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A39N29XFW57E5QY18G5MQM
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3B1JRHZ7YE7HFSA3SM0CE
+Date & Time: 2026-09-24 16:17:52 (UTC)
+Table ID: 01M3A39N2M6GEG9C889VYBPDNA
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: Fox22 (520) [BB]
+Seat 2: leighost (500) [BTN]
+Seat 3: l_animal (480) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [3d 4s]
+*** PRE-FLOP ***
+16:17:52 - l_animal: Posts SB 10
+16:17:52 - Fox22: Posts BB 20
+16:17:56 - leighost: Folds
+16:17:56 - l_animal: Folds
+*** SUMMARY ***
+Fox22 wins main pot of 30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A39N29XFW57E5QY18G5MQM
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3AGN3EAB8BXY22BZ8N16B
+Date & Time: 2026-09-24 16:17:35 (UTC)
+Table ID: 01M3A39N2M6GEG9C889VYBPDNA
+Blinds: 10/20
+Total Pot: 520
+Rake: 0
+*** PLAYERS ***
+Seat 1: Fox22 (490) [BTN]
+Seat 2: leighost (510) [SB]
+Seat 3: l_animal (500) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [4h Ts]
+*** PRE-FLOP ***
+16:17:35 - leighost: Posts SB 10
+16:17:35 - l_animal: Posts BB 20
+16:17:39 - Fox22: Raises to 490 and is all-in
+16:17:47 - leighost: Folds
+16:17:49 - l_animal: Folds
+*** SUMMARY ***
+Fox22 wins main pot of 520
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A39N29XFW57E5QY18G5MQM
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3A3A95A09KRAXTGCJK6Y6QH
+Date & Time: 2026-09-24 16:17:27 (UTC)
+Table ID: 01M3A39N2M6GEG9C889VYBPDNA
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: Fox22 (500) [SB]
+Seat 2: leighost (500) [BB]
+Seat 3: l_animal (500) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [2s 5h]
+*** PRE-FLOP ***
+16:17:27 - Fox22: Posts SB 10
+16:17:27 - leighost: Posts BB 20
+16:17:29 - l_animal: Folds
+16:17:32 - Fox22: Folds
+*** SUMMARY ***
+leighost wins main pot of 30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A337WMMSSMN305R541BGRT
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M3A387ZB48C0JAJXE310DXZ8
+Date & Time: 2026-09-24 16:16:20 (UTC)
+Table ID: 01M3A337WX9VV901VT2ZFH9B5P
+Blinds: 20/40
+Total Pot: 760
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1120) [BTN SB Hero]
+Seat 2: Latorossa (380) [BB]
+*** HOLE CARDS ***
+l_animal: [Kd 7c]
+Latorossa: [9h Jc]
+*** PRE-FLOP ***
+16:16:20 - l_animal: Posts SB 20
+16:16:20 - Latorossa: Posts BB 40
+16:16:23 - l_animal: Raises to 120
+16:16:29 - Latorossa: Raises to 380 and is all-in
+16:16:32 - l_animal: Calls 260
+*** FLOP *** [5c Qh Ac]
+*** TURN *** [5c Qh Ac 8c]
+*** RIVER *** [5c Qh Ac 8c 3s]
+*** SHOWDOWN ***
+Latorossa shows [9h Jc] (High Card) [Ac Qh Jc 9h 8c]
+l_animal shows [Kd 7c] (High Card) [Ac Kd Qh 8c 7c]
+*** SUMMARY ***
+l_animal wins main pot of 760
+l_animal finished 1st and wins 6.00 EUR
+Latorossa finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A337WMMSSMN305R541BGRT
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M3A382A55QXGTEX6W1RZ9E1Y
+Date & Time: 2026-09-24 16:16:15 (UTC)
+Table ID: 01M3A337WX9VV901VT2ZFH9B5P
+Blinds: 20/40
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1100) [BB Hero]
+Seat 2: Latorossa (400) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [2d 4d]
+*** PRE-FLOP ***
+16:16:15 - Latorossa: Posts SB 20
+16:16:15 - l_animal: Posts BB 40
+16:16:17 - Latorossa: Folds
+*** SUMMARY ***
+l_animal wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A337WMMSSMN305R541BGRT
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M3A373XGJY7WFV7A9W2HD518
+Date & Time: 2026-09-24 16:15:44 (UTC)
+Table ID: 01M3A337WX9VV901VT2ZFH9B5P
+Blinds: 15/30
+Total Pot: 400
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1190) [BTN SB Hero]
+Seat 2: Latorossa (310) [BB]
+*** HOLE CARDS ***
+l_animal: [7d Ks]
+*** PRE-FLOP ***
+16:15:44 - l_animal: Posts SB 15
+16:15:44 - Latorossa: Posts BB 30
+16:15:54 - l_animal: Raises to 90
+16:15:56 - Latorossa: Raises to 310 and is all-in
+16:16:11 - l_animal: Sits out
+16:16:11 - l_animal: Folds
+*** SUMMARY ***
+Latorossa wins main pot of 400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A337WMMSSMN305R541BGRT
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M3A36C1ZMB4EP09Q9H5VKCQG
+Date & Time: 2026-09-24 16:15:19 (UTC)
+Table ID: 01M3A337WX9VV901VT2ZFH9B5P
+Blinds: 15/30
+Total Pot: 310
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1250) [BB Hero]
+Seat 2: Latorossa (250) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [2h 5h]
+*** PRE-FLOP ***
+16:15:19 - Latorossa: Posts SB 15
+16:15:19 - l_animal: Posts BB 30
+16:15:21 - Latorossa: Raises to 60
+16:15:30 - l_animal: Calls 30
+*** FLOP *** [9d 8c 4d]
+16:15:37 - l_animal: Checks
+16:15:38 - Latorossa: Bets 190 and is all-in
+16:15:40 - l_animal: Folds
+*** SUMMARY ***
+Latorossa wins main pot of 310
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A337WMMSSMN305R541BGRT
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M3A35Y9SZC354QVX1CGJ2GA1
+Date & Time: 2026-09-24 16:15:05 (UTC)
+Table ID: 01M3A337WX9VV901VT2ZFH9B5P
+Blinds: 15/30
+Total Pot: 297
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1160) [BTN SB Hero]
+Seat 2: Latorossa (340) [BB]
+*** HOLE CARDS ***
+l_animal: [Tc Jh]
+*** PRE-FLOP ***
+16:15:05 - l_animal: Posts SB 15
+16:15:05 - Latorossa: Posts BB 30
+16:15:08 - l_animal: Raises to 90
+16:15:09 - Latorossa: Calls 60
+*** FLOP *** [6h 6c Ah]
+16:15:13 - Latorossa: Checks
+16:15:15 - l_animal: Bets 117
+16:15:16 - Latorossa: Folds
+*** SUMMARY ***
+l_animal wins main pot of 297
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A337WMMSSMN305R541BGRT
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M3A35HYEAC1X37JWQBK593ZR
+Date & Time: 2026-09-24 16:14:52 (UTC)
+Table ID: 01M3A337WX9VV901VT2ZFH9B5P
+Blinds: 10/20
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1180) [BB Hero]
+Seat 2: Latorossa (320) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [4s 3s]
+*** PRE-FLOP ***
+16:14:52 - Latorossa: Posts SB 10
+16:14:52 - l_animal: Posts BB 20
+16:14:54 - Latorossa: Calls 10
+16:14:56 - l_animal: Checks
+*** FLOP *** [6c Kh Qs]
+16:14:59 - l_animal: Checks
+16:15:00 - Latorossa: Bets 20
+16:15:02 - l_animal: Folds
+*** SUMMARY ***
+Latorossa wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A337WMMSSMN305R541BGRT
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M3A35CQ6XV4PXZG39227F1C9
+Date & Time: 2026-09-24 16:14:47 (UTC)
+Table ID: 01M3A337WX9VV901VT2ZFH9B5P
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1190) [BTN SB Hero]
+Seat 2: Latorossa (310) [BB]
+*** HOLE CARDS ***
+l_animal: [8c 6d]
+*** PRE-FLOP ***
+16:14:47 - l_animal: Posts SB 10
+16:14:47 - Latorossa: Posts BB 20
+16:14:49 - l_animal: Folds
+*** SUMMARY ***
+Latorossa wins main pot of 30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A337WMMSSMN305R541BGRT
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M3A350DW8VEG6TZP0WPR7Q51
+Date & Time: 2026-09-24 16:14:34 (UTC)
+Table ID: 01M3A337WX9VV901VT2ZFH9B5P
+Blinds: 10/20
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1210) [BB Hero]
+Seat 2: Latorossa (290) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [4h Tc]
+*** PRE-FLOP ***
+16:14:34 - Latorossa: Posts SB 10
+16:14:34 - l_animal: Posts BB 20
+16:14:37 - Latorossa: Calls 10
+16:14:39 - l_animal: Checks
+*** FLOP *** [6s Jd Kd]
+16:14:41 - l_animal: Checks
+16:14:43 - Latorossa: Bets 20
+16:14:44 - l_animal: Folds
+*** SUMMARY ***
+Latorossa wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A337WMMSSMN305R541BGRT
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M3A34V43EHHW4G4AED1FS13C
+Date & Time: 2026-09-24 16:14:29 (UTC)
+Table ID: 01M3A337WX9VV901VT2ZFH9B5P
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1220) [BTN SB Hero]
+Seat 2: Latorossa (280) [BB]
+*** HOLE CARDS ***
+l_animal: [9d 3s]
+*** PRE-FLOP ***
+16:14:29 - l_animal: Posts SB 10
+16:14:29 - Latorossa: Posts BB 20
+16:14:31 - l_animal: Folds
+*** SUMMARY ***
+Latorossa wins main pot of 30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A337WMMSSMN305R541BGRT
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M3A33Y92HH6VVFX4KVEDW6EV
+Date & Time: 2026-09-24 16:13:59 (UTC)
+Table ID: 01M3A337WX9VV901VT2ZFH9B5P
+Blinds: 10/20
+Total Pot: 1220
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [BB Hero]
+Seat 2: Latorossa (500) [BTN]
+Seat 3: memoo93 (500) [SB]
+*** HOLE CARDS ***
+l_animal: [Ac Td]
+memoo93: [5d Ad]
+*** PRE-FLOP ***
+16:13:59 - memoo93: Posts SB 10
+16:13:59 - l_animal: Posts BB 20
+16:14:01 - Latorossa: Raises to 40
+16:14:03 - memoo93: Raises to 60
+16:14:05 - l_animal: Raises to 220
+16:14:10 - Latorossa: Calls 180
+16:14:12 - memoo93: Raises to 500 and is all-in
+16:14:13 - l_animal: Calls 280 and is all-in
+16:14:17 - Latorossa: Folds
+*** FLOP *** [7d 3d 7c]
+*** TURN *** [7d 3d 7c 4s]
+*** RIVER *** [7d 3d 7c 4s Js]
+*** SHOWDOWN ***
+memoo93 shows [5d Ad] (Pair) [7d 7c Ad Js 5d]
+l_animal shows [Ac Td] (Pair) [7d 7c Ac Js Td]
+*** SUMMARY ***
+l_animal wins main pot of 1220
+memoo93 finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A300D73QQJ83NRY5C15CC1
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M3A31MKZWJEDWGHS8Y15JS69
+Date & Time: 2026-09-24 16:12:44 (UTC)
+Table ID: 01M3A300DJRE3NMEM749G0WJ12
+Blinds: 10/20
+Total Pot: 980
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (490) [BTN SB Hero]
+Seat 3: MoneyAce (1010) [BB]
+*** HOLE CARDS ***
+l_animal: [Ah 2h]
+MoneyAce: [7c 4s]
+*** PRE-FLOP ***
+16:12:44 - l_animal: Posts SB 10
+16:12:44 - MoneyAce: Posts BB 20
+16:12:46 - l_animal: Raises to 60
+16:12:49 - MoneyAce: Calls 40
+*** FLOP *** [5c 3d Qd]
+16:12:54 - MoneyAce: Checks
+16:12:56 - l_animal: Bets 78
+16:12:58 - MoneyAce: Calls 78
+*** TURN *** [5c 3d Qd 2d]
+16:13:01 - MoneyAce: Checks
+16:13:04 - l_animal: Bets 179
+16:13:06 - MoneyAce: Calls 179
+*** RIVER *** [5c 3d Qd 2d 6h]
+16:13:10 - MoneyAce: Bets 693 and is all-in
+16:13:12 - l_animal: Calls 173 and is all-in
+*** SHOWDOWN ***
+MoneyAce shows [7c 4s] (Straight) [7c 6h 5c 4s 3d]
+l_animal shows [Ah 2h] (Pair) [2h 2d Ah Qd 6h]
+*** SUMMARY ***
+MoneyAce wins main pot of 980
+MoneyAce finished 1st and wins 6.00 EUR
+l_animal finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3A300D73QQJ83NRY5C15CC1
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M3A30MTAGXMTFECQNWHRXRGK
+Date & Time: 2026-09-24 16:12:11 (UTC)
+Table ID: 01M3A300DJRE3NMEM749G0WJ12
+Blinds: 10/20
+Total Pot: 1010
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [SB Hero]
+Seat 2: Tuanaj (500) [BB]
+Seat 3: MoneyAce (500) [BTN]
+*** HOLE CARDS ***
+l_animal: [5s 9h]
+Tuanaj: [9c Qs]
+MoneyAce: [Ks 6h]
+*** PRE-FLOP ***
+16:12:11 - l_animal: Posts SB 10
+16:12:11 - Tuanaj: Posts BB 20
+16:12:15 - MoneyAce: Raises to 40
+16:12:15 - l_animal: Folds
+16:12:16 - Tuanaj: Calls 20
+*** FLOP *** [9s 4s 4h]
+16:12:19 - Tuanaj: Checks
+16:12:23 - MoneyAce: Checks
+*** TURN *** [9s 4s 4h 6s]
+16:12:26 - Tuanaj: Checks
+16:12:27 - MoneyAce: Bets 40
+16:12:29 - Tuanaj: Calls 40
+*** RIVER *** [9s 4s 4h 6s 2s]
+16:12:34 - Tuanaj: Bets 20
+16:12:36 - MoneyAce: Raises to 420 and is all-in
+16:12:37 - Tuanaj: Calls 400 and is all-in
+*** SHOWDOWN ***
+Tuanaj shows [9c Qs] (Flush) [Qs 9s 6s 4s 2s]
+MoneyAce shows [Ks 6h] (Flush) [Ks 9s 6s 4s 2s]
+*** SUMMARY ***
+MoneyAce wins main pot of 1010
+Tuanaj finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39S1T07EPPVRE6JP91QGZ99
+Date & Time: 2026-09-24 13:18:04 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 30
+Blinds: 150/300
+Total Pot: 46740
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (16622, €2.50 bounty) [BB]
+Seat 2: trom (43174, €9.12 bounty)
+Seat 3: SUNSHlNE (28878, €2.50 bounty)
+Seat 4: l_animal (23160, €3.00 bounty) [Hero]
+Seat 5: SouriSaw6 (37630, €2.50 bounty) [BTN]
+Seat 6: julian19 (25910, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [9d 9h]
+julian19: [Th 8c]
+*** PRE-FLOP ***
+13:18:04 - le glanne: Posts Ante 30
+13:18:04 - trom: Posts Ante 30
+13:18:04 - SUNSHlNE: Posts Ante 30
+13:18:04 - l_animal: Posts Ante 30
+13:18:04 - SouriSaw6: Posts Ante 30
+13:18:04 - julian19: Posts Ante 30
+13:18:04 - julian19: Posts SB 150
+13:18:04 - le glanne: Posts BB 300
+13:18:08 - trom: Folds
+13:18:21 - SUNSHlNE: Folds
+13:18:22 - l_animal: Raises to 600
+13:18:23 - SouriSaw6: Folds
+13:18:25 - julian19: Calls 450
+13:18:25 - le glanne: Folds
+*** FLOP *** [6h Tc Kd]
+13:18:28 - julian19: Checks
+13:18:34 - l_animal: Bets 587
+13:18:35 - julian19: Calls 587
+*** TURN *** [6h Tc Kd 8h]
+13:18:38 - julian19: Checks
+13:18:41 - l_animal: Bets 998
+13:18:43 - julian19: Raises to 5848
+13:18:48 - l_animal: Calls 4850
+*** RIVER *** [6h Tc Kd 8h 3s]
+13:18:51 - julian19: Bets 18845 and is all-in
+13:18:54 - l_animal: Calls 16095 and is all-in
+*** SHOWDOWN ***
+julian19 shows [Th 8c] (Two Pair) [Th Tc 8h 8c Kd]
+l_animal shows [9d 9h] (Pair) [9h 9d Kd Tc 8h]
+*** SUMMARY ***
+julian19 wins main pot of 46740
+l_animal finished 108th
+julian19 wins €0.60 for eliminating l_animal (x0.4), julian19 own bounty increases from €2.50 to €3.10
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39S0EZCYYM8FN07340V91WV
+Date & Time: 2026-09-24 13:17:20 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 25
+Blinds: 125/250
+Total Pot: 9035
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (16647, €2.50 bounty)
+Seat 2: trom (46099, €9.12 bounty)
+Seat 3: SUNSHlNE (28903, €2.50 bounty)
+Seat 4: l_animal (23935, €3.00 bounty) [BTN Hero]
+Seat 5: SouriSaw6 (33605, €2.50 bounty) [SB]
+Seat 6: julian19 (26185, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [5c 7c]
+*** PRE-FLOP ***
+13:17:20 - le glanne: Posts Ante 25
+13:17:20 - trom: Posts Ante 25
+13:17:20 - SUNSHlNE: Posts Ante 25
+13:17:20 - l_animal: Posts Ante 25
+13:17:20 - SouriSaw6: Posts Ante 25
+13:17:20 - julian19: Posts Ante 25
+13:17:20 - SouriSaw6: Posts SB 125
+13:17:20 - julian19: Posts BB 250
+13:17:22 - le glanne: Folds
+13:17:24 - trom: Calls 250
+13:17:28 - SUNSHlNE: Folds
+13:17:39 - julian19: Reconnected
+13:17:42 - l_animal: Raises to 750
+13:17:46 - SouriSaw6: Raises to 2900
+13:17:46 - julian19: Folds
+13:17:49 - trom: Calls 2650
+13:17:52 - l_animal: Folds
+*** FLOP *** [Kc Qc 6c]
+13:17:55 - SouriSaw6: Checks
+13:17:56 - trom: Checks
+*** TURN *** [Kc Qc 6c 3c]
+13:17:59 - SouriSaw6: Bets 2085
+13:18:00 - trom: Folds
+*** SUMMARY ***
+SouriSaw6 wins main pot of 9035
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39RZX54PCMZ6E8Y163B1RB8
+Date & Time: 2026-09-24 13:17:01 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 25
+Blinds: 125/250
+Total Pot: 1150
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (16672, €2.50 bounty)
+Seat 2: trom (46124, €9.12 bounty)
+Seat 3: SUNSHlNE (28928, €2.50 bounty) [BTN]
+Seat 4: l_animal (23560, €3.00 bounty) [SB Hero]
+Seat 5: SouriSaw6 (33880, €2.50 bounty) [BB]
+Seat 6: julian19 (26210, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Ad 6c]
+*** PRE-FLOP ***
+13:17:01 - le glanne: Posts Ante 25
+13:17:01 - trom: Posts Ante 25
+13:17:01 - SUNSHlNE: Posts Ante 25
+13:17:01 - l_animal: Posts Ante 25
+13:17:01 - SouriSaw6: Posts Ante 25
+13:17:01 - julian19: Posts Ante 25
+13:17:01 - l_animal: Posts SB 125
+13:17:01 - SouriSaw6: Posts BB 250
+13:17:03 - julian19: Folds
+13:17:05 - le glanne: Folds
+13:17:05 - trom: Folds
+13:17:08 - SUNSHlNE: Folds
+13:17:14 - l_animal: Raises to 750
+13:17:16 - SouriSaw6: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1150
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39RYJYC2PJ78KWJ6FSV6B32
+Date & Time: 2026-09-24 13:16:18 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 25
+Blinds: 125/250
+Total Pot: 1800
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (16697, €2.50 bounty)
+Seat 2: trom (46149, €9.12 bounty) [BTN]
+Seat 3: SUNSHlNE (29203, €2.50 bounty) [SB]
+Seat 4: l_animal (23835, €3.00 bounty) [BB Hero]
+Seat 5: SouriSaw6 (33905, €2.50 bounty)
+Seat 6: julian19 (25585, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7h 2c]
+*** PRE-FLOP ***
+13:16:18 - le glanne: Posts Ante 25
+13:16:18 - trom: Posts Ante 25
+13:16:18 - SUNSHlNE: Posts Ante 25
+13:16:18 - l_animal: Posts Ante 25
+13:16:18 - SouriSaw6: Posts Ante 25
+13:16:18 - julian19: Posts Ante 25
+13:16:18 - SUNSHlNE: Posts SB 125
+13:16:18 - l_animal: Posts BB 250
+13:16:20 - SouriSaw6: Folds
+13:16:23 - julian19: Calls 250
+13:16:25 - le glanne: Folds
+13:16:25 - trom: Folds
+13:16:29 - SUNSHlNE: Calls 125
+13:16:29 - l_animal: Checks
+*** FLOP *** [Ks 6s 3c]
+13:16:45 - SUNSHlNE: Checks
+13:16:45 - l_animal: Checks
+13:16:49 - julian19: Bets 900
+13:16:58 - SUNSHlNE: Folds
+13:16:58 - l_animal: Folds
+*** SUMMARY ***
+julian19 wins main pot of 1800
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39RX5TZEVSM4WQQ3YKECW0X
+Date & Time: 2026-09-24 13:15:32 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 25
+Blinds: 125/250
+Total Pot: 5197
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (17472, €2.50 bounty) [BTN]
+Seat 2: trom (43774, €9.12 bounty) [SB]
+Seat 3: SUNSHlNE (29978, €2.50 bounty) [BB]
+Seat 4: l_animal (24610, €3.00 bounty) [Hero]
+Seat 5: SouriSaw6 (33930, €2.50 bounty)
+Seat 6: julian19 (25610, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Kd Jh]
+*** PRE-FLOP ***
+13:15:32 - le glanne: Posts Ante 25
+13:15:32 - trom: Posts Ante 25
+13:15:32 - SUNSHlNE: Posts Ante 25
+13:15:32 - l_animal: Posts Ante 25
+13:15:32 - SouriSaw6: Posts Ante 25
+13:15:32 - julian19: Posts Ante 25
+13:15:32 - trom: Posts SB 125
+13:15:32 - SUNSHlNE: Posts BB 250
+13:15:42 - l_animal: Raises to 750
+13:15:50 - SouriSaw6: Folds
+13:15:50 - julian19: Folds
+13:15:59 - le glanne: Calls 750
+13:16:01 - trom: Calls 625
+13:16:03 - SUNSHlNE: Calls 500
+*** FLOP *** [4d Qs 2c]
+13:16:07 - trom: Bets 2047
+13:16:12 - SUNSHlNE: Folds
+13:16:15 - l_animal: Folds
+13:16:15 - le glanne: Folds
+*** SUMMARY ***
+trom wins main pot of 5197
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39RWAMX1HCWVDQAM339M2A3
+Date & Time: 2026-09-24 13:15:04 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 25
+Blinds: 125/250
+Total Pot: 25610
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (17622, €2.50 bounty) [SB]
+Seat 2: trom (44049, €9.12 bounty) [BB]
+Seat 3: SUNSHlNE (30003, €2.50 bounty)
+Seat 4: l_animal (24635, €3.00 bounty) [Hero]
+Seat 5: SouriSaw6 (33955, €2.50 bounty)
+Seat 6: julian19 (25110, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Jd 4h]
+*** PRE-FLOP ***
+13:15:04 - le glanne: Posts Ante 25
+13:15:04 - trom: Posts Ante 25
+13:15:04 - SUNSHlNE: Posts Ante 25
+13:15:04 - l_animal: Posts Ante 25
+13:15:04 - SouriSaw6: Posts Ante 25
+13:15:04 - julian19: Posts Ante 25
+13:15:04 - le glanne: Posts SB 125
+13:15:04 - trom: Posts BB 250
+13:15:18 - SUNSHlNE: Folds
+13:15:18 - l_animal: Folds
+13:15:20 - SouriSaw6: Folds
+13:15:26 - julian19: Raises to 25085 and is all-in
+13:15:29 - le glanne: Folds
+13:15:29 - trom: Folds
+*** SUMMARY ***
+julian19 wins main pot of 25610
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39RTZHKGP3S7XKFNK0Z3TBV
+Date & Time: 2026-09-24 13:14:20 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 25
+Blinds: 125/250
+Total Pot: 9025
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (18897, €2.50 bounty) [BB]
+Seat 2: trom (40174, €9.12 bounty)
+Seat 3: SUNSHlNE (30028, €2.50 bounty)
+Seat 4: l_animal (24660, €3.00 bounty) [Hero]
+Seat 5: SouriSaw6 (35230, €2.50 bounty) [BTN]
+Seat 6: julian19 (26385, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [6h 5c]
+*** PRE-FLOP ***
+13:14:20 - le glanne: Posts Ante 25
+13:14:20 - trom: Posts Ante 25
+13:14:20 - SUNSHlNE: Posts Ante 25
+13:14:20 - l_animal: Posts Ante 25
+13:14:20 - SouriSaw6: Posts Ante 25
+13:14:20 - julian19: Posts Ante 25
+13:14:20 - julian19: Posts SB 125
+13:14:20 - le glanne: Posts BB 250
+13:14:22 - trom: Calls 250
+13:14:25 - SUNSHlNE: Folds
+13:14:34 - l_animal: Folds
+13:14:37 - SouriSaw6: Raises to 1250
+13:14:38 - julian19: Calls 1125
+13:14:42 - le glanne: Calls 1000
+13:14:43 - trom: Calls 1000
+*** FLOP *** [8c 7s 5s]
+13:14:46 - julian19: Checks
+13:14:50 - le glanne: Checks
+13:14:54 - trom: Bets 3875
+13:14:57 - SouriSaw6: Folds
+13:14:57 - julian19: Folds
+13:15:01 - le glanne: Folds
+*** SUMMARY ***
+trom wins main pot of 9025
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39RSKAC3TKK5V5MBR46EVHQ
+Date & Time: 2026-09-24 13:13:35 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 25
+Blinds: 125/250
+Total Pot: 26385
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (18922, €2.50 bounty)
+Seat 2: trom (40199, €9.12 bounty)
+Seat 3: SUNSHlNE (30053, €2.50 bounty)
+Seat 4: l_animal (37740, €3.00 bounty) [BTN Hero]
+Seat 5: SouriSaw6 (35380, €2.50 bounty) [SB]
+Seat 6: julian19 (13080, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Jd Jh]
+julian19: [9d Ts]
+*** PRE-FLOP ***
+13:13:35 - le glanne: Posts Ante 25
+13:13:35 - trom: Posts Ante 25
+13:13:35 - SUNSHlNE: Posts Ante 25
+13:13:35 - l_animal: Posts Ante 25
+13:13:35 - SouriSaw6: Posts Ante 25
+13:13:35 - julian19: Posts Ante 25
+13:13:35 - SouriSaw6: Posts SB 125
+13:13:35 - julian19: Posts BB 250
+13:13:44 - le glanne: Folds
+13:13:44 - trom: Folds
+13:13:56 - SUNSHlNE: Folds
+13:14:02 - l_animal: Raises to 750
+13:14:04 - SouriSaw6: Folds
+13:14:06 - julian19: Raises to 13055 and is all-in
+13:14:08 - l_animal: Calls 12305
+*** FLOP *** [4d 9c Td]
+*** TURN *** [4d 9c Td 2s]
+*** RIVER *** [4d 9c Td 2s Qs]
+*** SHOWDOWN ***
+julian19 shows [9d Ts] (Two Pair) [Ts Td 9d 9c Qs]
+l_animal shows [Jd Jh] (Pair) [Jh Jd Qs Td 9c]
+*** SUMMARY ***
+julian19 wins main pot of 26385
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39RQCHSTRQFS366BE76GH92
+Date & Time: 2026-09-24 13:12:22 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 25
+Blinds: 125/250
+Total Pot: 37740
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (19822, €2.50 bounty)
+Seat 2: trom (40224, €9.12 bounty)
+Seat 3: SUNSHlNE (30078, €2.50 bounty) [BTN]
+Seat 4: l_animal (32758, €3.00 bounty) [SB Hero]
+Seat 5: SouriSaw6 (35655, €2.50 bounty) [BB]
+Seat 6: julian19 (16837, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Td Ks]
+*** PRE-FLOP ***
+13:12:22 - le glanne: Posts Ante 25
+13:12:22 - trom: Posts Ante 25
+13:12:22 - SUNSHlNE: Posts Ante 25
+13:12:22 - l_animal: Posts Ante 25
+13:12:22 - SouriSaw6: Posts Ante 25
+13:12:22 - julian19: Posts Ante 25
+13:12:22 - l_animal: Posts SB 125
+13:12:22 - SouriSaw6: Posts BB 250
+13:12:32 - julian19: Calls 250
+13:12:37 - le glanne: Raises to 875
+13:12:37 - trom: Folds
+13:12:40 - SUNSHlNE: Folds
+13:12:51 - l_animal: Calls 750
+13:12:52 - SouriSaw6: Folds
+13:13:00 - julian19: Calls 625
+*** FLOP *** [2h Tc 5d]
+13:13:07 - l_animal: Bets 1058
+13:13:09 - julian19: Calls 1058
+13:13:11 - le glanne: Folds
+*** TURN *** [2h Tc 5d 4d]
+13:13:16 - l_animal: Bets 1799
+13:13:18 - julian19: Calls 1799
+*** RIVER *** [2h Tc 5d 4d 6h]
+13:13:30 - l_animal: Bets 29001 and is all-in
+13:13:31 - julian19: Folds
+*** SUMMARY ***
+l_animal wins main pot of 37740
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39RMZQ58JC0KC02ZTR47R1E
+Date & Time: 2026-09-24 13:11:04 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 25
+Blinds: 125/250
+Total Pot: 8249
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (19847, €2.50 bounty)
+Seat 2: trom (34658, €9.12 bounty) [BTN]
+Seat 3: SUNSHlNE (30228, €2.50 bounty) [SB]
+Seat 4: l_animal (35441, €3.00 bounty) [BB Hero]
+Seat 5: SouriSaw6 (35680, €2.50 bounty)
+Seat 6: julian19 (19520, €2.50 bounty)
+*** HOLE CARDS ***
+trom: [6c 6d]
+l_animal: [9h 7h]
+julian19: [Jd 9s]
+*** PRE-FLOP ***
+13:11:04 - le glanne: Posts Ante 25
+13:11:04 - trom: Posts Ante 25
+13:11:04 - SUNSHlNE: Posts Ante 25
+13:11:04 - l_animal: Posts Ante 25
+13:11:04 - SouriSaw6: Posts Ante 25
+13:11:04 - julian19: Posts Ante 25
+13:11:04 - SUNSHlNE: Posts SB 125
+13:11:04 - l_animal: Posts BB 250
+13:11:10 - SouriSaw6: Folds
+13:11:16 - julian19: Calls 250
+13:11:19 - le glanne: Folds
+13:11:20 - trom: Calls 250
+13:11:25 - SUNSHlNE: Folds
+13:11:28 - l_animal: Raises to 1250
+13:11:34 - julian19: Calls 1000
+13:11:35 - trom: Calls 1000
+*** FLOP *** [Qd 9d Kc]
+13:11:45 - l_animal: Checks
+13:11:48 - julian19: Checks
+13:11:49 - trom: Checks
+*** TURN *** [Qd 9d Kc Jh]
+13:11:56 - le glanne: Reconnected
+13:12:00 - l_animal: Checks
+13:12:01 - julian19: Checks
+13:12:03 - trom: Checks
+*** RIVER *** [Qd 9d Kc Jh 6h]
+13:12:10 - l_animal: Bets 1408
+13:12:13 - julian19: Calls 1408
+13:12:16 - trom: Calls 1408
+*** SHOWDOWN ***
+l_animal shows [9h 7h] (Pair) [9h 9d Kc Qd Jh]
+julian19 shows [Jd 9s] (Two Pair) [Jh Jd 9s 9d Kc]
+trom shows [6c 6d] (Three of a Kind) [6h 6d 6c Kc Qd]
+*** SUMMARY ***
+trom wins main pot of 8249
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39RJYBPC9J03WNT7G00N1XD
+Date & Time: 2026-09-24 13:09:57 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 20
+Blinds: 100/200
+Total Pot: 3120
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (19867, €2.50 bounty) [BTN]
+Seat 2: trom (33838, €9.12 bounty) [SB]
+Seat 3: SUNSHlNE (30968, €2.50 bounty) [BB]
+Seat 4: l_animal (35461, €3.00 bounty) [Hero]
+Seat 5: SouriSaw6 (35700, €2.50 bounty)
+Seat 6: julian19 (19540, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [9d 5h]
+*** PRE-FLOP ***
+13:09:57 - le glanne: Posts Ante 20
+13:09:57 - trom: Posts Ante 20
+13:09:57 - SUNSHlNE: Posts Ante 20
+13:09:57 - l_animal: Posts Ante 20
+13:09:57 - SouriSaw6: Posts Ante 20
+13:09:57 - julian19: Posts Ante 20
+13:09:57 - trom: Posts SB 100
+13:09:57 - SUNSHlNE: Posts BB 200
+13:10:01 - l_animal: Folds
+13:10:07 - SouriSaw6: Folds
+13:10:14 - julian19: Folds
+13:10:19 - le glanne: Folds
+13:10:20 - trom: Calls 100
+13:10:26 - SUNSHlNE: Checks
+*** FLOP *** [Qs 9c Th]
+13:10:30 - trom: Checks
+13:10:36 - SUNSHlNE: Checks
+*** TURN *** [Qs 9c Th 8d]
+13:10:41 - trom: Bets 520
+13:10:52 - SUNSHlNE: Calls 520
+*** RIVER *** [Qs 9c Th 8d 8s]
+13:10:55 - trom: Bets 1560
+13:11:00 - SUNSHlNE: Folds
+*** SUMMARY ***
+trom wins main pot of 3120
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39RHHWDSC9A4QYNTF32K71A
+Date & Time: 2026-09-24 13:09:11 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 20
+Blinds: 100/200
+Total Pot: 1782
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (19167, €2.50 bounty) [SB]
+Seat 2: trom (34458, €9.12 bounty) [BB]
+Seat 3: SUNSHlNE (30988, €2.50 bounty)
+Seat 4: l_animal (35481, €3.00 bounty) [Hero]
+Seat 5: SouriSaw6 (35720, €2.50 bounty)
+Seat 6: julian19 (19560, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [5d 6c]
+*** PRE-FLOP ***
+13:09:11 - le glanne: Posts Ante 20
+13:09:11 - trom: Posts Ante 20
+13:09:11 - SUNSHlNE: Posts Ante 20
+13:09:11 - l_animal: Posts Ante 20
+13:09:11 - SouriSaw6: Posts Ante 20
+13:09:11 - julian19: Posts Ante 20
+13:09:11 - le glanne: Posts SB 100
+13:09:11 - trom: Posts BB 200
+13:09:21 - SUNSHlNE: Folds
+13:09:23 - l_animal: Folds
+13:09:29 - SouriSaw6: Folds
+13:09:41 - julian19: Folds
+13:09:43 - le glanne: Raises to 600
+13:09:44 - trom: Calls 400
+*** FLOP *** [Ah 3c 4s]
+13:09:51 - le glanne: Bets 462
+13:09:53 - trom: Folds
+*** SUMMARY ***
+le glanne wins main pot of 1782
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39RFPXTP7D742TMQV9AW1VG
+Date & Time: 2026-09-24 13:08:11 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 20
+Blinds: 100/200
+Total Pot: 5674
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (20725, €2.50 bounty) [BB]
+Seat 2: trom (34678, €9.12 bounty)
+Seat 3: SUNSHlNE (31008, €2.50 bounty)
+Seat 4: l_animal (33443, €3.00 bounty) [Hero]
+Seat 5: SouriSaw6 (35740, €2.50 bounty) [BTN]
+Seat 6: julian19 (19780, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Jh 6c]
+*** PRE-FLOP ***
+13:08:11 - le glanne: Posts Ante 20
+13:08:11 - trom: Posts Ante 20
+13:08:11 - SUNSHlNE: Posts Ante 20
+13:08:11 - l_animal: Posts Ante 20
+13:08:11 - SouriSaw6: Posts Ante 20
+13:08:11 - julian19: Posts Ante 20
+13:08:11 - julian19: Posts SB 100
+13:08:11 - le glanne: Posts BB 200
+13:08:13 - trom: Calls 200
+13:08:30 - SUNSHlNE: Folds
+13:08:31 - l_animal: Calls 200
+13:08:31 - SouriSaw6: Folds
+13:08:32 - julian19: Calls 100
+13:08:32 - le glanne: Checks
+*** FLOP *** [6s 3h 8h]
+13:08:36 - julian19: Checks
+13:08:43 - le glanne: Checks
+13:08:44 - trom: Checks
+13:08:48 - l_animal: Checks
+*** TURN *** [6s 3h 8h 5c]
+13:08:54 - julian19: Checks
+13:08:57 - le glanne: Bets 598
+13:08:58 - trom: Folds
+13:09:00 - l_animal: Calls 598
+13:09:00 - julian19: Folds
+*** RIVER *** [6s 3h 8h 5c 8c]
+13:09:04 - le glanne: Bets 740
+13:09:06 - l_animal: Raises to 2818
+13:09:08 - le glanne: Folds
+*** SUMMARY ***
+l_animal wins main pot of 5674
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39RDTMCWQ0JP70C5A4WHQHP
+Date & Time: 2026-09-24 13:07:09 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 20
+Blinds: 100/200
+Total Pot: 2420
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (21245, €2.50 bounty)
+Seat 2: trom (34698, €9.12 bounty)
+Seat 3: SUNSHlNE (31028, €2.50 bounty)
+Seat 4: l_animal (32543, €3.00 bounty) [BTN Hero]
+Seat 5: SouriSaw6 (35860, €2.50 bounty) [SB]
+Seat 6: julian19 (20000, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Jh 8d]
+*** PRE-FLOP ***
+13:07:09 - le glanne: Posts Ante 20
+13:07:09 - trom: Posts Ante 20
+13:07:09 - SUNSHlNE: Posts Ante 20
+13:07:09 - l_animal: Posts Ante 20
+13:07:09 - SouriSaw6: Posts Ante 20
+13:07:09 - julian19: Posts Ante 20
+13:07:09 - SouriSaw6: Posts SB 100
+13:07:09 - julian19: Posts BB 200
+13:07:26 - le glanne: Raises to 500
+13:07:26 - trom: Folds
+13:07:28 - SUNSHlNE: Folds
+13:07:41 - l_animal: Raises to 1500
+13:07:52 - SouriSaw6: Folds
+13:07:56 - julian19: Folds
+13:08:07 - le glanne: Folds
+*** SUMMARY ***
+l_animal wins main pot of 2420
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39RC8826G4S7B0WZYBZT2B7
+Date & Time: 2026-09-24 13:06:17 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 20
+Blinds: 100/200
+Total Pot: 3670
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (19280, €2.50 bounty)
+Seat 2: trom (34718, €9.12 bounty)
+Seat 3: SUNSHlNE (31048, €2.50 bounty) [BTN]
+Seat 4: l_animal (34248, €3.00 bounty) [SB Hero]
+Seat 5: SouriSaw6 (36080, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+le glanne: [6c Ac]
+l_animal: [Kc 4c]
+*** PRE-FLOP ***
+13:06:17 - le glanne: Posts Ante 20
+13:06:17 - trom: Posts Ante 20
+13:06:17 - SUNSHlNE: Posts Ante 20
+13:06:17 - l_animal: Posts Ante 20
+13:06:17 - SouriSaw6: Posts Ante 20
+13:06:17 - l_animal: Posts SB 100
+13:06:17 - SouriSaw6: Posts BB 200
+13:06:20 - le glanne: Raises to 400
+13:06:21 - trom: Folds
+13:06:36 - SUNSHlNE: Folds
+13:06:38 - l_animal: Calls 300
+13:06:40 - SouriSaw6: Folds
+*** FLOP *** [As Js Jc]
+13:06:47 - l_animal: Checks
+13:06:50 - le glanne: Bets 385
+13:06:51 - l_animal: Calls 385
+*** TURN *** [As Js Jc 4d]
+13:06:54 - l_animal: Checks
+13:06:58 - le glanne: Bets 900
+13:06:59 - l_animal: Calls 900
+*** RIVER *** [As Js Jc 4d Qd]
+13:07:02 - l_animal: Checks
+13:07:03 - le glanne: Checks
+*** SHOWDOWN ***
+l_animal shows [Kc 4c] (Two Pair) [Js Jc 4d 4c As]
+le glanne shows [6c Ac] (Two Pair) [As Ac Js Jc Qd]
+*** SUMMARY ***
+le glanne wins main pot of 3670
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39RBS1FF9EQTRV9WJ3H83VW
+Date & Time: 2026-09-24 13:06:02 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 20
+Blinds: 100/200
+Total Pot: 1200
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (19300, €2.50 bounty)
+Seat 2: trom (34338, €9.12 bounty) [BTN]
+Seat 3: SUNSHlNE (31168, €2.50 bounty) [SB]
+Seat 4: l_animal (34468, €3.00 bounty) [BB Hero]
+Seat 5: SouriSaw6 (36100, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Jc 2d]
+*** PRE-FLOP ***
+13:06:02 - le glanne: Posts Ante 20
+13:06:02 - trom: Posts Ante 20
+13:06:02 - SUNSHlNE: Posts Ante 20
+13:06:02 - l_animal: Posts Ante 20
+13:06:02 - SouriSaw6: Posts Ante 20
+13:06:02 - SUNSHlNE: Posts SB 100
+13:06:02 - l_animal: Posts BB 200
+13:06:05 - SouriSaw6: Folds
+13:06:06 - le glanne: Folds
+13:06:08 - trom: Raises to 800
+13:06:14 - SUNSHlNE: Folds
+13:06:14 - l_animal: Folds
+*** SUMMARY ***
+trom wins main pot of 1200
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39RAVGS00GA5M0X96JTMDGS
+Date & Time: 2026-09-24 13:05:32 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 20
+Blinds: 100/200
+Total Pot: 36100
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (19320, €2.50 bounty) [BTN]
+Seat 2: trom (51958, €9.12 bounty) [SB]
+Seat 3: SUNSHlNE (31388, €2.50 bounty) [BB]
+Seat 4: l_animal (35088, €3.00 bounty) [Hero]
+Seat 5: SouriSaw6 (17620, €2.50 bounty)
+*** HOLE CARDS ***
+trom: [Qc As]
+l_animal: [Qd Jh]
+SouriSaw6: [8s 8d]
+*** PRE-FLOP ***
+13:05:32 - le glanne: Posts Ante 20
+13:05:32 - trom: Posts Ante 20
+13:05:32 - SUNSHlNE: Posts Ante 20
+13:05:32 - l_animal: Posts Ante 20
+13:05:32 - SouriSaw6: Posts Ante 20
+13:05:32 - trom: Posts SB 100
+13:05:32 - SUNSHlNE: Posts BB 200
+13:05:35 - l_animal: Raises to 600
+13:05:37 - SouriSaw6: Calls 600
+13:05:39 - le glanne: Folds
+13:05:41 - trom: Raises to 51938 and is all-in
+13:05:43 - SUNSHlNE: Folds
+13:05:45 - l_animal: Folds
+13:05:50 - SouriSaw6: Calls 17000 and is all-in
+*** FLOP *** [2d 2c 6d]
+*** TURN *** [2d 2c 6d Kc]
+*** RIVER *** [2d 2c 6d Kc Ks]
+*** SHOWDOWN ***
+trom shows [Qc As] (Two Pair) [Ks Kc 2d 2c As]
+SouriSaw6 shows [8s 8d] (Two Pair) [Ks Kc 8s 8d 6d]
+*** SUMMARY ***
+SouriSaw6 wins main pot of 36100
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39R9H20GHJM9SQ5XHPPZ1SF
+Date & Time: 2026-09-24 13:04:48 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 20
+Blinds: 100/200
+Total Pot: 6480
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (19440, €2.50 bounty) [SB]
+Seat 2: trom (52178, €9.12 bounty) [BB]
+Seat 3: SUNSHlNE (31808, €2.50 bounty)
+Seat 4: l_animal (32308, €3.00 bounty) [Hero]
+Seat 5: SouriSaw6 (19640, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [9c Kd]
+*** PRE-FLOP ***
+13:04:48 - le glanne: Posts Ante 20
+13:04:48 - trom: Posts Ante 20
+13:04:48 - SUNSHlNE: Posts Ante 20
+13:04:48 - l_animal: Posts Ante 20
+13:04:48 - SouriSaw6: Posts Ante 20
+13:04:48 - le glanne: Posts SB 100
+13:04:48 - trom: Posts BB 200
+13:04:57 - SUNSHlNE: Raises to 400
+13:05:01 - l_animal: Calls 400
+13:05:11 - SouriSaw6: Raises to 2000
+13:05:13 - le glanne: Folds
+13:05:15 - trom: Folds
+13:05:17 - SUNSHlNE: Folds
+13:05:19 - l_animal: Calls 1600
+*** FLOP *** [Js 8s Jh]
+13:05:23 - l_animal: Bets 1680
+13:05:28 - SouriSaw6: Folds
+*** SUMMARY ***
+l_animal wins main pot of 6480
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39R83ZKM9KXCV6BTKT6CW2K
+Date & Time: 2026-09-24 13:04:02 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 20
+Blinds: 100/200
+Total Pot: 1890
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (20060, €2.50 bounty) [BB]
+Seat 2: trom (52198, €9.12 bounty)
+Seat 3: SUNSHlNE (31828, €2.50 bounty)
+Seat 4: l_animal (31528, €3.00 bounty) [BTN Hero]
+Seat 5: SouriSaw6 (19760, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Tc Td]
+*** PRE-FLOP ***
+13:04:02 - le glanne: Posts Ante 20
+13:04:02 - trom: Posts Ante 20
+13:04:02 - SUNSHlNE: Posts Ante 20
+13:04:02 - l_animal: Posts Ante 20
+13:04:02 - SouriSaw6: Posts Ante 20
+13:04:02 - SouriSaw6: Posts SB 100
+13:04:02 - le glanne: Posts BB 200
+13:04:04 - trom: Folds
+13:04:17 - SUNSHlNE: Folds
+13:04:19 - l_animal: Raises to 600
+13:04:21 - SouriSaw6: Folds
+13:04:23 - le glanne: Calls 400
+*** FLOP *** [6d Th 3s]
+13:04:37 - le glanne: Checks
+13:04:41 - l_animal: Bets 490
+13:04:45 - le glanne: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1890
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39R7604X5QTY7XDB3CP0NB7
+Date & Time: 2026-09-24 13:03:31 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 20
+Blinds: 100/200
+Total Pot: 1400
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (20080, €2.50 bounty)
+Seat 2: trom (52418, €9.12 bounty)
+Seat 3: SUNSHlNE (31248, €2.50 bounty) [BTN]
+Seat 4: l_animal (31648, €3.00 bounty) [SB Hero]
+Seat 5: SouriSaw6 (19980, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Th 2h]
+*** PRE-FLOP ***
+13:03:31 - le glanne: Posts Ante 20
+13:03:31 - trom: Posts Ante 20
+13:03:31 - SUNSHlNE: Posts Ante 20
+13:03:31 - l_animal: Posts Ante 20
+13:03:31 - SouriSaw6: Posts Ante 20
+13:03:31 - l_animal: Posts SB 100
+13:03:31 - SouriSaw6: Posts BB 200
+13:03:33 - le glanne: Folds
+13:03:34 - trom: Calls 200
+13:03:55 - SUNSHlNE: Raises to 800
+13:03:55 - l_animal: Folds
+13:03:58 - SouriSaw6: Folds
+13:03:59 - trom: Folds
+*** SUMMARY ***
+SUNSHlNE wins main pot of 1400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39R5X0KNGDTP18X102CM1JN
+Date & Time: 2026-09-24 13:02:49 (UTC)
+Table ID: 01M39R00FFXKEPFQ6X8P2E3RF2
+Ante: 20
+Blinds: 100/200
+Total Pot: 2970
+Rake: 0
+*** PLAYERS ***
+Seat 1: le glanne (20100, €2.50 bounty)
+Seat 2: trom (51438, €9.12 bounty) [BTN]
+Seat 3: SUNSHlNE (31368, €2.50 bounty) [SB]
+Seat 4: l_animal (32468, €3.00 bounty) [BB Hero]
+Seat 5: SouriSaw6 (20000, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [3s Ah]
+*** PRE-FLOP ***
+13:02:49 - le glanne: Posts Ante 20
+13:02:49 - trom: Posts Ante 20
+13:02:49 - SUNSHlNE: Posts Ante 20
+13:02:49 - l_animal: Posts Ante 20
+13:02:49 - SouriSaw6: Posts Ante 20
+13:02:49 - SUNSHlNE: Posts SB 100
+13:02:49 - l_animal: Posts BB 200
+13:02:53 - SouriSaw6: Folds
+13:02:59 - le glanne: Folds
+13:03:00 - trom: Raises to 800
+13:03:05 - SUNSHlNE: Folds
+13:03:12 - l_animal: Calls 600
+*** FLOP *** [Jh 7d 7h]
+13:03:19 - l_animal: Checks
+13:03:21 - trom: Bets 1170
+13:03:28 - l_animal: Folds
+*** SUMMARY ***
+trom wins main pot of 2970
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39R2HS38P34FDC8064802CA
+Date & Time: 2026-09-24 13:01:00 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 19860
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (18812, €2.50 bounty)
+Seat 2: Sheliak (61450, €3.75 bounty)
+Seat 3: Mlle-Spin (7535, €2.50 bounty)
+Seat 4: l_animal (33088, €3.00 bounty) [BTN Hero]
+Seat 5: matteohenry (19767, €2.50 bounty) [SB]
+Seat 6: LeVustre (19060, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Jc 3h]
+*** PRE-FLOP ***
+13:01:00 - Mylfshake: Posts Ante 20
+13:01:00 - Sheliak: Posts Ante 20
+13:01:00 - Mlle-Spin: Posts Ante 20
+13:01:00 - l_animal: Posts Ante 20
+13:01:00 - matteohenry: Posts Ante 20
+13:01:00 - LeVustre: Posts Ante 20
+13:01:00 - matteohenry: Posts SB 100
+13:01:00 - LeVustre: Posts BB 200
+13:01:03 - Mylfshake: Folds
+13:01:07 - Sheliak: Folds
+13:01:11 - matteohenry: Reconnected
+13:01:13 - Mlle-Spin: Folds
+13:01:17 - l_animal: Raises to 600
+13:01:17 - matteohenry: Folds
+13:01:19 - LeVustre: Raises to 19040 and is all-in
+13:01:23 - l_animal: Folds
+*** SUMMARY ***
+LeVustre wins main pot of 19860
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39QQBZ40K50FXVWH2FSER72
+Date & Time: 2026-09-24 12:54:53 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 3814
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (18832, €2.50 bounty)
+Seat 2: Sheliak (61470, €3.75 bounty)
+Seat 3: Mlle-Spin (7555, €2.50 bounty) [BTN]
+Seat 4: l_animal (34955, €3.00 bounty) [SB Hero]
+Seat 5: matteohenry (17820, €2.50 bounty) [BB]
+Seat 6: LeVustre (19080, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Jd 3h]
+matteohenry: [9c Ad]
+*** PRE-FLOP ***
+12:54:53 - Mylfshake: Posts Ante 20
+12:54:53 - Sheliak: Posts Ante 20
+12:54:53 - Mlle-Spin: Posts Ante 20
+12:54:53 - l_animal: Posts Ante 20
+12:54:53 - matteohenry: Posts Ante 20
+12:54:53 - LeVustre: Posts Ante 20
+12:54:53 - l_animal: Posts SB 100
+12:54:53 - matteohenry: Posts BB 200
+12:54:54 - LeVustre: Disconnected
+12:54:56 - LeVustre: Folds
+12:54:56 - LeVustre: Reconnected
+12:54:56 - LeVustre: Sits in
+12:54:57 - Mylfshake: Folds
+12:55:06 - Sheliak: Folds
+12:55:06 - Mlle-Spin: Folds
+12:55:12 - l_animal: Raises to 600
+12:55:21 - matteohenry: Calls 400
+*** FLOP *** [Ac 5h 8h]
+12:55:32 - l_animal: Checks
+12:55:34 - matteohenry: Checks
+*** TURN *** [Ac 5h 8h Jh]
+12:55:40 - l_animal: Bets 462
+12:55:42 - matteohenry: Calls 462
+*** RIVER *** [Ac 5h 8h Jh 5s]
+12:55:55 - l_animal: Bets 785
+12:55:58 - matteohenry: Calls 785
+*** SHOWDOWN ***
+l_animal shows [Jd 3h] (Two Pair) [Jh Jd 5s 5h Ac]
+matteohenry shows [9c Ad] (Two Pair) [Ad Ac 5s 5h Jh]
+*** SUMMARY ***
+matteohenry wins main pot of 3814
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39QK0Z9AWH3T9AM0BDQVNKA
+Date & Time: 2026-09-24 12:52:31 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 6642
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (18852, €2.50 bounty)
+Seat 2: Sheliak (61490, €3.75 bounty) [BTN]
+Seat 3: Mlle-Spin (9175, €2.50 bounty) [SB]
+Seat 4: l_animal (31655, €3.00 bounty) [BB Hero]
+Seat 5: matteohenry (19440, €2.50 bounty)
+Seat 6: LeVustre (19100, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7d Tc]
+*** PRE-FLOP ***
+12:52:31 - Mylfshake: Posts Ante 20
+12:52:31 - Sheliak: Posts Ante 20
+12:52:31 - Mlle-Spin: Posts Ante 20
+12:52:31 - l_animal: Posts Ante 20
+12:52:31 - matteohenry: Posts Ante 20
+12:52:31 - LeVustre: Posts Ante 20
+12:52:31 - Mlle-Spin: Posts SB 100
+12:52:31 - l_animal: Posts BB 200
+12:52:37 - matteohenry: Raises to 400
+12:52:37 - LeVustre: Disconnected
+12:52:54 - matteohenry: Reconnected
+12:53:31 - matteohenry: Reconnected
+12:53:35 - LeVustre: Sits out
+12:53:35 - LeVustre: Folds
+12:53:35 - Mylfshake: Folds
+12:53:35 - Sheliak: Folds
+12:53:41 - Mlle-Spin: Calls 300
+12:53:48 - l_animal: Raises to 1600
+12:53:49 - matteohenry: Calls 1200
+12:53:51 - Mlle-Spin: Calls 1200
+*** FLOP *** [9s 5h Kh]
+12:53:54 - Mlle-Spin: Checks
+12:53:59 - l_animal: Checks
+12:53:59 - matteohenry: Checks
+*** TURN *** [9s 5h Kh 5s]
+12:54:21 - Mlle-Spin: Checks
+12:54:23 - l_animal: Checks
+12:54:23 - matteohenry: Checks
+*** RIVER *** [9s 5h Kh 5s 6h]
+12:54:27 - Mlle-Spin: Checks
+12:54:33 - l_animal: Bets 1722
+12:54:35 - matteohenry: Folds
+12:54:50 - Mlle-Spin: Folds
+*** SUMMARY ***
+l_animal wins main pot of 6642
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39QGX8FSG2CR7D9DYHXB3B4
+Date & Time: 2026-09-24 12:51:21 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 520
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (18872, €2.50 bounty) [BTN]
+Seat 2: Sheliak (61190, €3.75 bounty) [SB]
+Seat 3: Mlle-Spin (9395, €2.50 bounty) [BB]
+Seat 4: l_animal (31675, €3.00 bounty) [Hero]
+Seat 5: matteohenry (19460, €2.50 bounty)
+Seat 6: LeVustre (19120, €2.50 bounty)
+*** HOLE CARDS ***
+Sheliak: [4d Qs]
+Mlle-Spin: [3d 3s]
+l_animal: [9h 6s]
+*** PRE-FLOP ***
+12:51:21 - Mylfshake: Posts Ante 20
+12:51:21 - Sheliak: Posts Ante 20
+12:51:21 - Mlle-Spin: Posts Ante 20
+12:51:21 - l_animal: Posts Ante 20
+12:51:21 - matteohenry: Posts Ante 20
+12:51:21 - LeVustre: Posts Ante 20
+12:51:21 - Sheliak: Posts SB 100
+12:51:21 - Mlle-Spin: Posts BB 200
+12:51:28 - l_animal: Folds
+12:51:28 - matteohenry: Folds
+12:51:28 - LeVustre: Folds
+12:51:28 - Mylfshake: Folds
+12:51:32 - Sheliak: Calls 100
+12:51:37 - LeVustre: Reconnected
+12:51:42 - Mlle-Spin: Checks
+*** FLOP *** [Qc 8s 5h]
+12:51:51 - Sheliak: Checks
+12:51:53 - Mlle-Spin: Checks
+*** TURN *** [Qc 8s 5h Kh]
+12:52:05 - Sheliak: Checks
+12:52:06 - Mlle-Spin: Checks
+*** RIVER *** [Qc 8s 5h Kh Ac]
+12:52:10 - Sheliak: Checks
+12:52:25 - Mlle-Spin: Checks
+*** SHOWDOWN ***
+Sheliak shows [4d Qs] (Pair) [Qs Qc Ac Kh 8s]
+Mlle-Spin shows [3d 3s] (Pair) [3s 3d Ac Kh Qc]
+*** SUMMARY ***
+Sheliak wins main pot of 520
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39QF38991KBHPBCPV6RKKGD
+Date & Time: 2026-09-24 12:50:22 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 720
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (18372, €2.50 bounty) [SB]
+Seat 2: Sheliak (61410, €3.75 bounty) [BB]
+Seat 3: Mlle-Spin (9415, €2.50 bounty)
+Seat 4: l_animal (31695, €3.00 bounty) [Hero]
+Seat 5: matteohenry (19480, €2.50 bounty)
+Seat 6: LeVustre (19340, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+Mylfshake: [7d 7h]
+Sheliak: [2h 6c]
+l_animal: [Jc 3h]
+LeVustre: [7s 8s]
+*** PRE-FLOP ***
+12:50:22 - Mylfshake: Posts Ante 20
+12:50:22 - Sheliak: Posts Ante 20
+12:50:22 - Mlle-Spin: Posts Ante 20
+12:50:22 - l_animal: Posts Ante 20
+12:50:22 - matteohenry: Posts Ante 20
+12:50:22 - LeVustre: Posts Ante 20
+12:50:22 - Mylfshake: Posts SB 100
+12:50:22 - Sheliak: Posts BB 200
+12:50:33 - Mlle-Spin: Folds
+12:50:33 - l_animal: Folds
+12:50:33 - matteohenry: Folds
+12:50:33 - LeVustre: Calls 200
+12:50:35 - Mylfshake: Calls 100
+12:50:39 - Sheliak: Checks
+*** FLOP *** [9s 3s 2d]
+12:50:43 - Mylfshake: Checks
+12:50:45 - Sheliak: Checks
+12:50:47 - LeVustre: Checks
+*** TURN *** [9s 3s 2d Kh]
+12:50:53 - Mylfshake: Checks
+12:50:55 - Sheliak: Checks
+12:50:58 - LeVustre: Checks
+*** RIVER *** [9s 3s 2d Kh 5c]
+12:51:08 - Mylfshake: Checks
+12:51:10 - Sheliak: Checks
+12:51:12 - LeVustre: Disconnected
+12:51:14 - LeVustre: Reconnected
+12:51:16 - LeVustre: Checks
+*** SHOWDOWN ***
+Mylfshake shows [7d 7h] (Pair) [7h 7d Kh 9s 5c]
+Sheliak shows [2h 6c] (Pair) [2h 2d Kh 9s 6c]
+LeVustre shows [7s 8s] (High Card) [Kh 9s 8s 7s 5c]
+*** SUMMARY ***
+Mylfshake wins main pot of 720
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39QD94H68WSBNXRD9VB0E59
+Date & Time: 2026-09-24 12:49:23 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 1917
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (18592, €2.50 bounty) [BB]
+Seat 2: Sheliak (60510, €3.75 bounty)
+Seat 3: Mlle-Spin (9435, €2.50 bounty)
+Seat 4: l_animal (32215, €3.00 bounty) [Hero]
+Seat 5: matteohenry (19500, €2.50 bounty) [BTN]
+Seat 6: LeVustre (19460, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [9c Th]
+*** PRE-FLOP ***
+12:49:23 - Mylfshake: Posts Ante 20
+12:49:23 - Sheliak: Posts Ante 20
+12:49:23 - Mlle-Spin: Posts Ante 20
+12:49:23 - l_animal: Posts Ante 20
+12:49:23 - matteohenry: Posts Ante 20
+12:49:23 - LeVustre: Posts Ante 20
+12:49:23 - LeVustre: Posts SB 100
+12:49:23 - Mylfshake: Posts BB 200
+12:49:43 - Sheliak: Raises to 500
+12:49:47 - Mlle-Spin: Folds
+12:49:51 - l_animal: Calls 500
+12:49:51 - matteohenry: Disconnected
+12:49:51 - matteohenry: Sits out
+12:49:51 - matteohenry: Folds
+12:49:57 - matteohenry: Reconnected
+12:49:57 - matteohenry: Sits in
+12:49:58 - LeVustre: Folds
+12:50:00 - Mylfshake: Folds
+*** FLOP *** [Js 4s 3s]
+12:50:07 - Sheliak: Bets 497
+12:50:08 - matteohenry: Reconnected
+12:50:19 - l_animal: Folds
+*** SUMMARY ***
+Sheliak wins main pot of 1917
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39QC6MZ7BR55WW7M52K0CCD
+Date & Time: 2026-09-24 12:48:47 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 2321
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (19112, €2.50 bounty)
+Seat 2: Sheliak (60530, €3.75 bounty)
+Seat 3: Mlle-Spin (9455, €2.50 bounty)
+Seat 4: l_animal (31015, €3.00 bounty) [BTN Hero]
+Seat 5: matteohenry (19620, €2.50 bounty) [SB]
+Seat 6: LeVustre (19980, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Ts Js]
+*** PRE-FLOP ***
+12:48:47 - Mylfshake: Posts Ante 20
+12:48:47 - Sheliak: Posts Ante 20
+12:48:47 - Mlle-Spin: Posts Ante 20
+12:48:47 - l_animal: Posts Ante 20
+12:48:47 - matteohenry: Posts Ante 20
+12:48:47 - LeVustre: Posts Ante 20
+12:48:47 - matteohenry: Posts SB 100
+12:48:47 - LeVustre: Posts BB 200
+12:48:51 - Mylfshake: Raises to 500
+12:48:51 - Sheliak: Folds
+12:48:56 - Mlle-Spin: Folds
+12:49:00 - l_animal: Calls 500
+12:49:01 - matteohenry: Folds
+12:49:04 - LeVustre: Calls 300
+*** FLOP *** [7h 7c Ad]
+12:49:08 - LeVustre: Checks
+12:49:13 - Mylfshake: Checks
+12:49:15 - l_animal: Bets 601
+12:49:16 - LeVustre: Folds
+12:49:19 - Mylfshake: Folds
+*** SUMMARY ***
+l_animal wins main pot of 2321
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39QBDXDQN7HS1NXYJB70S8A
+Date & Time: 2026-09-24 12:48:22 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 19620
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (19132, €2.50 bounty)
+Seat 2: Sheliak (61050, €3.75 bounty)
+Seat 3: Mlle-Spin (9475, €2.50 bounty) [BTN]
+Seat 4: l_animal (31535, €3.00 bounty) [SB Hero]
+Seat 5: matteohenry (18520, €2.50 bounty) [BB]
+Seat 6: LeVustre (20000, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [9d As]
+*** PRE-FLOP ***
+12:48:22 - Mylfshake: Posts Ante 20
+12:48:22 - Sheliak: Posts Ante 20
+12:48:22 - Mlle-Spin: Posts Ante 20
+12:48:22 - l_animal: Posts Ante 20
+12:48:22 - matteohenry: Posts Ante 20
+12:48:22 - LeVustre: Posts Ante 20
+12:48:22 - l_animal: Posts SB 100
+12:48:22 - matteohenry: Posts BB 200
+12:48:25 - LeVustre: Folds
+12:48:26 - Mylfshake: Folds
+12:48:29 - Sheliak: Raises to 500
+12:48:37 - Mlle-Spin: Folds
+12:48:40 - l_animal: Calls 400
+12:48:42 - matteohenry: Raises to 18500 and is all-in
+12:48:44 - Sheliak: Folds
+12:48:44 - l_animal: Folds
+*** SUMMARY ***
+matteohenry wins main pot of 19620
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39QAKJ88V3TPNK4818NKQ8F
+Date & Time: 2026-09-24 12:47:55 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 1620
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (19152, €2.50 bounty)
+Seat 2: Sheliak (60370, €3.75 bounty) [BTN]
+Seat 3: Mlle-Spin (9595, €2.50 bounty) [SB]
+Seat 4: l_animal (32055, €3.00 bounty) [BB Hero]
+Seat 5: matteohenry (18540, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [5c Jd]
+*** PRE-FLOP ***
+12:47:55 - Mylfshake: Posts Ante 20
+12:47:55 - Sheliak: Posts Ante 20
+12:47:55 - Mlle-Spin: Posts Ante 20
+12:47:55 - l_animal: Posts Ante 20
+12:47:55 - matteohenry: Posts Ante 20
+12:47:55 - Mlle-Spin: Posts SB 100
+12:47:55 - l_animal: Posts BB 200
+12:47:58 - matteohenry: Folds
+12:48:00 - Mylfshake: Folds
+12:48:06 - Sheliak: Raises to 500
+12:48:07 - Mlle-Spin: Folds
+12:48:08 - l_animal: Calls 300
+*** FLOP *** [Qs Ts Qd]
+12:48:13 - l_animal: Checks
+12:48:15 - Sheliak: Bets 420
+12:48:19 - l_animal: Folds
+*** SUMMARY ***
+Sheliak wins main pot of 1620
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39Q8FVT1Q8DCNGZA871XAFA
+Date & Time: 2026-09-24 12:46:46 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 31980
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (19172, €2.50 bounty) [BTN]
+Seat 2: Sheliak (43940, €2.50 bounty) [SB]
+Seat 3: Mlle-Spin (9815, €2.50 bounty) [BB]
+Seat 4: l_animal (32675, €3.00 bounty) [Hero]
+Seat 5: matteohenry (18560, €2.50 bounty)
+Seat 6: fonkyclak (15550, €2.50 bounty)
+*** HOLE CARDS ***
+Sheliak: [Td Tc]
+l_animal: [Ah 3c]
+fonkyclak: [Ad 8c]
+*** PRE-FLOP ***
+12:46:46 - Mylfshake: Posts Ante 20
+12:46:46 - Sheliak: Posts Ante 20
+12:46:46 - Mlle-Spin: Posts Ante 20
+12:46:46 - l_animal: Posts Ante 20
+12:46:46 - matteohenry: Posts Ante 20
+12:46:46 - fonkyclak: Posts Ante 20
+12:46:46 - Sheliak: Posts SB 100
+12:46:46 - Mlle-Spin: Posts BB 200
+12:46:57 - l_animal: Raises to 600
+12:46:57 - matteohenry: Folds
+12:47:03 - fonkyclak: Raises to 1400
+12:47:03 - Mylfshake: Folds
+12:47:10 - Sheliak: Calls 1300
+12:47:10 - Mlle-Spin: Folds
+12:47:15 - l_animal: Folds
+*** FLOP *** [2s 8s 6c]
+12:47:19 - Sheliak: Checks
+12:47:24 - fonkyclak: Bets 2000
+12:47:30 - Sheliak: Raises to 6318
+12:47:33 - fonkyclak: Raises to 14130 and is all-in
+12:47:36 - Sheliak: Calls 7812
+*** TURN *** [2s 8s 6c 9d]
+*** RIVER *** [2s 8s 6c 9d 4c]
+*** SHOWDOWN ***
+Sheliak shows [Td Tc] (Pair) [Td Tc 9d 8s 6c]
+fonkyclak shows [Ad 8c] (Pair) [8s 8c Ad 9d 6c]
+*** SUMMARY ***
+Sheliak wins main pot of 31980
+fonkyclak finished 125th
+Sheliak wins €1.25 for eliminating fonkyclak (x1), Sheliak own bounty increases from €2.50 to €3.75
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39Q6NR8HGJXXHJDDC9K58B5
+Date & Time: 2026-09-24 12:45:46 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 43940
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (19292, €2.50 bounty) [SB]
+Seat 2: Sheliak (21880, €2.50 bounty) [BB]
+Seat 3: Mlle-Spin (9835, €2.50 bounty)
+Seat 4: l_animal (54555, €3.00 bounty) [Hero]
+Seat 5: matteohenry (18580, €2.50 bounty)
+Seat 6: fonkyclak (15570, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+Sheliak: [Qc 8c]
+l_animal: [5c 3c]
+*** PRE-FLOP ***
+12:45:46 - Mylfshake: Posts Ante 20
+12:45:46 - Sheliak: Posts Ante 20
+12:45:46 - Mlle-Spin: Posts Ante 20
+12:45:46 - l_animal: Posts Ante 20
+12:45:46 - matteohenry: Posts Ante 20
+12:45:46 - fonkyclak: Posts Ante 20
+12:45:46 - Mylfshake: Posts SB 100
+12:45:46 - Sheliak: Posts BB 200
+12:45:51 - Mlle-Spin: Folds
+12:45:54 - l_animal: Raises to 600
+12:45:54 - matteohenry: Disconnected
+12:46:04 - matteohenry: Sits out
+12:46:04 - matteohenry: Folds
+12:46:04 - fonkyclak: Disconnected
+12:46:08 - fonkyclak: Reconnected
+12:46:09 - fonkyclak: Folds
+12:46:11 - Mylfshake: Folds
+12:46:12 - Sheliak: Calls 400
+*** FLOP *** [5h 2c Jc]
+12:46:16 - Sheliak: Checks
+12:46:17 - l_animal: Bets 497
+12:46:22 - Sheliak: Calls 497
+*** TURN *** [5h 2c Jc 9c]
+12:46:24 - matteohenry: Reconnected
+12:46:24 - matteohenry: Sits in
+12:46:25 - Sheliak: Checks
+12:46:27 - l_animal: Bets 844
+12:46:30 - Sheliak: Raises to 3214
+12:46:34 - l_animal: Raises to 12056
+12:46:36 - Sheliak: Raises to 20763 and is all-in
+12:46:37 - l_animal: Calls 8707
+*** RIVER *** [5h 2c Jc 9c 9s]
+*** SHOWDOWN ***
+Sheliak shows [Qc 8c] (Flush) [Qc Jc 9c 8c 2c]
+l_animal shows [5c 3c] (Flush) [Jc 9c 5c 3c 2c]
+*** SUMMARY ***
+Sheliak wins main pot of 43940
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39Q58ZYXC8P6R4Y1D2QVZTK
+Date & Time: 2026-09-24 12:45:00 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 1920
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (17992, €2.50 bounty) [BB]
+Seat 2: Sheliak (21900, €2.50 bounty)
+Seat 3: Mlle-Spin (9855, €2.50 bounty)
+Seat 4: l_animal (55175, €3.00 bounty) [Hero]
+Seat 5: matteohenry (18600, €2.50 bounty) [BTN]
+Seat 6: fonkyclak (16190, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+Mylfshake: [6s Kh]
+l_animal: [7c 2d]
+fonkyclak: [6h 8h]
+*** PRE-FLOP ***
+12:45:00 - Mylfshake: Posts Ante 20
+12:45:00 - Sheliak: Posts Ante 20
+12:45:00 - Mlle-Spin: Posts Ante 20
+12:45:00 - l_animal: Posts Ante 20
+12:45:00 - matteohenry: Posts Ante 20
+12:45:00 - fonkyclak: Posts Ante 20
+12:45:00 - fonkyclak: Posts SB 100
+12:45:00 - Mylfshake: Posts BB 200
+12:45:04 - Sheliak: Folds
+12:45:06 - Mlle-Spin: Folds
+12:45:09 - l_animal: Raises to 600
+12:45:09 - matteohenry: Folds
+12:45:13 - fonkyclak: Calls 500
+12:45:15 - Mylfshake: Calls 400
+*** FLOP *** [Tc Ks Ac]
+12:45:18 - fonkyclak: Checks
+12:45:19 - Mylfshake: Checks
+12:45:20 - l_animal: Checks
+*** TURN *** [Tc Ks Ac Qs]
+12:45:24 - fonkyclak: Checks
+12:45:25 - Mylfshake: Checks
+12:45:26 - l_animal: Checks
+*** RIVER *** [Tc Ks Ac Qs Qh]
+12:45:33 - fonkyclak: Disconnected
+12:45:37 - fonkyclak: Reconnected
+12:45:37 - fonkyclak: Checks
+12:45:39 - Mylfshake: Checks
+12:45:40 - l_animal: Checks
+*** SHOWDOWN ***
+fonkyclak shows [6h 8h] (Pair) [Qs Qh Ac Ks Tc]
+Mylfshake shows [6s Kh] (Two Pair) [Ks Kh Qs Qh Ac]
+l_animal shows [7c 2d] (Pair) [Qs Qh Ac Ks Tc]
+*** SUMMARY ***
+Mylfshake wins main pot of 1920
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39Q3JHQ3H0CM5K89MAJX805
+Date & Time: 2026-09-24 12:44:05 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 8970
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (20640, €2.50 bounty)
+Seat 2: Sheliak (21920, €2.50 bounty)
+Seat 3: Mlle-Spin (9875, €2.50 bounty)
+Seat 4: l_animal (52147, €3.00 bounty) [BTN Hero]
+Seat 5: matteohenry (18720, €2.50 bounty) [SB]
+Seat 6: fonkyclak (16410, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [5c Ac]
+*** PRE-FLOP ***
+12:44:05 - Mylfshake: Posts Ante 20
+12:44:05 - Sheliak: Posts Ante 20
+12:44:05 - Mlle-Spin: Posts Ante 20
+12:44:05 - l_animal: Posts Ante 20
+12:44:05 - matteohenry: Posts Ante 20
+12:44:05 - fonkyclak: Posts Ante 20
+12:44:05 - matteohenry: Posts SB 100
+12:44:05 - fonkyclak: Posts BB 200
+12:44:08 - Mylfshake: Raises to 500
+12:44:10 - Sheliak: Folds
+12:44:10 - Mlle-Spin: Folds
+12:44:13 - l_animal: Raises to 1500
+12:44:13 - matteohenry: Folds
+12:44:17 - fonkyclak: Folds
+12:44:21 - Mylfshake: Calls 1000
+*** FLOP *** [7h Jd Qh]
+12:44:25 - Mylfshake: Checks
+12:44:29 - l_animal: Checks
+*** TURN *** [7h Jd Qh 5d]
+12:44:38 - Mylfshake: Checks
+12:44:40 - l_animal: Checks
+*** RIVER *** [7h Jd Qh 5d 5h]
+12:44:48 - Mylfshake: Bets 1128
+12:44:55 - l_animal: Raises to 4422
+12:44:57 - Mylfshake: Folds
+*** SUMMARY ***
+l_animal wins main pot of 8970
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39Q2XKRQV0HYJ9B5W94N6MW
+Date & Time: 2026-09-24 12:43:43 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 1775
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (20660, €2.50 bounty)
+Seat 2: Sheliak (21940, €2.50 bounty)
+Seat 3: Mlle-Spin (10395, €2.50 bounty) [BTN]
+Seat 4: l_animal (52267, €3.00 bounty) [SB Hero]
+Seat 5: matteohenry (18940, €2.50 bounty) [BB]
+Seat 6: fonkyclak (15510, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [4s Tc]
+*** PRE-FLOP ***
+12:43:43 - Mylfshake: Posts Ante 20
+12:43:43 - Sheliak: Posts Ante 20
+12:43:43 - Mlle-Spin: Posts Ante 20
+12:43:43 - l_animal: Posts Ante 20
+12:43:43 - matteohenry: Posts Ante 20
+12:43:43 - fonkyclak: Posts Ante 20
+12:43:43 - l_animal: Posts SB 100
+12:43:43 - matteohenry: Posts BB 200
+12:43:46 - fonkyclak: Raises to 500
+12:43:46 - Mylfshake: Folds
+12:43:48 - Sheliak: Folds
+12:43:50 - Mlle-Spin: Calls 500
+12:43:50 - l_animal: Folds
+12:43:52 - matteohenry: Folds
+*** FLOP *** [4h 2c 3h]
+12:44:00 - fonkyclak: Bets 355
+12:44:01 - Mlle-Spin: Folds
+*** SUMMARY ***
+fonkyclak wins main pot of 1775
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39Q242W8P4GHXB9YZNESA9T
+Date & Time: 2026-09-24 12:43:17 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 2013
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (21180, €2.50 bounty)
+Seat 2: Sheliak (21960, €2.50 bounty) [BTN]
+Seat 3: Mlle-Spin (10515, €2.50 bounty) [SB]
+Seat 4: l_animal (51567, €3.00 bounty) [BB Hero]
+Seat 5: matteohenry (18960, €2.50 bounty)
+Seat 6: fonkyclak (15530, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [8d 4d]
+*** PRE-FLOP ***
+12:43:17 - Mylfshake: Posts Ante 20
+12:43:17 - Sheliak: Posts Ante 20
+12:43:17 - Mlle-Spin: Posts Ante 20
+12:43:17 - l_animal: Posts Ante 20
+12:43:17 - matteohenry: Posts Ante 20
+12:43:17 - fonkyclak: Posts Ante 20
+12:43:17 - Mlle-Spin: Posts SB 100
+12:43:17 - l_animal: Posts BB 200
+12:43:18 - matteohenry: Folds
+12:43:20 - fonkyclak: Folds
+12:43:21 - Mylfshake: Raises to 500
+12:43:21 - Sheliak: Folds
+12:43:21 - Mlle-Spin: Folds
+12:43:25 - l_animal: Calls 300
+*** FLOP *** [8s Ts 4c]
+12:43:32 - l_animal: Bets 793
+12:43:40 - Mylfshake: Folds
+*** SUMMARY ***
+l_animal wins main pot of 2013
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39Q15XSTRPDPMSWTPX0Z0YJ
+Date & Time: 2026-09-24 12:42:46 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 3717
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (21200, €2.50 bounty) [BTN]
+Seat 2: Sheliak (22080, €2.50 bounty) [SB]
+Seat 3: Mlle-Spin (10735, €2.50 bounty) [BB]
+Seat 4: l_animal (50000, €3.00 bounty) [Hero]
+Seat 5: matteohenry (18980, €2.50 bounty)
+Seat 6: fonkyclak (16717, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7d 9c]
+*** PRE-FLOP ***
+12:42:46 - Mylfshake: Posts Ante 20
+12:42:46 - Sheliak: Posts Ante 20
+12:42:46 - Mlle-Spin: Posts Ante 20
+12:42:46 - l_animal: Posts Ante 20
+12:42:46 - matteohenry: Posts Ante 20
+12:42:46 - fonkyclak: Posts Ante 20
+12:42:46 - Sheliak: Posts SB 100
+12:42:46 - Mlle-Spin: Posts BB 200
+12:42:52 - l_animal: Raises to 600
+12:42:52 - matteohenry: Folds
+12:42:57 - fonkyclak: Calls 600
+12:42:57 - Mylfshake: Folds
+12:43:00 - Sheliak: Folds
+12:43:00 - Mlle-Spin: Folds
+*** FLOP *** [As 6d 9h]
+12:43:05 - l_animal: Bets 567
+12:43:08 - fonkyclak: Calls 567
+*** TURN *** [As 6d 9h Ks]
+12:43:12 - l_animal: Bets 963
+12:43:14 - fonkyclak: Folds
+*** SUMMARY ***
+l_animal wins main pot of 3717
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39PZCRP1BZBDM44GCDXY7KD
+Date & Time: 2026-09-24 12:41:48 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 2754
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (21320, €2.50 bounty) [SB]
+Seat 2: Sheliak (22300, €2.50 bounty) [BB]
+Seat 3: Mlle-Spin (10755, €2.50 bounty)
+Seat 4: l_animal (51187, €3.00 bounty) [Hero]
+Seat 5: matteohenry (19000, €2.50 bounty)
+Seat 6: fonkyclak (15150, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [3h 6s]
+fonkyclak: [Ks Jd]
+*** PRE-FLOP ***
+12:41:48 - Mylfshake: Posts Ante 20
+12:41:48 - Sheliak: Posts Ante 20
+12:41:48 - Mlle-Spin: Posts Ante 20
+12:41:48 - l_animal: Posts Ante 20
+12:41:48 - matteohenry: Posts Ante 20
+12:41:48 - fonkyclak: Posts Ante 20
+12:41:48 - Mylfshake: Posts SB 100
+12:41:48 - Sheliak: Posts BB 200
+12:41:52 - Mlle-Spin: Folds
+12:41:55 - l_animal: Raises to 600
+12:41:55 - matteohenry: Folds
+12:41:58 - fonkyclak: Calls 600
+12:41:59 - Mylfshake: Folds
+12:42:08 - Sheliak: Folds
+*** FLOP *** [Tc 7h 5h]
+12:42:16 - l_animal: Bets 567
+12:42:20 - fonkyclak: Calls 567
+*** TURN *** [Tc 7h 5h Qh]
+12:42:28 - l_animal: Checks
+12:42:32 - fonkyclak: Checks
+*** RIVER *** [Tc 7h 5h Qh Qd]
+12:42:38 - l_animal: Checks
+12:42:40 - fonkyclak: Checks
+*** SHOWDOWN ***
+l_animal shows [3h 6s] (Pair) [Qh Qd Tc 7h 6s]
+fonkyclak shows [Ks Jd] (Pair) [Qh Qd Ks Jd Tc]
+*** SUMMARY ***
+fonkyclak wins main pot of 2754
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39PXHZRMMNCVC9PD6QYY9CH
+Date & Time: 2026-09-24 12:40:47 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 3906
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (19420, €2.50 bounty) [BB]
+Seat 2: Sheliak (22320, €2.50 bounty)
+Seat 3: Mlle-Spin (10775, €2.50 bounty)
+Seat 4: l_animal (51807, €3.00 bounty) [Hero]
+Seat 5: matteohenry (19620, €2.50 bounty) [BTN]
+Seat 6: fonkyclak (15770, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [8d 7h]
+*** PRE-FLOP ***
+12:40:47 - Mylfshake: Posts Ante 20
+12:40:47 - Sheliak: Posts Ante 20
+12:40:47 - Mlle-Spin: Posts Ante 20
+12:40:47 - l_animal: Posts Ante 20
+12:40:47 - matteohenry: Posts Ante 20
+12:40:47 - fonkyclak: Posts Ante 20
+12:40:47 - fonkyclak: Posts SB 100
+12:40:47 - Mylfshake: Posts BB 200
+12:40:50 - Sheliak: Folds
+12:40:50 - Mlle-Spin: Folds
+12:40:54 - l_animal: Raises to 600
+12:40:54 - matteohenry: Disconnected
+12:41:05 - matteohenry: Reconnected
+12:41:07 - matteohenry: Calls 600
+12:41:10 - fonkyclak: Calls 500
+12:41:12 - Mylfshake: Calls 400
+*** FLOP *** [Js 3s As]
+12:41:16 - fonkyclak: Checks
+12:41:18 - Mylfshake: Checks
+12:41:19 - l_animal: Checks
+12:41:19 - matteohenry: Checks
+*** TURN *** [Js 3s As 5d]
+12:41:25 - fonkyclak: Checks
+12:41:34 - Mylfshake: Checks
+12:41:35 - l_animal: Checks
+12:41:35 - matteohenry: Checks
+*** RIVER *** [Js 3s As 5d Td]
+12:41:39 - fonkyclak: Checks
+12:41:41 - Mylfshake: Bets 1386
+12:41:42 - l_animal: Folds
+12:41:42 - matteohenry: Folds
+12:41:44 - fonkyclak: Folds
+*** SUMMARY ***
+Mylfshake wins main pot of 3906
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39PVTTP411NGEFAP39W9YFK
+Date & Time: 2026-09-24 12:39:51 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 8996
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (19940, €2.50 bounty)
+Seat 2: Sheliak (22340, €2.50 bounty)
+Seat 3: Mlle-Spin (13667, €2.50 bounty)
+Seat 4: l_animal (48035, €3.00 bounty) [BTN Hero]
+Seat 5: matteohenry (19740, €2.50 bounty) [SB]
+Seat 6: fonkyclak (15990, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [7s Ad]
+*** PRE-FLOP ***
+12:39:51 - Mylfshake: Posts Ante 20
+12:39:51 - Sheliak: Posts Ante 20
+12:39:51 - Mlle-Spin: Posts Ante 20
+12:39:51 - l_animal: Posts Ante 20
+12:39:51 - matteohenry: Posts Ante 20
+12:39:51 - fonkyclak: Posts Ante 20
+12:39:51 - matteohenry: Posts SB 100
+12:39:51 - fonkyclak: Posts BB 200
+12:39:53 - Mylfshake: Raises to 500
+12:39:56 - Sheliak: Folds
+12:39:58 - Mlle-Spin: Calls 500
+12:40:02 - l_animal: Raises to 1500
+12:40:02 - matteohenry: Disconnected
+12:40:14 - matteohenry: Reconnected
+12:40:14 - matteohenry: Folds
+12:40:17 - fonkyclak: Folds
+12:40:17 - Mylfshake: Folds
+12:40:21 - Mlle-Spin: Calls 1000
+*** FLOP *** [6h Ac Tc]
+12:40:27 - Mlle-Spin: Checks
+12:40:29 - l_animal: Bets 1372
+12:40:31 - Mlle-Spin: Calls 1372
+*** TURN *** [6h Ac Tc Jc]
+12:40:34 - Mlle-Spin: Checks
+12:40:36 - l_animal: Checks
+*** RIVER *** [6h Ac Tc Jc 7h]
+12:40:39 - Mlle-Spin: Checks
+12:40:41 - l_animal: Bets 2332
+12:40:44 - Mlle-Spin: Folds
+*** SUMMARY ***
+l_animal wins main pot of 8996
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39PTY638XCH7W9SC4S0XF9P
+Date & Time: 2026-09-24 12:39:22 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 920
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (19960, €2.50 bounty)
+Seat 2: Sheliak (22360, €2.50 bounty)
+Seat 3: Mlle-Spin (13687, €2.50 bounty) [BTN]
+Seat 4: l_animal (47735, €3.00 bounty) [SB Hero]
+Seat 5: matteohenry (19960, €2.50 bounty) [BB]
+Seat 6: fonkyclak (16010, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [8s 6s]
+*** PRE-FLOP ***
+12:39:22 - Mylfshake: Posts Ante 20
+12:39:22 - Sheliak: Posts Ante 20
+12:39:22 - Mlle-Spin: Posts Ante 20
+12:39:22 - l_animal: Posts Ante 20
+12:39:22 - matteohenry: Posts Ante 20
+12:39:22 - fonkyclak: Posts Ante 20
+12:39:22 - l_animal: Posts SB 100
+12:39:22 - matteohenry: Posts BB 200
+12:39:24 - fonkyclak: Folds
+12:39:33 - Mylfshake: Folds
+12:39:36 - Sheliak: Folds
+12:39:45 - Mlle-Spin: Folds
+12:39:48 - l_animal: Raises to 600
+12:39:48 - matteohenry: Disconnected
+12:39:48 - matteohenry: Folds
+*** SUMMARY ***
+l_animal wins main pot of 920
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39PRJT5F97H6GDXFW33VK11
+Date & Time: 2026-09-24 12:38:04 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 10132
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (19980, €2.50 bounty)
+Seat 2: Sheliak (22380, €2.50 bounty) [BTN]
+Seat 3: Mlle-Spin (13807, €2.50 bounty) [SB]
+Seat 4: l_animal (43565, €3.00 bounty) [BB Hero]
+Seat 5: matteohenry (19980, €2.50 bounty)
+Seat 6: fonkyclak (20000, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Tc 4d]
+*** PRE-FLOP ***
+12:38:04 - Mylfshake: Posts Ante 20
+12:38:04 - Sheliak: Posts Ante 20
+12:38:04 - Mlle-Spin: Posts Ante 20
+12:38:04 - l_animal: Posts Ante 20
+12:38:04 - matteohenry: Posts Ante 20
+12:38:04 - fonkyclak: Posts Ante 20
+12:38:04 - Mlle-Spin: Posts SB 100
+12:38:04 - l_animal: Posts BB 200
+12:38:07 - matteohenry: Folds
+12:38:15 - fonkyclak: Raises to 500
+12:38:18 - Mylfshake: Folds
+12:38:18 - Sheliak: Folds
+12:38:20 - Mlle-Spin: Folds
+12:38:24 - l_animal: Raises to 1250
+12:38:30 - fonkyclak: Calls 750
+*** FLOP *** [5d Th Td]
+12:38:31 - matteohenry: Reconnected
+12:38:35 - l_animal: Checks
+12:38:47 - fonkyclak: Bets 680
+12:38:52 - l_animal: Raises to 1360
+12:39:00 - fonkyclak: Calls 680
+*** TURN *** [5d Th Td As]
+12:39:03 - l_animal: Checks
+12:39:13 - fonkyclak: Bets 1360
+12:39:16 - l_animal: Raises to 3332
+12:39:18 - fonkyclak: Folds
+*** SUMMARY ***
+l_animal wins main pot of 10132
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39PPV7JJN47FXVZKB40TTH9
+Date & Time: 2026-09-24 12:37:07 (UTC)
+Table ID: 01M39PNJHY2K9YQNMBQWAHB27T
+Ante: 20
+Blinds: 100/200
+Total Pot: 500
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mylfshake (20000, €2.50 bounty) [BTN]
+Seat 2: Sheliak (22100, €2.50 bounty) [SB]
+Seat 3: Mlle-Spin (14027, €2.50 bounty) [BB]
+Seat 4: l_animal (43585, €3.00 bounty) [Hero]
+Seat 5: matteohenry (20000, €2.50 bounty)
+*** HOLE CARDS ***
+Sheliak: [Jd Td]
+Mlle-Spin: [3c 2d]
+l_animal: [3s Ts]
+*** PRE-FLOP ***
+12:37:07 - Mylfshake: Posts Ante 20
+12:37:07 - Sheliak: Posts Ante 20
+12:37:07 - Mlle-Spin: Posts Ante 20
+12:37:07 - l_animal: Posts Ante 20
+12:37:07 - matteohenry: Posts Ante 20
+12:37:07 - Sheliak: Posts SB 100
+12:37:07 - Mlle-Spin: Posts BB 200
+12:37:10 - l_animal: Folds
+12:37:10 - matteohenry: Folds
+12:37:11 - Mylfshake: Disconnected
+12:37:20 - Mylfshake: Reconnected
+12:37:27 - Mylfshake: Folds
+12:37:39 - Sheliak: Calls 100
+12:37:39 - Mlle-Spin: Checks
+*** FLOP *** [Th 7c 5c]
+12:37:47 - Sheliak: Checks
+12:37:48 - Mlle-Spin: Checks
+*** TURN *** [Th 7c 5c Ad]
+12:37:52 - Sheliak: Checks
+12:37:53 - Mlle-Spin: Checks
+*** RIVER *** [Th 7c 5c Ad 7s]
+12:37:57 - Sheliak: Checks
+12:37:58 - Mlle-Spin: Checks
+*** SHOWDOWN ***
+Sheliak shows [Jd Td] (Two Pair) [Th Td 7s 7c Ad]
+Mlle-Spin shows [3c 2d] (Pair) [7s 7c Ad Th 5c]
+*** SUMMARY ***
+Sheliak wins main pot of 500
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39PMG2EG535R85SXC88PX63
+Date & Time: 2026-09-24 12:35:50 (UTC)
+Table ID: 01M39P6NYZQ95BHH483C7G0N08
+Ante: 20
+Blinds: 100/200
+Total Pot: 5280
+Rake: 0
+*** PLAYERS ***
+Seat 1: rabbitdu56 (19340, €2.50 bounty) [SB]
+Seat 2: l_animal (41405, €3.00 bounty) [BB Hero]
+Seat 3: dameginette (20500, €2.50 bounty)
+Seat 4: mhntnh (20150, €2.50 bounty)
+Seat 5: 4betF0ld (18045, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Jc Qd]
+*** PRE-FLOP ***
+12:35:50 - rabbitdu56: Posts Ante 20
+12:35:50 - l_animal: Posts Ante 20
+12:35:50 - dameginette: Posts Ante 20
+12:35:50 - mhntnh: Posts Ante 20
+12:35:50 - 4betF0ld: Posts Ante 20
+12:35:50 - rabbitdu56: Posts SB 100
+12:35:50 - l_animal: Posts BB 200
+12:36:00 - dameginette: Calls 200
+12:36:00 - mhntnh: Calls 200
+12:36:05 - 4betF0ld: Folds
+12:36:12 - rabbitdu56: Folds
+12:36:20 - l_animal: Raises to 1000
+12:36:21 - dameginette: Calls 800
+12:36:23 - mhntnh: Calls 800
+*** FLOP *** [Th Td Jd]
+12:36:31 - l_animal: Bets 2080
+12:36:34 - dameginette: Folds
+12:36:34 - mhntnh: Folds
+*** SUMMARY ***
+l_animal wins main pot of 5280
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39PKF1ZD8WJB932ENBEGYE7
+Date & Time: 2026-09-24 12:35:17 (UTC)
+Table ID: 01M39P6NYZQ95BHH483C7G0N08
+Ante: 20
+Blinds: 100/200
+Total Pot: 1500
+Rake: 0
+*** PLAYERS ***
+Seat 1: rabbitdu56 (19560, €2.50 bounty) [BB]
+Seat 2: l_animal (41425, €3.00 bounty) [Hero]
+Seat 3: dameginette (20520, €2.50 bounty)
+Seat 4: mhntnh (19770, €2.50 bounty) [BTN]
+Seat 5: 4betF0ld (18165, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [3s 8h]
+*** PRE-FLOP ***
+12:35:17 - rabbitdu56: Posts Ante 20
+12:35:17 - l_animal: Posts Ante 20
+12:35:17 - dameginette: Posts Ante 20
+12:35:17 - mhntnh: Posts Ante 20
+12:35:17 - 4betF0ld: Posts Ante 20
+12:35:17 - 4betF0ld: Posts SB 100
+12:35:17 - rabbitdu56: Posts BB 200
+12:35:18 - l_animal: Folds
+12:35:38 - dameginette: Sits out
+12:35:38 - dameginette: Folds
+12:35:41 - mhntnh: Raises to 1100
+12:35:42 - 4betF0ld: Folds
+12:35:45 - dameginette: Sits in
+12:35:47 - rabbitdu56: Folds
+*** SUMMARY ***
+mhntnh wins main pot of 1500
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39PJZA6YRJ3YGJP4X14TYFE
+Date & Time: 2026-09-24 12:35:01 (UTC)
+Table ID: 01M39P6NYZQ95BHH483C7G0N08
+Ante: 20
+Blinds: 100/200
+Total Pot: 3700
+Rake: 0
+*** PLAYERS ***
+Seat 1: rabbitdu56 (19580, €2.50 bounty)
+Seat 2: l_animal (42045, €3.00 bounty) [Hero]
+Seat 3: dameginette (20540, €2.50 bounty) [BTN]
+Seat 4: mhntnh (18890, €2.50 bounty) [SB]
+Seat 5: 4betF0ld (18385, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [3s Js]
+*** PRE-FLOP ***
+12:35:01 - rabbitdu56: Posts Ante 20
+12:35:01 - l_animal: Posts Ante 20
+12:35:01 - dameginette: Posts Ante 20
+12:35:01 - mhntnh: Posts Ante 20
+12:35:01 - 4betF0ld: Posts Ante 20
+12:35:01 - mhntnh: Posts SB 100
+12:35:01 - 4betF0ld: Posts BB 200
+12:35:06 - rabbitdu56: Folds
+12:35:08 - l_animal: Raises to 600
+12:35:08 - dameginette: Folds
+12:35:11 - mhntnh: Raises to 2800
+12:35:13 - 4betF0ld: Folds
+12:35:13 - l_animal: Folds
+*** SUMMARY ***
+mhntnh wins main pot of 3700
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39PHKPS5Q8SWDPH4EXQR96R
+Date & Time: 2026-09-24 12:34:16 (UTC)
+Table ID: 01M39P6NYZQ95BHH483C7G0N08
+Ante: 20
+Blinds: 100/200
+Total Pot: 3213
+Rake: 0
+*** PLAYERS ***
+Seat 1: rabbitdu56 (19600, €2.50 bounty)
+Seat 2: l_animal (40775, €3.00 bounty) [BTN Hero]
+Seat 3: dameginette (20660, €2.50 bounty) [SB]
+Seat 4: mhntnh (20000, €2.50 bounty) [BB]
+Seat 5: 4betF0ld (18405, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Kh 9d]
+*** PRE-FLOP ***
+12:34:16 - rabbitdu56: Posts Ante 20
+12:34:16 - l_animal: Posts Ante 20
+12:34:16 - dameginette: Posts Ante 20
+12:34:16 - mhntnh: Posts Ante 20
+12:34:16 - 4betF0ld: Posts Ante 20
+12:34:16 - dameginette: Posts SB 100
+12:34:16 - mhntnh: Posts BB 200
+12:34:26 - 4betF0ld: Folds
+12:34:30 - rabbitdu56: Folds
+12:34:31 - l_animal: Raises to 600
+12:34:37 - dameginette: Folds
+12:34:37 - mhntnh: Calls 400
+*** FLOP *** [7s Ac Jd]
+12:34:41 - mhntnh: Checks
+12:34:43 - l_animal: Bets 490
+12:34:45 - mhntnh: Calls 490
+*** TURN *** [7s Ac Jd Jh]
+12:34:47 - mhntnh: Checks
+12:34:55 - l_animal: Bets 833
+12:34:57 - mhntnh: Folds
+*** SUMMARY ***
+l_animal wins main pot of 3213
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39PGK79A1CW6A3M8AATP7GR
+Date & Time: 2026-09-24 12:33:43 (UTC)
+Table ID: 01M39P6NYZQ95BHH483C7G0N08
+Ante: 20
+Blinds: 100/200
+Total Pot: 2560
+Rake: 0
+*** PLAYERS ***
+Seat 1: rabbitdu56 (19620, €2.50 bounty) [BTN]
+Seat 2: l_animal (41395, €3.00 bounty) [SB Hero]
+Seat 3: dameginette (20000, €2.50 bounty) [BB]
+Seat 5: 4betF0ld (18425, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Jc 2c]
+*** PRE-FLOP ***
+12:33:43 - rabbitdu56: Posts Ante 20
+12:33:43 - l_animal: Posts Ante 20
+12:33:43 - dameginette: Posts Ante 20
+12:33:43 - 4betF0ld: Posts Ante 20
+12:33:43 - l_animal: Posts SB 100
+12:33:43 - dameginette: Posts BB 200
+12:33:51 - 4betF0ld: Folds
+12:33:57 - rabbitdu56: Folds
+12:33:59 - l_animal: Raises to 600
+12:34:01 - dameginette: Calls 400
+*** FLOP *** [3c Ks 4h]
+12:34:07 - l_animal: Checks
+12:34:10 - dameginette: Bets 1280
+12:34:13 - l_animal: Folds
+*** SUMMARY ***
+dameginette wins main pot of 2560
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39PDR61PHQ53NFPMQ28K22H
+Date & Time: 2026-09-24 12:32:09 (UTC)
+Table ID: 01M39P6NYZQ95BHH483C7G0N08
+Ante: 20
+Blinds: 100/200
+Total Pot: 36791
+Rake: 0
+*** PLAYERS ***
+Seat 1: rabbitdu56 (19740, €2.50 bounty) [SB]
+Seat 2: l_animal (22482, €2.50 bounty) [BB Hero]
+Seat 5: 4betF0ld (19340, €2.50 bounty)
+Seat 6: mhntnh (17878, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [9h Qc]
+mhntnh: [Qd Ks]
+*** PRE-FLOP ***
+12:32:09 - rabbitdu56: Posts Ante 20
+12:32:09 - l_animal: Posts Ante 20
+12:32:09 - 4betF0ld: Posts Ante 20
+12:32:09 - mhntnh: Posts Ante 20
+12:32:09 - rabbitdu56: Posts SB 100
+12:32:09 - l_animal: Posts BB 200
+12:32:22 - 4betF0ld: Raises to 420
+12:32:27 - mhntnh: Calls 420
+12:32:40 - rabbitdu56: Folds
+12:32:41 - l_animal: Calls 220
+*** FLOP *** [2d 9c Qh]
+12:32:45 - l_animal: Checks
+12:32:50 - 4betF0ld: Bets 475
+12:32:52 - mhntnh: Raises to 2865
+12:32:57 - l_animal: Calls 2865
+12:33:00 - 4betF0ld: Folds
+*** TURN *** [2d 9c Qh 6h]
+12:33:04 - l_animal: Checks
+12:33:06 - mhntnh: Bets 7645
+12:33:18 - l_animal: Calls 7645
+*** RIVER *** [2d 9c Qh 6h 7h]
+12:33:25 - l_animal: Bets 8027
+12:33:26 - mhntnh: Calls 6928 and is all-in
+*** SHOWDOWN ***
+l_animal shows [9h Qc] (Two Pair) [Qh Qc 9h 9c 7h]
+mhntnh shows [Qd Ks] (Pair) [Qh Qd Ks 9c 7h]
+*** SUMMARY ***
+l_animal wins main pot of 36791
+mhntnh finished 135th
+l_animal wins €0.50 for eliminating mhntnh (x0.4), l_animal own bounty increases from €2.50 to €3.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39PCECNWZVR168CETQEWDMY
+Date & Time: 2026-09-24 12:31:27 (UTC)
+Table ID: 01M39P6NYZQ95BHH483C7G0N08
+Ante: 20
+Blinds: 100/200
+Total Pot: 4595
+Rake: 0
+*** PLAYERS ***
+Seat 1: rabbitdu56 (19960, €2.50 bounty) [BB]
+Seat 2: l_animal (20660, €2.50 bounty) [Hero]
+Seat 5: 4betF0ld (19360, €2.50 bounty) [BTN]
+Seat 6: mhntnh (19460, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [9h As]
+*** PRE-FLOP ***
+12:31:27 - rabbitdu56: Posts Ante 20
+12:31:27 - l_animal: Posts Ante 20
+12:31:27 - 4betF0ld: Posts Ante 20
+12:31:27 - mhntnh: Posts Ante 20
+12:31:27 - mhntnh: Posts SB 100
+12:31:27 - rabbitdu56: Posts BB 200
+12:31:29 - l_animal: Raises to 600
+12:31:29 - 4betF0ld: Folds
+12:31:32 - mhntnh: Calls 500
+12:31:37 - rabbitdu56: Folds
+*** FLOP *** [Kc Ah 4d]
+12:31:46 - mhntnh: Bets 962
+12:31:57 - l_animal: Calls 962
+*** TURN *** [Kc Ah 4d 8c]
+12:32:01 - mhntnh: Checks
+12:32:04 - l_animal: Bets 1191
+12:32:06 - mhntnh: Folds
+*** SUMMARY ***
+l_animal wins main pot of 4595
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39PBBFGHERPYK9QA78S67WM
+Date & Time: 2026-09-24 12:30:51 (UTC)
+Table ID: 01M39P6NYZQ95BHH483C7G0N08
+Ante: 20
+Blinds: 100/200
+Total Pot: 1890
+Rake: 0
+*** PLAYERS ***
+Seat 1: rabbitdu56 (19980, €2.50 bounty)
+Seat 2: l_animal (19880, €2.50 bounty) [BTN Hero]
+Seat 3: JayRare (19780, €2.50 bounty) [SB]
+Seat 5: 4betF0ld (19980, €2.50 bounty) [BB]
+Seat 6: mhntnh (19480, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [9d Js]
+*** PRE-FLOP ***
+12:30:51 - rabbitdu56: Posts Ante 20
+12:30:51 - l_animal: Posts Ante 20
+12:30:51 - JayRare: Posts Ante 20
+12:30:51 - 4betF0ld: Posts Ante 20
+12:30:51 - mhntnh: Posts Ante 20
+12:30:51 - JayRare: Posts SB 100
+12:30:51 - 4betF0ld: Posts BB 200
+12:30:54 - mhntnh: Folds
+12:31:00 - rabbitdu56: Folds
+12:31:02 - l_animal: Raises to 600
+12:31:04 - JayRare: Folds
+12:31:06 - 4betF0ld: Calls 400
+*** FLOP *** [6h Td 5h]
+12:31:08 - 4betF0ld: Checks
+12:31:12 - l_animal: Bets 490
+12:31:23 - 4betF0ld: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1890
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: OVERKILL
+Game ID: 01M38BCG00DBH72TH7HTDQVBSZ
+Buy In: 5.00€
+Hand ID: 01M39P9V3A8EFW48R4MD2GJ6SP
+Date & Time: 2026-09-24 12:30:01 (UTC)
+Table ID: 01M39P6NYZQ95BHH483C7G0N08
+Ante: 20
+Blinds: 100/200
+Total Pot: 1846
+Rake: 0
+*** PLAYERS ***
+Seat 1: rabbitdu56 (20000, €2.50 bounty) [BTN]
+Seat 2: l_animal (20000, €2.50 bounty) [SB Hero]
+Seat 3: JayRare (20000, €2.50 bounty) [BB]
+Seat 4: -CALIUS- (20000, €2.50 bounty)
+Seat 5: 4betF0ld (20000, €2.50 bounty)
+Seat 6: mhntnh (20000, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Jh 8d]
+*** PRE-FLOP ***
+12:30:01 - rabbitdu56: Posts Ante 20
+12:30:01 - l_animal: Posts Ante 20
+12:30:01 - JayRare: Posts Ante 20
+12:30:01 - -CALIUS-: Posts Ante 20
+12:30:01 - 4betF0ld: Posts Ante 20
+12:30:01 - mhntnh: Posts Ante 20
+12:30:01 - l_animal: Posts SB 100
+12:30:01 - JayRare: Posts BB 200
+12:30:08 - -CALIUS-: Raises to 500
+12:30:10 - 4betF0ld: Folds
+12:30:13 - mhntnh: Calls 500
+12:30:20 - rabbitdu56: Folds
+12:30:22 - l_animal: Folds
+12:30:39 - JayRare: Folds
+*** FLOP *** [2s 2d Ad]
+12:30:44 - -CALIUS-: Bets 426
+12:30:47 - mhntnh: Folds
+*** SUMMARY ***
+-CALIUS- wins main pot of 1846

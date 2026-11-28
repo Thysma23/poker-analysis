@@ -1,0 +1,178 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01KZ223W4549X793X798BKZK9F
+Prize pool: 2.00€
+Multiplier: x2
+Buy In: 1.00€
+Hand ID: 01KZ226H9GK19G0Y2M4QNMG1TX
+Date & Time: 2026-08-02 20:21:13 (UTC)
+Table ID: 01KZ223W4GD3H792Z9H80M1N0V
+Blinds: 15/30
+Total Pot: 800
+Rake: 0
+*** PLAYERS ***
+Seat 1: TATAN37 (580) [BTN]
+Seat 2: KrMAmnesia (520) [SB]
+Seat 3: l_animal (400) [BB Hero]
+*** HOLE CARDS ***
+KrMAmnesia: [9c Kh]
+l_animal: [Kc Ac]
+*** PRE-FLOP ***
+20:21:13 - KrMAmnesia: Posts SB 15
+20:21:13 - l_animal: Posts BB 30
+20:21:13 - l_animal: Sits in
+20:21:15 - TATAN37: Folds
+20:21:19 - KrMAmnesia: Raises to 90
+20:21:21 - l_animal: Raises to 270
+20:21:24 - KrMAmnesia: Raises to 450
+20:21:26 - l_animal: Calls 130 and is all-in
+*** FLOP *** [8h Jc Td]
+*** TURN *** [8h Jc Td 8d]
+*** RIVER *** [8h Jc Td 8d 9d]
+*** SHOWDOWN ***
+KrMAmnesia shows [9c Kh] (Two Pair) [9d 9c 8h 8d Kh]
+l_animal shows [Kc Ac] (Pair) [8h 8d Ac Kc Jc]
+*** SUMMARY ***
+KrMAmnesia wins main pot of 800
+l_animal finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01KZ223W4549X793X798BKZK9F
+Prize pool: 2.00€
+Multiplier: x2
+Buy In: 1.00€
+Hand ID: 01KZ225FWGWQS1TFGXZW5TVXC0
+Date & Time: 2026-08-02 20:20:39 (UTC)
+Table ID: 01KZ223W4GD3H792Z9H80M1N0V
+Blinds: 10/20
+Total Pot: 239
+Rake: 0
+*** PLAYERS ***
+Seat 1: TATAN37 (460) [SB]
+Seat 2: KrMAmnesia (580) [BB]
+Seat 3: l_animal (460) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [5c Ad]
+*** PRE-FLOP ***
+20:20:39 - TATAN37: Posts SB 10
+20:20:39 - KrMAmnesia: Posts BB 20
+20:20:47 - l_animal: Raises to 60
+20:20:48 - TATAN37: Calls 50
+20:20:50 - KrMAmnesia: Calls 40
+*** FLOP *** [7s 8d 4d]
+20:20:53 - TATAN37: Bets 59
+20:20:55 - KrMAmnesia: Folds
+20:21:10 - l_animal: Sits out
+20:21:10 - l_animal: Folds
+*** SUMMARY ***
+TATAN37 wins main pot of 239
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01KZ223W4549X793X798BKZK9F
+Prize pool: 2.00€
+Multiplier: x2
+Buy In: 1.00€
+Hand ID: 01KZ224V41BC3X2KWCE4YQNNZ9
+Date & Time: 2026-08-02 20:20:18 (UTC)
+Table ID: 01KZ223W4GD3H792Z9H80M1N0V
+Blinds: 10/20
+Total Pot: 580
+Rake: 0
+*** PLAYERS ***
+Seat 1: TATAN37 (480) [BB]
+Seat 2: KrMAmnesia (510) [BTN]
+Seat 3: l_animal (510) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [8c Jc]
+*** PRE-FLOP ***
+20:20:18 - l_animal: Posts SB 10
+20:20:18 - TATAN37: Posts BB 20
+20:20:20 - KrMAmnesia: Calls 20
+20:20:26 - l_animal: Raises to 50
+20:20:29 - TATAN37: Folds
+20:20:29 - KrMAmnesia: Calls 30
+*** FLOP *** [Kd 4h Qc]
+20:20:32 - l_animal: Checks
+20:20:34 - KrMAmnesia: Bets 460 and is all-in
+20:20:36 - l_animal: Folds
+*** SUMMARY ***
+KrMAmnesia wins main pot of 580
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01KZ223W4549X793X798BKZK9F
+Prize pool: 2.00€
+Multiplier: x2
+Buy In: 1.00€
+Hand ID: 01KZ224HK31KJWB5BSS9BAR1D1
+Date & Time: 2026-08-02 20:20:08 (UTC)
+Table ID: 01KZ223W4GD3H792Z9H80M1N0V
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: TATAN37 (480) [BTN]
+Seat 2: KrMAmnesia (520) [SB]
+Seat 3: l_animal (500) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [7c 7d]
+*** PRE-FLOP ***
+20:20:08 - KrMAmnesia: Posts SB 10
+20:20:08 - l_animal: Posts BB 20
+20:20:13 - TATAN37: Folds
+20:20:14 - KrMAmnesia: Folds
+*** SUMMARY ***
+l_animal wins main pot of 30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01KZ223W4549X793X798BKZK9F
+Prize pool: 2.00€
+Multiplier: x2
+Buy In: 1.00€
+Hand ID: 01KZ2248XYRZ3TK2ATE8E5Q243
+Date & Time: 2026-08-02 20:19:59 (UTC)
+Table ID: 01KZ223W4GD3H792Z9H80M1N0V
+Blinds: 10/20
+Total Pot: 520
+Rake: 0
+*** PLAYERS ***
+Seat 1: TATAN37 (500) [SB]
+Seat 2: KrMAmnesia (500) [BB]
+Seat 3: l_animal (500) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [7s 5h]
+*** PRE-FLOP ***
+20:19:59 - TATAN37: Posts SB 10
+20:19:59 - KrMAmnesia: Posts BB 20
+20:20:00 - l_animal: Folds
+20:20:01 - TATAN37: Calls 10
+20:20:03 - KrMAmnesia: Raises to 500 and is all-in
+20:20:05 - TATAN37: Folds
+*** SUMMARY ***
+KrMAmnesia wins main pot of 520

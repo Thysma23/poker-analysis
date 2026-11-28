@@ -1,0 +1,474 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01KWJ23NNBBM1CQXGDWBKKMN13
+Prize pool: 10.00€
+Multiplier: x2
+Buy In: 5.00€
+Hand ID: 01KWJ2AS7MNB9E5WM6QCT0MK1W
+Date & Time: 2026-07-02 18:44:18 (UTC)
+Table ID: 01KWJ23NNP03QQE60KGBE5T358
+Blinds: 30/60
+Total Pot: 80
+Rake: 0
+*** PLAYERS ***
+Seat 2: gm83 (1460) [BTN SB]
+Seat 3: l_animal (40) [BB Hero]
+*** HOLE CARDS ***
+gm83: [4h Tc]
+l_animal: [2d 9c]
+*** PRE-FLOP ***
+18:44:18 - gm83: Posts SB 30
+18:44:18 - l_animal: Posts BB 40 and is all-in
+18:44:23 - gm83: Calls 30
+*** FLOP *** [Qs 3d Ks]
+*** TURN *** [Qs 3d Ks Ad]
+*** RIVER *** [Qs 3d Ks Ad 7c]
+*** SHOWDOWN ***
+l_animal shows [2d 9c] (High Card) [Ad Ks Qs 9c 7c]
+gm83 shows [4h Tc] (High Card) [Ad Ks Qs Tc 7c]
+*** SUMMARY ***
+gm83 wins main pot of 80
+gm83 finished 1st and wins 10.00 EUR
+l_animal finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01KWJ23NNBBM1CQXGDWBKKMN13
+Prize pool: 10.00€
+Multiplier: x2
+Buy In: 5.00€
+Hand ID: 01KWJ2ADR9JR0V0D88AXQB9ZQ6
+Date & Time: 2026-07-02 18:44:06 (UTC)
+Table ID: 01KWJ23NNP03QQE60KGBE5T358
+Blinds: 30/60
+Total Pot: 40
+Rake: 0
+*** PLAYERS ***
+Seat 2: gm83 (1480) [BB]
+Seat 3: l_animal (20) [BTN SB Hero]
+*** HOLE CARDS ***
+gm83: [4c 7h]
+l_animal: [Kd Jc]
+*** PRE-FLOP ***
+18:44:06 - l_animal: Posts SB 20 and is all-in
+18:44:06 - gm83: Posts BB 60
+*** FLOP *** [6c 8s Jd]
+*** TURN *** [6c 8s Jd 6d]
+*** RIVER *** [6c 8s Jd 6d 2h]
+*** SHOWDOWN ***
+gm83 shows [4c 7h] (Pair) [6d 6c Jd 8s 7h]
+l_animal shows [Kd Jc] (Two Pair) [Jd Jc 6d 6c Kd]
+*** SUMMARY ***
+l_animal wins main pot of 40
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01KWJ23NNBBM1CQXGDWBKKMN13
+Prize pool: 10.00€
+Multiplier: x2
+Buy In: 5.00€
+Hand ID: 01KWJ2A5AJ1VKRKMK4XAQBY426
+Date & Time: 2026-07-02 18:43:57 (UTC)
+Table ID: 01KWJ23NNP03QQE60KGBE5T358
+Blinds: 30/60
+Total Pot: 180
+Rake: 0
+*** PLAYERS ***
+Seat 2: gm83 (1420) [BTN SB]
+Seat 3: l_animal (80) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [6s 3d]
+*** PRE-FLOP ***
+18:43:57 - gm83: Posts SB 30
+18:43:57 - l_animal: Posts BB 60
+18:44:00 - gm83: Raises to 120
+18:44:03 - l_animal: Folds
+*** SUMMARY ***
+gm83 wins main pot of 180
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01KWJ23NNBBM1CQXGDWBKKMN13
+Prize pool: 10.00€
+Multiplier: x2
+Buy In: 5.00€
+Hand ID: 01KWJ29HZ987DYAA3XZFF7WCWE
+Date & Time: 2026-07-02 18:43:38 (UTC)
+Table ID: 01KWJ23NNP03QQE60KGBE5T358
+Blinds: 20/40
+Total Pot: 1420
+Rake: 0
+*** PLAYERS ***
+Seat 2: gm83 (710) [BB]
+Seat 3: l_animal (790) [BTN SB Hero]
+*** HOLE CARDS ***
+gm83: [Ah 8s]
+l_animal: [3s 3d]
+*** PRE-FLOP ***
+18:43:38 - l_animal: Posts SB 20
+18:43:38 - gm83: Posts BB 40
+18:43:42 - l_animal: Raises to 120
+18:43:45 - gm83: Raises to 710 and is all-in
+18:43:46 - l_animal: Calls 590
+*** FLOP *** [Kc 9c 6d]
+*** TURN *** [Kc 9c 6d 8h]
+*** RIVER *** [Kc 9c 6d 8h Jh]
+*** SHOWDOWN ***
+gm83 shows [Ah 8s] (Pair) [8s 8h Ah Kc Jh]
+l_animal shows [3s 3d] (Pair) [3s 3d Kc Jh 9c]
+*** SUMMARY ***
+gm83 wins main pot of 1420
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01KWJ23NNBBM1CQXGDWBKKMN13
+Prize pool: 10.00€
+Multiplier: x2
+Buy In: 5.00€
+Hand ID: 01KWJ28VN7EG7VVQY76DEQ6YZY
+Date & Time: 2026-07-02 18:43:15 (UTC)
+Table ID: 01KWJ23NNP03QQE60KGBE5T358
+Blinds: 20/40
+Total Pot: 620
+Rake: 0
+*** PLAYERS ***
+Seat 1: gaston 69 (290) [BTN]
+Seat 2: gm83 (380) [SB]
+Seat 3: l_animal (830) [BB Hero]
+*** HOLE CARDS ***
+gaston 69: [Qh 5s]
+gm83: [Td Tc]
+l_animal: [3d Jc]
+*** PRE-FLOP ***
+18:43:15 - gm83: Posts SB 20
+18:43:15 - l_animal: Posts BB 40
+18:43:18 - gaston 69: Raises to 290 and is all-in
+18:43:24 - gm83: Raises to 380 and is all-in
+18:43:26 - l_animal: Folds
+*** FLOP *** [Ts Kd 9s]
+*** TURN *** [Ts Kd 9s 2d]
+*** RIVER *** [Ts Kd 9s 2d 5d]
+*** SHOWDOWN ***
+gm83 shows [Td Tc] (Three of a Kind) [Ts Td Tc Kd 9s]
+gaston 69 shows [Qh 5s] (Pair) [5s 5d Kd Qh Ts]
+*** SUMMARY ***
+gm83 wins main pot of 620
+gaston 69 finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01KWJ23NNBBM1CQXGDWBKKMN13
+Prize pool: 10.00€
+Multiplier: x2
+Buy In: 5.00€
+Hand ID: 01KWJ28D7WY2HZR7AJAT8N51XZ
+Date & Time: 2026-07-02 18:43:00 (UTC)
+Table ID: 01KWJ23NNP03QQE60KGBE5T358
+Blinds: 20/40
+Total Pot: 290
+Rake: 0
+*** PLAYERS ***
+Seat 1: gaston 69 (250) [SB]
+Seat 2: gm83 (420) [BB]
+Seat 3: l_animal (830) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [7h 9c]
+*** PRE-FLOP ***
+18:43:00 - gaston 69: Posts SB 20
+18:43:00 - gm83: Posts BB 40
+18:43:07 - l_animal: Folds
+18:43:10 - gaston 69: Raises to 250 and is all-in
+18:43:11 - gm83: Folds
+*** SUMMARY ***
+gaston 69 wins main pot of 290
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01KWJ23NNBBM1CQXGDWBKKMN13
+Prize pool: 10.00€
+Multiplier: x2
+Buy In: 5.00€
+Hand ID: 01KWJ27VC5YD92JD8GDEK3MVF9
+Date & Time: 2026-07-02 18:42:42 (UTC)
+Table ID: 01KWJ23NNP03QQE60KGBE5T358
+Blinds: 15/30
+Total Pot: 830
+Rake: 0
+*** PLAYERS ***
+Seat 1: gaston 69 (665) [BB]
+Seat 2: gm83 (420) [BTN]
+Seat 3: l_animal (415) [SB Hero]
+*** HOLE CARDS ***
+gaston 69: [Jd 8s]
+l_animal: [3s Ah]
+*** PRE-FLOP ***
+18:42:42 - l_animal: Posts SB 15
+18:42:42 - gaston 69: Posts BB 30
+18:42:44 - gm83: Folds
+18:42:46 - l_animal: Raises to 415 and is all-in
+18:42:48 - gaston 69: Calls 385
+*** FLOP *** [3c Ad Qs]
+*** TURN *** [3c Ad Qs 4s]
+*** RIVER *** [3c Ad Qs 4s 5h]
+*** SHOWDOWN ***
+l_animal shows [3s Ah] (Two Pair) [Ah Ad 3s 3c Qs]
+gaston 69 shows [Jd 8s] (High Card) [Ad Qs Jd 8s 5h]
+*** SUMMARY ***
+l_animal wins main pot of 830
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01KWJ23NNBBM1CQXGDWBKKMN13
+Prize pool: 10.00€
+Multiplier: x2
+Buy In: 5.00€
+Hand ID: 01KWJ27CKDDV5FW2NB8EATRBEB
+Date & Time: 2026-07-02 18:42:27 (UTC)
+Table ID: 01KWJ23NNP03QQE60KGBE5T358
+Blinds: 15/30
+Total Pot: 665
+Rake: 0
+*** PLAYERS ***
+Seat 1: gaston 69 (325) [BTN]
+Seat 2: gm83 (435) [SB]
+Seat 3: l_animal (740) [BB Hero]
+*** HOLE CARDS ***
+gaston 69: [5d 5c]
+l_animal: [Qd Ah]
+*** PRE-FLOP ***
+18:42:27 - gm83: Posts SB 15
+18:42:27 - l_animal: Posts BB 30
+18:42:28 - gaston 69: Raises to 325 and is all-in
+18:42:30 - gm83: Folds
+18:42:30 - l_animal: Calls 295
+*** FLOP *** [6s 8c Jh]
+*** TURN *** [6s 8c Jh 2h]
+*** RIVER *** [6s 8c Jh 2h 7d]
+*** SHOWDOWN ***
+l_animal shows [Qd Ah] (High Card) [Ah Qd Jh 8c 7d]
+gaston 69 shows [5d 5c] (Pair) [5d 5c Jh 8c 7d]
+*** SUMMARY ***
+gaston 69 wins main pot of 665
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01KWJ23NNBBM1CQXGDWBKKMN13
+Prize pool: 10.00€
+Multiplier: x2
+Buy In: 5.00€
+Hand ID: 01KWJ26YEHQAA6TJ004HSH7Z3Y
+Date & Time: 2026-07-02 18:42:12 (UTC)
+Table ID: 01KWJ23NNP03QQE60KGBE5T358
+Blinds: 15/30
+Total Pot: 325
+Rake: 0
+*** PLAYERS ***
+Seat 1: gaston 69 (295) [SB]
+Seat 2: gm83 (465) [BB]
+Seat 3: l_animal (740) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [5h 7s]
+*** PRE-FLOP ***
+18:42:12 - gaston 69: Posts SB 15
+18:42:12 - gm83: Posts BB 30
+18:42:18 - l_animal: Folds
+18:42:21 - gaston 69: Raises to 295 and is all-in
+18:42:23 - gm83: Folds
+*** SUMMARY ***
+gaston 69 wins main pot of 325
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01KWJ23NNBBM1CQXGDWBKKMN13
+Prize pool: 10.00€
+Multiplier: x2
+Buy In: 5.00€
+Hand ID: 01KWJ26B15FKD1ETNERRAJ7SMP
+Date & Time: 2026-07-02 18:41:52 (UTC)
+Table ID: 01KWJ23NNP03QQE60KGBE5T358
+Blinds: 15/30
+Total Pot: 740
+Rake: 0
+*** PLAYERS ***
+Seat 1: gaston 69 (665) [BB]
+Seat 2: gm83 (465) [BTN]
+Seat 3: l_animal (370) [SB Hero]
+*** HOLE CARDS ***
+gaston 69: [4d 7c]
+l_animal: [9c Kd]
+*** PRE-FLOP ***
+18:41:52 - l_animal: Posts SB 15
+18:41:52 - gaston 69: Posts BB 30
+18:41:54 - gm83: Folds
+18:41:56 - l_animal: Raises to 90
+18:41:58 - gaston 69: Raises to 225
+18:42:00 - l_animal: Raises to 370 and is all-in
+18:42:00 - gaston 69: Calls 145
+*** FLOP *** [3s Ts 8c]
+*** TURN *** [3s Ts 8c Kh]
+*** RIVER *** [3s Ts 8c Kh 3d]
+*** SHOWDOWN ***
+l_animal shows [9c Kd] (Two Pair) [Kh Kd 3s 3d Ts]
+gaston 69 shows [4d 7c] (Pair) [3s 3d Kh Ts 8c]
+*** SUMMARY ***
+l_animal wins main pot of 740
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01KWJ23NNBBM1CQXGDWBKKMN13
+Prize pool: 10.00€
+Multiplier: x2
+Buy In: 5.00€
+Hand ID: 01KWJ25GQX2JNKE1M85VF41ZS0
+Date & Time: 2026-07-02 18:41:25 (UTC)
+Table ID: 01KWJ23NNP03QQE60KGBE5T358
+Blinds: 10/20
+Total Pot: 280
+Rake: 0
+*** PLAYERS ***
+Seat 1: gaston 69 (585) [BTN]
+Seat 2: gm83 (485) [SB]
+Seat 3: l_animal (430) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [Js 7c]
+*** PRE-FLOP ***
+18:41:25 - gm83: Posts SB 10
+18:41:25 - l_animal: Posts BB 20
+18:41:28 - gaston 69: Calls 20
+18:41:35 - gm83: Calls 10
+18:41:38 - l_animal: Raises to 60
+18:41:39 - gaston 69: Raises to 200
+18:41:43 - gm83: Folds
+18:41:49 - l_animal: Folds
+*** SUMMARY ***
+gaston 69 wins main pot of 280
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01KWJ23NNBBM1CQXGDWBKKMN13
+Prize pool: 10.00€
+Multiplier: x2
+Buy In: 5.00€
+Hand ID: 01KWJ24XAVKYRBBR831Z69AEEH
+Date & Time: 2026-07-02 18:41:05 (UTC)
+Table ID: 01KWJ23NNP03QQE60KGBE5T358
+Blinds: 10/20
+Total Pot: 585
+Rake: 0
+*** PLAYERS ***
+Seat 1: gaston 69 (505) [SB]
+Seat 2: gm83 (505) [BB]
+Seat 3: l_animal (490) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [Jc 8s]
+*** PRE-FLOP ***
+18:41:05 - gaston 69: Posts SB 10
+18:41:05 - gm83: Posts BB 20
+18:41:08 - l_animal: Raises to 60
+18:41:10 - gaston 69: Calls 50
+18:41:14 - gm83: Folds
+*** FLOP *** [Ah Ad 7h]
+18:41:17 - gaston 69: Bets 445 and is all-in
+18:41:22 - l_animal: Folds
+*** SUMMARY ***
+gaston 69 wins main pot of 585
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01KWJ23NNBBM1CQXGDWBKKMN13
+Prize pool: 10.00€
+Multiplier: x2
+Buy In: 5.00€
+Hand ID: 01KWJ242J01HVJJEW4SPJ9JRF0
+Date & Time: 2026-07-02 18:40:38 (UTC)
+Table ID: 01KWJ23NNP03QQE60KGBE5T358
+Blinds: 10/20
+Total Pot: 1010
+Rake: 0
+*** PLAYERS ***
+Seat 1: gaston 69 (500) [BB]
+Seat 2: gm83 (500) [BTN]
+Seat 3: l_animal (500) [SB Hero]
+*** HOLE CARDS ***
+gaston 69: [Ac Qh]
+gm83: [Qc Ah]
+l_animal: [Js 3s]
+*** PRE-FLOP ***
+18:40:38 - l_animal: Posts SB 10
+18:40:38 - gaston 69: Posts BB 20
+18:40:41 - gm83: Raises to 40
+18:40:46 - l_animal: Folds
+18:40:51 - gaston 69: Raises to 500 and is all-in
+18:40:54 - gm83: Calls 460 and is all-in
+*** FLOP *** [Kd 9h 4s]
+*** TURN *** [Kd 9h 4s Qs]
+*** RIVER *** [Kd 9h 4s Qs 8s]
+*** SHOWDOWN ***
+gaston 69 shows [Ac Qh] (Pair) [Qs Qh Ac Kd 9h]
+gm83 shows [Qc Ah] (Pair) [Qs Qc Ah Kd 9h]
+*** SUMMARY ***
+gaston 69 wins main pot of 505
+gm83 wins main pot of 505

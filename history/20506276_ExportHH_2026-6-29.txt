@@ -1,0 +1,4918 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YX84SF1JY3S6JZHA9BW7P
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01KW9Z21MCN8YJYQRRW8H088JH
+Date & Time: 2026-06-29 15:13:10 (UTC)
+Table ID: 01KW9YX857708KSK4MHF1HMQ93
+Blinds: 15/30
+Total Pot: 950
+Rake: 0
+*** PLAYERS ***
+Seat 1: brigitte76 (30) [BB]
+Seat 2: nakkk (460) [BTN]
+Seat 3: l_animal (1010) [SB Hero]
+*** HOLE CARDS ***
+brigitte76: [7s 6s]
+nakkk: [6c Kd]
+l_animal: [Kh Kc]
+*** PRE-FLOP ***
+15:13:10 - l_animal: Posts SB 15
+15:13:10 - brigitte76: Posts BB 30 and is all-in
+15:13:12 - nakkk: Calls 30
+15:13:16 - l_animal: Raises to 90
+15:13:18 - nakkk: Calls 60
+*** FLOP *** [7c 3s Ks]
+15:13:23 - l_animal: Bets 73
+15:13:27 - nakkk: Calls 73
+*** TURN *** [7c 3s Ks Ac]
+15:13:32 - l_animal: Bets 124
+15:13:34 - nakkk: Raises to 297 and is all-in
+15:13:36 - l_animal: Calls 173
+*** RIVER *** [7c 3s Ks Ac Ah]
+*** SHOWDOWN ***
+l_animal shows [Kh Kc] (Full House) [Ah Ac Ks Kh Kc]
+nakkk shows [6c Kd] (Two Pair) [Ah Ac Ks Kd 7c]
+brigitte76 shows [7s 6s] (Two Pair) [Ah Ac 7s 7c Ks]
+*** SUMMARY ***
+l_animal wins main pot of 90
+l_animal wins 1st side pot of 860
+l_animal finished 1st and wins 0.80 EUR
+nakkk finished 2nd
+brigitte76 finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YX84SF1JY3S6JZHA9BW7P
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01KW9Z11D7CHPHK86X93BCDM21
+Date & Time: 2026-06-29 15:12:37 (UTC)
+Table ID: 01KW9YX857708KSK4MHF1HMQ93
+Blinds: 15/30
+Total Pot: 1010
+Rake: 0
+*** PLAYERS ***
+Seat 1: brigitte76 (520) [BTN]
+Seat 2: nakkk (490) [SB]
+Seat 3: l_animal (490) [BB Hero]
+*** HOLE CARDS ***
+brigitte76: [Kh 7h]
+l_animal: [Qs 3h]
+*** PRE-FLOP ***
+15:12:37 - nakkk: Posts SB 15
+15:12:37 - l_animal: Posts BB 30
+15:12:40 - brigitte76: Calls 30
+15:12:41 - nakkk: Calls 15
+15:12:44 - l_animal: Raises to 90
+15:12:45 - brigitte76: Calls 60
+15:12:47 - nakkk: Folds
+*** FLOP *** [Qh Jc 8h]
+15:12:53 - l_animal: Bets 73
+15:12:55 - brigitte76: Raises to 146
+15:12:59 - l_animal: Raises to 400 and is all-in
+15:13:00 - brigitte76: Calls 254
+*** TURN *** [Qh Jc 8h 6s]
+*** RIVER *** [Qh Jc 8h 6s 6d]
+*** SHOWDOWN ***
+l_animal shows [Qs 3h] (Two Pair) [Qs Qh 6s 6d Jc]
+brigitte76 shows [Kh 7h] (Pair) [6s 6d Kh Qh Jc]
+*** SUMMARY ***
+l_animal wins main pot of 1010
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YX84SF1JY3S6JZHA9BW7P
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01KW9Z06ZC5W5RF0XBGH11EZ99
+Date & Time: 2026-06-29 15:12:10 (UTC)
+Table ID: 01KW9YX857708KSK4MHF1HMQ93
+Blinds: 10/20
+Total Pot: 520
+Rake: 0
+*** PLAYERS ***
+Seat 1: brigitte76 (420) [SB]
+Seat 2: nakkk (590) [BB]
+Seat 3: l_animal (490) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [6c 2h]
+*** PRE-FLOP ***
+15:12:10 - brigitte76: Posts SB 10
+15:12:10 - nakkk: Posts BB 20
+15:12:14 - l_animal: Folds
+15:12:16 - brigitte76: Raises to 40
+15:12:18 - nakkk: Calls 20
+*** FLOP *** [Kh Ts Th]
+15:12:21 - brigitte76: Bets 20
+15:12:23 - nakkk: Raises to 40
+15:12:25 - brigitte76: Raises to 60
+15:12:27 - nakkk: Calls 20
+*** TURN *** [Kh Ts Th Qc]
+15:12:31 - brigitte76: Bets 320 and is all-in
+15:12:34 - nakkk: Folds
+*** SUMMARY ***
+brigitte76 wins main pot of 520
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YX84SF1JY3S6JZHA9BW7P
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01KW9YZEW76GQZJH0WSAAJZEED
+Date & Time: 2026-06-29 15:11:46 (UTC)
+Table ID: 01KW9YX857708KSK4MHF1HMQ93
+Blinds: 10/20
+Total Pot: 100
+Rake: 0
+*** PLAYERS ***
+Seat 1: brigitte76 (440) [BB]
+Seat 2: nakkk (560) [BTN]
+Seat 3: l_animal (500) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [3h 5s]
+*** PRE-FLOP ***
+15:11:46 - l_animal: Posts SB 10
+15:11:46 - brigitte76: Posts BB 20
+15:11:47 - nakkk: Calls 20
+15:11:54 - l_animal: Folds
+15:11:55 - brigitte76: Checks
+*** FLOP *** [Jd Jc 8s]
+15:12:00 - brigitte76: Checks
+15:12:03 - nakkk: Bets 50
+15:12:07 - brigitte76: Folds
+*** SUMMARY ***
+nakkk wins main pot of 100
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YX84SF1JY3S6JZHA9BW7P
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01KW9YYV6EE3D3M65D42QKVQKV
+Date & Time: 2026-06-29 15:11:25 (UTC)
+Table ID: 01KW9YX857708KSK4MHF1HMQ93
+Blinds: 10/20
+Total Pot: 162
+Rake: 0
+*** PLAYERS ***
+Seat 1: brigitte76 (440) [BTN]
+Seat 2: nakkk (620) [SB]
+Seat 3: l_animal (440) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [Ad Ac]
+*** PRE-FLOP ***
+15:11:25 - nakkk: Posts SB 10
+15:11:25 - l_animal: Posts BB 20
+15:11:28 - brigitte76: Folds
+15:11:29 - nakkk: Calls 10
+15:11:31 - l_animal: Raises to 60
+15:11:33 - nakkk: Calls 40
+*** FLOP *** [7c 8h 3d]
+15:11:37 - nakkk: Checks
+15:11:39 - l_animal: Bets 42
+15:11:42 - nakkk: Folds
+*** SUMMARY ***
+l_animal wins main pot of 162
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YX84SF1JY3S6JZHA9BW7P
+Prize pool: 0.80€
+Multiplier: x4
+Buy In: 0.20€
+Hand ID: 01KW9YXYG83PAS09HKW60H0NAY
+Date & Time: 2026-06-29 15:10:56 (UTC)
+Table ID: 01KW9YX857708KSK4MHF1HMQ93
+Blinds: 10/20
+Total Pot: 230
+Rake: 0
+*** PLAYERS ***
+Seat 1: brigitte76 (500) [SB]
+Seat 2: nakkk (500) [BB]
+Seat 3: l_animal (500) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [9d Jc]
+*** PRE-FLOP ***
+15:10:56 - brigitte76: Posts SB 10
+15:10:56 - nakkk: Posts BB 20
+15:11:03 - l_animal: Raises to 60
+15:11:04 - brigitte76: Calls 50
+15:11:06 - nakkk: Calls 40
+*** FLOP *** [Ac 7h 3d]
+15:11:10 - brigitte76: Checks
+15:11:13 - nakkk: Bets 50
+15:11:19 - l_animal: Folds
+15:11:22 - brigitte76: Folds
+*** SUMMARY ***
+nakkk wins main pot of 230
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YWB7A0RZDGWGQ9K1SK0VD
+Date & Time: 2026-06-29 15:10:04 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 50/100
+Total Pot: 1008
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (504) [BB Hero]
+Seat 2: tungtungsah (996) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [Kc 5h]
+tungtungsah: [Ad 9h]
+*** PRE-FLOP ***
+15:10:04 - tungtungsah: Posts SB 50
+15:10:04 - l_animal: Posts BB 100
+15:10:05 - tungtungsah: Calls 50
+15:10:09 - l_animal: Raises to 504 and is all-in
+15:10:12 - tungtungsah: Calls 404
+*** FLOP *** [5s As Jd]
+*** TURN *** [5s As Jd 9s]
+*** RIVER *** [5s As Jd 9s 3h]
+*** SHOWDOWN ***
+l_animal shows [Kc 5h] (Pair) [5s 5h As Kc Jd]
+tungtungsah shows [Ad 9h] (Two Pair) [As Ad 9s 9h Jd]
+*** SUMMARY ***
+tungtungsah wins main pot of 1008
+tungtungsah finished 1st and wins 0.40 EUR
+l_animal finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YVXWZ319GBWJ4XATADEXY
+Date & Time: 2026-06-29 15:09:50 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 40/80
+Total Pot: 280
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (424) [BTN SB Hero]
+Seat 2: tungtungsah (1076) [BB]
+*** HOLE CARDS ***
+l_animal: [6s 8s]
+*** PRE-FLOP ***
+15:09:50 - l_animal: Posts SB 40
+15:09:50 - tungtungsah: Posts BB 80
+15:09:57 - l_animal: Raises to 200
+15:10:00 - tungtungsah: Folds
+*** SUMMARY ***
+l_animal wins main pot of 280
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YV9PT9NNXE9H2X6TMRJSE
+Date & Time: 2026-06-29 15:09:29 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 40/80
+Total Pot: 1076
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (962) [BB Hero]
+Seat 2: tungtungsah (538) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [2c Ad]
+tungtungsah: [3d Qs]
+*** PRE-FLOP ***
+15:09:29 - tungtungsah: Posts SB 40
+15:09:29 - l_animal: Posts BB 80
+15:09:32 - tungtungsah: Calls 40
+15:09:33 - l_animal: Raises to 240
+15:09:34 - tungtungsah: Calls 160
+*** FLOP *** [3c 4s Qc]
+15:09:39 - l_animal: Bets 312
+15:09:40 - tungtungsah: Calls 298 and is all-in
+*** TURN *** [3c 4s Qc Kh]
+*** RIVER *** [3c 4s Qc Kh Kd]
+*** SHOWDOWN ***
+l_animal shows [2c Ad] (Pair) [Kh Kd Ad Qc 4s]
+tungtungsah shows [3d Qs] (Two Pair) [Kh Kd Qs Qc 4s]
+*** SUMMARY ***
+tungtungsah wins main pot of 1076
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YV54JKMN5F0GWPGEBXQJ8
+Date & Time: 2026-06-29 15:09:25 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 40/80
+Total Pot: 120
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1002) [BTN SB Hero]
+Seat 2: tungtungsah (498) [BB]
+*** HOLE CARDS ***
+l_animal: [3h 9d]
+*** PRE-FLOP ***
+15:09:25 - l_animal: Posts SB 40
+15:09:25 - tungtungsah: Posts BB 80
+15:09:26 - l_animal: Folds
+*** SUMMARY ***
+tungtungsah wins main pot of 120
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YTSBDXT94R6SEPGQ1X8YN
+Date & Time: 2026-06-29 15:09:12 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 40/80
+Total Pot: 1002
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (922) [BB Hero]
+Seat 2: tungtungsah (578) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [9d 6c]
+*** PRE-FLOP ***
+15:09:12 - tungtungsah: Posts SB 40
+15:09:12 - l_animal: Posts BB 80
+15:09:14 - tungtungsah: Calls 40
+15:09:15 - l_animal: Checks
+*** FLOP *** [5d Jh 6h]
+15:09:19 - l_animal: Bets 842 and is all-in
+15:09:21 - tungtungsah: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1002
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YTK489Q6JMYQH2A9AS7FB
+Date & Time: 2026-06-29 15:09:06 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 40/80
+Total Pot: 120
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (962) [BTN SB Hero]
+Seat 2: tungtungsah (538) [BB]
+*** HOLE CARDS ***
+l_animal: [9d 4h]
+*** PRE-FLOP ***
+15:09:06 - l_animal: Posts SB 40
+15:09:06 - tungtungsah: Posts BB 80
+15:09:09 - l_animal: Folds
+*** SUMMARY ***
+tungtungsah wins main pot of 120
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YS85CH5Z2DYYG8BPKVP5P
+Date & Time: 2026-06-29 15:08:22 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 30/60
+Total Pot: 962
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (366) [BB Hero]
+Seat 2: tungtungsah (904) [BTN]
+Seat 3: clementgch (230) [SB]
+*** HOLE CARDS ***
+l_animal: [Qd 4d]
+tungtungsah: [Ks Ad]
+clementgch: [Jh Jc]
+*** PRE-FLOP ***
+15:08:22 - clementgch: Posts SB 30
+15:08:22 - l_animal: Posts BB 60
+15:08:25 - tungtungsah: Calls 60
+15:08:26 - clementgch: Raises to 120
+15:08:32 - l_animal: Calls 60
+15:08:33 - tungtungsah: Calls 60
+*** FLOP *** [4c 6d Kh]
+15:08:37 - clementgch: Bets 110 and is all-in
+15:08:50 - l_animal: Calls 110
+15:08:52 - tungtungsah: Calls 110
+*** TURN *** [4c 6d Kh Qh]
+15:08:55 - l_animal: Bets 136 and is all-in
+15:08:57 - tungtungsah: Calls 136
+*** RIVER *** [4c 6d Kh Qh 9h]
+*** SHOWDOWN ***
+l_animal shows [Qd 4d] (Two Pair) [Qh Qd 4d 4c Kh]
+tungtungsah shows [Ks Ad] (Pair) [Ks Kh Ad Qh 9h]
+clementgch shows [Jh Jc] (Pair) [Jh Jc Kh Qh 9h]
+*** SUMMARY ***
+l_animal wins main pot of 690
+l_animal wins 1st side pot of 272
+clementgch finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YRVVQM5KCPHT5AE4XKA55
+Date & Time: 2026-06-29 15:08:09 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 30/60
+Total Pot: 180
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (366) [BTN Hero]
+Seat 2: tungtungsah (844) [SB]
+Seat 3: clementgch (290) [BB]
+*** HOLE CARDS ***
+l_animal: [6h 4d]
+*** PRE-FLOP ***
+15:08:09 - tungtungsah: Posts SB 30
+15:08:09 - clementgch: Posts BB 60
+15:08:12 - l_animal: Folds
+15:08:14 - tungtungsah: Calls 30
+15:08:15 - clementgch: Checks
+*** FLOP *** [6d Js 5h]
+15:08:18 - tungtungsah: Bets 60
+15:08:19 - clementgch: Folds
+*** SUMMARY ***
+tungtungsah wins main pot of 180
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YR363SJMJTAXQR3W06PRF
+Date & Time: 2026-06-29 15:07:44 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 20/40
+Total Pot: 366
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (183) [SB Hero]
+Seat 2: tungtungsah (1027) [BB]
+Seat 3: clementgch (290) [BTN]
+*** HOLE CARDS ***
+l_animal: [6s Qh]
+tungtungsah: [6c Jh]
+*** PRE-FLOP ***
+15:07:44 - l_animal: Posts SB 20
+15:07:44 - tungtungsah: Posts BB 40
+15:07:47 - clementgch: Folds
+15:07:52 - l_animal: Raises to 183 and is all-in
+15:07:58 - tungtungsah: Calls 143
+*** FLOP *** [7s 9s 7h]
+*** TURN *** [7s 9s 7h 9d]
+*** RIVER *** [7s 9s 7h 9d 8d]
+*** SHOWDOWN ***
+l_animal shows [6s Qh] (Two Pair) [9s 9d 7s 7h Qh]
+tungtungsah shows [6c Jh] (Two Pair) [9s 9d 7s 7h Jh]
+*** SUMMARY ***
+l_animal wins main pot of 366
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YQJGH9TFQVMEWXPN1GGVW
+Date & Time: 2026-06-29 15:07:27 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 20/40
+Total Pot: 165
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (223) [BB Hero]
+Seat 2: tungtungsah (967) [BTN]
+Seat 3: clementgch (310) [SB]
+*** HOLE CARDS ***
+l_animal: [9d 5s]
+*** PRE-FLOP ***
+15:07:27 - clementgch: Posts SB 20
+15:07:27 - l_animal: Posts BB 40
+15:07:30 - tungtungsah: Calls 40
+15:07:30 - clementgch: Folds
+15:07:32 - l_animal: Checks
+*** FLOP *** [Qh Qc 3d]
+15:07:35 - l_animal: Checks
+15:07:37 - tungtungsah: Bets 65
+15:07:41 - l_animal: Folds
+*** SUMMARY ***
+tungtungsah wins main pot of 165
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YQ7TV13TS8J2Z0TNAZCEG
+Date & Time: 2026-06-29 15:07:16 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 20/40
+Total Pot: 223
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (163) [BTN Hero]
+Seat 2: tungtungsah (987) [SB]
+Seat 3: clementgch (350) [BB]
+*** HOLE CARDS ***
+l_animal: [Qc Js]
+*** PRE-FLOP ***
+15:07:16 - tungtungsah: Posts SB 20
+15:07:16 - clementgch: Posts BB 40
+15:07:20 - l_animal: Raises to 163 and is all-in
+15:07:24 - tungtungsah: Folds
+15:07:24 - clementgch: Folds
+*** SUMMARY ***
+l_animal wins main pot of 223
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YQ2HY2ZPNVHB8X9TZ8CSH
+Date & Time: 2026-06-29 15:07:11 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 20/40
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (183) [SB Hero]
+Seat 2: tungtungsah (967) [BB]
+Seat 3: clementgch (350) [BTN]
+*** HOLE CARDS ***
+l_animal: [7h 5c]
+*** PRE-FLOP ***
+15:07:11 - l_animal: Posts SB 20
+15:07:11 - tungtungsah: Posts BB 40
+15:07:13 - clementgch: Folds
+15:07:13 - l_animal: Folds
+*** SUMMARY ***
+tungtungsah wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YNNKMY6B2C7GKR1Y58M8Q
+Date & Time: 2026-06-29 15:06:25 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 15/30
+Total Pot: 90
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (213) [BB Hero]
+Seat 2: tungtungsah (907) [BTN]
+Seat 3: clementgch (380) [SB]
+*** HOLE CARDS ***
+l_animal: [5s 4d]
+tungtungsah: [5h Qd]
+clementgch: [4s 6c]
+*** PRE-FLOP ***
+15:06:25 - clementgch: Posts SB 15
+15:06:25 - l_animal: Posts BB 30
+15:06:31 - tungtungsah: Calls 30
+15:06:33 - clementgch: Calls 15
+15:06:34 - l_animal: Checks
+*** FLOP *** [9h 7c Kd]
+15:06:38 - clementgch: Checks
+15:06:39 - l_animal: Checks
+15:06:43 - tungtungsah: Checks
+*** TURN *** [9h 7c Kd 8d]
+15:06:48 - clementgch: Checks
+15:06:49 - l_animal: Checks
+15:06:55 - tungtungsah: Checks
+*** RIVER *** [9h 7c Kd 8d 8h]
+15:06:58 - clementgch: Checks
+15:06:59 - l_animal: Checks
+15:07:05 - tungtungsah: Checks
+*** SHOWDOWN ***
+clementgch shows [4s 6c] (Pair) [8h 8d Kd 9h 7c]
+l_animal shows [5s 4d] (Pair) [8h 8d Kd 9h 7c]
+tungtungsah shows [5h Qd] (Pair) [8h 8d Kd Qd 9h]
+*** SUMMARY ***
+tungtungsah wins main pot of 90
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YMQGWH3FAZPSMF981PWZ0
+Date & Time: 2026-06-29 15:05:54 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 15/30
+Total Pot: 360
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (333) [BTN Hero]
+Seat 2: tungtungsah (697) [SB]
+Seat 3: clementgch (470) [BB]
+*** HOLE CARDS ***
+l_animal: [Js 4c]
+*** PRE-FLOP ***
+15:05:54 - tungtungsah: Posts SB 15
+15:05:54 - clementgch: Posts BB 30
+15:05:58 - l_animal: Raises to 90
+15:06:00 - tungtungsah: Calls 75
+15:06:00 - clementgch: Calls 60
+*** FLOP *** [3s Ac 7h]
+15:06:10 - tungtungsah: Checks
+15:06:10 - clementgch: Checks
+15:06:12 - l_animal: Checks
+*** TURN *** [3s Ac 7h 2d]
+15:06:16 - tungtungsah: Bets 30
+15:06:16 - clementgch: Folds
+15:06:18 - l_animal: Calls 30
+*** RIVER *** [3s Ac 7h 2d 8s]
+15:06:21 - tungtungsah: Bets 30
+15:06:21 - l_animal: Folds
+*** SUMMARY ***
+tungtungsah wins main pot of 360
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YKRCCSXE6N6CQ2TRFD4BY
+Date & Time: 2026-06-29 15:05:22 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 10/20
+Total Pot: 231
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (253) [SB Hero]
+Seat 2: tungtungsah (757) [BB]
+Seat 3: clementgch (490) [BTN]
+*** HOLE CARDS ***
+l_animal: [Td 7h]
+*** PRE-FLOP ***
+15:05:22 - l_animal: Posts SB 10
+15:05:22 - tungtungsah: Posts BB 20
+15:05:24 - clementgch: Calls 20
+15:05:30 - l_animal: Raises to 60
+15:05:32 - tungtungsah: Calls 40
+15:05:37 - clementgch: Folds
+*** FLOP *** [2s 4c Ad]
+15:05:41 - l_animal: Checks
+15:05:43 - tungtungsah: Checks
+*** TURN *** [2s 4c Ad 4s]
+15:05:47 - l_animal: Bets 91
+15:05:51 - tungtungsah: Folds
+*** SUMMARY ***
+l_animal wins main pot of 231
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01KW9YJ8GZRENFMSW717G8FJE3
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01KW9YJX8CY410H169YF6CHXAS
+Date & Time: 2026-06-29 15:04:54 (UTC)
+Table ID: 01KW9YJ8HHW61QVMBPBTTHJ0EV
+Blinds: 10/20
+Total Pot: 504
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [BB Hero]
+Seat 2: tungtungsah (500) [BTN]
+Seat 3: clementgch (500) [SB]
+*** HOLE CARDS ***
+l_animal: [8d 4h]
+tungtungsah: [4d Td]
+*** PRE-FLOP ***
+15:04:54 - clementgch: Posts SB 10
+15:04:54 - l_animal: Posts BB 20
+15:04:56 - tungtungsah: Calls 20
+15:04:58 - clementgch: Folds
+15:04:58 - l_animal: Checks
+*** FLOP *** [2d 4c Ah]
+15:05:03 - l_animal: Bets 50
+15:05:04 - tungtungsah: Raises to 100
+15:05:05 - l_animal: Raises to 227
+15:05:09 - tungtungsah: Calls 127
+*** TURN *** [2d 4c Ah Jd]
+15:05:12 - l_animal: Checks
+15:05:13 - tungtungsah: Checks
+*** RIVER *** [2d 4c Ah Jd 5c]
+15:05:15 - l_animal: Checks
+15:05:16 - tungtungsah: Checks
+*** SHOWDOWN ***
+l_animal shows [8d 4h] (Pair) [4h 4c Ah Jd 8d]
+tungtungsah shows [4d Td] (Pair) [4d 4c Ah Jd Td]
+*** SUMMARY ***
+tungtungsah wins main pot of 504
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01KW9YGHVTDQXWK2Y3ETD6APK7
+Prize pool: 3.00€
+Multiplier: x3
+Buy In: 1.00€
+Hand ID: 01KW9YGYS3TSZ7XN5H3KVRWM4S
+Date & Time: 2026-06-29 15:03:50 (UTC)
+Table ID: 01KW9YGHW7731AQCRVC6Y90K7H
+Blinds: 10/20
+Total Pot: 1020
+Rake: 0
+*** PLAYERS ***
+Seat 1: Rolus29 (500) [BB]
+Seat 2: l_animal (500) [BTN Hero]
+Seat 3: Yttrox (500) [SB]
+*** HOLE CARDS ***
+l_animal: [Qc Kc]
+Yttrox: [5h As]
+*** PRE-FLOP ***
+15:03:50 - Yttrox: Posts SB 10
+15:03:50 - Rolus29: Posts BB 20
+15:03:53 - l_animal: Raises to 500 and is all-in
+15:03:55 - Yttrox: Calls 490 and is all-in
+15:04:01 - Rolus29: Folds
+*** FLOP *** [Js Kh Jc]
+*** TURN *** [Js Kh Jc Ah]
+*** RIVER *** [Js Kh Jc Ah 3c]
+*** SHOWDOWN ***
+Yttrox shows [5h As] (Two Pair) [As Ah Js Jc Kh]
+l_animal shows [Qc Kc] (Two Pair) [Kh Kc Js Jc Ah]
+*** SUMMARY ***
+Yttrox wins main pot of 1020
+l_animal finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9YBR0R11FF4HJSV1XSGCKW
+Date & Time: 2026-06-29 15:01:00 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 100
+Blinds: 500/1000
+Total Pot: 90556
+Rake: 0
+*** PLAYERS ***
+Seat 1: team822 (16900, €2.50 bounty) [BB]
+Seat 2: BrateMoj (63980, €2.50 bounty)
+Seat 3: 2pac6 (92460, €3.00 bounty)
+Seat 4: l_animal (36428, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (9892, €2.50 bounty) [BTN]
+Seat 6: Griffith (20340, €3.60 bounty) [SB]
+*** HOLE CARDS ***
+team822: [Td Ad]
+2pac6: [4d Ac]
+l_animal: [Kc Ah]
+*** PRE-FLOP ***
+15:01:00 - team822: Posts Ante 100
+15:01:00 - BrateMoj: Posts Ante 100
+15:01:00 - 2pac6: Posts Ante 100
+15:01:00 - l_animal: Posts Ante 100
+15:01:00 - Lauvergnat63: Posts Ante 100
+15:01:00 - Griffith: Posts Ante 100
+15:01:00 - Griffith: Posts SB 500
+15:01:00 - team822: Posts BB 1000
+15:01:03 - BrateMoj: Folds
+15:01:04 - 2pac6: Calls 1000
+15:01:18 - l_animal: Raises to 3000
+15:01:25 - Lauvergnat63: Folds
+15:01:25 - Griffith: Disconnected
+15:02:05 - Griffith: Sits out
+15:02:05 - Griffith: Folds
+15:02:08 - team822: Raises to 16800 and is all-in
+15:02:10 - 2pac6: Calls 15800
+15:02:16 - l_animal: Calls 13800
+*** FLOP *** [Qs 4s 7d]
+15:02:19 - 2pac6: Checks
+15:02:26 - l_animal: Checks
+*** TURN *** [Qs 4s 7d 5h]
+15:02:29 - 2pac6: Bets 18025
+15:02:34 - l_animal: Raises to 19528 and is all-in
+15:02:35 - 2pac6: Calls 1503
+*** RIVER *** [Qs 4s 7d 5h 2s]
+*** SHOWDOWN ***
+2pac6 shows [4d Ac] (Pair) [4s 4d Ac Qs 7d]
+l_animal shows [Kc Ah] (High Card) [Ah Kc Qs 7d 5h]
+team822 shows [Td Ad] (High Card) [Ad Qs Td 7d 5h]
+*** SUMMARY ***
+2pac6 wins main pot of 51500
+2pac6 wins 1st side pot of 39056
+team822 finished 179th
+l_animal finished 178th
+2pac6 wins €2.13 for eliminating l_animal (x1), 2pac6 own bounty increases from €3.00 to €5.12
+2pac6 wins €0.50 for eliminating team822 (x0.4), 2pac6 own bounty increases from €5.12 to €5.62
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9Y04VE8YZWD84AV9NGP0CW
+Date & Time: 2026-06-29 14:54:39 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 100
+Blinds: 500/1000
+Total Pot: 92460
+Rake: 0
+*** PLAYERS ***
+Seat 1: team822 (20000, €2.50 bounty)
+Seat 2: BrateMoj (64080, €2.50 bounty)
+Seat 3: 2pac6 (42780, €3.00 bounty)
+Seat 4: l_animal (39528, €4.25 bounty) [BTN Hero]
+Seat 5: Lauvergnat63 (10492, €2.50 bounty) [SB]
+Seat 6: Griffith (63120, €3.60 bounty) [BB]
+*** HOLE CARDS ***
+2pac6: [6h 9d]
+l_animal: [8s Kc]
+Griffith: [Qd Kh]
+*** PRE-FLOP ***
+14:54:39 - team822: Posts Ante 100
+14:54:39 - BrateMoj: Posts Ante 100
+14:54:39 - 2pac6: Posts Ante 100
+14:54:39 - l_animal: Posts Ante 100
+14:54:39 - Lauvergnat63: Posts Ante 100
+14:54:39 - Griffith: Posts Ante 100
+14:54:39 - Lauvergnat63: Posts SB 500
+14:54:39 - Griffith: Posts BB 1000
+14:54:42 - team822: Calls 1000
+14:54:44 - BrateMoj: Folds
+14:54:45 - 2pac6: Calls 1000
+14:54:56 - l_animal: Raises to 3000
+14:54:57 - Lauvergnat63: Folds
+14:54:59 - Griffith: Calls 2000
+14:55:01 - team822: Calls 2000
+14:55:02 - 2pac6: Calls 2000
+*** FLOP *** [9s Qh 5h]
+14:55:07 - Griffith: Bets 8515
+14:55:10 - team822: Folds
+14:55:11 - 2pac6: Calls 8515
+14:55:13 - l_animal: Folds
+*** TURN *** [9s Qh 5h 6c]
+14:55:17 - Griffith: Bets 30130
+14:55:18 - 2pac6: Raises to 31165 and is all-in
+14:55:19 - Griffith: Calls 1035
+*** RIVER *** [9s Qh 5h 6c Ah]
+*** SHOWDOWN ***
+Griffith shows [Qd Kh] (Pair) [Qh Qd Ah Kh 9s]
+2pac6 shows [6h 9d] (Two Pair) [9s 9d 6h 6c Ah]
+*** SUMMARY ***
+2pac6 wins main pot of 92460
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9XZ5CMCC6JJCACHEEXPMK1
+Date & Time: 2026-06-29 14:54:07 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 100
+Blinds: 500/1000
+Total Pot: 15500
+Rake: 0
+*** PLAYERS ***
+Seat 2: BrateMoj (64180, €2.50 bounty)
+Seat 3: 2pac6 (42880, €3.00 bounty) [BTN]
+Seat 4: l_animal (35128, €4.25 bounty) [SB Hero]
+Seat 5: Lauvergnat63 (11592, €2.50 bounty) [BB]
+Seat 6: Griffith (66220, €3.60 bounty)
+*** HOLE CARDS ***
+l_animal: [As Ac]
+*** PRE-FLOP ***
+14:54:07 - BrateMoj: Posts Ante 100
+14:54:07 - 2pac6: Posts Ante 100
+14:54:07 - l_animal: Posts Ante 100
+14:54:07 - Lauvergnat63: Posts Ante 100
+14:54:07 - Griffith: Posts Ante 100
+14:54:07 - l_animal: Posts SB 500
+14:54:07 - Lauvergnat63: Posts BB 1000
+14:54:12 - Griffith: Raises to 3000
+14:54:14 - BrateMoj: Folds
+14:54:14 - 2pac6: Folds
+14:54:27 - l_animal: Raises to 11000
+14:54:30 - Lauvergnat63: Folds
+14:54:36 - Griffith: Folds
+*** SUMMARY ***
+l_animal wins main pot of 15500
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9XY3AGSYHC8ZXFFMT4C41B
+Date & Time: 2026-06-29 14:53:32 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 100
+Blinds: 500/1000
+Total Pot: 12825
+Rake: 0
+*** PLAYERS ***
+Seat 2: BrateMoj (64280, €2.50 bounty) [BTN]
+Seat 3: 2pac6 (45980, €3.00 bounty) [SB]
+Seat 4: l_animal (28728, €4.25 bounty) [BB Hero]
+Seat 5: Lauvergnat63 (11692, €2.50 bounty)
+Seat 6: Griffith (69320, €3.60 bounty)
+*** HOLE CARDS ***
+l_animal: [Qd 2h]
+*** PRE-FLOP ***
+14:53:32 - BrateMoj: Posts Ante 100
+14:53:32 - 2pac6: Posts Ante 100
+14:53:32 - l_animal: Posts Ante 100
+14:53:32 - Lauvergnat63: Posts Ante 100
+14:53:32 - Griffith: Posts Ante 100
+14:53:32 - 2pac6: Posts SB 500
+14:53:32 - l_animal: Posts BB 1000
+14:53:43 - Lauvergnat63: Folds
+14:53:49 - Griffith: Raises to 3000
+14:53:49 - BrateMoj: Folds
+14:53:51 - 2pac6: Calls 2500
+14:53:55 - l_animal: Calls 2000
+*** FLOP *** [Jh Qh Js]
+14:53:57 - 2pac6: Checks
+14:54:02 - l_animal: Bets 3325
+14:54:04 - Griffith: Folds
+14:54:04 - 2pac6: Folds
+*** SUMMARY ***
+l_animal wins main pot of 12825
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9XWT791CG5ZCER128K944W
+Date & Time: 2026-06-29 14:52:50 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 100
+Blinds: 500/1000
+Total Pot: 45980
+Rake: 0
+*** PLAYERS ***
+Seat 1: Ambryoni (9040, €2.50 bounty) [SB]
+Seat 2: BrateMoj (65380, €2.50 bounty) [BB]
+Seat 3: 2pac6 (17820, €2.50 bounty)
+Seat 4: l_animal (28828, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (11792, €2.50 bounty)
+Seat 6: Griffith (87140, €3.60 bounty) [BTN]
+*** HOLE CARDS ***
+Ambryoni: [9s 8s]
+2pac6: [6s Tc]
+l_animal: [8h 2h]
+Griffith: [Ac Td]
+*** PRE-FLOP ***
+14:52:50 - Ambryoni: Posts Ante 100
+14:52:50 - BrateMoj: Posts Ante 100
+14:52:50 - 2pac6: Posts Ante 100
+14:52:50 - l_animal: Posts Ante 100
+14:52:50 - Lauvergnat63: Posts Ante 100
+14:52:50 - Griffith: Posts Ante 100
+14:52:50 - Ambryoni: Posts SB 500
+14:52:50 - BrateMoj: Posts BB 1000
+14:52:52 - 2pac6: Calls 1000
+14:52:55 - l_animal: Folds
+14:52:57 - Lauvergnat63: Folds
+14:52:58 - Griffith: Calls 1000
+14:53:03 - Ambryoni: Raises to 8940 and is all-in
+14:53:06 - BrateMoj: Folds
+14:53:06 - 2pac6: Calls 7940
+14:53:09 - Griffith: Raises to 87040 and is all-in
+14:53:10 - 2pac6: Calls 8780 and is all-in
+*** FLOP *** [Ad 9d Kh]
+*** TURN *** [Ad 9d Kh 8d]
+*** RIVER *** [Ad 9d Kh 8d 7h]
+*** SHOWDOWN ***
+2pac6 shows [6s Tc] (Straight) [Tc 9d 8d 7h 6s]
+Griffith shows [Ac Td] (Pair) [Ad Ac Kh Td 9d]
+Ambryoni shows [9s 8s] (Two Pair) [9s 9d 8s 8d Ad]
+*** SUMMARY ***
+2pac6 wins main pot of 28420
+2pac6 wins 1st side pot of 17560
+Ambryoni finished 193th
+2pac6 wins €0.50 for eliminating Ambryoni (x0.4), 2pac6 own bounty increases from €2.50 to €3.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9XVT1MC8A9RCH1CVS7WBBC
+Date & Time: 2026-06-29 14:52:17 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 100
+Blinds: 500/1000
+Total Pot: 74420
+Rake: 0
+*** PLAYERS ***
+Seat 1: Ambryoni (25380, €2.50 bounty) [BB]
+Seat 2: BrateMoj (20860, €2.50 bounty)
+Seat 3: 2pac6 (19920, €2.50 bounty)
+Seat 4: l_animal (28928, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (37172, €2.50 bounty) [BTN]
+Seat 6: Griffith (87740, €3.60 bounty) [SB]
+*** HOLE CARDS ***
+Ambryoni: [Ks As]
+BrateMoj: [Kc Kh]
+l_animal: [2d 9s]
+Lauvergnat63: [Ad Qh]
+*** PRE-FLOP ***
+14:52:17 - Ambryoni: Posts Ante 100
+14:52:17 - BrateMoj: Posts Ante 100
+14:52:17 - 2pac6: Posts Ante 100
+14:52:17 - l_animal: Posts Ante 100
+14:52:17 - Lauvergnat63: Posts Ante 100
+14:52:17 - Griffith: Posts Ante 100
+14:52:17 - Griffith: Posts SB 500
+14:52:17 - Ambryoni: Posts BB 1000
+14:52:22 - BrateMoj: Raises to 2000
+14:52:23 - 2pac6: Calls 2000
+14:52:26 - l_animal: Folds
+14:52:30 - Lauvergnat63: Raises to 10100
+14:52:31 - Griffith: Folds
+14:52:33 - Ambryoni: Raises to 25280 and is all-in
+14:52:34 - BrateMoj: Calls 18760 and is all-in
+14:52:34 - 2pac6: Folds
+14:52:37 - Lauvergnat63: Calls 15180
+*** FLOP *** [6d 3d 2h]
+*** TURN *** [6d 3d 2h 5s]
+*** RIVER *** [6d 3d 2h 5s Tc]
+*** SHOWDOWN ***
+Ambryoni shows [Ks As] (High Card) [As Ks Tc 6d 5s]
+Lauvergnat63 shows [Ad Qh] (High Card) [Ad Qh Tc 6d 5s]
+BrateMoj shows [Kc Kh] (Pair) [Kh Kc Tc 6d 5s]
+*** SUMMARY ***
+BrateMoj wins main pot of 65380
+Ambryoni wins 1st side pot of 9040
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9XV5QYWRECNMF6EK8SG0N8
+Date & Time: 2026-06-29 14:51:57 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 80
+Blinds: 400/800
+Total Pot: 2880
+Rake: 0
+*** PLAYERS ***
+Seat 1: Ambryoni (25460, €2.50 bounty)
+Seat 2: BrateMoj (20940, €2.50 bounty)
+Seat 3: 2pac6 (20000, €2.50 bounty)
+Seat 4: l_animal (29008, €4.25 bounty) [BTN Hero]
+Seat 5: Lauvergnat63 (35972, €2.50 bounty) [SB]
+Seat 6: Griffith (88620, €3.60 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [9s 3h]
+*** PRE-FLOP ***
+14:51:57 - Ambryoni: Posts Ante 80
+14:51:57 - BrateMoj: Posts Ante 80
+14:51:57 - 2pac6: Posts Ante 80
+14:51:57 - l_animal: Posts Ante 80
+14:51:57 - Lauvergnat63: Posts Ante 80
+14:51:57 - Griffith: Posts Ante 80
+14:51:57 - Lauvergnat63: Posts SB 400
+14:51:57 - Griffith: Posts BB 800
+14:51:59 - Ambryoni: Folds
+14:52:04 - BrateMoj: Folds
+14:52:04 - 2pac6: Folds
+14:52:07 - l_animal: Folds
+14:52:12 - Lauvergnat63: Raises to 1600
+14:52:14 - Griffith: Folds
+*** SUMMARY ***
+Lauvergnat63 wins main pot of 2880
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9XS592H0X31TSDWP4H7EBH
+Date & Time: 2026-06-29 14:50:51 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 80
+Blinds: 400/800
+Total Pot: 6000
+Rake: 0
+*** PLAYERS ***
+Seat 1: Ambryoni (25540, €2.50 bounty)
+Seat 2: BrateMoj (21020, €2.50 bounty) [BTN]
+Seat 4: l_animal (31888, €4.25 bounty) [SB Hero]
+Seat 5: Lauvergnat63 (32852, €2.50 bounty) [BB]
+Seat 6: Griffith (88700, €3.60 bounty)
+*** HOLE CARDS ***
+l_animal: [Th 6h]
+Lauvergnat63: [Ks 8c]
+*** PRE-FLOP ***
+14:50:51 - Ambryoni: Posts Ante 80
+14:50:51 - BrateMoj: Posts Ante 80
+14:50:51 - l_animal: Posts Ante 80
+14:50:51 - Lauvergnat63: Posts Ante 80
+14:50:51 - Griffith: Posts Ante 80
+14:50:51 - l_animal: Posts SB 400
+14:50:51 - Lauvergnat63: Posts BB 800
+14:50:55 - Griffith: Folds
+14:50:55 - Ambryoni: Folds
+14:51:03 - BrateMoj: Folds
+14:51:14 - l_animal: Calls 400
+14:51:16 - Lauvergnat63: Checks
+*** FLOP *** [2c 9s 3h]
+14:51:22 - l_animal: Checks
+14:51:25 - Lauvergnat63: Checks
+*** TURN *** [2c 9s 3h 8d]
+14:51:30 - l_animal: Checks
+14:51:32 - Lauvergnat63: Checks
+*** RIVER *** [2c 9s 3h 8d 6d]
+14:51:46 - l_animal: Bets 2000
+14:51:51 - Lauvergnat63: Calls 2000
+*** SHOWDOWN ***
+l_animal shows [Th 6h] (Pair) [6h 6d Th 9s 8d]
+Lauvergnat63 shows [Ks 8c] (Pair) [8d 8c Ks 9s 6d]
+*** SUMMARY ***
+Lauvergnat63 wins main pot of 6000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9XR1CY2QFBVTPQ1A240V4V
+Date & Time: 2026-06-29 14:50:14 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 80
+Blinds: 400/800
+Total Pot: 5400
+Rake: 0
+*** PLAYERS ***
+Seat 1: Ambryoni (25620, €2.50 bounty) [BTN]
+Seat 2: BrateMoj (21500, €2.50 bounty) [SB]
+Seat 4: l_animal (29568, €4.25 bounty) [BB Hero]
+Seat 5: Lauvergnat63 (34532, €2.50 bounty)
+Seat 6: Griffith (88780, €3.60 bounty)
+*** HOLE CARDS ***
+l_animal: [2c 5s]
+*** PRE-FLOP ***
+14:50:14 - Ambryoni: Posts Ante 80
+14:50:14 - BrateMoj: Posts Ante 80
+14:50:14 - l_animal: Posts Ante 80
+14:50:14 - Lauvergnat63: Posts Ante 80
+14:50:14 - Griffith: Posts Ante 80
+14:50:14 - BrateMoj: Posts SB 400
+14:50:14 - l_animal: Posts BB 800
+14:50:20 - Lauvergnat63: Raises to 1600
+14:50:27 - Griffith: Folds
+14:50:27 - Ambryoni: Folds
+14:50:27 - BrateMoj: Folds
+14:50:36 - l_animal: Calls 800
+*** FLOP *** [6c Ks 3h]
+14:50:46 - l_animal: Bets 1400
+14:50:47 - Lauvergnat63: Folds
+*** SUMMARY ***
+l_animal wins main pot of 5400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9XQFWV3BW1J7K15ZBZ13NC
+Date & Time: 2026-06-29 14:49:56 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 80
+Blinds: 400/800
+Total Pot: 4000
+Rake: 0
+*** PLAYERS ***
+Seat 1: Ambryoni (26100, €2.50 bounty) [SB]
+Seat 2: BrateMoj (22380, €2.50 bounty) [BB]
+Seat 4: l_animal (29648, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (34612, €2.50 bounty)
+Seat 6: Griffith (87260, €3.60 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [6h 2c]
+*** PRE-FLOP ***
+14:49:56 - Ambryoni: Posts Ante 80
+14:49:56 - BrateMoj: Posts Ante 80
+14:49:56 - l_animal: Posts Ante 80
+14:49:56 - Lauvergnat63: Posts Ante 80
+14:49:56 - Griffith: Posts Ante 80
+14:49:56 - Ambryoni: Posts SB 400
+14:49:56 - BrateMoj: Posts BB 800
+14:49:59 - l_animal: Folds
+14:50:00 - Lauvergnat63: Folds
+14:50:03 - Griffith: Raises to 2400
+14:50:03 - Ambryoni: Folds
+14:50:10 - BrateMoj: Folds
+*** SUMMARY ***
+Griffith wins main pot of 4000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9XPHQF2GT3WTX93FPXZ9R5
+Date & Time: 2026-06-29 14:49:25 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 80
+Blinds: 400/800
+Total Pot: 19734
+Rake: 0
+*** PLAYERS ***
+Seat 1: Ambryoni (20000, €2.50 bounty) [BB]
+Seat 2: BrateMoj (22460, €2.50 bounty)
+Seat 4: l_animal (29728, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (34692, €2.50 bounty) [BTN]
+Seat 6: Griffith (93120, €3.60 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [6c 8s]
+*** PRE-FLOP ***
+14:49:25 - Ambryoni: Posts Ante 80
+14:49:25 - BrateMoj: Posts Ante 80
+14:49:25 - l_animal: Posts Ante 80
+14:49:25 - Lauvergnat63: Posts Ante 80
+14:49:25 - Griffith: Posts Ante 80
+14:49:25 - Griffith: Posts SB 400
+14:49:25 - Ambryoni: Posts BB 800
+14:49:28 - BrateMoj: Folds
+14:49:31 - l_animal: Folds
+14:49:33 - Lauvergnat63: Folds
+14:49:34 - Griffith: Calls 400
+14:49:37 - Ambryoni: Raises to 2400
+14:49:38 - Griffith: Calls 1600
+*** FLOP *** [6d Ac Ad]
+14:49:42 - Griffith: Checks
+14:49:43 - Ambryoni: Checks
+*** TURN *** [6d Ac Ad Js]
+14:49:46 - Griffith: Bets 3380
+14:49:47 - Ambryoni: Calls 3380
+*** RIVER *** [6d Ac Ad Js Qc]
+14:49:49 - Griffith: Checks
+14:49:51 - Ambryoni: Bets 7774
+14:49:52 - Griffith: Folds
+*** SUMMARY ***
+Ambryoni wins main pot of 19734
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9XNT9XBY97AD7RH2CWVE11
+Date & Time: 2026-06-29 14:49:01 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 80
+Blinds: 400/800
+Total Pot: 3920
+Rake: 0
+*** PLAYERS ***
+Seat 2: BrateMoj (22540, €2.50 bounty)
+Seat 4: l_animal (28288, €4.25 bounty) [BTN Hero]
+Seat 5: Lauvergnat63 (35172, €2.50 bounty) [SB]
+Seat 6: Griffith (94000, €3.60 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Qd 2s]
+*** PRE-FLOP ***
+14:49:01 - BrateMoj: Posts Ante 80
+14:49:01 - l_animal: Posts Ante 80
+14:49:01 - Lauvergnat63: Posts Ante 80
+14:49:01 - Griffith: Posts Ante 80
+14:49:01 - Lauvergnat63: Posts SB 400
+14:49:01 - Griffith: Posts BB 800
+14:49:12 - BrateMoj: Folds
+14:49:16 - l_animal: Raises to 2400
+14:49:18 - Lauvergnat63: Folds
+14:49:22 - Griffith: Folds
+*** SUMMARY ***
+l_animal wins main pot of 3920
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9XN3RHESJ6MPPDSNW7XQFV
+Date & Time: 2026-06-29 14:48:38 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 80
+Blinds: 400/800
+Total Pot: 3920
+Rake: 0
+*** PLAYERS ***
+Seat 2: BrateMoj (22620, €2.50 bounty) [BTN]
+Seat 4: l_animal (28768, €4.25 bounty) [SB Hero]
+Seat 5: Lauvergnat63 (36052, €2.50 bounty) [BB]
+Seat 6: Griffith (92560, €3.60 bounty)
+*** HOLE CARDS ***
+l_animal: [9s 3c]
+*** PRE-FLOP ***
+14:48:38 - BrateMoj: Posts Ante 80
+14:48:38 - l_animal: Posts Ante 80
+14:48:38 - Lauvergnat63: Posts Ante 80
+14:48:38 - Griffith: Posts Ante 80
+14:48:38 - l_animal: Posts SB 400
+14:48:38 - Lauvergnat63: Posts BB 800
+14:48:43 - Griffith: Raises to 2400
+14:48:51 - BrateMoj: Folds
+14:48:56 - l_animal: Folds
+14:48:58 - Lauvergnat63: Folds
+*** SUMMARY ***
+Griffith wins main pot of 3920
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9XHGJ1M2EF39YC5MTY4MM1
+Date & Time: 2026-06-29 14:46:40 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 80
+Blinds: 400/800
+Total Pot: 62206
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (11308, €3.00 bounty) [BTN]
+Seat 2: BrateMoj (23100, €2.50 bounty) [SB]
+Seat 3: JayRare (23929, €2.50 bounty) [BB]
+Seat 4: l_animal (31248, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (36132, €2.50 bounty)
+Seat 6: Griffith (54283, €2.50 bounty)
+*** HOLE CARDS ***
+roch213: [6c 5h]
+JayRare: [Ac Kh]
+l_animal: [3d Ad]
+Griffith: [Jd Ah]
+*** PRE-FLOP ***
+14:46:40 - roch213: Posts Ante 80
+14:46:40 - BrateMoj: Posts Ante 80
+14:46:40 - JayRare: Posts Ante 80
+14:46:40 - l_animal: Posts Ante 80
+14:46:40 - Lauvergnat63: Posts Ante 80
+14:46:40 - Griffith: Posts Ante 80
+14:46:40 - BrateMoj: Posts SB 400
+14:46:40 - JayRare: Posts BB 800
+14:46:43 - l_animal: Raises to 2400
+14:46:48 - Lauvergnat63: Folds
+14:46:50 - Griffith: Calls 2400
+14:46:50 - roch213: Calls 2400
+14:46:58 - BrateMoj: Folds
+14:47:15 - JayRare: Raises to 14400
+14:47:45 - l_animal: Sits out
+14:47:45 - l_animal: Folds
+14:47:46 - l_animal: Sits in
+14:47:50 - Griffith: Raises to 48880
+14:47:52 - roch213: Calls 8828 and is all-in
+14:48:06 - JayRare: Calls 9449 and is all-in
+*** FLOP *** [9d 4d 8d]
+*** TURN *** [9d 4d 8d 6d]
+*** RIVER *** [9d 4d 8d 6d 5d]
+*** SHOWDOWN ***
+JayRare shows [Ac Kh] (Flush) [9d 8d 6d 5d 4d]
+Griffith shows [Jd Ah] (Flush) [Jd 9d 8d 6d 5d]
+roch213 shows [6c 5h] (Flush) [9d 8d 6d 5d 4d]
+*** SUMMARY ***
+Griffith wins main pot of 36964
+Griffith wins 1st side pot of 25242
+roch213 finished 219th
+JayRare finished 218th
+Griffith wins €0.60 for eliminating roch213 (x0.4), Griffith own bounty increases from €2.50 to €3.10
+Griffith wins €0.50 for eliminating JayRare (x0.4), Griffith own bounty increases from €3.10 to €3.60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9XG377KXVHSWQG25WG8K3T
+Date & Time: 2026-06-29 14:45:54 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 60
+Blinds: 300/600
+Total Pot: 3564
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (11968, €3.00 bounty) [SB]
+Seat 2: BrateMoj (23760, €2.50 bounty) [BB]
+Seat 3: JayRare (23989, €2.50 bounty)
+Seat 4: l_animal (31308, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (36192, €2.50 bounty)
+Seat 6: Griffith (52783, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [8c 3h]
+*** PRE-FLOP ***
+14:45:54 - roch213: Posts Ante 60
+14:45:54 - BrateMoj: Posts Ante 60
+14:45:54 - JayRare: Posts Ante 60
+14:45:54 - l_animal: Posts Ante 60
+14:45:54 - Lauvergnat63: Posts Ante 60
+14:45:54 - Griffith: Posts Ante 60
+14:45:54 - roch213: Posts SB 300
+14:45:54 - BrateMoj: Posts BB 600
+14:46:02 - JayRare: Folds
+14:46:04 - l_animal: Folds
+14:46:06 - Lauvergnat63: Folds
+14:46:09 - Griffith: Calls 600
+14:46:09 - roch213: Calls 300
+14:46:12 - BrateMoj: Checks
+*** FLOP *** [3c 2h Ks]
+14:46:19 - roch213: Checks
+14:46:21 - BrateMoj: Checks
+14:46:24 - Griffith: Bets 1404
+14:46:26 - roch213: Folds
+14:46:37 - BrateMoj: Folds
+*** SUMMARY ***
+Griffith wins main pot of 3564
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9XEDFF8HJP5TKJFS88Z11J
+Date & Time: 2026-06-29 14:44:58 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 60
+Blinds: 300/600
+Total Pot: 4590
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (13228, €3.00 bounty) [BB]
+Seat 2: BrateMoj (23820, €2.50 bounty)
+Seat 3: JayRare (22189, €2.50 bounty)
+Seat 4: l_animal (31368, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (36252, €2.50 bounty) [BTN]
+Seat 6: Griffith (53143, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [5h Tc]
+*** PRE-FLOP ***
+14:44:58 - roch213: Posts Ante 60
+14:44:58 - BrateMoj: Posts Ante 60
+14:44:58 - JayRare: Posts Ante 60
+14:44:58 - l_animal: Posts Ante 60
+14:44:58 - Lauvergnat63: Posts Ante 60
+14:44:58 - Griffith: Posts Ante 60
+14:44:58 - Griffith: Posts SB 300
+14:44:58 - roch213: Posts BB 600
+14:45:00 - BrateMoj: Folds
+14:45:05 - JayRare: Raises to 1200
+14:45:07 - l_animal: Folds
+14:45:10 - Lauvergnat63: Folds
+14:45:13 - BrateMoj: Reconnected
+14:45:14 - Griffith: Folds
+14:45:14 - roch213: Calls 600
+*** FLOP *** [8s 3h Ks]
+14:45:17 - roch213: Checks
+14:45:29 - JayRare: Checks
+*** TURN *** [8s 3h Ks Jh]
+14:45:31 - roch213: Checks
+14:45:48 - JayRare: Bets 1530
+14:45:50 - roch213: Folds
+*** SUMMARY ***
+JayRare wins main pot of 4590
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9XCRPZ5ZF3V158Y0WQ6AYZ
+Date & Time: 2026-06-29 14:44:04 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 60
+Blinds: 300/600
+Total Pot: 31368
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (28342, €3.00 bounty)
+Seat 2: BrateMoj (23880, €2.50 bounty)
+Seat 3: JayRare (22249, €2.50 bounty)
+Seat 4: l_animal (15114, €4.25 bounty) [BTN Hero]
+Seat 5: Lauvergnat63 (36612, €2.50 bounty) [SB]
+Seat 6: Griffith (53803, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+roch213: [6s Ac]
+l_animal: [Qd 5c]
+*** PRE-FLOP ***
+14:44:04 - roch213: Posts Ante 60
+14:44:04 - BrateMoj: Posts Ante 60
+14:44:04 - JayRare: Posts Ante 60
+14:44:04 - l_animal: Posts Ante 60
+14:44:04 - Lauvergnat63: Posts Ante 60
+14:44:04 - Griffith: Posts Ante 60
+14:44:04 - Lauvergnat63: Posts SB 300
+14:44:04 - Griffith: Posts BB 600
+14:44:07 - roch213: Calls 600
+14:44:09 - BrateMoj: Folds
+14:44:29 - JayRare: Folds
+14:44:34 - l_animal: Raises to 1800
+14:44:36 - Lauvergnat63: Folds
+14:44:38 - Griffith: Folds
+14:44:40 - roch213: Raises to 28282 and is all-in
+14:44:47 - l_animal: Calls 13254 and is all-in
+*** FLOP *** [Qc 2d Jc]
+*** TURN *** [Qc 2d Jc 2s]
+*** RIVER *** [Qc 2d Jc 2s 2c]
+*** SHOWDOWN ***
+roch213 shows [6s Ac] (Three of a Kind) [2s 2d 2c Ac Qc]
+l_animal shows [Qd 5c] (Full House) [Qd Qc 2s 2d 2c]
+*** SUMMARY ***
+l_animal wins main pot of 31368
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9X9RVW8BWQXQ4BPPTR2JQD
+Date & Time: 2026-06-29 14:42:26 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 60
+Blinds: 300/600
+Total Pot: 5710
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (29002, €3.00 bounty)
+Seat 2: BrateMoj (23940, €2.50 bounty)
+Seat 3: JayRare (22909, €2.50 bounty) [BTN]
+Seat 4: l_animal (15774, €4.25 bounty) [SB Hero]
+Seat 5: Lauvergnat63 (32737, €2.50 bounty) [BB]
+Seat 6: Griffith (55638, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [5c 9s]
+Lauvergnat63: [As 2c]
+Griffith: [5d Qd]
+*** PRE-FLOP ***
+14:42:26 - roch213: Posts Ante 60
+14:42:26 - BrateMoj: Posts Ante 60
+14:42:26 - JayRare: Posts Ante 60
+14:42:26 - l_animal: Posts Ante 60
+14:42:26 - Lauvergnat63: Posts Ante 60
+14:42:26 - Griffith: Posts Ante 60
+14:42:26 - l_animal: Posts SB 300
+14:42:26 - Lauvergnat63: Posts BB 600
+14:42:29 - Griffith: Calls 600
+14:42:32 - roch213: Calls 600
+14:42:32 - BrateMoj: Folds
+14:42:46 - JayRare: Calls 600
+14:43:02 - l_animal: Calls 300
+14:43:04 - Lauvergnat63: Checks
+*** FLOP *** [3c Ah Qs]
+14:43:08 - l_animal: Checks
+14:43:12 - Lauvergnat63: Checks
+14:43:15 - BrateMoj: Reconnected
+14:43:17 - Griffith: Bets 1175
+14:43:21 - roch213: Folds
+14:43:41 - JayRare: Sits out
+14:43:41 - JayRare: Folds
+14:43:44 - l_animal: Folds
+14:43:45 - JayRare: Sits in
+14:43:46 - Lauvergnat63: Calls 1175
+*** TURN *** [3c Ah Qs 9h]
+14:43:50 - Lauvergnat63: Checks
+14:43:54 - Griffith: Checks
+*** RIVER *** [3c Ah Qs 9h 3d]
+14:43:56 - Lauvergnat63: Checks
+14:43:58 - Griffith: Checks
+*** SHOWDOWN ***
+Lauvergnat63 shows [As 2c] (Two Pair) [As Ah 3d 3c Qs]
+Griffith shows [5d Qd] (Two Pair) [Qs Qd 3d 3c Ah]
+*** SUMMARY ***
+Lauvergnat63 wins main pot of 5710
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9X7V0K4DM7BHVHANKT9Z3T
+Date & Time: 2026-06-29 14:41:23 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 60
+Blinds: 300/600
+Total Pot: 19582
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (29062, €3.00 bounty)
+Seat 2: BrateMoj (28854, €2.50 bounty) [BTN]
+Seat 3: JayRare (23269, €2.50 bounty) [SB]
+Seat 4: l_animal (17334, €4.25 bounty) [BB Hero]
+Seat 5: Lauvergnat63 (32797, €2.50 bounty)
+Seat 6: Griffith (48684, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [5d Ks]
+*** PRE-FLOP ***
+14:41:23 - roch213: Posts Ante 60
+14:41:23 - BrateMoj: Posts Ante 60
+14:41:23 - JayRare: Posts Ante 60
+14:41:23 - l_animal: Posts Ante 60
+14:41:23 - Lauvergnat63: Posts Ante 60
+14:41:23 - Griffith: Posts Ante 60
+14:41:23 - JayRare: Posts SB 300
+14:41:23 - l_animal: Posts BB 600
+14:41:25 - Lauvergnat63: Folds
+14:41:28 - Griffith: Raises to 1500
+14:41:30 - roch213: Folds
+14:41:34 - BrateMoj: Calls 1500
+14:41:37 - JayRare: Folds
+14:41:39 - l_animal: Calls 900
+*** FLOP *** [Ah Kc 2d]
+14:41:45 - l_animal: Checks
+14:41:49 - Griffith: Bets 3354
+14:41:53 - BrateMoj: Calls 3354
+14:42:00 - l_animal: Folds
+*** TURN *** [Ah Kc 2d 8d]
+14:42:14 - Griffith: Checks
+14:42:16 - BrateMoj: Checks
+*** RIVER *** [Ah Kc 2d 8d 7d]
+14:42:20 - Griffith: Bets 7714
+14:42:23 - BrateMoj: Folds
+*** SUMMARY ***
+Griffith wins main pot of 19582
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9X68RDZGGZ9SJSZZC982AD
+Date & Time: 2026-06-29 14:40:32 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 60
+Blinds: 300/600
+Total Pot: 4059
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (29722, €3.00 bounty) [BTN]
+Seat 2: BrateMoj (29214, €2.50 bounty) [SB]
+Seat 3: JayRare (23929, €2.50 bounty) [BB]
+Seat 4: l_animal (17394, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (32857, €2.50 bounty)
+Seat 6: Griffith (46884, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Jc 4s]
+*** PRE-FLOP ***
+14:40:32 - roch213: Posts Ante 60
+14:40:32 - BrateMoj: Posts Ante 60
+14:40:32 - JayRare: Posts Ante 60
+14:40:32 - l_animal: Posts Ante 60
+14:40:32 - Lauvergnat63: Posts Ante 60
+14:40:32 - Griffith: Posts Ante 60
+14:40:32 - BrateMoj: Posts SB 300
+14:40:32 - JayRare: Posts BB 600
+14:40:43 - l_animal: Folds
+14:40:45 - Lauvergnat63: Folds
+14:40:50 - Griffith: Calls 600
+14:40:50 - roch213: Calls 600
+14:40:50 - BrateMoj: Folds
+14:40:53 - JayRare: Checks
+*** FLOP *** [Jh Tc 6c]
+14:40:59 - JayRare: Checks
+14:41:02 - Griffith: Checks
+14:41:02 - roch213: Checks
+*** TURN *** [Jh Tc 6c 3c]
+14:41:07 - JayRare: Checks
+14:41:10 - Griffith: Bets 1599
+14:41:13 - roch213: Folds
+14:41:20 - JayRare: Folds
+*** SUMMARY ***
+Griffith wins main pot of 4059
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9X4GNW1XXPQHEQ1DGJ5K4B
+Date & Time: 2026-06-29 14:39:34 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 50
+Blinds: 250/500
+Total Pot: 46884
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (52314, €3.00 bounty) [SB]
+Seat 2: BrateMoj (29764, €2.50 bounty) [BB]
+Seat 3: JayRare (23979, €2.50 bounty)
+Seat 4: l_animal (17444, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (33907, €2.50 bounty)
+Seat 6: Griffith (22592, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+roch213: [9d Td]
+l_animal: [7c 2d]
+Griffith: [Tc Qd]
+*** PRE-FLOP ***
+14:39:34 - roch213: Posts Ante 50
+14:39:34 - BrateMoj: Posts Ante 50
+14:39:34 - JayRare: Posts Ante 50
+14:39:34 - l_animal: Posts Ante 50
+14:39:34 - Lauvergnat63: Posts Ante 50
+14:39:34 - Griffith: Posts Ante 50
+14:39:34 - roch213: Posts SB 250
+14:39:34 - BrateMoj: Posts BB 500
+14:39:38 - JayRare: Folds
+14:39:38 - l_animal: Folds
+14:39:40 - Lauvergnat63: Raises to 1000
+14:39:42 - Griffith: Calls 1000
+14:39:44 - roch213: Calls 750
+14:39:59 - BrateMoj: Folds
+*** FLOP *** [Th 9c Qh]
+14:40:07 - roch213: Bets 51264 and is all-in
+14:40:10 - Lauvergnat63: Folds
+14:40:22 - Griffith: Calls 21542 and is all-in
+*** TURN *** [Th 9c Qh 2h]
+*** RIVER *** [Th 9c Qh 2h Kc]
+*** SHOWDOWN ***
+roch213 shows [9d Td] (Two Pair) [Th Td 9d 9c Kc]
+Griffith shows [Tc Qd] (Two Pair) [Qh Qd Th Tc Kc]
+*** SUMMARY ***
+Griffith wins main pot of 46884
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9X2WB7M6PEXEK40WR78RP7
+Date & Time: 2026-06-29 14:38:40 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 50
+Blinds: 250/500
+Total Pot: 21588
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (49564, €3.00 bounty) [BB]
+Seat 2: BrateMoj (29814, €2.50 bounty)
+Seat 3: JayRare (24029, €2.50 bounty)
+Seat 4: l_animal (18744, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (33957, €2.50 bounty) [BTN]
+Seat 6: Griffith (23892, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [9h Ad]
+*** PRE-FLOP ***
+14:38:40 - roch213: Posts Ante 50
+14:38:40 - BrateMoj: Posts Ante 50
+14:38:40 - JayRare: Posts Ante 50
+14:38:40 - l_animal: Posts Ante 50
+14:38:40 - Lauvergnat63: Posts Ante 50
+14:38:40 - Griffith: Posts Ante 50
+14:38:40 - Griffith: Posts SB 250
+14:38:40 - roch213: Posts BB 500
+14:38:43 - BrateMoj: Folds
+14:38:53 - JayRare: Folds
+14:38:55 - l_animal: Raises to 1250
+14:38:57 - Lauvergnat63: Folds
+14:38:58 - Griffith: Calls 1000
+14:39:02 - roch213: Calls 750
+*** FLOP *** [2h Jc 8s]
+14:39:09 - Griffith: Checks
+14:39:24 - roch213: Bets 17538
+14:39:29 - l_animal: Folds
+14:39:31 - Griffith: Folds
+*** SUMMARY ***
+roch213 wins main pot of 21588
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9X246QPRGHH6D43D39G0HJ
+Date & Time: 2026-06-29 14:38:16 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 50
+Blinds: 250/500
+Total Pot: 1800
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (49614, €3.00 bounty)
+Seat 2: BrateMoj (29864, €2.50 bounty)
+Seat 3: JayRare (24079, €2.50 bounty)
+Seat 4: l_animal (18794, €4.25 bounty) [BTN Hero]
+Seat 5: Lauvergnat63 (33207, €2.50 bounty) [SB]
+Seat 6: Griffith (24442, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [8c 5d]
+*** PRE-FLOP ***
+14:38:16 - roch213: Posts Ante 50
+14:38:16 - BrateMoj: Posts Ante 50
+14:38:16 - JayRare: Posts Ante 50
+14:38:16 - l_animal: Posts Ante 50
+14:38:16 - Lauvergnat63: Posts Ante 50
+14:38:16 - Griffith: Posts Ante 50
+14:38:16 - Lauvergnat63: Posts SB 250
+14:38:16 - Griffith: Posts BB 500
+14:38:19 - l_animal: Sits in
+14:38:21 - roch213: Folds
+14:38:24 - BrateMoj: Folds
+14:38:26 - JayRare: Folds
+14:38:29 - l_animal: Folds
+14:38:33 - Lauvergnat63: Raises to 1000
+14:38:37 - Griffith: Folds
+*** SUMMARY ***
+Lauvergnat63 wins main pot of 1800
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9X0F0847JA5M44AYTJZZRT
+Date & Time: 2026-06-29 14:37:21 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 50
+Blinds: 250/500
+Total Pot: 24442
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (49664, €3.00 bounty)
+Seat 2: BrateMoj (29914, €2.50 bounty)
+Seat 3: JayRare (24129, €2.50 bounty) [BTN]
+Seat 4: l_animal (22594, €4.25 bounty) [SB Hero]
+Seat 5: Lauvergnat63 (33757, €2.50 bounty) [BB]
+Seat 6: Griffith (19942, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Kc 5s]
+*** PRE-FLOP ***
+14:37:21 - roch213: Posts Ante 50
+14:37:21 - BrateMoj: Posts Ante 50
+14:37:21 - JayRare: Posts Ante 50
+14:37:21 - l_animal: Posts Ante 50
+14:37:21 - Lauvergnat63: Posts Ante 50
+14:37:21 - Griffith: Posts Ante 50
+14:37:21 - l_animal: Posts SB 250
+14:37:21 - Lauvergnat63: Posts BB 500
+14:37:26 - Griffith: Raises to 1500
+14:37:30 - roch213: Folds
+14:37:30 - BrateMoj: Disconnected
+14:37:30 - BrateMoj: Sits out
+14:37:30 - BrateMoj: Folds
+14:37:34 - JayRare: Folds
+14:37:48 - l_animal: Raises to 3750
+14:37:50 - Lauvergnat63: Folds
+14:37:52 - Griffith: Raises to 19892 and is all-in
+14:37:52 - BrateMoj: Reconnected
+14:37:52 - BrateMoj: Sits in
+14:38:12 - l_animal: Sits out
+14:38:12 - l_animal: Folds
+*** SUMMARY ***
+Griffith wins main pot of 24442
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9WY7HNY57W9HEM5N9KA4HA
+Date & Time: 2026-06-29 14:36:08 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 50
+Blinds: 250/500
+Total Pot: 11614
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (49714, €3.00 bounty)
+Seat 2: BrateMoj (29964, €2.50 bounty) [BTN]
+Seat 3: JayRare (24429, €2.50 bounty) [SB]
+Seat 4: l_animal (23144, €4.25 bounty) [BB Hero]
+Seat 5: Lauvergnat63 (27475, €2.50 bounty)
+Seat 6: Griffith (25274, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [3h 2s]
+Lauvergnat63: [Jd Jc]
+Griffith: [9h 7h]
+*** PRE-FLOP ***
+14:36:08 - roch213: Posts Ante 50
+14:36:08 - BrateMoj: Posts Ante 50
+14:36:08 - JayRare: Posts Ante 50
+14:36:08 - l_animal: Posts Ante 50
+14:36:08 - Lauvergnat63: Posts Ante 50
+14:36:08 - Griffith: Posts Ante 50
+14:36:08 - JayRare: Posts SB 250
+14:36:08 - l_animal: Posts BB 500
+14:36:12 - Lauvergnat63: Raises to 1250
+14:36:15 - Griffith: Calls 1250
+14:36:15 - roch213: Folds
+14:36:17 - BrateMoj: Folds
+14:36:41 - JayRare: Sits out
+14:36:41 - JayRare: Folds
+14:36:45 - JayRare: Sits in
+14:36:47 - l_animal: Folds
+*** FLOP *** [Kd 5d 9d]
+14:36:58 - Lauvergnat63: Bets 750
+14:37:01 - Griffith: Calls 750
+*** TURN *** [Kd 5d 9d Td]
+14:37:05 - Lauvergnat63: Checks
+14:37:08 - Griffith: Bets 3282
+14:37:10 - Lauvergnat63: Calls 3282
+*** RIVER *** [Kd 5d 9d Td Qc]
+14:37:12 - Lauvergnat63: Checks
+14:37:15 - Griffith: Checks
+*** SHOWDOWN ***
+Lauvergnat63 shows [Jd Jc] (Flush) [Kd Jd Td 9d 5d]
+Griffith shows [9h 7h] (Pair) [9h 9d Kd Qc Td]
+*** SUMMARY ***
+Lauvergnat63 wins main pot of 11614
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9WWJ882H2N52PB9ATJA485
+Date & Time: 2026-06-29 14:35:14 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 50
+Blinds: 250/500
+Total Pot: 2557
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (48714, €3.00 bounty) [BTN]
+Seat 2: BrateMoj (30264, €2.50 bounty) [SB]
+Seat 3: JayRare (24979, €2.50 bounty) [BB]
+Seat 4: l_animal (23194, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (27525, €2.50 bounty)
+Seat 6: Griffith (25324, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7d 2s]
+*** PRE-FLOP ***
+14:35:14 - roch213: Posts Ante 50
+14:35:14 - BrateMoj: Posts Ante 50
+14:35:14 - JayRare: Posts Ante 50
+14:35:14 - l_animal: Posts Ante 50
+14:35:14 - Lauvergnat63: Posts Ante 50
+14:35:14 - Griffith: Posts Ante 50
+14:35:14 - BrateMoj: Posts SB 250
+14:35:14 - JayRare: Posts BB 500
+14:35:16 - l_animal: Folds
+14:35:30 - Lauvergnat63: Folds
+14:35:33 - Griffith: Folds
+14:35:33 - roch213: Calls 500
+14:35:33 - BrateMoj: Folds
+14:35:36 - JayRare: Checks
+*** FLOP *** [6d 8c 4s]
+14:35:47 - JayRare: Checks
+14:35:51 - roch213: Bets 1007
+14:36:05 - JayRare: Folds
+*** SUMMARY ***
+roch213 wins main pot of 2557
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9WVHRFB933460BWKWGZD6T
+Date & Time: 2026-06-29 14:34:40 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 50
+Blinds: 250/500
+Total Pot: 5050
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (49014, €3.00 bounty) [SB]
+Seat 2: BrateMoj (30814, €2.50 bounty) [BB]
+Seat 3: JayRare (26029, €2.50 bounty)
+Seat 4: l_animal (21194, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (27575, €2.50 bounty)
+Seat 6: Griffith (25374, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Tc Qd]
+*** PRE-FLOP ***
+14:34:40 - roch213: Posts Ante 50
+14:34:40 - BrateMoj: Posts Ante 50
+14:34:40 - JayRare: Posts Ante 50
+14:34:40 - l_animal: Posts Ante 50
+14:34:40 - Lauvergnat63: Posts Ante 50
+14:34:40 - Griffith: Posts Ante 50
+14:34:40 - roch213: Posts SB 250
+14:34:40 - BrateMoj: Posts BB 500
+14:34:46 - JayRare: Raises to 1000
+14:34:56 - l_animal: Raises to 3000
+14:34:58 - Lauvergnat63: Folds
+14:35:01 - Griffith: Folds
+14:35:04 - roch213: Folds
+14:35:06 - BrateMoj: Folds
+14:35:10 - JayRare: Folds
+*** SUMMARY ***
+l_animal wins main pot of 5050
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9WTP2WEN3P0WJ5GRZNTK5A
+Date & Time: 2026-06-29 14:34:12 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 50
+Blinds: 250/500
+Total Pot: 1050
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (48514, €3.00 bounty) [BB]
+Seat 2: BrateMoj (30864, €2.50 bounty)
+Seat 3: JayRare (26079, €2.50 bounty)
+Seat 4: l_animal (21244, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (27625, €2.50 bounty) [BTN]
+Seat 6: Griffith (25674, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [9s 5h]
+*** PRE-FLOP ***
+14:34:12 - roch213: Posts Ante 50
+14:34:12 - BrateMoj: Posts Ante 50
+14:34:12 - JayRare: Posts Ante 50
+14:34:12 - l_animal: Posts Ante 50
+14:34:12 - Lauvergnat63: Posts Ante 50
+14:34:12 - Griffith: Posts Ante 50
+14:34:12 - Griffith: Posts SB 250
+14:34:12 - roch213: Posts BB 500
+14:34:20 - BrateMoj: Folds
+14:34:21 - JayRare: Folds
+14:34:23 - l_animal: Folds
+14:34:32 - Lauvergnat63: Folds
+14:34:37 - Griffith: Folds
+*** SUMMARY ***
+roch213 wins main pot of 1050
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9WSRHY3GJJT7TPC2TVB4NP
+Date & Time: 2026-06-29 14:33:42 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 40
+Blinds: 200/400
+Total Pot: 25674
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (48554, €3.00 bounty)
+Seat 2: BrateMoj (30904, €2.50 bounty)
+Seat 3: JayRare (26119, €2.50 bounty)
+Seat 4: l_animal (22484, €4.25 bounty) [BTN Hero]
+Seat 5: Lauvergnat63 (27865, €2.50 bounty) [SB]
+Seat 6: Griffith (24074, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Tc 7s]
+*** PRE-FLOP ***
+14:33:42 - roch213: Posts Ante 40
+14:33:42 - BrateMoj: Posts Ante 40
+14:33:42 - JayRare: Posts Ante 40
+14:33:42 - l_animal: Posts Ante 40
+14:33:42 - Lauvergnat63: Posts Ante 40
+14:33:42 - Griffith: Posts Ante 40
+14:33:42 - Lauvergnat63: Posts SB 200
+14:33:42 - Griffith: Posts BB 400
+14:33:45 - roch213: Folds
+14:33:47 - BrateMoj: Folds
+14:33:49 - JayRare: Folds
+14:33:56 - l_animal: Raises to 1200
+14:33:59 - Lauvergnat63: Folds
+14:34:05 - Griffith: Raises to 24034 and is all-in
+14:34:09 - l_animal: Folds
+*** SUMMARY ***
+Griffith wins main pot of 25674
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9WR3360M7PNM2WETGKE9XW
+Date & Time: 2026-06-29 14:32:47 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 40
+Blinds: 200/400
+Total Pot: 5080
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (47354, €3.00 bounty)
+Seat 2: BrateMoj (30944, €2.50 bounty)
+Seat 3: JayRare (26159, €2.50 bounty) [BTN]
+Seat 4: l_animal (22724, €4.25 bounty) [SB Hero]
+Seat 5: Lauvergnat63 (28305, €2.50 bounty) [BB]
+Seat 6: Griffith (24514, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [8h 6s]
+*** PRE-FLOP ***
+14:32:47 - roch213: Posts Ante 40
+14:32:47 - BrateMoj: Posts Ante 40
+14:32:47 - JayRare: Posts Ante 40
+14:32:47 - l_animal: Posts Ante 40
+14:32:47 - Lauvergnat63: Posts Ante 40
+14:32:47 - Griffith: Posts Ante 40
+14:32:47 - l_animal: Posts SB 200
+14:32:47 - Lauvergnat63: Posts BB 400
+14:32:55 - Griffith: Calls 400
+14:32:58 - roch213: Calls 400
+14:33:00 - BrateMoj: Folds
+14:33:01 - JayRare: Folds
+14:33:10 - l_animal: Folds
+14:33:16 - Lauvergnat63: Checks
+*** FLOP *** [Ad Th 5h]
+14:33:20 - Lauvergnat63: Checks
+14:33:27 - Griffith: Checks
+14:33:32 - roch213: Bets 3440
+14:33:34 - Lauvergnat63: Folds
+14:33:38 - Griffith: Folds
+*** SUMMARY ***
+roch213 wins main pot of 5080
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9WQD2KDMJB4Z34X5P77065
+Date & Time: 2026-06-29 14:32:24 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 40
+Blinds: 200/400
+Total Pot: 4040
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (47394, €3.00 bounty)
+Seat 2: BrateMoj (30984, €2.50 bounty) [BTN]
+Seat 3: JayRare (26399, €2.50 bounty) [SB]
+Seat 4: l_animal (23164, €4.25 bounty) [BB Hero]
+Seat 5: Lauvergnat63 (29145, €2.50 bounty)
+Seat 6: Griffith (22914, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [2s 7c]
+*** PRE-FLOP ***
+14:32:24 - roch213: Posts Ante 40
+14:32:24 - BrateMoj: Posts Ante 40
+14:32:24 - JayRare: Posts Ante 40
+14:32:24 - l_animal: Posts Ante 40
+14:32:24 - Lauvergnat63: Posts Ante 40
+14:32:24 - Griffith: Posts Ante 40
+14:32:24 - JayRare: Posts SB 200
+14:32:24 - l_animal: Posts BB 400
+14:32:28 - Lauvergnat63: Raises to 800
+14:32:36 - Griffith: Raises to 2400
+14:32:36 - roch213: Folds
+14:32:40 - BrateMoj: Folds
+14:32:44 - JayRare: Folds
+14:32:44 - l_animal: Folds
+14:32:44 - Lauvergnat63: Folds
+*** SUMMARY ***
+Griffith wins main pot of 4040
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9WNZ13FBNMWMH26BTYNT3Q
+Date & Time: 2026-06-29 14:31:37 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 40
+Blinds: 200/400
+Total Pot: 22914
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (47434, €3.00 bounty) [BTN]
+Seat 2: BrateMoj (31224, €2.50 bounty) [SB]
+Seat 3: JayRare (26839, €2.50 bounty) [BB]
+Seat 4: l_animal (26804, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (29185, €2.50 bounty)
+Seat 6: Griffith (18514, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Ah 6d]
+*** PRE-FLOP ***
+14:31:37 - roch213: Posts Ante 40
+14:31:37 - BrateMoj: Posts Ante 40
+14:31:37 - JayRare: Posts Ante 40
+14:31:37 - l_animal: Posts Ante 40
+14:31:37 - Lauvergnat63: Posts Ante 40
+14:31:37 - Griffith: Posts Ante 40
+14:31:37 - BrateMoj: Posts SB 200
+14:31:37 - JayRare: Posts BB 400
+14:31:40 - l_animal: Raises to 1200
+14:31:47 - Lauvergnat63: Folds
+14:31:49 - Griffith: Raises to 3600
+14:31:53 - roch213: Folds
+14:31:53 - BrateMoj: Folds
+14:31:55 - JayRare: Folds
+14:32:02 - l_animal: Calls 2400
+*** FLOP *** [2c Th 3h]
+14:32:08 - l_animal: Checks
+14:32:11 - Griffith: Bets 14874 and is all-in
+14:32:21 - l_animal: Folds
+*** SUMMARY ***
+Griffith wins main pot of 22914
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9WMRCPK5876X16R8RVRYGY
+Date & Time: 2026-06-29 14:30:58 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 40
+Blinds: 200/400
+Total Pot: 5724
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (48674, €3.00 bounty) [SB]
+Seat 2: BrateMoj (31664, €2.50 bounty) [BB]
+Seat 3: JayRare (26879, €2.50 bounty)
+Seat 4: l_animal (23804, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (29225, €2.50 bounty)
+Seat 6: Griffith (19754, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [8d Qh]
+*** PRE-FLOP ***
+14:30:58 - roch213: Posts Ante 40
+14:30:58 - BrateMoj: Posts Ante 40
+14:30:58 - JayRare: Posts Ante 40
+14:30:58 - l_animal: Posts Ante 40
+14:30:58 - Lauvergnat63: Posts Ante 40
+14:30:58 - Griffith: Posts Ante 40
+14:30:58 - roch213: Posts SB 200
+14:30:58 - BrateMoj: Posts BB 400
+14:31:03 - JayRare: Folds
+14:31:09 - l_animal: Raises to 1200
+14:31:09 - Lauvergnat63: Folds
+14:31:13 - Griffith: Calls 1200
+14:31:13 - roch213: Calls 1000
+14:31:20 - BrateMoj: Folds
+*** FLOP *** [2c 2d Jd]
+14:31:24 - roch213: Checks
+14:31:31 - l_animal: Bets 1484
+14:31:34 - Griffith: Folds
+14:31:34 - roch213: Folds
+*** SUMMARY ***
+l_animal wins main pot of 5724
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9WK2MFTW80ARVTNVCKMMF4
+Date & Time: 2026-06-29 14:30:03 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 40
+Blinds: 200/400
+Total Pot: 11104
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (42942, €3.00 bounty) [BB]
+Seat 2: BrateMoj (31704, €2.50 bounty)
+Seat 3: JayRare (26919, €2.50 bounty)
+Seat 4: l_animal (29176, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (29265, €2.50 bounty) [BTN]
+Seat 6: Griffith (19994, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+roch213: [7s As]
+l_animal: [6c Kh]
+*** PRE-FLOP ***
+14:30:03 - roch213: Posts Ante 40
+14:30:03 - BrateMoj: Posts Ante 40
+14:30:03 - JayRare: Posts Ante 40
+14:30:03 - l_animal: Posts Ante 40
+14:30:03 - Lauvergnat63: Posts Ante 40
+14:30:03 - Griffith: Posts Ante 40
+14:30:03 - Griffith: Posts SB 200
+14:30:03 - roch213: Posts BB 400
+14:30:07 - BrateMoj: Folds
+14:30:16 - JayRare: Folds
+14:30:18 - l_animal: Raises to 1200
+14:30:20 - Lauvergnat63: Folds
+14:30:22 - Griffith: Folds
+14:30:22 - roch213: Calls 800
+*** FLOP *** [8d 3s 2s]
+14:30:26 - roch213: Checks
+14:30:33 - l_animal: Checks
+*** TURN *** [8d 3s 2s Kd]
+14:30:36 - roch213: Checks
+14:30:42 - l_animal: Bets 994
+14:30:43 - roch213: Calls 994
+*** RIVER *** [8d 3s 2s Kd Ad]
+14:30:45 - roch213: Checks
+14:30:51 - l_animal: Bets 3138
+14:30:52 - roch213: Calls 3138
+*** SHOWDOWN ***
+roch213 shows [7s As] (Pair) [As Ad Kd 8d 7s]
+l_animal shows [6c Kh] (Pair) [Kh Kd Ad 8d 6c]
+*** SUMMARY ***
+roch213 wins main pot of 11104
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9WHKWGDXSMX1336YGPV4B6
+Date & Time: 2026-06-29 14:29:15 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 40
+Blinds: 200/400
+Total Pot: 6428
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (45976, €3.00 bounty)
+Seat 2: BrateMoj (31744, €2.50 bounty)
+Seat 3: JayRare (26959, €2.50 bounty)
+Seat 4: l_animal (29216, €4.25 bounty) [BTN Hero]
+Seat 5: Lauvergnat63 (29505, €2.50 bounty) [SB]
+Seat 6: Griffith (16600, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+roch213: [Jd 7s]
+l_animal: [7h 9c]
+Griffith: [9d 8h]
+*** PRE-FLOP ***
+14:29:15 - roch213: Posts Ante 40
+14:29:15 - BrateMoj: Posts Ante 40
+14:29:15 - JayRare: Posts Ante 40
+14:29:15 - l_animal: Posts Ante 40
+14:29:15 - Lauvergnat63: Posts Ante 40
+14:29:15 - Griffith: Posts Ante 40
+14:29:15 - Lauvergnat63: Posts SB 200
+14:29:15 - Griffith: Posts BB 400
+14:29:18 - roch213: Calls 400
+14:29:19 - BrateMoj: Folds
+14:29:23 - JayRare: Folds
+14:29:33 - l_animal: Folds
+14:29:37 - Lauvergnat63: Folds
+14:29:40 - Griffith: Raises to 1200
+14:29:42 - roch213: Calls 800
+*** FLOP *** [8s 8c Jc]
+14:29:48 - Griffith: Bets 994
+14:29:50 - roch213: Calls 994
+*** TURN *** [8s 8c Jc 2c]
+14:29:52 - Griffith: Bets 400
+14:29:53 - roch213: Calls 400
+*** RIVER *** [8s 8c Jc 2c 3s]
+14:29:56 - Griffith: Bets 400
+14:29:57 - roch213: Calls 400
+*** SHOWDOWN ***
+Griffith shows [9d 8h] (Three of a Kind) [8s 8h 8c Jc 9d]
+roch213 shows [Jd 7s] (Two Pair) [Jd Jc 8s 8c 7s]
+*** SUMMARY ***
+Griffith wins main pot of 6428
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9WG6GW62AZR0537TXPK87D
+Date & Time: 2026-06-29 14:28:28 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 40
+Blinds: 200/400
+Total Pot: 7440
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (47656, €3.00 bounty)
+Seat 2: BrateMoj (31784, €2.50 bounty)
+Seat 3: JayRare (26999, €2.50 bounty) [BTN]
+Seat 4: l_animal (29456, €4.25 bounty) [SB Hero]
+Seat 5: Lauvergnat63 (27465, €2.50 bounty) [BB]
+Seat 6: Griffith (16640, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [6h 5d]
+*** PRE-FLOP ***
+14:28:28 - roch213: Posts Ante 40
+14:28:28 - BrateMoj: Posts Ante 40
+14:28:28 - JayRare: Posts Ante 40
+14:28:28 - l_animal: Posts Ante 40
+14:28:28 - Lauvergnat63: Posts Ante 40
+14:28:28 - Griffith: Posts Ante 40
+14:28:28 - l_animal: Posts SB 200
+14:28:28 - Lauvergnat63: Posts BB 400
+14:28:31 - Griffith: Folds
+14:28:33 - roch213: Calls 400
+14:28:36 - BrateMoj: Folds
+14:28:46 - JayRare: Folds
+14:28:48 - l_animal: Folds
+14:28:50 - Lauvergnat63: Checks
+*** FLOP *** [2h 9c 3s]
+14:28:58 - Lauvergnat63: Checks
+14:28:59 - roch213: Bets 1240
+14:29:03 - Lauvergnat63: Raises to 4960
+14:29:11 - roch213: Folds
+*** SUMMARY ***
+Lauvergnat63 wins main pot of 7440
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9WDZDQ82CDTHWSV356ZRHG
+Date & Time: 2026-06-29 14:27:16 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 30
+Blinds: 150/300
+Total Pot: 47656
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (43726, €3.00 bounty)
+Seat 2: BrateMoj (31814, €2.50 bounty) [BTN]
+Seat 3: JayRare (27179, €2.50 bounty) [SB]
+Seat 4: l_animal (29786, €4.25 bounty) [BB Hero]
+Seat 5: Lauvergnat63 (27495, €2.50 bounty)
+Seat 6: Griffith (20000, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [6c Ts]
+*** PRE-FLOP ***
+14:27:16 - roch213: Posts Ante 30
+14:27:16 - BrateMoj: Posts Ante 30
+14:27:16 - JayRare: Posts Ante 30
+14:27:16 - l_animal: Posts Ante 30
+14:27:16 - Lauvergnat63: Posts Ante 30
+14:27:16 - Griffith: Posts Ante 30
+14:27:16 - JayRare: Posts SB 150
+14:27:16 - l_animal: Posts BB 300
+14:27:17 - Lauvergnat63: Folds
+14:27:25 - Griffith: Raises to 900
+14:27:27 - roch213: Calls 900
+14:27:27 - BrateMoj: Folds
+14:27:29 - JayRare: Folds
+14:27:34 - l_animal: Folds
+*** FLOP *** [3c Jd 5h]
+14:27:41 - Griffith: Checks
+14:27:43 - roch213: Checks
+*** TURN *** [3c Jd 5h 8h]
+14:27:48 - Griffith: Checks
+14:27:50 - roch213: Bets 2430
+14:28:01 - Griffith: Calls 2430
+*** RIVER *** [3c Jd 5h 8h Qh]
+14:28:21 - Griffith: Checks
+14:28:23 - roch213: Bets 40366 and is all-in
+14:28:25 - Griffith: Folds
+*** SUMMARY ***
+roch213 wins main pot of 47656
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9WCNHX3XEZWCYQ2BG8WY0V
+Date & Time: 2026-06-29 14:26:33 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 30
+Blinds: 150/300
+Total Pot: 31814
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (59138, €3.00 bounty) [BTN]
+Seat 2: BrateMoj (15412, €2.50 bounty) [SB]
+Seat 3: JayRare (27509, €2.50 bounty) [BB]
+Seat 4: l_animal (29816, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (28125, €2.50 bounty)
+*** HOLE CARDS ***
+roch213: [6h 6s]
+BrateMoj: [Ts Tc]
+l_animal: [Jc 5c]
+*** PRE-FLOP ***
+14:26:33 - roch213: Posts Ante 30
+14:26:33 - BrateMoj: Posts Ante 30
+14:26:33 - JayRare: Posts Ante 30
+14:26:33 - l_animal: Posts Ante 30
+14:26:33 - Lauvergnat63: Posts Ante 30
+14:26:33 - BrateMoj: Posts SB 150
+14:26:33 - JayRare: Posts BB 300
+14:26:42 - l_animal: Folds
+14:26:43 - Lauvergnat63: Raises to 600
+14:26:45 - roch213: Calls 600
+14:26:52 - BrateMoj: Raises to 1800
+14:26:55 - JayRare: Folds
+14:27:00 - Lauvergnat63: Folds
+14:27:03 - roch213: Raises to 59108 and is all-in
+14:27:04 - BrateMoj: Calls 13582 and is all-in
+*** FLOP *** [4c 9d Jd]
+*** TURN *** [4c 9d Jd 5d]
+*** RIVER *** [4c 9d Jd 5d Ah]
+*** SHOWDOWN ***
+BrateMoj shows [Ts Tc] (Pair) [Ts Tc Ah Jd 9d]
+roch213 shows [6h 6s] (Pair) [6s 6h Ah Jd 9d]
+*** SUMMARY ***
+BrateMoj wins main pot of 31814
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9WBJ6C3Z7QQWM642VPRTQ0
+Date & Time: 2026-06-29 14:25:56 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 30
+Blinds: 150/300
+Total Pot: 750
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (58718, €3.00 bounty) [SB]
+Seat 2: BrateMoj (15742, €2.50 bounty) [BB]
+Seat 3: JayRare (27539, €2.50 bounty)
+Seat 4: l_animal (29846, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (28155, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+roch213: [4c Jc]
+BrateMoj: [Ts 6c]
+l_animal: [7d Tc]
+*** PRE-FLOP ***
+14:25:56 - roch213: Posts Ante 30
+14:25:56 - BrateMoj: Posts Ante 30
+14:25:56 - JayRare: Posts Ante 30
+14:25:56 - l_animal: Posts Ante 30
+14:25:56 - Lauvergnat63: Posts Ante 30
+14:25:56 - roch213: Posts SB 150
+14:25:56 - BrateMoj: Posts BB 300
+14:26:01 - JayRare: Folds
+14:26:06 - l_animal: Folds
+14:26:09 - Lauvergnat63: Folds
+14:26:09 - roch213: Calls 150
+14:26:13 - BrateMoj: Checks
+*** FLOP *** [7c Qd 5d]
+14:26:16 - roch213: Checks
+14:26:19 - BrateMoj: Checks
+*** TURN *** [7c Qd 5d 2d]
+14:26:21 - roch213: Checks
+14:26:23 - BrateMoj: Checks
+*** RIVER *** [7c Qd 5d 2d Ks]
+14:26:24 - roch213: Checks
+14:26:27 - BrateMoj: Checks
+*** SHOWDOWN ***
+roch213 shows [4c Jc] (High Card) [Ks Qd Jc 7c 5d]
+BrateMoj shows [Ts 6c] (High Card) [Ks Qd Ts 7c 6c]
+*** SUMMARY ***
+roch213 wins main pot of 750
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9W8JQQSHARNW7B3AVCST5W
+Date & Time: 2026-06-29 14:24:19 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 30
+Blinds: 150/300
+Total Pot: 29276
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (42145, €2.50 bounty)
+Seat 2: BrateMoj (15772, €2.50 bounty)
+Seat 3: JayRare (29369, €2.50 bounty)
+Seat 4: l_animal (31676, €4.25 bounty) [BTN Hero]
+Seat 5: Lauvergnat63 (28335, €2.50 bounty) [SB]
+Seat 6: Doudi67 (12703, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+roch213: [Kd 6d]
+l_animal: [Qs Qh]
+Doudi67: [4c Ac]
+*** PRE-FLOP ***
+14:24:19 - roch213: Posts Ante 30
+14:24:19 - BrateMoj: Posts Ante 30
+14:24:19 - JayRare: Posts Ante 30
+14:24:19 - l_animal: Posts Ante 30
+14:24:19 - Lauvergnat63: Posts Ante 30
+14:24:19 - Doudi67: Posts Ante 30
+14:24:19 - Lauvergnat63: Posts SB 150
+14:24:19 - Doudi67: Posts BB 300
+14:24:25 - roch213: Calls 300
+14:24:27 - BrateMoj: Folds
+14:24:45 - JayRare: Raises to 600
+14:24:50 - l_animal: Raises to 1800
+14:24:55 - Lauvergnat63: Folds
+14:24:57 - Doudi67: Calls 1500
+14:24:59 - roch213: Calls 1500
+14:25:04 - JayRare: Calls 1200
+*** FLOP *** [Ad 6c Kc]
+14:25:08 - Doudi67: Checks
+14:25:10 - roch213: Checks
+14:25:16 - JayRare: Checks
+14:25:25 - l_animal: Checks
+*** TURN *** [Ad 6c Kc 3d]
+14:25:29 - Doudi67: Bets 4894
+14:25:33 - roch213: Raises to 22212
+14:25:35 - JayRare: Folds
+14:25:38 - l_animal: Folds
+14:25:38 - Doudi67: Calls 5979 and is all-in
+*** RIVER *** [Ad 6c Kc 3d Ks]
+*** SHOWDOWN ***
+Doudi67 shows [4c Ac] (Two Pair) [Ad Ac Ks Kc 6c]
+roch213 shows [Kd 6d] (Full House) [Ks Kd Kc 6d 6c]
+*** SUMMARY ***
+roch213 wins main pot of 29276
+Doudi67 finished 276th
+roch213 wins €0.50 for eliminating Doudi67 (x0.4), roch213 own bounty increases from €2.50 to €3.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9W7Q5ENSCX41ATHDQ6RNPX
+Date & Time: 2026-06-29 14:23:50 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 30
+Blinds: 150/300
+Total Pot: 1230
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (42175, €2.50 bounty)
+Seat 2: BrateMoj (15802, €2.50 bounty)
+Seat 3: JayRare (28769, €2.50 bounty) [BTN]
+Seat 4: l_animal (31856, €4.25 bounty) [SB Hero]
+Seat 5: Lauvergnat63 (28665, €2.50 bounty) [BB]
+Seat 6: Doudi67 (12733, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [2c 9s]
+*** PRE-FLOP ***
+14:23:50 - roch213: Posts Ante 30
+14:23:50 - BrateMoj: Posts Ante 30
+14:23:50 - JayRare: Posts Ante 30
+14:23:50 - l_animal: Posts Ante 30
+14:23:50 - Lauvergnat63: Posts Ante 30
+14:23:50 - Doudi67: Posts Ante 30
+14:23:50 - l_animal: Posts SB 150
+14:23:50 - Lauvergnat63: Posts BB 300
+14:23:55 - Doudi67: Folds
+14:23:59 - roch213: Folds
+14:24:02 - BrateMoj: Folds
+14:24:07 - JayRare: Raises to 600
+14:24:11 - l_animal: Folds
+14:24:15 - Lauvergnat63: Folds
+*** SUMMARY ***
+JayRare wins main pot of 1230
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9W66WNFJCWJBY6W9MPTCBQ
+Date & Time: 2026-06-29 14:23:01 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 30
+Blinds: 150/300
+Total Pot: 13186
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (42955, €2.50 bounty)
+Seat 2: BrateMoj (15832, €2.50 bounty) [BTN]
+Seat 3: JayRare (28949, €2.50 bounty) [SB]
+Seat 4: l_animal (32636, €4.25 bounty) [BB Hero]
+Seat 5: Lauvergnat63 (21187, €2.50 bounty)
+Seat 6: Doudi67 (18441, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [5c Qs]
+Lauvergnat63: [Kc Ks]
+Doudi67: [9c Ts]
+*** PRE-FLOP ***
+14:23:01 - roch213: Posts Ante 30
+14:23:01 - BrateMoj: Posts Ante 30
+14:23:01 - JayRare: Posts Ante 30
+14:23:01 - l_animal: Posts Ante 30
+14:23:01 - Lauvergnat63: Posts Ante 30
+14:23:01 - Doudi67: Posts Ante 30
+14:23:01 - JayRare: Posts SB 150
+14:23:01 - l_animal: Posts BB 300
+14:23:04 - Lauvergnat63: Raises to 750
+14:23:07 - Doudi67: Calls 750
+14:23:09 - roch213: Calls 750
+14:23:09 - BrateMoj: Folds
+14:23:11 - JayRare: Folds
+14:23:17 - l_animal: Calls 450
+*** FLOP *** [Kd Td 9h]
+14:23:21 - l_animal: Checks
+14:23:25 - Lauvergnat63: Bets 2464
+14:23:27 - Doudi67: Raises to 4928
+14:23:30 - roch213: Folds
+14:23:33 - l_animal: Folds
+14:23:37 - Lauvergnat63: Calls 2464
+*** TURN *** [Kd Td 9h Qc]
+14:23:40 - Lauvergnat63: Checks
+14:23:41 - Doudi67: Checks
+*** RIVER *** [Kd Td 9h Qc 4s]
+14:23:43 - Lauvergnat63: Checks
+14:23:44 - Doudi67: Checks
+*** SHOWDOWN ***
+Lauvergnat63 shows [Kc Ks] (Three of a Kind) [Ks Kd Kc Qc Td]
+Doudi67 shows [9c Ts] (Two Pair) [Ts Td 9h 9c Kd]
+*** SUMMARY ***
+Lauvergnat63 wins main pot of 13186
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9W56XN5T2DCAZWQ4DRAAWE
+Date & Time: 2026-06-29 14:22:28 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 30
+Blinds: 150/300
+Total Pot: 2580
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (43285, €2.50 bounty) [BTN]
+Seat 2: BrateMoj (16162, €2.50 bounty) [SB]
+Seat 3: JayRare (28199, €2.50 bounty) [BB]
+Seat 4: l_animal (32666, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (21217, €2.50 bounty)
+Seat 6: Doudi67 (18471, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Th 2h]
+*** PRE-FLOP ***
+14:22:28 - roch213: Posts Ante 30
+14:22:28 - BrateMoj: Posts Ante 30
+14:22:28 - JayRare: Posts Ante 30
+14:22:28 - l_animal: Posts Ante 30
+14:22:28 - Lauvergnat63: Posts Ante 30
+14:22:28 - Doudi67: Posts Ante 30
+14:22:28 - BrateMoj: Posts SB 150
+14:22:28 - JayRare: Posts BB 300
+14:22:31 - l_animal: Folds
+14:22:33 - Lauvergnat63: Folds
+14:22:33 - Doudi67: Folds
+14:22:33 - roch213: Calls 300
+14:22:40 - BrateMoj: Calls 150
+14:22:47 - JayRare: Raises to 1800
+14:22:50 - roch213: Folds
+14:22:58 - BrateMoj: Folds
+*** SUMMARY ***
+JayRare wins main pot of 2580
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9W4CF7RF3ACRFWR6XJN4J2
+Date & Time: 2026-06-29 14:22:01 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 30
+Blinds: 150/300
+Total Pot: 3810
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (42835, €2.50 bounty) [SB]
+Seat 2: BrateMoj (16492, €2.50 bounty) [BB]
+Seat 3: JayRare (28229, €2.50 bounty)
+Seat 4: l_animal (32696, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (21247, €2.50 bounty)
+Seat 6: Doudi67 (18501, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [4s 6s]
+*** PRE-FLOP ***
+14:22:01 - roch213: Posts Ante 30
+14:22:01 - BrateMoj: Posts Ante 30
+14:22:01 - JayRare: Posts Ante 30
+14:22:01 - l_animal: Posts Ante 30
+14:22:01 - Lauvergnat63: Posts Ante 30
+14:22:01 - Doudi67: Posts Ante 30
+14:22:01 - roch213: Posts SB 150
+14:22:01 - BrateMoj: Posts BB 300
+14:22:04 - JayRare: Folds
+14:22:07 - BrateMoj: Reconnected
+14:22:15 - l_animal: Folds
+14:22:15 - Lauvergnat63: Folds
+14:22:15 - Doudi67: Folds
+14:22:22 - roch213: Raises to 3330
+14:22:25 - BrateMoj: Folds
+*** SUMMARY ***
+roch213 wins main pot of 3810
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9W2SP41G9CXC4J2BR8VHM3
+Date & Time: 2026-06-29 14:21:09 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 25
+Blinds: 125/250
+Total Pot: 650
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (42460, €2.50 bounty) [BB]
+Seat 2: BrateMoj (16517, €2.50 bounty)
+Seat 3: JayRare (28254, €2.50 bounty)
+Seat 4: l_animal (32721, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (21272, €2.50 bounty) [BTN]
+Seat 6: Doudi67 (18776, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+roch213: [Tc 9h]
+l_animal: [3h 7h]
+Doudi67: [6h 6c]
+*** PRE-FLOP ***
+14:21:09 - roch213: Posts Ante 25
+14:21:09 - BrateMoj: Posts Ante 25
+14:21:09 - JayRare: Posts Ante 25
+14:21:09 - l_animal: Posts Ante 25
+14:21:09 - Lauvergnat63: Posts Ante 25
+14:21:09 - Doudi67: Posts Ante 25
+14:21:09 - Doudi67: Posts SB 125
+14:21:09 - roch213: Posts BB 250
+14:21:11 - BrateMoj: Folds
+14:21:23 - JayRare: Folds
+14:21:31 - l_animal: Folds
+14:21:35 - Lauvergnat63: Folds
+14:21:36 - Doudi67: Calls 125
+14:21:36 - roch213: Checks
+*** FLOP *** [8s 2s 7s]
+14:21:40 - Doudi67: Checks
+14:21:45 - roch213: Checks
+*** TURN *** [8s 2s 7s Kh]
+14:21:47 - Doudi67: Checks
+14:21:50 - roch213: Checks
+*** RIVER *** [8s 2s 7s Kh Ts]
+14:21:54 - Doudi67: Checks
+14:21:55 - roch213: Checks
+*** SHOWDOWN ***
+Doudi67 shows [6h 6c] (Pair) [6h 6c Kh Ts 8s]
+roch213 shows [Tc 9h] (Pair) [Ts Tc Kh 9h 8s]
+*** SUMMARY ***
+roch213 wins main pot of 650
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9W0XH7EC9637QWQ70E5ZNH
+Date & Time: 2026-06-29 14:20:08 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 25
+Blinds: 125/250
+Total Pot: 2637
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (42735, €2.50 bounty)
+Seat 2: BrateMoj (17194, €2.50 bounty)
+Seat 3: JayRare (28279, €2.50 bounty)
+Seat 4: l_animal (32746, €4.25 bounty) [BTN Hero]
+Seat 5: Lauvergnat63 (21547, €2.50 bounty) [SB]
+Seat 6: Doudi67 (17499, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [5s 6h]
+*** PRE-FLOP ***
+14:20:08 - roch213: Posts Ante 25
+14:20:08 - BrateMoj: Posts Ante 25
+14:20:08 - JayRare: Posts Ante 25
+14:20:08 - l_animal: Posts Ante 25
+14:20:08 - Lauvergnat63: Posts Ante 25
+14:20:08 - Doudi67: Posts Ante 25
+14:20:08 - Lauvergnat63: Posts SB 125
+14:20:08 - Doudi67: Posts BB 250
+14:20:10 - roch213: Calls 250
+14:20:12 - BrateMoj: Calls 250
+14:20:17 - JayRare: Folds
+14:20:17 - l_animal: Folds
+14:20:19 - Lauvergnat63: Calls 125
+14:20:22 - Doudi67: Checks
+*** FLOP *** [Qh Tc Ts]
+14:20:35 - Lauvergnat63: Checks
+14:20:37 - Doudi67: Checks
+14:20:40 - roch213: Checks
+14:20:41 - BrateMoj: Checks
+*** TURN *** [Qh Tc Ts Qs]
+14:20:50 - Lauvergnat63: Checks
+14:20:53 - Doudi67: Bets 402
+14:20:53 - roch213: Folds
+14:20:56 - BrateMoj: Calls 402
+14:20:58 - Lauvergnat63: Folds
+*** RIVER *** [Qh Tc Ts Qs Ad]
+14:21:04 - Doudi67: Bets 683
+14:21:06 - BrateMoj: Folds
+*** SUMMARY ***
+Doudi67 wins main pot of 2637
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9VYD5HWS4QVW9Z0MK4WDKW
+Date & Time: 2026-06-29 14:18:45 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 25
+Blinds: 125/250
+Total Pot: 16548
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (37896, €2.50 bounty)
+Seat 2: BrateMoj (17219, €2.50 bounty)
+Seat 3: JayRare (28304, €2.50 bounty) [BTN]
+Seat 4: l_animal (36181, €4.25 bounty) [SB Hero]
+Seat 5: Lauvergnat63 (22224, €2.50 bounty) [BB]
+Seat 6: Doudi67 (18176, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [8d 7s]
+*** PRE-FLOP ***
+14:18:45 - roch213: Posts Ante 25
+14:18:45 - BrateMoj: Posts Ante 25
+14:18:45 - JayRare: Posts Ante 25
+14:18:45 - l_animal: Posts Ante 25
+14:18:45 - Lauvergnat63: Posts Ante 25
+14:18:45 - Doudi67: Posts Ante 25
+14:18:45 - l_animal: Posts SB 125
+14:18:45 - Lauvergnat63: Posts BB 250
+14:18:48 - Doudi67: Calls 250
+14:18:48 - roch213: Calls 250
+14:18:50 - BrateMoj: Folds
+14:18:52 - JayRare: Folds
+14:18:56 - l_animal: Calls 125
+14:18:58 - Lauvergnat63: Checks
+*** FLOP *** [7d 6s 4s]
+14:19:06 - l_animal: Bets 402
+14:19:10 - Lauvergnat63: Calls 402
+14:19:13 - Doudi67: Calls 402
+14:19:17 - roch213: Raises to 3160
+14:19:25 - l_animal: Calls 2758
+14:19:32 - Lauvergnat63: Folds
+14:19:32 - Doudi67: Folds
+*** TURN *** [7d 6s 4s Kd]
+14:19:38 - l_animal: Checks
+14:19:42 - roch213: Bets 8274
+14:20:04 - l_animal: Sits out
+14:20:04 - l_animal: Folds
+*** SUMMARY ***
+roch213 wins main pot of 16548
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9VX9BHGVJMQVSV09D0XKFX
+Date & Time: 2026-06-29 14:18:09 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 25
+Blinds: 125/250
+Total Pot: 3029
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (39298, €2.50 bounty)
+Seat 2: BrateMoj (17244, €2.50 bounty) [BTN]
+Seat 3: JayRare (28454, €2.50 bounty) [SB]
+Seat 4: l_animal (34554, €4.25 bounty) [BB Hero]
+Seat 5: Lauvergnat63 (22249, €2.50 bounty)
+Seat 6: Doudi67 (18201, €2.50 bounty)
+*** HOLE CARDS ***
+roch213: [6c 7d]
+l_animal: [6h Qs]
+*** PRE-FLOP ***
+14:18:09 - roch213: Posts Ante 25
+14:18:09 - BrateMoj: Posts Ante 25
+14:18:09 - JayRare: Posts Ante 25
+14:18:09 - l_animal: Posts Ante 25
+14:18:09 - Lauvergnat63: Posts Ante 25
+14:18:09 - Doudi67: Posts Ante 25
+14:18:09 - JayRare: Posts SB 125
+14:18:09 - l_animal: Posts BB 250
+14:18:12 - Lauvergnat63: Folds
+14:18:12 - Doudi67: Folds
+14:18:12 - roch213: Calls 250
+14:18:14 - BrateMoj: Folds
+14:18:17 - JayRare: Folds
+14:18:21 - l_animal: Checks
+*** FLOP *** [Td Qd 7s]
+14:18:24 - l_animal: Checks
+14:18:24 - roch213: Checks
+*** TURN *** [Td Qd 7s 2c]
+14:18:28 - l_animal: Bets 271
+14:18:32 - roch213: Calls 271
+*** RIVER *** [Td Qd 7s 2c Ah]
+14:18:38 - l_animal: Bets 856
+14:18:39 - roch213: Calls 856
+*** SHOWDOWN ***
+l_animal shows [6h Qs] (Pair) [Qs Qd Ah Td 7s]
+roch213 shows [6c 7d] (Pair) [7s 7d Ah Qd Td]
+*** SUMMARY ***
+l_animal wins main pot of 3029
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9VTV8MYGVS7S66MEHDKBWZ
+Date & Time: 2026-06-29 14:16:49 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 25
+Blinds: 125/250
+Total Pot: 3225
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (39948, €2.50 bounty) [BTN]
+Seat 2: BrateMoj (17394, €2.50 bounty) [SB]
+Seat 3: JayRare (26954, €2.50 bounty) [BB]
+Seat 4: l_animal (34579, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (22274, €2.50 bounty)
+Seat 6: Doudi67 (18851, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [4s 8h]
+*** PRE-FLOP ***
+14:16:49 - roch213: Posts Ante 25
+14:16:49 - BrateMoj: Posts Ante 25
+14:16:49 - JayRare: Posts Ante 25
+14:16:49 - l_animal: Posts Ante 25
+14:16:49 - Lauvergnat63: Posts Ante 25
+14:16:49 - Doudi67: Posts Ante 25
+14:16:49 - BrateMoj: Posts SB 125
+14:16:49 - JayRare: Posts BB 250
+14:16:57 - l_animal: Folds
+14:16:59 - Lauvergnat63: Folds
+14:17:02 - Doudi67: Raises to 625
+14:17:04 - roch213: Calls 625
+14:17:18 - BrateMoj: Folds
+14:17:39 - JayRare: Calls 375
+*** FLOP *** [6c Ad 3h]
+14:17:44 - JayRare: Checks
+14:17:46 - Doudi67: Checks
+14:17:46 - roch213: Checks
+*** TURN *** [6c Ad 3h Jh]
+14:18:03 - JayRare: Bets 1075
+14:18:05 - Doudi67: Folds
+14:18:05 - roch213: Folds
+*** SUMMARY ***
+JayRare wins main pot of 3225
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9VS05TSMNQEGQ2301DFWPA
+Date & Time: 2026-06-29 14:15:48 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 13728
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (46672, €2.50 bounty) [SB]
+Seat 2: BrateMoj (17614, €2.50 bounty) [BB]
+Seat 3: JayRare (19950, €2.50 bounty)
+Seat 4: l_animal (34599, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (22294, €2.50 bounty)
+Seat 6: Doudi67 (18871, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+roch213: [8s 8d]
+JayRare: [As Ad]
+l_animal: [6c Th]
+*** PRE-FLOP ***
+14:15:48 - roch213: Posts Ante 20
+14:15:48 - BrateMoj: Posts Ante 20
+14:15:48 - JayRare: Posts Ante 20
+14:15:48 - l_animal: Posts Ante 20
+14:15:48 - Lauvergnat63: Posts Ante 20
+14:15:48 - Doudi67: Posts Ante 20
+14:15:48 - roch213: Posts SB 100
+14:15:48 - BrateMoj: Posts BB 200
+14:16:00 - JayRare: Raises to 400
+14:16:08 - l_animal: Folds
+14:16:09 - Lauvergnat63: Folds
+14:16:09 - Doudi67: Folds
+14:16:09 - roch213: Calls 300
+14:16:09 - BrateMoj: Folds
+*** FLOP *** [2h Jh 9c]
+14:16:12 - roch213: Checks
+14:16:22 - JayRare: Bets 760
+14:16:23 - roch213: Calls 760
+*** TURN *** [2h Jh 9c 4c]
+14:16:25 - roch213: Checks
+14:16:29 - JayRare: Bets 2112
+14:16:31 - roch213: Calls 2112
+*** RIVER *** [2h Jh 9c 4c 4d]
+14:16:34 - roch213: Checks
+14:16:42 - JayRare: Bets 3432
+14:16:43 - roch213: Calls 3432
+*** SHOWDOWN ***
+roch213 shows [8s 8d] (Two Pair) [8s 8d 4d 4c Jh]
+JayRare shows [As Ad] (Two Pair) [As Ad 4d 4c Jh]
+*** SUMMARY ***
+JayRare wins main pot of 13728
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9VNWN4XENDNZXPYKA79HNN
+Date & Time: 2026-06-29 14:14:06 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 46672
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (22696, €2.50 bounty) [BB]
+Seat 2: BrateMoj (17634, €2.50 bounty)
+Seat 3: JayRare (19970, €2.50 bounty)
+Seat 4: l_animal (57295, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (22914, €2.50 bounty) [BTN]
+Seat 6: Doudi67 (19491, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+roch213: [Kd 5s]
+l_animal: [7h Kc]
+*** PRE-FLOP ***
+14:14:06 - roch213: Posts Ante 20
+14:14:06 - BrateMoj: Posts Ante 20
+14:14:06 - JayRare: Posts Ante 20
+14:14:06 - l_animal: Posts Ante 20
+14:14:06 - Lauvergnat63: Posts Ante 20
+14:14:06 - Doudi67: Posts Ante 20
+14:14:06 - Doudi67: Posts SB 100
+14:14:06 - roch213: Posts BB 200
+14:14:07 - BrateMoj: Disconnected
+14:14:09 - BrateMoj: Folds
+14:14:12 - BrateMoj: Reconnected
+14:14:12 - BrateMoj: Sits in
+14:14:16 - JayRare: Folds
+14:14:24 - l_animal: Raises to 600
+14:14:31 - Lauvergnat63: Calls 600
+14:14:34 - Doudi67: Calls 500
+14:14:34 - roch213: Calls 400
+*** FLOP *** [Qc 3s Ks]
+14:14:38 - Doudi67: Checks
+14:14:40 - roch213: Bets 2520
+14:14:51 - l_animal: Calls 2520
+14:14:51 - Lauvergnat63: Folds
+14:14:51 - Doudi67: Folds
+*** TURN *** [Qc 3s Ks 3h]
+14:14:55 - roch213: Bets 19556 and is all-in
+14:15:40 - l_animal: Calls 19556
+*** RIVER *** [Qc 3s Ks 3h 5d]
+*** SHOWDOWN ***
+roch213 shows [Kd 5s] (Two Pair) [Ks Kd 5s 5d Qc]
+l_animal shows [7h Kc] (Two Pair) [Ks Kc 3s 3h Qc]
+*** SUMMARY ***
+roch213 wins main pot of 46672
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9VMWR39A2HR86VC298NCNM
+Date & Time: 2026-06-29 14:13:34 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 2040
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (22096, €2.50 bounty)
+Seat 2: BrateMoj (17654, €2.50 bounty)
+Seat 3: JayRare (19990, €2.50 bounty)
+Seat 4: l_animal (57315, €4.25 bounty) [BTN Hero]
+Seat 5: Lauvergnat63 (23034, €2.50 bounty) [SB]
+Seat 6: Doudi67 (19911, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [3d 4s]
+*** PRE-FLOP ***
+14:13:34 - roch213: Posts Ante 20
+14:13:34 - BrateMoj: Posts Ante 20
+14:13:34 - JayRare: Posts Ante 20
+14:13:34 - l_animal: Posts Ante 20
+14:13:34 - Lauvergnat63: Posts Ante 20
+14:13:34 - Doudi67: Posts Ante 20
+14:13:34 - Lauvergnat63: Posts SB 100
+14:13:34 - Doudi67: Posts BB 200
+14:13:40 - roch213: Calls 200
+14:13:40 - BrateMoj: Disconnected
+14:13:40 - BrateMoj: Sits out
+14:13:40 - BrateMoj: Folds
+14:13:45 - JayRare: Folds
+14:13:46 - l_animal: Folds
+14:13:48 - Lauvergnat63: Folds
+14:13:50 - Doudi67: Checks
+*** FLOP *** [Qs Qd 9h]
+14:13:53 - Doudi67: Checks
+14:13:54 - roch213: Checks
+*** TURN *** [Qs Qd 9h Ts]
+14:13:56 - Doudi67: Bets 200
+14:13:59 - roch213: Raises to 1220
+14:14:03 - Doudi67: Folds
+*** SUMMARY ***
+roch213 wins main pot of 2040
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9VJW4FQ4RYBEPNDYKED93K
+Date & Time: 2026-06-29 14:12:27 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 2052
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (22116, €2.50 bounty)
+Seat 2: BrateMoj (17674, €2.50 bounty)
+Seat 3: JayRare (20010, €2.50 bounty) [BTN]
+Seat 4: l_animal (56415, €4.25 bounty) [SB Hero]
+Seat 5: Lauvergnat63 (23254, €2.50 bounty) [BB]
+Seat 6: Doudi67 (20531, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Ad 9s]
+*** PRE-FLOP ***
+14:12:27 - roch213: Posts Ante 20
+14:12:27 - BrateMoj: Posts Ante 20
+14:12:27 - JayRare: Posts Ante 20
+14:12:27 - l_animal: Posts Ante 20
+14:12:27 - Lauvergnat63: Posts Ante 20
+14:12:27 - Doudi67: Posts Ante 20
+14:12:27 - l_animal: Posts SB 100
+14:12:27 - Lauvergnat63: Posts BB 200
+14:12:29 - Doudi67: Calls 200
+14:12:31 - roch213: Folds
+14:12:45 - BrateMoj: Folds
+14:12:48 - JayRare: Folds
+14:12:53 - l_animal: Raises to 600
+14:12:58 - Lauvergnat63: Folds
+14:13:01 - Doudi67: Calls 400
+*** FLOP *** [Ts Tc 4c]
+14:13:18 - l_animal: Checks
+14:13:20 - Doudi67: Checks
+*** TURN *** [Ts Tc 4c Qs]
+14:13:29 - l_animal: Bets 532
+14:13:30 - Doudi67: Folds
+*** SUMMARY ***
+l_animal wins main pot of 2052
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9VH26W1BSBAW4PVWK1WHH1
+Date & Time: 2026-06-29 14:11:28 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 20531
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (22136, €2.50 bounty)
+Seat 2: BrateMoj (17694, €2.50 bounty) [BTN]
+Seat 3: JayRare (20130, €2.50 bounty) [SB]
+Seat 4: l_animal (58953, €4.25 bounty) [BB Hero]
+Seat 5: Lauvergnat63 (23274, €2.50 bounty)
+Seat 6: Doudi67 (17813, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Ks Jd]
+*** PRE-FLOP ***
+14:11:28 - roch213: Posts Ante 20
+14:11:28 - BrateMoj: Posts Ante 20
+14:11:28 - JayRare: Posts Ante 20
+14:11:28 - l_animal: Posts Ante 20
+14:11:28 - Lauvergnat63: Posts Ante 20
+14:11:28 - Doudi67: Posts Ante 20
+14:11:28 - JayRare: Posts SB 100
+14:11:28 - l_animal: Posts BB 200
+14:11:33 - Lauvergnat63: Folds
+14:11:34 - Doudi67: Calls 200
+14:11:36 - roch213: Disconnected
+14:11:36 - roch213: Sits out
+14:11:36 - roch213: Folds
+14:11:36 - BrateMoj: Disconnected
+14:11:38 - BrateMoj: Folds
+14:11:40 - JayRare: Folds
+14:11:43 - roch213: Reconnected
+14:11:43 - roch213: Sits in
+14:11:47 - l_animal: Raises to 800
+14:11:48 - Doudi67: Calls 600
+*** FLOP *** [4s 3s 4d]
+14:11:50 - BrateMoj: Reconnected
+14:11:50 - BrateMoj: Sits in
+14:11:54 - l_animal: Bets 636
+14:11:56 - Doudi67: Calls 636
+*** TURN *** [4s 3s 4d 3d]
+14:12:03 - l_animal: Checks
+14:12:05 - Doudi67: Bets 1082
+14:12:10 - l_animal: Calls 1082
+*** RIVER *** [4s 3s 4d 3d 2s]
+14:12:16 - l_animal: Checks
+14:12:19 - Doudi67: Bets 15275 and is all-in
+14:12:24 - l_animal: Folds
+*** SUMMARY ***
+Doudi67 wins main pot of 20531
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9VEZVPJ2GVE6V9EN4RGG3A
+Date & Time: 2026-06-29 14:10:20 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 9136
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (23743, €2.50 bounty) [BTN]
+Seat 2: BrateMoj (17814, €2.50 bounty) [SB]
+Seat 3: JayRare (20350, €2.50 bounty) [BB]
+Seat 4: l_animal (60560, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (18113, €2.50 bounty)
+Seat 6: Doudi67 (19420, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [9d 8h]
+*** PRE-FLOP ***
+14:10:20 - roch213: Posts Ante 20
+14:10:20 - BrateMoj: Posts Ante 20
+14:10:20 - JayRare: Posts Ante 20
+14:10:20 - l_animal: Posts Ante 20
+14:10:20 - Lauvergnat63: Posts Ante 20
+14:10:20 - Doudi67: Posts Ante 20
+14:10:20 - BrateMoj: Posts SB 100
+14:10:20 - JayRare: Posts BB 200
+14:10:27 - Lauvergnat63: Reconnected
+14:10:30 - l_animal: Raises to 600
+14:10:33 - Lauvergnat63: Calls 600
+14:10:34 - Doudi67: Calls 600
+14:10:36 - roch213: Calls 600
+14:10:36 - BrateMoj: Disconnected
+14:10:37 - l_animal: Reconnected
+14:10:37 - JayRare: Reconnected
+14:10:38 - BrateMoj: Folds
+14:10:44 - JayRare: Folds
+*** FLOP *** [Kh 4h 7s]
+14:10:52 - l_animal: Checks
+14:10:55 - Lauvergnat63: Checks
+14:10:56 - Doudi67: Checks
+14:10:59 - roch213: Checks
+*** TURN *** [Kh 4h 7s Tc]
+14:11:05 - l_animal: Checks
+14:11:07 - Lauvergnat63: Bets 987
+14:11:13 - Doudi67: Calls 987
+14:11:16 - roch213: Calls 987
+14:11:17 - l_animal: Calls 987
+*** RIVER *** [Kh 4h 7s Tc 4c]
+14:11:21 - l_animal: Checks
+14:11:23 - Lauvergnat63: Bets 2368
+14:11:25 - Doudi67: Folds
+14:11:25 - roch213: Folds
+14:11:25 - l_animal: Folds
+*** SUMMARY ***
+Lauvergnat63 wins main pot of 9136
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9VD72PT1BCTN6V2ENC9PNE
+Date & Time: 2026-06-29 14:09:22 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 3564
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (24683, €2.50 bounty) [SB]
+Seat 2: BrateMoj (18034, €2.50 bounty) [BB]
+Seat 3: JayRare (20370, €2.50 bounty)
+Seat 4: l_animal (60580, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (18133, €2.50 bounty)
+Seat 6: Doudi67 (18200, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [5d Td]
+*** PRE-FLOP ***
+14:09:22 - roch213: Posts Ante 20
+14:09:22 - BrateMoj: Posts Ante 20
+14:09:22 - JayRare: Posts Ante 20
+14:09:22 - l_animal: Posts Ante 20
+14:09:22 - Lauvergnat63: Posts Ante 20
+14:09:22 - Doudi67: Posts Ante 20
+14:09:22 - roch213: Posts SB 100
+14:09:22 - BrateMoj: Posts BB 200
+14:09:26 - JayRare: Folds
+14:09:32 - l_animal: Folds
+14:09:39 - Lauvergnat63: Folds
+14:09:42 - Doudi67: Calls 200
+14:09:42 - roch213: Calls 100
+14:09:48 - BrateMoj: Disconnected
+14:09:48 - BrateMoj: Sits out
+14:09:48 - BrateMoj: Checks
+*** FLOP *** [6c Ks Th]
+14:09:53 - roch213: Checks
+14:09:53 - BrateMoj: Disconnected
+14:09:54 - BrateMoj: Checks
+14:09:56 - Doudi67: Bets 720
+14:09:58 - roch213: Calls 720
+14:09:58 - BrateMoj: Disconnected
+14:10:00 - BrateMoj: Folds
+*** TURN *** [6c Ks Th 3h]
+14:10:03 - roch213: Checks
+14:10:05 - Doudi67: Checks
+*** RIVER *** [6c Ks Th 3h 5c]
+14:10:09 - roch213: Checks
+14:10:13 - Doudi67: Bets 1404
+14:10:17 - roch213: Folds
+*** SUMMARY ***
+Doudi67 wins main pot of 3564
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9VBEEKE9FEY13F0QG8BWGP
+Date & Time: 2026-06-29 14:08:24 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 18200
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (24903, €2.50 bounty) [BB]
+Seat 2: BrateMoj (18054, €2.50 bounty)
+Seat 3: JayRare (20390, €2.50 bounty)
+Seat 4: l_animal (61200, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (18753, €2.50 bounty) [BTN]
+Seat 6: Doudi67 (16700, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [5s Qc]
+*** PRE-FLOP ***
+14:08:24 - roch213: Posts Ante 20
+14:08:24 - BrateMoj: Posts Ante 20
+14:08:24 - JayRare: Posts Ante 20
+14:08:24 - l_animal: Posts Ante 20
+14:08:24 - Lauvergnat63: Posts Ante 20
+14:08:24 - Doudi67: Posts Ante 20
+14:08:24 - Doudi67: Posts SB 100
+14:08:24 - roch213: Posts BB 200
+14:08:58 - BrateMoj: Folds
+14:09:00 - JayRare: Folds
+14:09:03 - l_animal: Raises to 600
+14:09:06 - Lauvergnat63: Calls 600
+14:09:08 - Doudi67: Raises to 16680 and is all-in
+14:09:17 - roch213: Folds
+14:09:17 - l_animal: Folds
+14:09:19 - Lauvergnat63: Folds
+*** SUMMARY ***
+Doudi67 wins main pot of 18200
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9V8HCJ3C54C2GY9XQNVTY0
+Date & Time: 2026-06-29 14:06:49 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 33400
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (25523, €2.50 bounty)
+Seat 2: BrateMoj (18074, €2.50 bounty)
+Seat 3: JayRare (20410, €2.50 bounty)
+Seat 4: l_animal (60810, €4.25 bounty) [BTN Hero]
+Seat 5: Lauvergnat63 (18873, €2.50 bounty) [SB]
+Seat 6: Doudi67 (16310, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Ad 6d]
+Doudi67: [7s Ac]
+*** PRE-FLOP ***
+14:06:49 - roch213: Posts Ante 20
+14:06:49 - BrateMoj: Posts Ante 20
+14:06:49 - JayRare: Posts Ante 20
+14:06:49 - l_animal: Posts Ante 20
+14:06:49 - Lauvergnat63: Posts Ante 20
+14:06:49 - Doudi67: Posts Ante 20
+14:06:49 - Lauvergnat63: Posts SB 100
+14:06:49 - Doudi67: Posts BB 200
+14:06:52 - roch213: Calls 200
+14:06:55 - BrateMoj: Folds
+14:06:57 - JayRare: Folds
+14:06:58 - l_animal: Raises to 600
+14:07:01 - Lauvergnat63: Folds
+14:07:04 - Doudi67: Calls 400
+14:07:04 - roch213: Calls 400
+*** FLOP *** [5d 9c 8h]
+14:07:07 - Doudi67: Checks
+14:07:08 - roch213: Checks
+14:07:13 - l_animal: Checks
+*** TURN *** [5d 9c 8h As]
+14:07:16 - Doudi67: Checks
+14:07:16 - roch213: Checks
+14:07:19 - l_animal: Bets 707
+14:07:24 - Doudi67: Raises to 1449
+14:07:29 - roch213: Folds
+14:07:36 - l_animal: Calls 742
+*** RIVER *** [5d 9c 8h As Kd]
+14:07:39 - Doudi67: Bets 200
+14:08:01 - l_animal: Raises to 1931
+14:08:04 - Doudi67: Raises to 14241 and is all-in
+14:08:17 - l_animal: Calls 12310
+*** SHOWDOWN ***
+Doudi67 shows [7s Ac] (Pair) [As Ac Kd 9c 8h]
+l_animal shows [Ad 6d] (Pair) [As Ad Kd 9c 8h]
+*** SUMMARY ***
+l_animal wins main pot of 16700
+Doudi67 wins main pot of 16700
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9V5C781HJ4BTMSJJV3S46Y
+Date & Time: 2026-06-29 14:05:05 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 26160
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (25543, €2.50 bounty)
+Seat 2: BrateMoj (18294, €2.50 bounty)
+Seat 3: JayRare (20430, €2.50 bounty) [BTN]
+Seat 4: l_animal (56640, €4.25 bounty) [SB Hero]
+Seat 5: Lauvergnat63 (19093, €2.50 bounty) [BB]
+Seat 6: Doudi67 (20000, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Td 9s]
+*** PRE-FLOP ***
+14:05:05 - roch213: Posts Ante 20
+14:05:05 - BrateMoj: Posts Ante 20
+14:05:05 - JayRare: Posts Ante 20
+14:05:05 - l_animal: Posts Ante 20
+14:05:05 - Lauvergnat63: Posts Ante 20
+14:05:05 - Doudi67: Posts Ante 20
+14:05:05 - l_animal: Posts SB 100
+14:05:05 - Lauvergnat63: Posts BB 200
+14:05:12 - Doudi67: Calls 200
+14:05:12 - roch213: Folds
+14:05:14 - BrateMoj: Calls 200
+14:05:15 - JayRare: Folds
+14:05:30 - l_animal: Raises to 1100
+14:05:33 - Lauvergnat63: Folds
+14:05:35 - Doudi67: Calls 900
+14:05:58 - BrateMoj: Folds
+*** FLOP *** [9h 5s Jd]
+14:06:04 - l_animal: Bets 952
+14:06:06 - Doudi67: Calls 952
+*** TURN *** [9h 5s Jd 9d]
+14:06:20 - l_animal: Bets 1618
+14:06:23 - Doudi67: Calls 1618
+*** RIVER *** [9h 5s Jd 9d 2c]
+14:06:41 - l_animal: Bets 18300
+14:06:45 - Doudi67: Folds
+*** SUMMARY ***
+l_animal wins main pot of 26160
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9V45ECD30GG8SDVMZ95FTV
+Date & Time: 2026-06-29 14:04:25 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 2400
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (24763, €2.50 bounty)
+Seat 2: BrateMoj (18314, €2.50 bounty) [BTN]
+Seat 3: JayRare (20550, €2.50 bounty) [SB]
+Seat 4: l_animal (56860, €4.25 bounty) [BB Hero]
+Seat 5: Lauvergnat63 (19513, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Tc 6h]
+*** PRE-FLOP ***
+14:04:25 - roch213: Posts Ante 20
+14:04:25 - BrateMoj: Posts Ante 20
+14:04:25 - JayRare: Posts Ante 20
+14:04:25 - l_animal: Posts Ante 20
+14:04:25 - Lauvergnat63: Posts Ante 20
+14:04:25 - JayRare: Posts SB 100
+14:04:25 - l_animal: Posts BB 200
+14:04:29 - Lauvergnat63: Raises to 400
+14:04:30 - roch213: Calls 400
+14:04:33 - BrateMoj: Folds
+14:04:36 - JayRare: Folds
+14:04:44 - l_animal: Folds
+*** FLOP *** [9h 6s 9c]
+14:04:49 - Lauvergnat63: Checks
+14:04:50 - roch213: Checks
+*** TURN *** [9h 6s 9c As]
+14:04:58 - Lauvergnat63: Checks
+14:05:00 - roch213: Bets 1200
+14:05:02 - Lauvergnat63: Folds
+*** SUMMARY ***
+roch213 wins main pot of 2400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9V1MH95XFS005C3TQVCT1Z
+Date & Time: 2026-06-29 14:03:03 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 4000
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (23383, €2.50 bounty) [BTN]
+Seat 2: BrateMoj (18434, €2.50 bounty) [SB]
+Seat 3: JayRare (21170, €2.50 bounty) [BB]
+Seat 4: l_animal (57480, €4.25 bounty) [Hero]
+Seat 5: Lauvergnat63 (19533, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7c Qc]
+*** PRE-FLOP ***
+14:03:03 - roch213: Posts Ante 20
+14:03:03 - BrateMoj: Posts Ante 20
+14:03:03 - JayRare: Posts Ante 20
+14:03:03 - l_animal: Posts Ante 20
+14:03:03 - Lauvergnat63: Posts Ante 20
+14:03:03 - BrateMoj: Posts SB 100
+14:03:03 - JayRare: Posts BB 200
+14:03:07 - l_animal: Raises to 600
+14:03:13 - Lauvergnat63: Folds
+14:03:13 - roch213: Calls 600
+14:03:17 - BrateMoj: Folds
+14:03:30 - JayRare: Calls 400
+*** FLOP *** [6d 3c Tc]
+14:03:38 - JayRare: Checks
+14:03:46 - l_animal: Checks
+14:03:47 - roch213: Checks
+*** TURN *** [6d 3c Tc Kh]
+14:04:01 - JayRare: Checks
+14:04:05 - l_animal: Checks
+14:04:13 - roch213: Bets 2000
+14:04:19 - JayRare: Folds
+14:04:22 - l_animal: Folds
+*** SUMMARY ***
+roch213 wins main pot of 4000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9TXWBYGG07AAXV8DHA68BY
+Date & Time: 2026-06-29 14:01:00 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 29532
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (24003, €2.50 bounty) [BB]
+Seat 2: BrateMoj (18454, €2.50 bounty)
+Seat 3: JayRare (21190, €2.50 bounty)
+Seat 4: l_animal (42374, €3.00 bounty) [Hero]
+Seat 5: Lauvergnat63 (19553, €2.50 bounty) [BTN]
+Seat 6: jason111 (14426, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Kd Jd]
+jason111: [Jc 7c]
+*** PRE-FLOP ***
+14:01:00 - roch213: Posts Ante 20
+14:01:00 - BrateMoj: Posts Ante 20
+14:01:00 - JayRare: Posts Ante 20
+14:01:00 - l_animal: Posts Ante 20
+14:01:00 - Lauvergnat63: Posts Ante 20
+14:01:00 - jason111: Posts Ante 20
+14:01:00 - jason111: Posts SB 100
+14:01:00 - roch213: Posts BB 200
+14:01:01 - BrateMoj: Disconnected
+14:01:41 - BrateMoj: Sits out
+14:01:41 - BrateMoj: Folds
+14:01:52 - roch213: Reconnected
+14:01:53 - JayRare: Folds
+14:01:58 - l_animal: Raises to 600
+14:02:04 - Lauvergnat63: Folds
+14:02:08 - jason111: Calls 500
+14:02:10 - roch213: Calls 400
+*** FLOP *** [Qc Kc Jh]
+14:02:18 - jason111: Bets 1920
+14:02:20 - roch213: Folds
+14:02:24 - BrateMoj: Reconnected
+14:02:24 - BrateMoj: Sits in
+14:02:37 - l_animal: Raises to 16440
+14:02:43 - jason111: Calls 11886 and is all-in
+*** TURN *** [Qc Kc Jh 9h]
+*** RIVER *** [Qc Kc Jh 9h 8d]
+*** SHOWDOWN ***
+jason111 shows [Jc 7c] (Pair) [Jh Jc Kc Qc 9h]
+l_animal shows [Kd Jd] (Two Pair) [Kd Kc Jh Jd Qc]
+*** SUMMARY ***
+l_animal wins main pot of 29532
+jason111 finished 308th
+l_animal wins €1.25 for eliminating jason111 (x1), l_animal own bounty increases from €3.00 to €4.25
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9TJPP829JDYX2E3WN5HNB1
+Date & Time: 2026-06-29 13:54:53 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 3258
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (24023, €2.50 bounty)
+Seat 2: BrateMoj (18474, €2.50 bounty)
+Seat 3: JayRare (21210, €2.50 bounty)
+Seat 4: l_animal (41077, €3.00 bounty) [BTN Hero]
+Seat 5: Lauvergnat63 (19673, €2.50 bounty) [SB]
+Seat 6: jason111 (15543, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Td 8c]
+*** PRE-FLOP ***
+13:54:53 - roch213: Posts Ante 20
+13:54:53 - BrateMoj: Posts Ante 20
+13:54:53 - JayRare: Posts Ante 20
+13:54:53 - l_animal: Posts Ante 20
+13:54:53 - Lauvergnat63: Posts Ante 20
+13:54:53 - jason111: Posts Ante 20
+13:54:53 - Lauvergnat63: Posts SB 100
+13:54:53 - jason111: Posts BB 200
+13:54:56 - roch213: Folds
+13:54:58 - BrateMoj: Folds
+13:55:10 - JayRare: Folds
+13:55:15 - l_animal: Raises to 600
+13:55:19 - Lauvergnat63: Folds
+13:55:21 - jason111: Calls 400
+*** FLOP *** [Kh 7s Ts]
+13:55:26 - jason111: Checks
+13:55:32 - l_animal: Bets 497
+13:55:38 - jason111: Calls 497
+*** TURN *** [Kh 7s Ts 6h]
+13:55:42 - jason111: Checks
+13:55:48 - l_animal: Bets 844
+13:55:51 - jason111: Folds
+*** SUMMARY ***
+l_animal wins main pot of 3258
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9TGMTZDN3PYXKG6GVKCPH2
+Date & Time: 2026-06-29 13:53:46 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 4040
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (24043, €2.50 bounty)
+Seat 2: BrateMoj (18494, €2.50 bounty)
+Seat 3: JayRare (21230, €2.50 bounty) [BTN]
+Seat 4: l_animal (41697, €3.00 bounty) [SB Hero]
+Seat 5: Lauvergnat63 (18373, €2.50 bounty) [BB]
+Seat 6: jason111 (16163, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [5s Ac]
+*** PRE-FLOP ***
+13:53:46 - roch213: Posts Ante 20
+13:53:46 - BrateMoj: Posts Ante 20
+13:53:46 - JayRare: Posts Ante 20
+13:53:46 - l_animal: Posts Ante 20
+13:53:46 - Lauvergnat63: Posts Ante 20
+13:53:46 - jason111: Posts Ante 20
+13:53:46 - l_animal: Posts SB 100
+13:53:46 - Lauvergnat63: Posts BB 200
+13:53:55 - jason111: Calls 200
+13:53:55 - roch213: Folds
+13:53:57 - BrateMoj: Folds
+13:54:02 - JayRare: Folds
+13:54:04 - l_animal: Raises to 600
+13:54:07 - Lauvergnat63: Calls 400
+13:54:10 - jason111: Calls 400
+*** FLOP *** [8d 3d Qs]
+13:54:22 - l_animal: Checks
+13:54:24 - Lauvergnat63: Checks
+13:54:26 - jason111: Checks
+*** TURN *** [8d 3d Qs 9s]
+13:54:33 - l_animal: Checks
+13:54:40 - Lauvergnat63: Bets 2120
+13:54:41 - roch213: Reconnected
+13:54:43 - jason111: Folds
+13:54:50 - l_animal: Folds
+*** SUMMARY ***
+Lauvergnat63 wins main pot of 4040
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9TEE838WS2H1B2BM26J99P
+Date & Time: 2026-06-29 13:52:34 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 1917
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (24063, €2.50 bounty)
+Seat 2: BrateMoj (18514, €2.50 bounty) [BTN]
+Seat 3: JayRare (21350, €2.50 bounty) [SB]
+Seat 4: l_animal (40897, €3.00 bounty) [BB Hero]
+Seat 5: Lauvergnat63 (18393, €2.50 bounty)
+Seat 6: jason111 (16783, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Qs 8d]
+*** PRE-FLOP ***
+13:52:34 - roch213: Posts Ante 20
+13:52:34 - BrateMoj: Posts Ante 20
+13:52:34 - JayRare: Posts Ante 20
+13:52:34 - l_animal: Posts Ante 20
+13:52:34 - Lauvergnat63: Posts Ante 20
+13:52:34 - jason111: Posts Ante 20
+13:52:34 - JayRare: Posts SB 100
+13:52:34 - l_animal: Posts BB 200
+13:52:37 - Lauvergnat63: Folds
+13:52:41 - roch213: Reconnected
+13:52:42 - jason111: Calls 200
+13:53:02 - roch213: Disconnected
+13:53:15 - roch213: Sits out
+13:53:15 - roch213: Folds
+13:53:15 - BrateMoj: Folds
+13:53:19 - JayRare: Folds
+13:53:19 - roch213: Reconnected
+13:53:19 - roch213: Sits in
+13:53:23 - l_animal: Raises to 600
+13:53:27 - jason111: Calls 400
+*** FLOP *** [7s 2s Jd]
+13:53:40 - l_animal: Bets 497
+13:53:42 - jason111: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1917
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9T8X2P62CPHSK7J94BH1SY
+Date & Time: 2026-06-29 13:49:32 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 2116
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (24083, €2.50 bounty) [BTN]
+Seat 2: BrateMoj (17216, €2.50 bounty) [SB]
+Seat 3: JayRare (21570, €2.50 bounty) [BB]
+Seat 4: l_animal (41117, €3.00 bounty) [Hero]
+Seat 5: Lauvergnat63 (18413, €2.50 bounty)
+Seat 6: jason111 (17601, €2.50 bounty)
+*** HOLE CARDS ***
+BrateMoj: [Jh Ah]
+l_animal: [Qc 2s]
+jason111: [Ac 3s]
+*** PRE-FLOP ***
+13:49:32 - roch213: Posts Ante 20
+13:49:32 - BrateMoj: Posts Ante 20
+13:49:32 - JayRare: Posts Ante 20
+13:49:32 - l_animal: Posts Ante 20
+13:49:32 - Lauvergnat63: Posts Ante 20
+13:49:32 - jason111: Posts Ante 20
+13:49:32 - BrateMoj: Posts SB 100
+13:49:32 - JayRare: Posts BB 200
+13:49:50 - l_animal: Calls 200
+13:49:52 - Lauvergnat63: Folds
+13:49:55 - jason111: Calls 200
+13:49:55 - roch213: Disconnected
+13:50:17 - roch213: Reconnected
+13:50:24 - roch213: Disconnected
+13:50:30 - roch213: Reconnected
+13:51:12 - roch213: Sits out
+13:51:12 - roch213: Folds
+13:51:14 - BrateMoj: Calls 100
+13:51:21 - roch213: Sits in
+13:51:43 - JayRare: Checks
+*** FLOP *** [7s Kc 2c]
+13:51:47 - BrateMoj: Checks
+13:51:59 - JayRare: Checks
+13:52:01 - l_animal: Checks
+13:52:03 - jason111: Checks
+*** TURN *** [7s Kc 2c 4h]
+13:52:08 - BrateMoj: Bets 598
+13:52:20 - JayRare: Folds
+13:52:20 - l_animal: Folds
+13:52:23 - jason111: Calls 598
+*** RIVER *** [7s Kc 2c 4h 2h]
+13:52:26 - BrateMoj: Checks
+13:52:28 - jason111: Checks
+*** SHOWDOWN ***
+BrateMoj shows [Jh Ah] (Pair) [2h 2c Ah Kc Jh]
+jason111 shows [Ac 3s] (Pair) [2h 2c Ac Kc 7s]
+*** SUMMARY ***
+BrateMoj wins main pot of 2116
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9T6V9HY9F62BT4TZX57BW2
+Date & Time: 2026-06-29 13:48:25 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 4340
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (22783, €2.50 bounty) [SB]
+Seat 2: BrateMoj (17636, €2.50 bounty) [BB]
+Seat 3: JayRare (21590, €2.50 bounty)
+Seat 4: l_animal (41137, €3.00 bounty) [Hero]
+Seat 5: Lauvergnat63 (18833, €2.50 bounty)
+Seat 6: jason111 (18021, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [4s 2c]
+*** PRE-FLOP ***
+13:48:25 - roch213: Posts Ante 20
+13:48:25 - BrateMoj: Posts Ante 20
+13:48:25 - JayRare: Posts Ante 20
+13:48:25 - l_animal: Posts Ante 20
+13:48:25 - Lauvergnat63: Posts Ante 20
+13:48:25 - jason111: Posts Ante 20
+13:48:25 - roch213: Posts SB 100
+13:48:25 - BrateMoj: Posts BB 200
+13:48:33 - JayRare: Folds
+13:48:35 - l_animal: Folds
+13:48:40 - Lauvergnat63: Raises to 400
+13:48:44 - jason111: Calls 400
+13:48:44 - roch213: Calls 300
+13:48:47 - BrateMoj: Calls 200
+*** FLOP *** [7h Kc Jd]
+13:48:51 - roch213: Checks
+13:48:53 - BrateMoj: Checks
+13:48:55 - Lauvergnat63: Checks
+13:48:58 - jason111: Checks
+*** TURN *** [7h Kc Jd 5s]
+13:49:06 - roch213: Bets 2620
+13:49:29 - BrateMoj: Folds
+13:49:29 - Lauvergnat63: Folds
+13:49:29 - jason111: Folds
+*** SUMMARY ***
+roch213 wins main pot of 4340
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9T4WCW54H9SVTNWSMXFBMN
+Date & Time: 2026-06-29 13:47:20 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 5418
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (23403, €2.50 bounty) [BB]
+Seat 2: BrateMoj (17656, €2.50 bounty)
+Seat 3: JayRare (21610, €2.50 bounty)
+Seat 4: l_animal (39030, €3.00 bounty) [Hero]
+Seat 5: Lauvergnat63 (20160, €2.50 bounty) [BTN]
+Seat 6: jason111 (18141, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Kc 2d]
+*** PRE-FLOP ***
+13:47:20 - roch213: Posts Ante 20
+13:47:20 - BrateMoj: Posts Ante 20
+13:47:20 - JayRare: Posts Ante 20
+13:47:20 - l_animal: Posts Ante 20
+13:47:20 - Lauvergnat63: Posts Ante 20
+13:47:20 - jason111: Posts Ante 20
+13:47:20 - jason111: Posts SB 100
+13:47:20 - roch213: Posts BB 200
+13:47:23 - BrateMoj: Folds
+13:47:26 - JayRare: Folds
+13:47:36 - l_animal: Calls 200
+13:47:42 - Lauvergnat63: Raises to 600
+13:47:44 - jason111: Folds
+13:47:46 - roch213: Calls 400
+13:47:49 - l_animal: Calls 400
+*** FLOP *** [Ks 3d 2c]
+13:47:53 - roch213: Checks
+13:47:58 - l_animal: Checks
+13:48:01 - Lauvergnat63: Bets 707
+13:48:04 - roch213: Folds
+13:48:13 - l_animal: Raises to 2691
+13:48:21 - Lauvergnat63: Folds
+*** SUMMARY ***
+l_animal wins main pot of 5418
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9T2AE53VYAESJ5TN31D2CS
+Date & Time: 2026-06-29 13:45:56 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 9038
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (20743, €2.50 bounty)
+Seat 2: BrateMoj (18197, €2.50 bounty)
+Seat 3: JayRare (21630, €2.50 bounty)
+Seat 4: l_animal (39050, €3.00 bounty) [BTN Hero]
+Seat 5: Lauvergnat63 (20380, €2.50 bounty) [SB]
+Seat 6: jason111 (20000, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [3s 9s]
+*** PRE-FLOP ***
+13:45:56 - roch213: Posts Ante 20
+13:45:56 - BrateMoj: Posts Ante 20
+13:45:56 - JayRare: Posts Ante 20
+13:45:56 - l_animal: Posts Ante 20
+13:45:56 - Lauvergnat63: Posts Ante 20
+13:45:56 - jason111: Posts Ante 20
+13:45:56 - Lauvergnat63: Posts SB 100
+13:45:56 - jason111: Posts BB 200
+13:45:58 - roch213: Calls 200
+13:46:01 - BrateMoj: Calls 200
+13:46:13 - JayRare: Folds
+13:46:18 - l_animal: Folds
+13:46:22 - Lauvergnat63: Calls 100
+13:46:24 - jason111: Checks
+*** FLOP *** [Qh 4c 4s]
+13:46:35 - Lauvergnat63: Checks
+13:46:42 - jason111: Bets 321
+13:46:46 - roch213: Calls 321
+13:46:49 - BrateMoj: Calls 321
+13:46:51 - Lauvergnat63: Folds
+*** TURN *** [Qh 4c 4s 8d]
+13:46:56 - jason111: Bets 659
+13:46:57 - roch213: Raises to 1318
+13:47:00 - BrateMoj: Folds
+13:47:04 - jason111: Calls 659
+*** RIVER *** [Qh 4c 4s 8d 9c]
+13:47:12 - jason111: Checks
+13:47:14 - roch213: Bets 4519
+13:47:17 - jason111: Folds
+*** SUMMARY ***
+roch213 wins main pot of 9038
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9SYR67SGRB8H3KGB78ZV90
+Date & Time: 2026-06-29 13:43:59 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 3750
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (20763, €2.50 bounty)
+Seat 2: BrateMoj (18217, €2.50 bounty)
+Seat 3: JayRare (20000, €2.50 bounty) [BTN]
+Seat 4: l_animal (40420, €3.00 bounty) [SB Hero]
+Seat 5: Lauvergnat63 (20600, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Tc Qc]
+*** PRE-FLOP ***
+13:43:59 - roch213: Posts Ante 20
+13:43:59 - BrateMoj: Posts Ante 20
+13:43:59 - JayRare: Posts Ante 20
+13:43:59 - l_animal: Posts Ante 20
+13:43:59 - Lauvergnat63: Posts Ante 20
+13:43:59 - l_animal: Posts SB 100
+13:43:59 - Lauvergnat63: Posts BB 200
+13:44:02 - roch213: Folds
+13:44:04 - BrateMoj: Folds
+13:44:32 - JayRare: Raises to 600
+13:44:37 - l_animal: Calls 500
+13:44:42 - Lauvergnat63: Folds
+*** FLOP *** [2c Kd Ks]
+13:44:50 - l_animal: Checks
+13:45:17 - JayRare: Checks
+*** TURN *** [2c Kd Ks Jh]
+13:45:28 - l_animal: Checks
+13:45:33 - JayRare: Bets 750
+13:45:39 - l_animal: Calls 750
+*** RIVER *** [2c Kd Ks Jh 8d]
+13:45:43 - l_animal: Checks
+13:45:48 - JayRare: Bets 750
+13:45:53 - l_animal: Folds
+*** SUMMARY ***
+JayRare wins main pot of 3750
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9SXA6DCAJ3YHKZZJPBY965
+Date & Time: 2026-06-29 13:43:12 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 1890
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (21383, €2.50 bounty)
+Seat 2: BrateMoj (18237, €2.50 bounty) [BTN]
+Seat 3: JayRare (20120, €2.50 bounty) [SB]
+Seat 4: l_animal (39640, €3.00 bounty) [BB Hero]
+Seat 5: Lauvergnat63 (20620, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [3d 3c]
+*** PRE-FLOP ***
+13:43:12 - roch213: Posts Ante 20
+13:43:12 - BrateMoj: Posts Ante 20
+13:43:12 - JayRare: Posts Ante 20
+13:43:12 - l_animal: Posts Ante 20
+13:43:12 - Lauvergnat63: Posts Ante 20
+13:43:12 - JayRare: Posts SB 100
+13:43:12 - l_animal: Posts BB 200
+13:43:16 - Lauvergnat63: Folds
+13:43:16 - roch213: Calls 200
+13:43:26 - BrateMoj: Folds
+13:43:28 - JayRare: Folds
+13:43:36 - l_animal: Raises to 600
+13:43:39 - roch213: Calls 400
+*** FLOP *** [7h 4s 3s]
+13:43:49 - l_animal: Bets 490
+13:43:56 - roch213: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1890
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9SW1SJZ3SMVM0S34D29D3G
+Date & Time: 2026-06-29 13:42:31 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 39620
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (21403, €2.50 bounty) [BTN]
+Seat 2: BrateMoj (18357, €2.50 bounty) [SB]
+Seat 3: JayRare (20340, €2.50 bounty) [BB]
+Seat 4: l_animal (19640, €2.50 bounty) [Hero]
+Seat 5: Lauvergnat63 (20640, €2.50 bounty)
+Seat 6: l0gang (19620, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Kc Ks]
+l0gang: [Ah Qd]
+*** PRE-FLOP ***
+13:42:31 - roch213: Posts Ante 20
+13:42:31 - BrateMoj: Posts Ante 20
+13:42:31 - JayRare: Posts Ante 20
+13:42:31 - l_animal: Posts Ante 20
+13:42:31 - Lauvergnat63: Posts Ante 20
+13:42:31 - l0gang: Posts Ante 20
+13:42:31 - BrateMoj: Posts SB 100
+13:42:31 - JayRare: Posts BB 200
+13:42:37 - l_animal: Raises to 600
+13:42:46 - Lauvergnat63: Folds
+13:42:48 - l0gang: Raises to 19600 and is all-in
+13:42:48 - roch213: Folds
+13:42:48 - BrateMoj: Folds
+13:42:51 - JayRare: Folds
+13:42:51 - l_animal: Calls 19000
+*** FLOP *** [2s 9c 7d]
+*** TURN *** [2s 9c 7d Kd]
+*** RIVER *** [2s 9c 7d Kd 8d]
+*** SHOWDOWN ***
+l_animal shows [Kc Ks] (Three of a Kind) [Ks Kd Kc 9c 8d]
+l0gang shows [Ah Qd] (High Card) [Ah Kd Qd 9c 8d]
+*** SUMMARY ***
+l_animal wins main pot of 39620
+l0gang finished 322th
+l_animal wins €0.50 for eliminating l0gang (x0.4), l_animal own bounty increases from €2.50 to €3.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9SVB86TRK15X446Z9FYPZW
+Date & Time: 2026-06-29 13:42:08 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 1020
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (21523, €2.50 bounty) [SB]
+Seat 2: BrateMoj (18577, €2.50 bounty) [BB]
+Seat 3: JayRare (19940, €2.50 bounty)
+Seat 4: l_animal (19660, €2.50 bounty) [Hero]
+Seat 5: Lauvergnat63 (20660, €2.50 bounty)
+Seat 6: l0gang (19640, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [4s 3s]
+*** PRE-FLOP ***
+13:42:08 - roch213: Posts Ante 20
+13:42:08 - BrateMoj: Posts Ante 20
+13:42:08 - JayRare: Posts Ante 20
+13:42:08 - l_animal: Posts Ante 20
+13:42:08 - Lauvergnat63: Posts Ante 20
+13:42:08 - l0gang: Posts Ante 20
+13:42:08 - roch213: Posts SB 100
+13:42:08 - BrateMoj: Posts BB 200
+13:42:21 - JayRare: Raises to 600
+13:42:22 - l_animal: Folds
+13:42:22 - Lauvergnat63: Folds
+13:42:22 - l0gang: Folds
+13:42:26 - roch213: Folds
+13:42:28 - BrateMoj: Folds
+*** SUMMARY ***
+JayRare wins main pot of 1020
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9SSZD1P7PQMSD08S63182M
+Date & Time: 2026-06-29 13:41:23 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 7992
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (19960, €2.50 bounty) [BB]
+Seat 2: BrateMoj (19960, €2.50 bounty)
+Seat 3: JayRare (19960, €2.50 bounty)
+Seat 4: l_animal (19680, €2.50 bounty) [Hero]
+Seat 5: Lauvergnat63 (20680, €2.50 bounty) [BTN]
+Seat 6: l0gang (19760, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [8d 3d]
+*** PRE-FLOP ***
+13:41:23 - roch213: Posts Ante 20
+13:41:23 - BrateMoj: Posts Ante 20
+13:41:23 - JayRare: Posts Ante 20
+13:41:23 - l_animal: Posts Ante 20
+13:41:23 - Lauvergnat63: Posts Ante 20
+13:41:23 - l0gang: Posts Ante 20
+13:41:23 - l0gang: Posts SB 100
+13:41:23 - roch213: Posts BB 200
+13:41:26 - BrateMoj: Raises to 400
+13:41:31 - JayRare: Folds
+13:41:32 - l_animal: Folds
+13:41:32 - Lauvergnat63: Folds
+13:41:32 - l0gang: Folds
+13:41:32 - roch213: Calls 200
+*** FLOP *** [As 7s 9s]
+13:41:36 - roch213: Checks
+13:41:42 - BrateMoj: Bets 357
+13:41:43 - roch213: Calls 357
+*** TURN *** [As 7s 9s Ah]
+13:41:48 - roch213: Checks
+13:41:50 - BrateMoj: Bets 606
+13:41:51 - roch213: Calls 606
+*** RIVER *** [As 7s 9s Ah 6s]
+13:42:01 - roch213: Bets 5046
+13:42:05 - BrateMoj: Folds
+*** SUMMARY ***
+roch213 wins main pot of 7992
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9SR68E4G4X02WA1THMV0YY
+Date & Time: 2026-06-29 13:40:24 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 1520
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (19980, €2.50 bounty)
+Seat 2: BrateMoj (19980, €2.50 bounty)
+Seat 3: JayRare (19980, €2.50 bounty)
+Seat 4: l_animal (20300, €2.50 bounty) [BTN Hero]
+Seat 5: Lauvergnat63 (19780, €2.50 bounty) [SB]
+Seat 6: l0gang (19980, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [8h 2h]
+Lauvergnat63: [Ah Jd]
+*** PRE-FLOP ***
+13:40:24 - roch213: Posts Ante 20
+13:40:24 - BrateMoj: Posts Ante 20
+13:40:24 - JayRare: Posts Ante 20
+13:40:24 - l_animal: Posts Ante 20
+13:40:24 - Lauvergnat63: Posts Ante 20
+13:40:24 - l0gang: Posts Ante 20
+13:40:24 - Lauvergnat63: Posts SB 100
+13:40:24 - l0gang: Posts BB 200
+13:40:26 - roch213: Folds
+13:40:29 - BrateMoj: Folds
+13:40:32 - JayRare: Folds
+13:40:46 - l_animal: Raises to 600
+13:40:49 - Lauvergnat63: Calls 500
+13:40:49 - l0gang: Folds
+*** FLOP *** [Ad 5d Td]
+13:40:53 - Lauvergnat63: Checks
+13:40:57 - l_animal: Checks
+*** TURN *** [Ad 5d Td 9c]
+13:41:04 - Lauvergnat63: Checks
+13:41:07 - l_animal: Checks
+*** RIVER *** [Ad 5d Td 9c 9h]
+13:41:14 - Lauvergnat63: Checks
+13:41:17 - l_animal: Checks
+*** SHOWDOWN ***
+Lauvergnat63 shows [Ah Jd] (Two Pair) [Ah Ad 9h 9c Jd]
+l_animal shows [8h 2h] (Pair) [9h 9c Ad Td 8h]
+*** SUMMARY ***
+Lauvergnat63 wins main pot of 1520
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01KW8ASZ008V5QAF2Y0007JBX1
+Buy In: 5.00€
+Hand ID: 01KW9SQFMWVP9ZP8AZZX770TKP
+Date & Time: 2026-06-29 13:40:01 (UTC)
+Table ID: 01KW9SMGCYB9HRDWRQ38PB34KK
+Ante: 20
+Blinds: 100/200
+Total Pot: 920
+Rake: 0
+*** PLAYERS ***
+Seat 1: roch213 (20000, €2.50 bounty)
+Seat 2: BrateMoj (20000, €2.50 bounty)
+Seat 3: JayRare (20000, €2.50 bounty) [BTN]
+Seat 4: l_animal (20000, €2.50 bounty) [SB Hero]
+Seat 5: Lauvergnat63 (20000, €2.50 bounty) [BB]
+Seat 6: l0gang (20000, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Jh 6h]
+*** PRE-FLOP ***
+13:40:01 - roch213: Posts Ante 20
+13:40:01 - BrateMoj: Posts Ante 20
+13:40:01 - JayRare: Posts Ante 20
+13:40:01 - l_animal: Posts Ante 20
+13:40:01 - Lauvergnat63: Posts Ante 20
+13:40:01 - l0gang: Posts Ante 20
+13:40:01 - l_animal: Posts SB 100
+13:40:01 - Lauvergnat63: Posts BB 200
+13:40:03 - l0gang: Folds
+13:40:08 - roch213: Folds
+13:40:10 - BrateMoj: Folds
+13:40:16 - JayRare: Folds
+13:40:19 - l_animal: Raises to 600
+13:40:21 - Lauvergnat63: Folds
+*** SUMMARY ***
+l_animal wins main pot of 920

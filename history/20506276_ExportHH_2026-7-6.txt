@@ -1,0 +1,1416 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KWW6YE9MA50FHPHH8PEM8P6T
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01KWW6Z35F5QVWBDW8RB1X9MRG
+Date & Time: 2026-07-06 17:17:42 (UTC)
+Table ID: 01KWW6YE9ZEAN8MSJ9Y6EQ92RZ
+Blinds: 10/20
+Total Pot: 1000
+Rake: 0
+*** PLAYERS ***
+Seat 1: jujukesboss (500) [BTN]
+Seat 2: AcePairJuste (500) [SB]
+Seat 3: l_animal (500) [BB Hero]
+*** HOLE CARDS ***
+AcePairJuste: [3c As]
+l_animal: [2h Jd]
+*** PRE-FLOP ***
+17:17:42 - AcePairJuste: Posts SB 10
+17:17:42 - l_animal: Posts BB 20
+17:17:44 - jujukesboss: Folds
+17:17:45 - AcePairJuste: Calls 10
+17:17:46 - l_animal: Checks
+*** FLOP *** [5d Js Ah]
+17:17:50 - AcePairJuste: Checks
+17:17:51 - l_animal: Bets 20
+17:17:53 - AcePairJuste: Calls 20
+*** TURN *** [5d Js Ah Ad]
+17:17:56 - AcePairJuste: Checks
+17:17:58 - l_animal: Bets 28
+17:18:01 - AcePairJuste: Calls 28
+*** RIVER *** [5d Js Ah Ad 9h]
+17:18:04 - AcePairJuste: Checks
+17:18:07 - l_animal: Bets 88
+17:18:11 - AcePairJuste: Raises to 190
+17:18:13 - l_animal: Raises to 432 and is all-in
+17:18:14 - AcePairJuste: Calls 242 and is all-in
+*** SHOWDOWN ***
+AcePairJuste shows [3c As] (Three of a Kind) [As Ah Ad Js 9h]
+l_animal shows [2h Jd] (Two Pair) [Ah Ad Js Jd 9h]
+*** SUMMARY ***
+AcePairJuste wins main pot of 1000
+l_animal finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KWTBK0006QMX43QGMPPFJ8GA
+Buy In: 5.00€
+Hand ID: 01KWTAE4NTNHH8MRARDZWN5AJG
+Date & Time: 2026-07-05 23:39:52 (UTC)
+Table ID: 01KWT9SW3VRXS2EG935H8KF3D4
+Ante: 20
+Blinds: 100/200
+Total Pot: 61137
+Rake: 0
+*** PLAYERS ***
+Seat 1: FOCUS49 (18340, €2.50 bounty) [BTN]
+Seat 2: Victoria1ere (27304, €3.00 bounty) [SB]
+Seat 3: La-magouille (18720, €2.50 bounty) [BB]
+Seat 4: LEHALACAM (37992, €3.75 bounty)
+Seat 5: Cathy64810 (30352, €2.50 bounty)
+Seat 6: l_animal (27292, €2.50 bounty) [Hero]
+*** HOLE CARDS ***
+Cathy64810: [As Ah]
+l_animal: [5d Ac]
+*** PRE-FLOP ***
+23:39:52 - FOCUS49: Posts Ante 20
+23:39:52 - Victoria1ere: Posts Ante 20
+23:39:52 - La-magouille: Posts Ante 20
+23:39:52 - LEHALACAM: Posts Ante 20
+23:39:52 - Cathy64810: Posts Ante 20
+23:39:52 - l_animal: Posts Ante 20
+23:39:52 - Victoria1ere: Posts SB 100
+23:39:52 - La-magouille: Posts BB 200
+23:39:55 - LEHALACAM: Raises to 600
+23:40:09 - Cathy64810: Raises to 2000
+23:40:14 - l_animal: Calls 2000
+23:40:14 - FOCUS49: Folds
+23:40:14 - Victoria1ere: Folds
+23:40:14 - La-magouille: Folds
+23:40:16 - LEHALACAM: Calls 1400
+*** FLOP *** [Ad 9d 2h]
+23:40:19 - LEHALACAM: Bets 4173
+23:40:37 - Cathy64810: Raises to 28332 and is all-in
+23:40:40 - l_animal: Calls 25272 and is all-in
+23:40:40 - LEHALACAM: Folds
+*** TURN *** [Ad 9d 2h 4c]
+*** RIVER *** [Ad 9d 2h 4c 6d]
+*** SHOWDOWN ***
+Cathy64810 shows [As Ah] (Three of a Kind) [As Ah Ad 9d 6d]
+l_animal shows [5d Ac] (Pair) [Ad Ac 9d 6d 5d]
+*** SUMMARY ***
+Cathy64810 wins main pot of 61137
+l_animal finished 238th
+Cathy64810 wins €0.50 for eliminating l_animal (x0.4), Cathy64810 own bounty increases from €2.50 to €3.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KWTBK0006QMX43QGMPPFJ8GA
+Buy In: 5.00€
+Hand ID: 01KWTACGT4HEXENRX8H5T9QKW0
+Date & Time: 2026-07-05 23:38:59 (UTC)
+Table ID: 01KWT9SW3VRXS2EG935H8KF3D4
+Ante: 20
+Blinds: 100/200
+Total Pot: 5474
+Rake: 0
+*** PLAYERS ***
+Seat 1: FOCUS49 (18460, €2.50 bounty) [SB]
+Seat 2: Victoria1ere (29451, €3.00 bounty) [BB]
+Seat 3: La-magouille (18740, €2.50 bounty)
+Seat 4: LEHALACAM (39012, €3.75 bounty)
+Seat 5: Cathy64810 (30372, €2.50 bounty)
+Seat 6: l_animal (23965, €2.50 bounty) [BTN Hero]
+*** HOLE CARDS ***
+Victoria1ere: [5d 5h]
+l_animal: [6h Th]
+*** PRE-FLOP ***
+23:38:59 - FOCUS49: Posts Ante 20
+23:38:59 - Victoria1ere: Posts Ante 20
+23:38:59 - La-magouille: Posts Ante 20
+23:38:59 - LEHALACAM: Posts Ante 20
+23:38:59 - Cathy64810: Posts Ante 20
+23:38:59 - l_animal: Posts Ante 20
+23:38:59 - FOCUS49: Posts SB 100
+23:38:59 - Victoria1ere: Posts BB 200
+23:39:07 - La-magouille: Folds
+23:39:13 - LEHALACAM: Calls 200
+23:39:18 - Cathy64810: Folds
+23:39:22 - l_animal: Raises to 600
+23:39:22 - FOCUS49: Folds
+23:39:24 - Victoria1ere: Calls 400
+23:39:26 - LEHALACAM: Calls 400
+*** FLOP *** [Ad 4s 7s]
+23:39:29 - Victoria1ere: Checks
+23:39:31 - LEHALACAM: Bets 200
+23:39:32 - l_animal: Calls 200
+23:39:32 - Victoria1ere: Calls 200
+*** TURN *** [Ad 4s 7s 6c]
+23:39:35 - Victoria1ere: Checks
+23:39:37 - LEHALACAM: Bets 200
+23:39:38 - l_animal: Calls 200
+23:39:39 - Victoria1ere: Calls 200
+*** RIVER *** [Ad 4s 7s 6c 9s]
+23:39:41 - Victoria1ere: Checks
+23:39:42 - LEHALACAM: Checks
+23:39:45 - l_animal: Bets 1127
+23:39:46 - Victoria1ere: Calls 1127
+23:39:46 - LEHALACAM: Folds
+*** SHOWDOWN ***
+Victoria1ere shows [5d 5h] (Pair) [5h 5d Ad 9s 7s]
+l_animal shows [6h Th] (Pair) [6h 6c Ad Th 9s]
+*** SUMMARY ***
+l_animal wins main pot of 5474
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KWTBK0006QMX43QGMPPFJ8GA
+Buy In: 5.00€
+Hand ID: 01KWTABRZGHSAM5ZH0X9PJR940
+Date & Time: 2026-07-05 23:38:34 (UTC)
+Table ID: 01KWT9SW3VRXS2EG935H8KF3D4
+Ante: 20
+Blinds: 100/200
+Total Pot: 920
+Rake: 0
+*** PLAYERS ***
+Seat 1: FOCUS49 (18680, €2.50 bounty) [BB]
+Seat 2: Victoria1ere (29471, €3.00 bounty)
+Seat 3: La-magouille (18760, €2.50 bounty)
+Seat 4: LEHALACAM (39032, €3.75 bounty)
+Seat 5: Cathy64810 (29972, €2.50 bounty) [BTN]
+Seat 6: l_animal (24085, €2.50 bounty) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [Ts 5d]
+*** PRE-FLOP ***
+23:38:34 - FOCUS49: Posts Ante 20
+23:38:34 - Victoria1ere: Posts Ante 20
+23:38:34 - La-magouille: Posts Ante 20
+23:38:34 - LEHALACAM: Posts Ante 20
+23:38:34 - Cathy64810: Posts Ante 20
+23:38:34 - l_animal: Posts Ante 20
+23:38:34 - l_animal: Posts SB 100
+23:38:34 - FOCUS49: Posts BB 200
+23:38:37 - Victoria1ere: Folds
+23:38:37 - La-magouille: Folds
+23:38:44 - LEHALACAM: Folds
+23:38:55 - Cathy64810: Raises to 500
+23:38:55 - l_animal: Folds
+23:38:55 - FOCUS49: Folds
+*** SUMMARY ***
+Cathy64810 wins main pot of 920
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KWTBK0006QMX43QGMPPFJ8GA
+Buy In: 5.00€
+Hand ID: 01KWTAATJQW7NWKJZFYVXZQDFS
+Date & Time: 2026-07-05 23:38:03 (UTC)
+Table ID: 01KWT9SW3VRXS2EG935H8KF3D4
+Ante: 20
+Blinds: 100/200
+Total Pot: 24085
+Rake: 0
+*** PLAYERS ***
+Seat 1: FOCUS49 (18700, €2.50 bounty)
+Seat 2: Victoria1ere (29491, €3.00 bounty)
+Seat 3: La-magouille (18780, €2.50 bounty)
+Seat 4: LEHALACAM (39052, €3.75 bounty) [BTN]
+Seat 5: Cathy64810 (30192, €2.50 bounty) [SB]
+Seat 6: l_animal (23785, €2.50 bounty) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [9h 9c]
+*** PRE-FLOP ***
+23:38:03 - FOCUS49: Posts Ante 20
+23:38:03 - Victoria1ere: Posts Ante 20
+23:38:03 - La-magouille: Posts Ante 20
+23:38:03 - LEHALACAM: Posts Ante 20
+23:38:03 - Cathy64810: Posts Ante 20
+23:38:03 - l_animal: Posts Ante 20
+23:38:03 - Cathy64810: Posts SB 100
+23:38:03 - l_animal: Posts BB 200
+23:38:07 - FOCUS49: Folds
+23:38:07 - Victoria1ere: Folds
+23:38:10 - La-magouille: Folds
+23:38:12 - LEHALACAM: Folds
+23:38:25 - Cathy64810: Calls 100
+23:38:27 - l_animal: Raises to 23765 and is all-in
+23:38:31 - Cathy64810: Folds
+*** SUMMARY ***
+l_animal wins main pot of 24085
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KWTBK0006QMX43QGMPPFJ8GA
+Buy In: 5.00€
+Hand ID: 01KWTA8WBZA1Y8MHDHD81P2AVP
+Date & Time: 2026-07-05 23:37:00 (UTC)
+Table ID: 01KWT9SW3VRXS2EG935H8KF3D4
+Ante: 20
+Blinds: 100/200
+Total Pot: 3258
+Rake: 0
+*** PLAYERS ***
+Seat 1: FOCUS49 (18720, €2.50 bounty)
+Seat 2: Victoria1ere (29511, €3.00 bounty)
+Seat 3: La-magouille (18800, €2.50 bounty) [BTN]
+Seat 4: LEHALACAM (39172, €3.75 bounty) [SB]
+Seat 5: Cathy64810 (31309, €2.50 bounty) [BB]
+Seat 6: l_animal (22488, €2.50 bounty) [Hero]
+*** HOLE CARDS ***
+l_animal: [Kc Ad]
+*** PRE-FLOP ***
+23:37:00 - FOCUS49: Posts Ante 20
+23:37:00 - Victoria1ere: Posts Ante 20
+23:37:00 - La-magouille: Posts Ante 20
+23:37:00 - LEHALACAM: Posts Ante 20
+23:37:00 - Cathy64810: Posts Ante 20
+23:37:00 - l_animal: Posts Ante 20
+23:37:00 - LEHALACAM: Posts SB 100
+23:37:00 - Cathy64810: Posts BB 200
+23:37:03 - l_animal: Raises to 600
+23:37:07 - FOCUS49: Folds
+23:37:08 - Victoria1ere: Folds
+23:37:08 - La-magouille: Folds
+23:37:11 - LEHALACAM: Folds
+23:37:19 - Cathy64810: Calls 400
+*** FLOP *** [5s Ah 9s]
+23:37:29 - Cathy64810: Checks
+23:37:31 - l_animal: Bets 497
+23:37:36 - Cathy64810: Calls 497
+*** TURN *** [5s Ah 9s 2h]
+23:37:46 - Cathy64810: Checks
+23:37:50 - l_animal: Bets 844
+23:38:00 - Cathy64810: Folds
+*** SUMMARY ***
+l_animal wins main pot of 3258
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KWTBK0006QMX43QGMPPFJ8GA
+Buy In: 5.00€
+Hand ID: 01KWTA7SHPN91TM47CNNJD0W6J
+Date & Time: 2026-07-05 23:36:24 (UTC)
+Table ID: 01KWT9SW3VRXS2EG935H8KF3D4
+Ante: 20
+Blinds: 100/200
+Total Pot: 2574
+Rake: 0
+*** PLAYERS ***
+Seat 1: FOCUS49 (18740, €2.50 bounty)
+Seat 2: Victoria1ere (29531, €3.00 bounty) [BTN]
+Seat 3: La-magouille (19540, €2.50 bounty) [SB]
+Seat 4: LEHALACAM (38352, €3.75 bounty) [BB]
+Seat 5: Cathy64810 (31329, €2.50 bounty)
+Seat 6: l_animal (22508, €2.50 bounty) [Hero]
+*** HOLE CARDS ***
+l_animal: [7s 4h]
+*** PRE-FLOP ***
+23:36:24 - FOCUS49: Posts Ante 20
+23:36:24 - Victoria1ere: Posts Ante 20
+23:36:24 - La-magouille: Posts Ante 20
+23:36:24 - LEHALACAM: Posts Ante 20
+23:36:24 - Cathy64810: Posts Ante 20
+23:36:24 - l_animal: Posts Ante 20
+23:36:24 - La-magouille: Posts SB 100
+23:36:24 - LEHALACAM: Posts BB 200
+23:36:26 - Cathy64810: Folds
+23:36:26 - l_animal: Folds
+23:36:28 - FOCUS49: Folds
+23:36:30 - Victoria1ere: Folds
+23:36:31 - La-magouille: Calls 100
+23:36:33 - LEHALACAM: Checks
+*** FLOP *** [3d 5d Ts]
+23:36:44 - La-magouille: Checks
+23:36:45 - LEHALACAM: Bets 520
+23:36:49 - La-magouille: Calls 520
+*** TURN *** [3d 5d Ts Ah]
+23:36:52 - La-magouille: Checks
+23:36:54 - LEHALACAM: Bets 1014
+23:36:56 - La-magouille: Folds
+*** SUMMARY ***
+LEHALACAM wins main pot of 2574
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KWTBK0006QMX43QGMPPFJ8GA
+Buy In: 5.00€
+Hand ID: 01KWTA6HEYXBW21EVFYQ8RGZ24
+Date & Time: 2026-07-05 23:35:43 (UTC)
+Table ID: 01KWT9SW3VRXS2EG935H8KF3D4
+Ante: 20
+Blinds: 100/200
+Total Pot: 2640
+Rake: 0
+*** PLAYERS ***
+Seat 1: FOCUS49 (18760, €2.50 bounty) [BTN]
+Seat 2: Victoria1ere (29951, €3.00 bounty) [SB]
+Seat 3: La-magouille (19960, €2.50 bounty) [BB]
+Seat 4: LEHALACAM (37452, €3.75 bounty)
+Seat 5: Cathy64810 (31349, €2.50 bounty)
+Seat 6: l_animal (22528, €2.50 bounty) [Hero]
+*** HOLE CARDS ***
+l_animal: [8c Th]
+*** PRE-FLOP ***
+23:35:43 - FOCUS49: Posts Ante 20
+23:35:43 - Victoria1ere: Posts Ante 20
+23:35:43 - La-magouille: Posts Ante 20
+23:35:43 - LEHALACAM: Posts Ante 20
+23:35:43 - Cathy64810: Posts Ante 20
+23:35:43 - l_animal: Posts Ante 20
+23:35:43 - Victoria1ere: Posts SB 100
+23:35:43 - La-magouille: Posts BB 200
+23:35:45 - LEHALACAM: Raises to 400
+23:36:03 - Cathy64810: Folds
+23:36:04 - l_animal: Folds
+23:36:06 - FOCUS49: Folds
+23:36:07 - Victoria1ere: Calls 300
+23:36:10 - La-magouille: Calls 200
+*** FLOP *** [Ac Jd 8s]
+23:36:12 - Victoria1ere: Checks
+23:36:14 - La-magouille: Checks
+23:36:16 - LEHALACAM: Bets 1320
+23:36:17 - Victoria1ere: Folds
+23:36:20 - La-magouille: Folds
+*** SUMMARY ***
+LEHALACAM wins main pot of 2640
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KWTBK0006QMX43QGMPPFJ8GA
+Buy In: 5.00€
+Hand ID: 01KWTA5N8CED0JXJSPG4QASDRM
+Date & Time: 2026-07-05 23:35:14 (UTC)
+Table ID: 01KWT9SW3VRXS2EG935H8KF3D4
+Ante: 20
+Blinds: 100/200
+Total Pot: 2862
+Rake: 0
+*** PLAYERS ***
+Seat 1: FOCUS49 (19380, €2.50 bounty) [SB]
+Seat 2: Victoria1ere (30171, €3.00 bounty) [BB]
+Seat 3: La-magouille (19980, €2.50 bounty)
+Seat 4: LEHALACAM (38072, €3.75 bounty)
+Seat 5: Cathy64810 (31369, €2.50 bounty)
+Seat 6: l_animal (21028, €2.50 bounty) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [Td Kc]
+*** PRE-FLOP ***
+23:35:14 - FOCUS49: Posts Ante 20
+23:35:14 - Victoria1ere: Posts Ante 20
+23:35:14 - La-magouille: Posts Ante 20
+23:35:14 - LEHALACAM: Posts Ante 20
+23:35:14 - Cathy64810: Posts Ante 20
+23:35:14 - l_animal: Posts Ante 20
+23:35:14 - FOCUS49: Posts SB 100
+23:35:14 - Victoria1ere: Posts BB 200
+23:35:16 - La-magouille: Folds
+23:35:17 - LEHALACAM: Calls 200
+23:35:20 - Cathy64810: Folds
+23:35:22 - l_animal: Raises to 600
+23:35:26 - FOCUS49: Calls 500
+23:35:28 - Victoria1ere: Folds
+23:35:29 - LEHALACAM: Calls 400
+*** FLOP *** [Kh 3s 2c]
+23:35:33 - FOCUS49: Checks
+23:35:34 - LEHALACAM: Checks
+23:35:36 - l_animal: Bets 742
+23:35:39 - FOCUS49: Folds
+23:35:39 - LEHALACAM: Folds
+*** SUMMARY ***
+l_animal wins main pot of 2862
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KWTBK0006QMX43QGMPPFJ8GA
+Buy In: 5.00€
+Hand ID: 01KWTA4N3BHTEH75Y8J5Y37Q40
+Date & Time: 2026-07-05 23:34:41 (UTC)
+Table ID: 01KWT9SW3VRXS2EG935H8KF3D4
+Ante: 20
+Blinds: 100/200
+Total Pot: 1435
+Rake: 0
+*** PLAYERS ***
+Seat 1: FOCUS49 (19600, €2.50 bounty) [BB]
+Seat 2: Victoria1ere (30191, €3.00 bounty)
+Seat 3: La-magouille (20000, €2.50 bounty)
+Seat 4: LEHALACAM (38292, €3.75 bounty)
+Seat 5: Cathy64810 (30769, €2.50 bounty) [BTN]
+Seat 6: l_animal (21148, €2.50 bounty) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [Kh 5d]
+*** PRE-FLOP ***
+23:34:41 - FOCUS49: Posts Ante 20
+23:34:41 - Victoria1ere: Posts Ante 20
+23:34:41 - La-magouille: Posts Ante 20
+23:34:41 - LEHALACAM: Posts Ante 20
+23:34:41 - Cathy64810: Posts Ante 20
+23:34:41 - l_animal: Posts Ante 20
+23:34:41 - l_animal: Posts SB 100
+23:34:41 - FOCUS49: Posts BB 200
+23:34:43 - Victoria1ere: Folds
+23:34:45 - La-magouille: Folds
+23:34:46 - LEHALACAM: Calls 200
+23:34:51 - Cathy64810: Calls 200
+23:34:51 - l_animal: Folds
+23:34:51 - FOCUS49: Checks
+*** FLOP *** [3d 6s 4h]
+23:34:57 - FOCUS49: Checks
+23:34:59 - LEHALACAM: Checks
+23:35:07 - Cathy64810: Bets 615
+23:35:09 - FOCUS49: Folds
+23:35:11 - LEHALACAM: Folds
+*** SUMMARY ***
+Cathy64810 wins main pot of 1435
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KWTBK0006QMX43QGMPPFJ8GA
+Buy In: 5.00€
+Hand ID: 01KWTA3EM94VDP57T586WJ7NG6
+Date & Time: 2026-07-05 23:34:02 (UTC)
+Table ID: 01KWT9SW3VRXS2EG935H8KF3D4
+Ante: 20
+Blinds: 100/200
+Total Pot: 3504
+Rake: 0
+*** PLAYERS ***
+Seat 1: FOCUS49 (19620, €2.50 bounty)
+Seat 2: Victoria1ere (30411, €3.00 bounty)
+Seat 4: LEHALACAM (39360, €3.75 bounty) [BTN]
+Seat 5: Cathy64810 (30989, €2.50 bounty) [SB]
+Seat 6: l_animal (19620, €2.50 bounty) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [9h 8c]
+*** PRE-FLOP ***
+23:34:02 - FOCUS49: Posts Ante 20
+23:34:02 - Victoria1ere: Posts Ante 20
+23:34:02 - LEHALACAM: Posts Ante 20
+23:34:02 - Cathy64810: Posts Ante 20
+23:34:02 - l_animal: Posts Ante 20
+23:34:02 - Cathy64810: Posts SB 100
+23:34:02 - l_animal: Posts BB 200
+23:34:04 - FOCUS49: Folds
+23:34:05 - Victoria1ere: Calls 200
+23:34:06 - LEHALACAM: Calls 200
+23:34:12 - Cathy64810: Calls 100
+23:34:14 - l_animal: Checks
+*** FLOP *** [Qs Tc 7h]
+23:34:19 - Cathy64810: Checks
+23:34:22 - l_animal: Bets 314
+23:34:24 - Victoria1ere: Folds
+23:34:25 - LEHALACAM: Calls 314
+23:34:29 - Cathy64810: Folds
+*** TURN *** [Qs Tc 7h 5s]
+23:34:33 - l_animal: Bets 534
+23:34:34 - LEHALACAM: Calls 534
+*** RIVER *** [Qs Tc 7h 5s 5h]
+23:34:37 - l_animal: Bets 908
+23:34:38 - LEHALACAM: Folds
+*** SUMMARY ***
+l_animal wins main pot of 3504
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KWTBK0006QMX43QGMPPFJ8GA
+Buy In: 5.00€
+Hand ID: 01KWTA1HTHAG9MZRP8B0AZTNKT
+Date & Time: 2026-07-05 23:32:59 (UTC)
+Table ID: 01KWT9SW3VRXS2EG935H8KF3D4
+Ante: 20
+Blinds: 100/200
+Total Pot: 39260
+Rake: 0
+*** PLAYERS ***
+Seat 1: FOCUS49 (19840, €2.50 bounty)
+Seat 2: Victoria1ere (30931, €3.00 bounty)
+Seat 3: La-magouille (19140, €2.50 bounty) [BTN]
+Seat 4: LEHALACAM (19240, €2.50 bounty) [SB]
+Seat 5: Cathy64810 (31209, €2.50 bounty) [BB]
+Seat 6: l_animal (19640, €2.50 bounty) [Hero]
+*** HOLE CARDS ***
+La-magouille: [Ac Ks]
+LEHALACAM: [Tc Kc]
+l_animal: [Jc 9h]
+*** PRE-FLOP ***
+23:32:59 - FOCUS49: Posts Ante 20
+23:32:59 - Victoria1ere: Posts Ante 20
+23:32:59 - La-magouille: Posts Ante 20
+23:32:59 - LEHALACAM: Posts Ante 20
+23:32:59 - Cathy64810: Posts Ante 20
+23:32:59 - l_animal: Posts Ante 20
+23:32:59 - LEHALACAM: Posts SB 100
+23:32:59 - Cathy64810: Posts BB 200
+23:33:09 - l_animal: Folds
+23:33:11 - FOCUS49: Calls 200
+23:33:14 - Victoria1ere: Raises to 500
+23:33:25 - La-magouille: Raises to 2000
+23:33:28 - LEHALACAM: Raises to 19220 and is all-in
+23:33:36 - Cathy64810: Folds
+23:33:38 - FOCUS49: Folds
+23:33:38 - Victoria1ere: Folds
+23:33:40 - La-magouille: Calls 17120 and is all-in
+*** FLOP *** [7s 2c 8h]
+*** TURN *** [7s 2c 8h Jd]
+*** RIVER *** [7s 2c 8h Jd Td]
+*** SHOWDOWN ***
+LEHALACAM shows [Tc Kc] (Pair) [Td Tc Kc Jd 8h]
+La-magouille shows [Ac Ks] (High Card) [Ac Ks Jd Td 8h]
+*** SUMMARY ***
+LEHALACAM wins main pot of 39260
+La-magouille finished 251th
+LEHALACAM wins €1.25 for eliminating La-magouille (x1), LEHALACAM own bounty increases from €2.50 to €3.75
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KWTBK0006QMX43QGMPPFJ8GA
+Buy In: 5.00€
+Hand ID: 01KWT9YNZ65NN27NDJSCJ0705G
+Date & Time: 2026-07-05 23:31:25 (UTC)
+Table ID: 01KWT9SW3VRXS2EG935H8KF3D4
+Ante: 20
+Blinds: 100/200
+Total Pot: 31209
+Rake: 0
+*** PLAYERS ***
+Seat 1: FOCUS49 (19860, €2.50 bounty)
+Seat 2: Victoria1ere (40560, €3.00 bounty) [BTN]
+Seat 3: La-magouille (19260, €2.50 bounty) [SB]
+Seat 4: LEHALACAM (19960, €2.50 bounty) [BB]
+Seat 5: Cathy64810 (20000, €2.50 bounty)
+Seat 6: l_animal (20360, €2.50 bounty) [Hero]
+*** HOLE CARDS ***
+l_animal: [Qd Ts]
+*** PRE-FLOP ***
+23:31:25 - FOCUS49: Posts Ante 20
+23:31:25 - Victoria1ere: Posts Ante 20
+23:31:25 - La-magouille: Posts Ante 20
+23:31:25 - LEHALACAM: Posts Ante 20
+23:31:25 - Cathy64810: Posts Ante 20
+23:31:25 - l_animal: Posts Ante 20
+23:31:25 - La-magouille: Posts SB 100
+23:31:25 - LEHALACAM: Posts BB 200
+23:31:28 - Cathy64810: Raises to 500
+23:31:31 - l_animal: Calls 500
+23:31:31 - FOCUS49: Folds
+23:31:33 - Victoria1ere: Calls 500
+23:31:42 - La-magouille: Folds
+23:31:47 - LEHALACAM: Calls 300
+*** FLOP *** [4s 6h 7d]
+23:31:50 - LEHALACAM: Bets 200
+23:32:08 - Cathy64810: Calls 200
+23:32:10 - l_animal: Calls 200
+23:32:13 - Victoria1ere: Raises to 3220
+23:32:17 - LEHALACAM: Folds
+23:32:33 - Cathy64810: Calls 3020
+23:32:33 - l_animal: Folds
+*** TURN *** [4s 6h 7d 5d]
+23:32:40 - Cathy64810: Checks
+23:32:41 - Victoria1ere: Bets 5889
+23:32:54 - Cathy64810: Raises to 16260 and is all-in
+23:32:56 - Victoria1ere: Folds
+*** SUMMARY ***
+Cathy64810 wins main pot of 31209
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KWTBK0006QMX43QGMPPFJ8GA
+Buy In: 5.00€
+Hand ID: 01KWT9Y6ASK6RX3H293G58N0EF
+Date & Time: 2026-07-05 23:31:09 (UTC)
+Table ID: 01KWT9SW3VRXS2EG935H8KF3D4
+Ante: 20
+Blinds: 100/200
+Total Pot: 1000
+Rake: 0
+*** PLAYERS ***
+Seat 1: FOCUS49 (19880, €2.50 bounty) [BTN]
+Seat 2: Victoria1ere (40680, €3.00 bounty) [SB]
+Seat 3: La-magouille (19480, €2.50 bounty) [BB]
+Seat 4: LEHALACAM (19980, €2.50 bounty)
+Seat 6: l_animal (19980, €2.50 bounty) [Hero]
+*** HOLE CARDS ***
+l_animal: [8d Qs]
+*** PRE-FLOP ***
+23:31:09 - FOCUS49: Posts Ante 20
+23:31:09 - Victoria1ere: Posts Ante 20
+23:31:09 - La-magouille: Posts Ante 20
+23:31:09 - LEHALACAM: Posts Ante 20
+23:31:09 - l_animal: Posts Ante 20
+23:31:09 - Victoria1ere: Posts SB 100
+23:31:09 - La-magouille: Posts BB 200
+23:31:12 - LEHALACAM: Folds
+23:31:14 - l_animal: Raises to 600
+23:31:14 - FOCUS49: Folds
+23:31:18 - Victoria1ere: Folds
+23:31:22 - La-magouille: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KWTBK0006QMX43QGMPPFJ8GA
+Buy In: 5.00€
+Hand ID: 01KWT9W3ZC9JPHMN4VTWEKMXBE
+Date & Time: 2026-07-05 23:30:01 (UTC)
+Table ID: 01KWT9SW3VRXS2EG935H8KF3D4
+Ante: 20
+Blinds: 100/200
+Total Pot: 40680
+Rake: 0
+*** PLAYERS ***
+Seat 1: FOCUS49 (20000, €2.50 bounty) [SB]
+Seat 2: Victoria1ere (20000, €2.50 bounty) [BB]
+Seat 3: La-magouille (20000, €2.50 bounty)
+Seat 4: LEHALACAM (20000, €2.50 bounty)
+Seat 5: LePierre (20000, €2.50 bounty)
+Seat 6: l_animal (20000, €2.50 bounty) [BTN Hero]
+*** HOLE CARDS ***
+Victoria1ere: [9h Jh]
+LePierre: [6c 6s]
+l_animal: [2d 3d]
+*** PRE-FLOP ***
+23:30:01 - FOCUS49: Posts Ante 20
+23:30:01 - Victoria1ere: Posts Ante 20
+23:30:01 - La-magouille: Posts Ante 20
+23:30:01 - LEHALACAM: Posts Ante 20
+23:30:01 - LePierre: Posts Ante 20
+23:30:01 - l_animal: Posts Ante 20
+23:30:01 - FOCUS49: Posts SB 100
+23:30:01 - Victoria1ere: Posts BB 200
+23:30:11 - La-magouille: Raises to 500
+23:30:11 - LEHALACAM: Folds
+23:30:15 - LePierre: Calls 500
+23:30:17 - l_animal: Folds
+23:30:17 - FOCUS49: Folds
+23:30:22 - Victoria1ere: Calls 300
+*** FLOP *** [7h 2s 6h]
+23:30:27 - Victoria1ere: Bets 1118
+23:30:31 - La-magouille: Folds
+23:30:38 - LePierre: Calls 1118
+*** TURN *** [7h 2s 6h 4h]
+23:30:41 - Victoria1ere: Bets 2571
+23:30:50 - LePierre: Raises to 18362 and is all-in
+23:30:51 - Victoria1ere: Calls 15791 and is all-in
+*** RIVER *** [7h 2s 6h 4h 3s]
+*** SHOWDOWN ***
+Victoria1ere shows [9h Jh] (Flush) [Jh 9h 7h 6h 4h]
+LePierre shows [6c 6s] (Three of a Kind) [6s 6h 6c 7h 4h]
+*** SUMMARY ***
+Victoria1ere wins main pot of 40680
+LePierre finished 257th
+Victoria1ere wins €0.50 for eliminating LePierre (x0.4), Victoria1ere own bounty increases from €2.50 to €3.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: Hyper Turbo SKO
+Game ID: 01KWTBK000RG0F54APA95B6GNE
+Buy In: 1.00€
+Hand ID: 01KWT9SE6CM1XHHAN859KBE32Y
+Date & Time: 2026-07-05 23:28:33 (UTC)
+Table ID: 01KWT97GDB8JDMTKAJ8CY44Z3N
+Ante: 20
+Blinds: 100/200
+Total Pot: 10268
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (4844, €0.50 bounty) [BB Hero]
+Seat 2: QIDI560 (73805, €1.35 bounty)
+Seat 3: efsane66 (40980, €0.50 bounty)
+Seat 4: SamlePitt (16632, €0.50 bounty)
+Seat 5: lunzo (20622, €0.50 bounty) [BTN]
+Seat 6: Zaber (3117, €0.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Ac 4c]
+efsane66: [Jd 7s]
+*** PRE-FLOP ***
+23:28:33 - l_animal: Posts Ante 20
+23:28:33 - QIDI560: Posts Ante 20
+23:28:33 - efsane66: Posts Ante 20
+23:28:33 - SamlePitt: Posts Ante 20
+23:28:33 - lunzo: Posts Ante 20
+23:28:33 - Zaber: Posts Ante 20
+23:28:33 - Zaber: Posts SB 100
+23:28:33 - l_animal: Posts BB 200
+23:28:38 - QIDI560: Folds
+23:28:52 - efsane66: Calls 200
+23:28:54 - SamlePitt: Calls 200
+23:28:58 - lunzo: Calls 200
+23:28:58 - Zaber: Disconnected
+23:28:59 - Zaber: Folds
+23:29:00 - l_animal: Raises to 4824 and is all-in
+23:29:07 - efsane66: Raises to 40960 and is all-in
+23:29:07 - SamlePitt: Folds
+23:29:09 - lunzo: Folds
+*** FLOP *** [4s 7d Jc]
+*** TURN *** [4s 7d Jc 2d]
+*** RIVER *** [4s 7d Jc 2d 2h]
+*** SHOWDOWN ***
+l_animal shows [Ac 4c] (Two Pair) [4s 4c 2h 2d Ac]
+efsane66 shows [Jd 7s] (Two Pair) [Jd Jc 7s 7d 4s]
+*** SUMMARY ***
+efsane66 wins main pot of 10268
+l_animal finished 428th
+efsane66 wins €0.10 for eliminating l_animal (x0.4), efsane66 own bounty increases from €0.50 to €0.60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: Hyper Turbo SKO
+Game ID: 01KWTBK000RG0F54APA95B6GNE
+Buy In: 1.00€
+Hand ID: 01KWT9R1MASXSBZ8J98EQGJMWG
+Date & Time: 2026-07-05 23:27:48 (UTC)
+Table ID: 01KWT97GDB8JDMTKAJ8CY44Z3N
+Ante: 20
+Blinds: 100/200
+Total Pot: 40980
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (24844, €0.50 bounty) [Hero]
+Seat 2: QIDI560 (73825, €1.35 bounty)
+Seat 3: efsane66 (20000, €0.50 bounty)
+Seat 4: SamlePitt (17252, €0.50 bounty) [BTN]
+Seat 5: lunzo (20742, €0.50 bounty) [SB]
+Seat 6: Zaber (3337, €0.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [7s Ac]
+efsane66: [2h 6s]
+*** PRE-FLOP ***
+23:27:48 - l_animal: Posts Ante 20
+23:27:48 - QIDI560: Posts Ante 20
+23:27:48 - efsane66: Posts Ante 20
+23:27:48 - SamlePitt: Posts Ante 20
+23:27:48 - lunzo: Posts Ante 20
+23:27:48 - Zaber: Posts Ante 20
+23:27:48 - lunzo: Posts SB 100
+23:27:48 - Zaber: Posts BB 200
+23:27:50 - l_animal: Raises to 600
+23:27:52 - QIDI560: Folds
+23:28:03 - efsane66: Calls 600
+23:28:04 - SamlePitt: Calls 600
+23:28:07 - lunzo: Folds
+23:28:07 - Zaber: Disconnected
+23:28:09 - Zaber: Folds
+*** FLOP *** [6c Jd Tc]
+23:28:14 - l_animal: Checks
+23:28:19 - efsane66: Bets 19380 and is all-in
+23:28:23 - SamlePitt: Folds
+23:28:24 - l_animal: Calls 19380
+*** TURN *** [6c Jd Tc 3c]
+*** RIVER *** [6c Jd Tc 3c 9d]
+*** SHOWDOWN ***
+l_animal shows [7s Ac] (High Card) [Ac Jd Tc 9d 7s]
+efsane66 shows [2h 6s] (Pair) [6s 6c Jd Tc 9d]
+*** SUMMARY ***
+efsane66 wins main pot of 40980
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: Hyper Turbo SKO
+Game ID: 01KWTBK000RG0F54APA95B6GNE
+Buy In: 1.00€
+Hand ID: 01KWT9P41WVNTGSP5NN8DRT0Q4
+Date & Time: 2026-07-05 23:26:45 (UTC)
+Table ID: 01KWT97GDB8JDMTKAJ8CY44Z3N
+Ante: 20
+Blinds: 100/200
+Total Pot: 700
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (24864, €0.50 bounty) [Hero]
+Seat 2: QIDI560 (73345, €1.35 bounty) [BTN]
+Seat 4: SamlePitt (17472, €0.50 bounty) [SB]
+Seat 5: lunzo (20962, €0.50 bounty) [BB]
+Seat 6: Zaber (3357, €0.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Tc 2h]
+QIDI560: [Kd 9h]
+SamlePitt: [9d 6d]
+lunzo: [Kh 5c]
+*** PRE-FLOP ***
+23:26:45 - l_animal: Posts Ante 20
+23:26:45 - QIDI560: Posts Ante 20
+23:26:45 - SamlePitt: Posts Ante 20
+23:26:45 - lunzo: Posts Ante 20
+23:26:45 - Zaber: Posts Ante 20
+23:26:45 - SamlePitt: Posts SB 100
+23:26:45 - lunzo: Posts BB 200
+23:26:46 - Zaber: Disconnected
+23:26:47 - Zaber: Folds
+23:26:48 - l_animal: Folds
+23:26:48 - QIDI560: Calls 200
+23:26:50 - SamlePitt: Calls 100
+23:26:51 - lunzo: Checks
+*** FLOP *** [4s 8s 2s]
+23:26:54 - SamlePitt: Checks
+23:26:56 - lunzo: Checks
+23:27:00 - QIDI560: Checks
+*** TURN *** [4s 8s 2s Ts]
+23:27:03 - SamlePitt: Checks
+23:27:05 - lunzo: Checks
+23:27:11 - QIDI560: Checks
+*** RIVER *** [4s 8s 2s Ts 3h]
+23:27:14 - SamlePitt: Checks
+23:27:15 - lunzo: Checks
+23:27:42 - QIDI560: Checks
+*** SHOWDOWN ***
+SamlePitt shows [9d 6d] (High Card) [Ts 9d 8s 6d 4s]
+lunzo shows [Kh 5c] (High Card) [Kh Ts 8s 5c 4s]
+QIDI560 shows [Kd 9h] (High Card) [Kd Ts 9h 8s 4s]
+*** SUMMARY ***
+QIDI560 wins main pot of 700
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: Hyper Turbo SKO
+Game ID: 01KWTBK000RG0F54APA95B6GNE
+Buy In: 1.00€
+Hand ID: 01KWT9MVS806P434N28WWY676H
+Date & Time: 2026-07-05 23:26:04 (UTC)
+Table ID: 01KWT97GDB8JDMTKAJ8CY44Z3N
+Ante: 20
+Blinds: 100/200
+Total Pot: 42880
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (25084, €0.50 bounty) [BTN Hero]
+Seat 2: QIDI560 (51665, €1.25 bounty) [SB]
+Seat 3: efsane66 (21200, €0.50 bounty) [BB]
+Seat 4: SamlePitt (17492, €0.50 bounty)
+Seat 5: lunzo (21182, €0.50 bounty)
+Seat 6: Zaber (3377, €0.50 bounty)
+*** HOLE CARDS ***
+l_animal: [9s 8c]
+QIDI560: [Ah Jd]
+efsane66: [7d 9c]
+*** PRE-FLOP ***
+23:26:04 - l_animal: Posts Ante 20
+23:26:04 - QIDI560: Posts Ante 20
+23:26:04 - efsane66: Posts Ante 20
+23:26:04 - SamlePitt: Posts Ante 20
+23:26:04 - lunzo: Posts Ante 20
+23:26:04 - Zaber: Posts Ante 20
+23:26:04 - QIDI560: Posts SB 100
+23:26:04 - efsane66: Posts BB 200
+23:26:06 - SamlePitt: Folds
+23:26:10 - lunzo: Calls 200
+23:26:10 - Zaber: Disconnected
+23:26:12 - Zaber: Folds
+23:26:15 - l_animal: Calls 200
+23:26:19 - QIDI560: Raises to 51645 and is all-in
+23:26:21 - efsane66: Calls 20980 and is all-in
+23:26:24 - lunzo: Folds
+23:26:24 - l_animal: Folds
+*** FLOP *** [Ac 2d 5c]
+*** TURN *** [Ac 2d 5c 4h]
+*** RIVER *** [Ac 2d 5c 4h 4d]
+*** SHOWDOWN ***
+QIDI560 shows [Ah Jd] (Two Pair) [Ah Ac 4h 4d Jd]
+efsane66 shows [7d 9c] (Pair) [4h 4d Ac 9c 7d]
+*** SUMMARY ***
+QIDI560 wins main pot of 42880
+efsane66 finished 437th
+QIDI560 wins €0.10 for eliminating efsane66 (x0.4), QIDI560 own bounty increases from €1.25 to €1.35
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: Hyper Turbo SKO
+Game ID: 01KWTBK000RG0F54APA95B6GNE
+Buy In: 1.00€
+Hand ID: 01KWT9M85PNRQVREJNRY3CMT9R
+Date & Time: 2026-07-05 23:25:43 (UTC)
+Table ID: 01KWT97GDB8JDMTKAJ8CY44Z3N
+Ante: 20
+Blinds: 100/200
+Total Pot: 21200
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (25204, €0.50 bounty) [SB Hero]
+Seat 2: QIDI560 (51885, €1.25 bounty) [BB]
+Seat 3: efsane66 (20800, €0.50 bounty)
+Seat 4: SamlePitt (17512, €0.50 bounty)
+Seat 5: lunzo (21202, €0.50 bounty)
+Seat 6: Zaber (3397, €0.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [7s Jh]
+*** PRE-FLOP ***
+23:25:43 - l_animal: Posts Ante 20
+23:25:43 - QIDI560: Posts Ante 20
+23:25:43 - efsane66: Posts Ante 20
+23:25:43 - SamlePitt: Posts Ante 20
+23:25:43 - lunzo: Posts Ante 20
+23:25:43 - Zaber: Posts Ante 20
+23:25:43 - l_animal: Posts SB 100
+23:25:43 - QIDI560: Posts BB 200
+23:25:53 - efsane66: Raises to 20780 and is all-in
+23:25:54 - SamlePitt: Folds
+23:25:59 - lunzo: Folds
+23:25:59 - Zaber: Disconnected
+23:26:00 - Zaber: Folds
+23:26:00 - l_animal: Folds
+23:26:00 - QIDI560: Folds
+*** SUMMARY ***
+efsane66 wins main pot of 21200
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: Hyper Turbo SKO
+Game ID: 01KWTBK000RG0F54APA95B6GNE
+Buy In: 1.00€
+Hand ID: 01KWT9KGVF2PNX864RMYJBAM6E
+Date & Time: 2026-07-05 23:25:20 (UTC)
+Table ID: 01KWT97GDB8JDMTKAJ8CY44Z3N
+Ante: 20
+Blinds: 100/200
+Total Pot: 20800
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (25424, €0.50 bounty) [BB Hero]
+Seat 2: QIDI560 (52305, €1.25 bounty)
+Seat 3: efsane66 (20000, €0.50 bounty)
+Seat 4: SamlePitt (17532, €0.50 bounty)
+Seat 5: lunzo (21222, €0.50 bounty) [BTN]
+Seat 6: Zaber (3517, €0.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [5d 4s]
+*** PRE-FLOP ***
+23:25:20 - l_animal: Posts Ante 20
+23:25:20 - QIDI560: Posts Ante 20
+23:25:20 - efsane66: Posts Ante 20
+23:25:20 - SamlePitt: Posts Ante 20
+23:25:20 - lunzo: Posts Ante 20
+23:25:20 - Zaber: Posts Ante 20
+23:25:20 - Zaber: Posts SB 100
+23:25:20 - l_animal: Posts BB 200
+23:25:23 - QIDI560: Raises to 400
+23:25:27 - efsane66: Raises to 19980 and is all-in
+23:25:27 - SamlePitt: Folds
+23:25:31 - lunzo: Folds
+23:25:31 - Zaber: Disconnected
+23:25:33 - Zaber: Folds
+23:25:33 - l_animal: Folds
+23:25:40 - QIDI560: Folds
+*** SUMMARY ***
+efsane66 wins main pot of 20800
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: Hyper Turbo SKO
+Game ID: 01KWTBK000RG0F54APA95B6GNE
+Buy In: 1.00€
+Hand ID: 01KWT9GSZ2KKRR7GE7SXHBBTDX
+Date & Time: 2026-07-05 23:23:51 (UTC)
+Table ID: 01KWT97GDB8JDMTKAJ8CY44Z3N
+Ante: 20
+Blinds: 100/200
+Total Pot: 10395
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (26944, €0.50 bounty) [Hero]
+Seat 2: QIDI560 (53825, €1.25 bounty)
+Seat 4: SamlePitt (19052, €0.50 bounty) [BTN]
+Seat 5: lunzo (16442, €0.50 bounty) [SB]
+Seat 6: Zaber (3737, €0.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [6c Ah]
+*** PRE-FLOP ***
+23:23:51 - l_animal: Posts Ante 20
+23:23:51 - QIDI560: Posts Ante 20
+23:23:51 - SamlePitt: Posts Ante 20
+23:23:51 - lunzo: Posts Ante 20
+23:23:51 - Zaber: Posts Ante 20
+23:23:51 - lunzo: Posts SB 100
+23:23:51 - Zaber: Posts BB 200
+23:23:55 - l_animal: Raises to 600
+23:23:57 - QIDI560: Calls 600
+23:23:59 - SamlePitt: Calls 600
+23:24:13 - lunzo: Raises to 1500
+23:24:13 - Zaber: Disconnected
+23:24:43 - Zaber: Sits out
+23:24:43 - Zaber: Folds
+23:24:45 - l_animal: Calls 900
+23:24:46 - QIDI560: Calls 900
+23:24:47 - SamlePitt: Calls 900
+*** FLOP *** [5d Tc Kh]
+23:25:01 - lunzo: Checks
+23:25:04 - l_animal: Checks
+23:25:04 - QIDI560: Checks
+23:25:06 - SamlePitt: Checks
+*** TURN *** [5d Tc Kh Jd]
+23:25:10 - lunzo: Bets 4095
+23:25:12 - l_animal: Folds
+23:25:16 - QIDI560: Folds
+23:25:16 - SamlePitt: Folds
+*** SUMMARY ***
+lunzo wins main pot of 10395
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: Hyper Turbo SKO
+Game ID: 01KWTBK000RG0F54APA95B6GNE
+Buy In: 1.00€
+Hand ID: 01KWT9ECJVX20AZTWW4AJV16S3
+Date & Time: 2026-07-05 23:22:31 (UTC)
+Table ID: 01KWT97GDB8JDMTKAJ8CY44Z3N
+Ante: 20
+Blinds: 100/200
+Total Pot: 53825
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (26964, €0.50 bounty) [Hero]
+Seat 2: QIDI560 (18840, €0.50 bounty) [BTN]
+Seat 3: Satanboubou (15485, €0.50 bounty) [SB]
+Seat 4: SamlePitt (19672, €0.50 bounty) [BB]
+Seat 5: lunzo (16462, €0.50 bounty)
+Seat 6: Zaber (22577, €0.50 bounty)
+*** HOLE CARDS ***
+l_animal: [2c 7c]
+QIDI560: [Ac As]
+Satanboubou: [Ts Qd]
+Zaber: [8c Ad]
+*** PRE-FLOP ***
+23:22:31 - l_animal: Posts Ante 20
+23:22:31 - QIDI560: Posts Ante 20
+23:22:31 - Satanboubou: Posts Ante 20
+23:22:31 - SamlePitt: Posts Ante 20
+23:22:31 - lunzo: Posts Ante 20
+23:22:31 - Zaber: Posts Ante 20
+23:22:31 - Satanboubou: Posts SB 100
+23:22:31 - SamlePitt: Posts BB 200
+23:22:34 - lunzo: Folds
+23:22:35 - Zaber: Raises to 400
+23:22:35 - l_animal: Folds
+23:22:45 - QIDI560: Raises to 600
+23:22:46 - Satanboubou: Calls 500
+23:22:47 - SamlePitt: Calls 400
+23:22:49 - Zaber: Calls 200
+*** FLOP *** [2d Qh Ah]
+23:22:52 - Satanboubou: Checks
+23:22:55 - SamlePitt: Checks
+23:22:59 - Zaber: Bets 882
+23:23:01 - QIDI560: Calls 882
+23:23:03 - Satanboubou: Calls 882
+23:23:06 - SamlePitt: Folds
+*** TURN *** [2d Qh Ah 6h]
+23:23:09 - Satanboubou: Checks
+23:23:11 - Zaber: Bets 200
+23:23:12 - QIDI560: Calls 200
+23:23:13 - Satanboubou: Calls 200
+*** RIVER *** [2d Qh Ah 6h 9s]
+23:23:17 - Satanboubou: Bets 3747
+23:23:22 - Zaber: Calls 3747
+23:23:24 - QIDI560: Raises to 17138 and is all-in
+23:23:32 - Satanboubou: Calls 10036 and is all-in
+23:23:33 - Zaber: Calls 13391
+*** SHOWDOWN ***
+Zaber shows [8c Ad] (Pair) [Ah Ad Qh 9s 8c]
+QIDI560 shows [Ac As] (Three of a Kind) [As Ah Ac Qh 9s]
+Satanboubou shows [Ts Qd] (Pair) [Qh Qd Ah Ts 9s]
+*** SUMMARY ***
+QIDI560 wins main pot of 47115
+QIDI560 wins 1st side pot of 6710
+Satanboubou finished 457th
+QIDI560 wins €0.75 for eliminating Satanboubou (x3), QIDI560 own bounty increases from €0.50 to €1.25
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: Hyper Turbo SKO
+Game ID: 01KWTBK000RG0F54APA95B6GNE
+Buy In: 1.00€
+Hand ID: 01KWT9D0VSDWJ469FKKJB6H0QF
+Date & Time: 2026-07-05 23:21:47 (UTC)
+Table ID: 01KWT97GDB8JDMTKAJ8CY44Z3N
+Ante: 20
+Blinds: 100/200
+Total Pot: 5094
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (27384, €0.50 bounty) [BTN Hero]
+Seat 2: QIDI560 (18960, €0.50 bounty) [SB]
+Seat 3: Satanboubou (16682, €0.50 bounty) [BB]
+Seat 4: SamlePitt (20092, €0.50 bounty)
+Seat 5: lunzo (16882, €0.50 bounty)
+Seat 6: Zaber (20000, €0.50 bounty)
+*** HOLE CARDS ***
+l_animal: [6h Kc]
+*** PRE-FLOP ***
+23:21:47 - l_animal: Posts Ante 20
+23:21:47 - QIDI560: Posts Ante 20
+23:21:47 - Satanboubou: Posts Ante 20
+23:21:47 - SamlePitt: Posts Ante 20
+23:21:47 - lunzo: Posts Ante 20
+23:21:47 - Zaber: Posts Ante 20
+23:21:47 - QIDI560: Posts SB 100
+23:21:47 - Satanboubou: Posts BB 200
+23:21:49 - SamlePitt: Calls 200
+23:21:50 - lunzo: Calls 200
+23:21:52 - Zaber: Raises to 400
+23:21:59 - l_animal: Calls 400
+23:21:59 - QIDI560: Folds
+23:22:00 - Satanboubou: Calls 200
+23:22:02 - SamlePitt: Calls 200
+23:22:05 - lunzo: Calls 200
+*** FLOP *** [3h 3d 2d]
+23:22:08 - Satanboubou: Checks
+23:22:09 - SamlePitt: Checks
+23:22:13 - lunzo: Checks
+23:22:16 - Zaber: Bets 777
+23:22:18 - l_animal: Folds
+23:22:20 - Satanboubou: Calls 777
+23:22:21 - SamlePitt: Folds
+23:22:21 - lunzo: Folds
+*** TURN *** [3h 3d 2d Qc]
+23:22:23 - Satanboubou: Checks
+23:22:27 - Zaber: Bets 1320
+23:22:28 - Satanboubou: Folds
+*** SUMMARY ***
+Zaber wins main pot of 5094
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: Hyper Turbo SKO
+Game ID: 01KWTBK000RG0F54APA95B6GNE
+Buy In: 1.00€
+Hand ID: 01KWT9BSPWPE1KJ59NYMN7WJJR
+Date & Time: 2026-07-05 23:21:07 (UTC)
+Table ID: 01KWT97GDB8JDMTKAJ8CY44Z3N
+Ante: 20
+Blinds: 100/200
+Total Pot: 2400
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (27504, €0.50 bounty) [SB Hero]
+Seat 2: QIDI560 (19980, €0.50 bounty) [BB]
+Seat 3: Satanboubou (16902, €0.50 bounty)
+Seat 4: SamlePitt (18712, €0.50 bounty)
+Seat 5: lunzo (16902, €0.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [8d 9s]
+QIDI560: [4c Kc]
+SamlePitt: [3h Td]
+*** PRE-FLOP ***
+23:21:07 - l_animal: Posts Ante 20
+23:21:07 - QIDI560: Posts Ante 20
+23:21:07 - Satanboubou: Posts Ante 20
+23:21:07 - SamlePitt: Posts Ante 20
+23:21:07 - lunzo: Posts Ante 20
+23:21:07 - l_animal: Posts SB 100
+23:21:07 - QIDI560: Posts BB 200
+23:21:09 - Satanboubou: Calls 200
+23:21:10 - SamlePitt: Calls 200
+23:21:16 - lunzo: Folds
+23:21:17 - l_animal: Folds
+23:21:17 - QIDI560: Checks
+*** FLOP *** [5d Tc 2c]
+23:21:21 - QIDI560: Checks
+23:21:22 - Satanboubou: Checks
+23:21:24 - SamlePitt: Bets 800
+23:21:28 - QIDI560: Calls 800
+23:21:32 - Satanboubou: Folds
+*** TURN *** [5d Tc 2c 6d]
+23:21:36 - QIDI560: Checks
+23:21:37 - SamlePitt: Checks
+*** RIVER *** [5d Tc 2c 6d Js]
+23:21:39 - QIDI560: Checks
+23:21:41 - SamlePitt: Checks
+*** SHOWDOWN ***
+QIDI560 shows [4c Kc] (High Card) [Kc Js Tc 6d 5d]
+SamlePitt shows [3h Td] (Pair) [Td Tc Js 6d 5d]
+*** SUMMARY ***
+SamlePitt wins main pot of 2400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: Hyper Turbo SKO
+Game ID: 01KWTBK000RG0F54APA95B6GNE
+Buy In: 1.00€
+Hand ID: 01KWT99T1R14A1V3CNRFQ15437
+Date & Time: 2026-07-05 23:20:01 (UTC)
+Table ID: 01KWT97GDB8JDMTKAJ8CY44Z3N
+Ante: 20
+Blinds: 100/200
+Total Pot: 10602
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (20000, €0.50 bounty) [BB Hero]
+Seat 2: QIDI560 (20000, €0.50 bounty)
+Seat 3: Satanboubou (20000, €0.50 bounty)
+Seat 4: SamlePitt (20000, €0.50 bounty) [BTN]
+Seat 5: lunzo (20000, €0.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Ad 8d]
+Satanboubou: [9c 4h]
+lunzo: [4s Ks]
+*** PRE-FLOP ***
+23:20:01 - l_animal: Posts Ante 20
+23:20:01 - QIDI560: Posts Ante 20
+23:20:01 - Satanboubou: Posts Ante 20
+23:20:01 - SamlePitt: Posts Ante 20
+23:20:01 - lunzo: Posts Ante 20
+23:20:01 - lunzo: Posts SB 100
+23:20:01 - l_animal: Posts BB 200
+23:20:03 - QIDI560: Folds
+23:20:04 - Satanboubou: Calls 200
+23:20:06 - SamlePitt: Calls 200
+23:20:08 - lunzo: Calls 100
+23:20:10 - l_animal: Checks
+*** FLOP *** [8s 4c 6d]
+23:20:14 - lunzo: Checks
+23:20:16 - l_animal: Bets 314
+23:20:25 - Satanboubou: Calls 314
+23:20:26 - SamlePitt: Calls 314
+23:20:31 - lunzo: Calls 314
+*** TURN *** [8s 4c 6d Qh]
+23:20:34 - lunzo: Checks
+23:20:37 - l_animal: Bets 754
+23:20:39 - Satanboubou: Calls 754
+23:20:43 - SamlePitt: Calls 754
+23:20:44 - lunzo: Calls 754
+*** RIVER *** [8s 4c 6d Qh 3h]
+23:20:47 - lunzo: Checks
+23:20:53 - l_animal: Bets 1810
+23:20:58 - Satanboubou: Calls 1810
+23:20:58 - SamlePitt: Folds
+23:21:01 - lunzo: Calls 1810
+*** SHOWDOWN ***
+lunzo shows [4s Ks] (Pair) [4s 4c Ks Qh 8s]
+l_animal shows [Ad 8d] (Pair) [8s 8d Ad Qh 6d]
+Satanboubou shows [9c 4h] (Pair) [4h 4c Qh 9c 8s]
+*** SUMMARY ***
+l_animal wins main pot of 10602

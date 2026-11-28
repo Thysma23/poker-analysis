@@ -1,0 +1,1385 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5J0APHQ8MJW7SVMRS60J2AV
+Date & Time: 2026-10-22 14:30:34 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 325
+Rake: 0
+*** PLAYERS ***
+Seat 1: lololili (2429, €2.25 bounty)
+Seat 2: GhostLiner (1162, €2.55 bounty) [BTN]
+Seat 3: Liocturnal (430, €1.50 bounty) [SB]
+Seat 4: l_animal (39, €1.50 bounty) [BB Hero]
+Seat 6: mirou25 (1440, €4.80 bounty)
+*** HOLE CARDS ***
+Liocturnal: [Jc 8h]
+l_animal: [4d 6d]
+*** PRE-FLOP ***
+14:30:34 - Liocturnal: Posts SB 10
+14:30:34 - l_animal: Posts BB 20
+14:30:36 - mirou25: Folds
+14:30:40 - lololili: Calls 20
+14:30:42 - GhostLiner: Folds
+14:30:45 - Liocturnal: Calls 10
+14:30:46 - l_animal: Raises to 39 and is all-in
+14:30:47 - lololili: Calls 19
+14:30:49 - Liocturnal: Calls 19
+*** FLOP *** [Tc 5s Ac]
+14:30:53 - Liocturnal: Checks
+14:30:54 - lololili: Checks
+*** TURN *** [Tc 5s Ac Js]
+14:30:59 - Liocturnal: Bets 40
+14:31:00 - lololili: Calls 40
+*** RIVER *** [Tc 5s Ac Js As]
+14:31:05 - Liocturnal: Bets 128
+14:31:06 - lololili: Folds
+*** SHOWDOWN ***
+Liocturnal shows [Jc 8h] (Two Pair) [As Ac Js Jc Tc]
+l_animal shows [4d 6d] (Pair) [As Ac Js Tc 6d]
+*** SUMMARY ***
+Liocturnal wins main pot of 117
+Liocturnal wins 1st side pot of 208
+l_animal finished 70th
+Liocturnal wins €0.75 for eliminating l_animal (x1), Liocturnal own bounty increases from €1.50 to €2.25
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5J08XE9QMG5D7D7VEW6XM7E
+Date & Time: 2026-10-22 14:29:36 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 2429
+Rake: 0
+*** PLAYERS ***
+Seat 1: lololili (960, €1.50 bounty) [BTN]
+Seat 2: GhostLiner (1172, €2.55 bounty) [SB]
+Seat 3: Liocturnal (450, €1.50 bounty) [BB]
+Seat 4: l_animal (39, €1.50 bounty) [Hero]
+Seat 5: antodab (479, €1.50 bounty)
+Seat 6: mirou25 (2400, €4.80 bounty)
+*** HOLE CARDS ***
+lololili: [9s 9h]
+l_animal: [8c Th]
+antodab: [Kh Jc]
+mirou25: [7c 7s]
+*** PRE-FLOP ***
+14:29:36 - GhostLiner: Posts SB 10
+14:29:36 - Liocturnal: Posts BB 20
+14:29:38 - l_animal: Folds
+14:29:47 - antodab: Raises to 479 and is all-in
+14:29:52 - mirou25: Calls 479
+14:29:53 - lololili: Raises to 960 and is all-in
+14:29:59 - GhostLiner: Folds
+14:30:11 - Liocturnal: Folds
+14:30:12 - mirou25: Calls 481
+*** FLOP *** [6d 4c 5h]
+*** TURN *** [6d 4c 5h Qh]
+*** RIVER *** [6d 4c 5h Qh Ad]
+*** SHOWDOWN ***
+mirou25 shows [7c 7s] (Pair) [7s 7c Ad Qh 6d]
+lololili shows [9s 9h] (Pair) [9s 9h Ad Qh 6d]
+antodab shows [Kh Jc] (High Card) [Ad Kh Qh Jc 6d]
+*** SUMMARY ***
+lololili wins main pot of 1467
+lololili wins 1st side pot of 962
+antodab finished 72th
+lololili wins €0.75 for eliminating antodab (x1), lololili own bounty increases from €1.50 to €2.25
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5J084548TGFD74NHMTZD61H
+Date & Time: 2026-10-22 14:29:10 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 960
+Rake: 0
+*** PLAYERS ***
+Seat 1: lololili (890, €1.50 bounty) [SB]
+Seat 2: GhostLiner (1192, €2.55 bounty) [BB]
+Seat 3: Liocturnal (500, €1.50 bounty)
+Seat 4: l_animal (39, €1.50 bounty) [Hero]
+Seat 5: antodab (479, €1.50 bounty)
+Seat 6: mirou25 (2400, €4.80 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Qs 3c]
+*** PRE-FLOP ***
+14:29:10 - lololili: Posts SB 10
+14:29:10 - GhostLiner: Posts BB 20
+14:29:17 - Liocturnal: Raises to 50
+14:29:17 - l_animal: Folds
+14:29:21 - antodab: Folds
+14:29:22 - mirou25: Folds
+14:29:25 - lololili: Raises to 890 and is all-in
+14:29:29 - GhostLiner: Folds
+14:29:32 - Liocturnal: Folds
+*** SUMMARY ***
+lololili wins main pot of 960
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5J075JP2CXFZZQ71M7EBETF
+Date & Time: 2026-10-22 14:28:39 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 2400
+Rake: 0
+*** PLAYERS ***
+Seat 1: lololili (910, €1.50 bounty) [BB]
+Seat 2: GhostLiner (1192, €2.55 bounty)
+Seat 3: Liocturnal (500, €1.50 bounty)
+Seat 4: l_animal (1229, €1.50 bounty) [Hero]
+Seat 5: antodab (479, €1.50 bounty) [BTN]
+Seat 6: mirou25 (1190, €4.80 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [2h 2s]
+mirou25: [Ad Ah]
+*** PRE-FLOP ***
+14:28:39 - mirou25: Posts SB 10
+14:28:39 - lololili: Posts BB 20
+14:28:46 - GhostLiner: Folds
+14:28:50 - Liocturnal: Folds
+14:28:52 - l_animal: Raises to 1229 and is all-in
+14:28:55 - antodab: Folds
+14:28:56 - mirou25: Calls 1180 and is all-in
+14:28:58 - lololili: Folds
+*** FLOP *** [Jh Qh Qd]
+*** TURN *** [Jh Qh Qd 7c]
+*** RIVER *** [Jh Qh Qd 7c Td]
+*** SHOWDOWN ***
+mirou25 shows [Ad Ah] (Two Pair) [Ah Ad Qh Qd Jh]
+l_animal shows [2h 2s] (Two Pair) [Qh Qd 2s 2h Jh]
+*** SUMMARY ***
+mirou25 wins main pot of 2400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5J067J61B9A1M8D90YY3N24
+Date & Time: 2026-10-22 14:28:08 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 479
+Rake: 0
+*** PLAYERS ***
+Seat 1: lololili (910, €1.50 bounty)
+Seat 2: GhostLiner (1192, €2.55 bounty)
+Seat 3: Liocturnal (500, €1.50 bounty)
+Seat 4: l_animal (1338, €1.50 bounty) [BTN Hero]
+Seat 5: antodab (350, €1.50 bounty) [SB]
+Seat 6: mirou25 (1210, €4.80 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [2c 7c]
+*** PRE-FLOP ***
+14:28:08 - antodab: Posts SB 10
+14:28:08 - mirou25: Posts BB 20
+14:28:09 - lololili: Folds
+14:28:14 - GhostLiner: Folds
+14:28:14 - Liocturnal: Folds
+14:28:16 - l_animal: Raises to 60
+14:28:19 - antodab: Calls 50
+14:28:19 - mirou25: Folds
+*** FLOP *** [Jd 6h 9c]
+14:28:25 - antodab: Checks
+14:28:27 - l_animal: Bets 49
+14:28:28 - antodab: Raises to 290 and is all-in
+14:28:35 - l_animal: Folds
+*** SUMMARY ***
+antodab wins main pot of 479
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5J04T2GF1RZ1Z7T435EGQSW
+Date & Time: 2026-10-22 14:27:21 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 50
+Rake: 0
+*** PLAYERS ***
+Seat 1: lololili (910, €1.50 bounty)
+Seat 2: GhostLiner (1192, €2.55 bounty) [BTN]
+Seat 4: l_animal (1348, €1.50 bounty) [SB Hero]
+Seat 5: antodab (320, €1.50 bounty) [BB]
+Seat 6: mirou25 (1230, €4.80 bounty)
+*** HOLE CARDS ***
+l_animal: [Qh 5h]
+antodab: [Kd 7c]
+mirou25: [9d 8h]
+*** PRE-FLOP ***
+14:27:21 - l_animal: Posts SB 10
+14:27:21 - antodab: Posts BB 20
+14:27:24 - mirou25: Calls 20
+14:27:24 - lololili: Folds
+14:27:25 - GhostLiner: Folds
+14:27:27 - l_animal: Folds
+14:27:42 - antodab: Sits out
+14:27:42 - antodab: Checks
+*** FLOP *** [4s Ks 3c]
+14:27:43 - antodab: Sits in
+14:27:47 - antodab: Checks
+14:27:49 - mirou25: Checks
+*** TURN *** [4s Ks 3c 3d]
+14:27:54 - antodab: Checks
+14:27:57 - mirou25: Checks
+*** RIVER *** [4s Ks 3c 3d Js]
+14:28:01 - antodab: Checks
+14:28:02 - mirou25: Checks
+*** SHOWDOWN ***
+antodab shows [Kd 7c] (Two Pair) [Ks Kd 3d 3c Js]
+mirou25 shows [9d 8h] (Pair) [3d 3c Ks Js 9d]
+*** SUMMARY ***
+antodab wins main pot of 50
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5J034F1X6G6S4SX60Y2R7ET
+Date & Time: 2026-10-22 14:26:26 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 910
+Rake: 0
+*** PLAYERS ***
+Seat 1: lololili (440, €1.50 bounty) [BTN]
+Seat 2: GhostLiner (1202, €2.55 bounty) [SB]
+Seat 4: l_animal (1788, €1.50 bounty) [BB Hero]
+Seat 5: antodab (320, €1.50 bounty)
+Seat 6: mirou25 (1250, €4.80 bounty)
+*** HOLE CARDS ***
+lololili: [Kh 9c]
+l_animal: [7h Kc]
+*** PRE-FLOP ***
+14:26:26 - GhostLiner: Posts SB 10
+14:26:26 - l_animal: Posts BB 20
+14:26:33 - antodab: Folds
+14:26:34 - mirou25: Calls 20
+14:26:36 - lololili: Calls 20
+14:26:43 - GhostLiner: Folds
+14:26:45 - l_animal: Checks
+*** FLOP *** [Ah Qd Kd]
+14:26:52 - l_animal: Checks
+14:26:52 - mirou25: Checks
+14:26:53 - lololili: Checks
+*** TURN *** [Ah Qd Kd 2s]
+14:27:02 - l_animal: Bets 70
+14:27:05 - mirou25: Folds
+14:27:06 - lololili: Calls 70
+*** RIVER *** [Ah Qd Kd 2s 4h]
+14:27:12 - l_animal: Bets 136
+14:27:13 - lololili: Raises to 350 and is all-in
+14:27:14 - l_animal: Calls 214
+*** SHOWDOWN ***
+l_animal shows [7h Kc] (Pair) [Kd Kc Ah Qd 7h]
+lololili shows [Kh 9c] (Pair) [Kh Kd Ah Qd 9c]
+*** SUMMARY ***
+lololili wins main pot of 910
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5J02CJR088T0R2G9Z61P9SA
+Date & Time: 2026-10-22 14:26:02 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 90
+Rake: 0
+*** PLAYERS ***
+Seat 1: lololili (450, €1.50 bounty) [SB]
+Seat 2: GhostLiner (1222, €2.55 bounty) [BB]
+Seat 4: l_animal (1758, €1.50 bounty) [Hero]
+Seat 5: antodab (320, €1.50 bounty)
+Seat 6: mirou25 (1250, €4.80 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Qh Ts]
+*** PRE-FLOP ***
+14:26:02 - lololili: Posts SB 10
+14:26:02 - GhostLiner: Posts BB 20
+14:26:05 - l_animal: Raises to 60
+14:26:05 - antodab: Disconnected
+14:26:18 - antodab: Reconnected
+14:26:19 - antodab: Folds
+14:26:20 - mirou25: Folds
+14:26:20 - lololili: Folds
+14:26:23 - GhostLiner: Folds
+*** SUMMARY ***
+l_animal wins main pot of 90
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5J011YYCYJF9FNDB2X1WN2V
+Date & Time: 2026-10-22 14:25:18 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 404
+Rake: 0
+*** PLAYERS ***
+Seat 1: lololili (470, €1.50 bounty) [BB]
+Seat 2: GhostLiner (1222, €2.55 bounty)
+Seat 4: l_animal (1546, €1.50 bounty) [Hero]
+Seat 5: antodab (320, €1.50 bounty) [BTN]
+Seat 6: mirou25 (1442, €4.80 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [8h Ts]
+mirou25: [5c Ac]
+*** PRE-FLOP ***
+14:25:18 - mirou25: Posts SB 10
+14:25:18 - lololili: Posts BB 20
+14:25:24 - GhostLiner: Folds
+14:25:28 - l_animal: Raises to 60
+14:25:33 - antodab: Folds
+14:25:34 - mirou25: Calls 50
+14:25:35 - lololili: Folds
+*** FLOP *** [5s Jd 8d]
+14:25:40 - mirou25: Checks
+14:25:41 - l_animal: Bets 49
+14:25:43 - mirou25: Calls 49
+*** TURN *** [5s Jd 8d 6c]
+14:25:46 - mirou25: Checks
+14:25:48 - l_animal: Bets 83
+14:25:50 - mirou25: Calls 83
+*** RIVER *** [5s Jd 8d 6c 4h]
+14:25:53 - mirou25: Checks
+14:25:56 - l_animal: Checks
+*** SHOWDOWN ***
+mirou25 shows [5c Ac] (Pair) [5s 5c Ac Jd 8d]
+l_animal shows [8h Ts] (Pair) [8h 8d Jd Ts 6c]
+*** SUMMARY ***
+l_animal wins main pot of 404
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5J00RQH770WXFCGD80HSSWZ
+Date & Time: 2026-10-22 14:25:09 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 470
+Rake: 0
+*** PLAYERS ***
+Seat 1: lololili (440, €1.50 bounty)
+Seat 2: GhostLiner (1222, €2.55 bounty)
+Seat 4: l_animal (1546, €1.50 bounty) [BTN Hero]
+Seat 5: antodab (330, €1.50 bounty) [SB]
+Seat 6: mirou25 (1462, €4.80 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Th 3c]
+*** PRE-FLOP ***
+14:25:09 - antodab: Posts SB 10
+14:25:09 - mirou25: Posts BB 20
+14:25:11 - lololili: Raises to 440 and is all-in
+14:25:12 - GhostLiner: Folds
+14:25:13 - l_animal: Folds
+14:25:13 - antodab: Folds
+14:25:15 - mirou25: Folds
+*** SUMMARY ***
+lololili wins main pot of 470
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZZPNXAVBD33XVSKD1DWRR
+Date & Time: 2026-10-22 14:24:34 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 1210
+Rake: 0
+*** PLAYERS ***
+Seat 1: lololili (500, €1.50 bounty)
+Seat 2: GhostLiner (1222, €2.55 bounty)
+Seat 3: Ryvex (560, €1.50 bounty) [BTN]
+Seat 4: l_animal (1556, €1.50 bounty) [SB Hero]
+Seat 5: antodab (350, €1.50 bounty) [BB]
+Seat 6: mirou25 (812, €4.50 bounty)
+*** HOLE CARDS ***
+Ryvex: [Kc Kh]
+l_animal: [Js 8s]
+mirou25: [Ah Kd]
+*** PRE-FLOP ***
+14:24:34 - l_animal: Posts SB 10
+14:24:34 - antodab: Posts BB 20
+14:24:38 - mirou25: Raises to 60
+14:24:40 - lololili: Calls 60
+14:24:40 - GhostLiner: Folds
+14:24:41 - Ryvex: Raises to 560 and is all-in
+14:24:44 - l_animal: Folds
+14:24:47 - antodab: Folds
+14:24:47 - mirou25: Calls 500
+14:24:48 - lololili: Folds
+*** FLOP *** [3d Th 7c]
+*** TURN *** [3d Th 7c 3c]
+*** RIVER *** [3d Th 7c 3c Ac]
+*** SHOWDOWN ***
+mirou25 shows [Ah Kd] (Two Pair) [Ah Ac 3d 3c Kd]
+Ryvex shows [Kc Kh] (Two Pair) [Kh Kc 3d 3c Ac]
+*** SUMMARY ***
+mirou25 wins main pot of 1210
+Ryvex finished 86th
+mirou25 wins €0.30 for eliminating Ryvex (x0.4), mirou25 own bounty increases from €4.50 to €4.80
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZY6F0X469YBQH5ED36R38
+Date & Time: 2026-10-22 14:23:45 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 202
+Rake: 0
+*** PLAYERS ***
+Seat 1: lololili (500, €1.50 bounty)
+Seat 2: GhostLiner (1272, €2.55 bounty) [BTN]
+Seat 3: Ryvex (610, €1.50 bounty) [SB]
+Seat 4: l_animal (1456, €1.50 bounty) [BB Hero]
+Seat 5: antodab (350, €1.50 bounty)
+Seat 6: mirou25 (812, €4.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Jc 3h]
+*** PRE-FLOP ***
+14:23:45 - Ryvex: Posts SB 10
+14:23:45 - l_animal: Posts BB 20
+14:23:49 - antodab: Folds
+14:23:51 - mirou25: Folds
+14:23:51 - lololili: Folds
+14:23:55 - GhostLiner: Raises to 50
+14:24:01 - Ryvex: Calls 40
+14:24:03 - l_animal: Calls 30
+*** FLOP *** [3s 2d Td]
+14:24:18 - Ryvex: Checks
+14:24:20 - l_animal: Bets 52
+14:24:28 - GhostLiner: Folds
+14:24:31 - Ryvex: Folds
+*** SUMMARY ***
+l_animal wins main pot of 202
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZWZTK4981SPXP1AAMTGDJ
+Date & Time: 2026-10-22 14:23:05 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 1456
+Rake: 0
+*** PLAYERS ***
+Seat 2: GhostLiner (1282, €2.55 bounty) [SB]
+Seat 3: Ryvex (630, €1.50 bounty) [BB]
+Seat 4: l_animal (638, €1.50 bounty) [Hero]
+Seat 5: antodab (500, €1.50 bounty)
+Seat 6: mirou25 (1450, €4.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [9s Ks]
+mirou25: [Ad As]
+*** PRE-FLOP ***
+14:23:05 - GhostLiner: Posts SB 10
+14:23:05 - Ryvex: Posts BB 20
+14:23:08 - l_animal: Raises to 60
+14:23:15 - antodab: Calls 60
+14:23:17 - mirou25: Raises to 150
+14:23:18 - GhostLiner: Folds
+14:23:21 - Ryvex: Folds
+14:23:22 - l_animal: Calls 90
+14:23:24 - antodab: Calls 90
+*** FLOP *** [Kc 2d 3d]
+14:23:29 - l_animal: Bets 168
+14:23:29 - antodab: Folds
+14:23:33 - mirou25: Raises to 620
+14:23:35 - l_animal: Calls 320 and is all-in
+*** TURN *** [Kc 2d 3d Kh]
+*** RIVER *** [Kc 2d 3d Kh 7d]
+*** SHOWDOWN ***
+l_animal shows [9s Ks] (Three of a Kind) [Ks Kh Kc 9s 7d]
+mirou25 shows [Ad As] (Two Pair) [As Ad Kh Kc 7d]
+*** SUMMARY ***
+l_animal wins main pot of 1456
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZVQPV4TX699WXB7FJ5X4K
+Date & Time: 2026-10-22 14:22:24 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 496
+Rake: 0
+*** PLAYERS ***
+Seat 2: GhostLiner (1302, €2.55 bounty) [BB]
+Seat 3: Ryvex (630, €1.50 bounty)
+Seat 4: l_animal (468, €1.50 bounty) [BTN Hero]
+Seat 6: mirou25 (1600, €4.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [6h 2h]
+*** PRE-FLOP ***
+14:22:24 - mirou25: Posts SB 10
+14:22:24 - GhostLiner: Posts BB 20
+14:22:29 - Ryvex: Folds
+14:22:34 - l_animal: Raises to 60
+14:22:35 - mirou25: Calls 50
+14:22:37 - GhostLiner: Folds
+*** FLOP *** [Ac 3s Ah]
+14:22:40 - mirou25: Checks
+14:22:44 - l_animal: Checks
+*** TURN *** [Ac 3s Ah 9h]
+14:22:47 - mirou25: Checks
+14:22:50 - l_animal: Checks
+*** RIVER *** [Ac 3s Ah 9h Jh]
+14:22:55 - mirou25: Bets 90
+14:22:59 - l_animal: Raises to 266
+14:23:02 - mirou25: Folds
+*** SUMMARY ***
+l_animal wins main pot of 496
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZTWE3YXYFZT9A833Q65QS
+Date & Time: 2026-10-22 14:21:56 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 1030
+Rake: 0
+*** PLAYERS ***
+Seat 1: lololili (500, €1.50 bounty)
+Seat 2: GhostLiner (772, €1.80 bounty)
+Seat 3: Ryvex (630, €1.50 bounty) [BTN]
+Seat 4: l_animal (478, €1.50 bounty) [SB Hero]
+Seat 6: mirou25 (1620, €4.50 bounty) [BB]
+*** HOLE CARDS ***
+lololili: [4d 4s]
+GhostLiner: [Ah Ks]
+l_animal: [Kh 5s]
+*** PRE-FLOP ***
+14:21:56 - l_animal: Posts SB 10
+14:21:56 - mirou25: Posts BB 20
+14:21:58 - lololili: Raises to 500 and is all-in
+14:21:59 - GhostLiner: Calls 500
+14:21:59 - Ryvex: Folds
+14:21:59 - l_animal: Folds
+14:22:03 - mirou25: Folds
+*** FLOP *** [Th Qs Jc]
+*** TURN *** [Th Qs Jc 3h]
+*** RIVER *** [Th Qs Jc 3h 7c]
+*** SHOWDOWN ***
+lololili shows [4d 4s] (Pair) [4s 4d Qs Jc Th]
+GhostLiner shows [Ah Ks] (Straight) [Ah Ks Qs Jc Th]
+*** SUMMARY ***
+GhostLiner wins main pot of 1030
+lololili finished 90th
+GhostLiner wins €0.75 for eliminating lololili (x1), GhostLiner own bounty increases from €1.80 to €2.55
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZT6VBY1ZQ5YK1XHHH7R0W
+Date & Time: 2026-10-22 14:21:34 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 119
+Rake: 0
+*** PLAYERS ***
+Seat 2: GhostLiner (722, €1.80 bounty) [BTN]
+Seat 3: Ryvex (640, €1.50 bounty) [SB]
+Seat 4: l_animal (518, €1.50 bounty) [BB Hero]
+Seat 6: mirou25 (1620, €4.50 bounty)
+*** HOLE CARDS ***
+l_animal: [5h 9c]
+*** PRE-FLOP ***
+14:21:34 - Ryvex: Posts SB 10
+14:21:34 - l_animal: Posts BB 20
+14:21:38 - mirou25: Folds
+14:21:40 - GhostLiner: Raises to 40
+14:21:43 - Ryvex: Folds
+14:21:45 - l_animal: Calls 20
+*** FLOP *** [4s 8s 8c]
+14:21:48 - l_animal: Checks
+14:21:51 - GhostLiner: Bets 29
+14:21:53 - l_animal: Folds
+*** SUMMARY ***
+GhostLiner wins main pot of 119
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZRH6WVYFJEB5218VKK81V
+Date & Time: 2026-10-22 14:20:39 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 1180
+Rake: 0
+*** PLAYERS ***
+Seat 1: lololili (570, €1.50 bounty) [SB]
+Seat 2: GhostLiner (762, €1.80 bounty) [BB]
+Seat 3: Ryvex (640, €1.50 bounty)
+Seat 4: l_animal (518, €1.50 bounty) [Hero]
+Seat 6: mirou25 (1010, €3.00 bounty) [BTN]
+*** HOLE CARDS ***
+lololili: [Td Ac]
+l_animal: [2s 5s]
+mirou25: [6c 7h]
+*** PRE-FLOP ***
+14:20:39 - lololili: Posts SB 10
+14:20:39 - GhostLiner: Posts BB 20
+14:20:41 - Ryvex: Folds
+14:20:42 - l_animal: Folds
+14:20:43 - mirou25: Calls 20
+14:20:44 - lololili: Calls 10
+14:20:48 - GhostLiner: Checks
+*** FLOP *** [5h 4c 2d]
+14:20:51 - lololili: Checks
+14:20:52 - GhostLiner: Checks
+14:20:53 - mirou25: Bets 20
+14:20:54 - lololili: Calls 20
+14:20:55 - GhostLiner: Calls 20
+*** TURN *** [5h 4c 2d 3d]
+14:20:58 - lololili: Bets 120
+14:21:10 - GhostLiner: Folds
+14:21:13 - mirou25: Raises to 320
+14:21:14 - lololili: Raises to 530 and is all-in
+14:21:16 - mirou25: Calls 210
+*** RIVER *** [5h 4c 2d 3d Qd]
+*** SHOWDOWN ***
+lololili shows [Td Ac] (Straight) [Ac 5h 4c 3d 2d]
+mirou25 shows [6c 7h] (Straight) [7h 6c 5h 4c 3d]
+*** SUMMARY ***
+mirou25 wins main pot of 1180
+lololili finished 91th
+mirou25 wins €1.50 for eliminating lololili (x2), mirou25 own bounty increases from €3.00 to €4.50
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZQTN3A75DZBB8Q1HJNWQ9
+Date & Time: 2026-10-22 14:20:16 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 570
+Rake: 0
+*** PLAYERS ***
+Seat 1: lololili (500, €1.50 bounty) [BB]
+Seat 2: GhostLiner (762, €1.80 bounty)
+Seat 3: Ryvex (640, €1.50 bounty)
+Seat 4: l_animal (578, €1.50 bounty) [BTN Hero]
+Seat 6: mirou25 (1020, €3.00 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [6h Ad]
+*** PRE-FLOP ***
+14:20:16 - mirou25: Posts SB 10
+14:20:16 - lololili: Posts BB 20
+14:20:20 - GhostLiner: Folds
+14:20:20 - Ryvex: Folds
+14:20:22 - l_animal: Raises to 60
+14:20:23 - mirou25: Folds
+14:20:24 - lololili: Raises to 500 and is all-in
+14:20:36 - l_animal: Folds
+*** SUMMARY ***
+lololili wins main pot of 570
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZQDGVMGHFZDSXTS8JT3SR
+Date & Time: 2026-10-22 14:20:02 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 2: GhostLiner (762, €1.80 bounty)
+Seat 3: Ryvex (640, €1.50 bounty) [BTN]
+Seat 4: l_animal (588, €1.50 bounty) [SB Hero]
+Seat 6: mirou25 (1010, €3.00 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [7c 9h]
+*** PRE-FLOP ***
+14:20:02 - l_animal: Posts SB 10
+14:20:02 - mirou25: Posts BB 20
+14:20:05 - GhostLiner: Folds
+14:20:07 - Ryvex: Folds
+14:20:13 - l_animal: Folds
+*** SUMMARY ***
+mirou25 wins main pot of 30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZPABXXH2RDKSXY7ZBT3N4
+Date & Time: 2026-10-22 14:19:26 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 710
+Rake: 0
+*** PLAYERS ***
+Seat 1: chloe02 (330, €1.50 bounty)
+Seat 2: GhostLiner (382, €1.50 bounty) [BTN]
+Seat 3: Ryvex (650, €1.50 bounty) [SB]
+Seat 4: l_animal (608, €1.50 bounty) [BB Hero]
+Seat 6: mirou25 (1030, €3.00 bounty)
+*** HOLE CARDS ***
+chloe02: [3s Ad]
+GhostLiner: [Qh Ah]
+l_animal: [Th Kc]
+*** PRE-FLOP ***
+14:19:26 - Ryvex: Posts SB 10
+14:19:26 - l_animal: Posts BB 20
+14:19:29 - mirou25: Calls 20
+14:19:32 - chloe02: Calls 20
+14:19:36 - GhostLiner: Raises to 382 and is all-in
+14:19:37 - Ryvex: Folds
+14:19:39 - l_animal: Folds
+14:19:40 - mirou25: Folds
+14:19:41 - chloe02: Calls 310 and is all-in
+*** FLOP *** [Tc 9d 6d]
+*** TURN *** [Tc 9d 6d As]
+*** RIVER *** [Tc 9d 6d As Jc]
+*** SHOWDOWN ***
+chloe02 shows [3s Ad] (Pair) [As Ad Jc Tc 9d]
+GhostLiner shows [Qh Ah] (Pair) [As Ah Qh Jc Tc]
+*** SUMMARY ***
+GhostLiner wins main pot of 710
+chloe02 finished 94th
+GhostLiner wins €0.30 for eliminating chloe02 (x0.4), GhostLiner own bounty increases from €1.50 to €1.80
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZNTKW45H0BY9J7H2KDT41
+Date & Time: 2026-10-22 14:19:10 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 90
+Rake: 0
+*** PLAYERS ***
+Seat 1: chloe02 (330, €1.50 bounty) [BTN]
+Seat 2: GhostLiner (392, €1.50 bounty) [SB]
+Seat 3: Ryvex (670, €1.50 bounty) [BB]
+Seat 4: l_animal (578, €1.50 bounty) [Hero]
+Seat 6: mirou25 (1030, €3.00 bounty)
+*** HOLE CARDS ***
+l_animal: [As 3c]
+*** PRE-FLOP ***
+14:19:10 - GhostLiner: Posts SB 10
+14:19:10 - Ryvex: Posts BB 20
+14:19:15 - l_animal: Raises to 60
+14:19:21 - mirou25: Folds
+14:19:21 - chloe02: Folds
+14:19:23 - GhostLiner: Folds
+14:19:23 - Ryvex: Folds
+*** SUMMARY ***
+l_animal wins main pot of 90
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZN1CPB2GBJDTWVJC0KA6W
+Date & Time: 2026-10-22 14:18:45 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 172
+Rake: 0
+*** PLAYERS ***
+Seat 1: chloe02 (390, €1.50 bounty) [SB]
+Seat 2: GhostLiner (412, €1.50 bounty) [BB]
+Seat 3: Ryvex (590, €1.50 bounty)
+Seat 4: l_animal (578, €1.50 bounty) [Hero]
+Seat 6: mirou25 (1030, €3.00 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Th 6d]
+*** PRE-FLOP ***
+14:18:45 - chloe02: Posts SB 10
+14:18:45 - GhostLiner: Posts BB 20
+14:18:47 - Ryvex: Raises to 40
+14:18:49 - l_animal: Folds
+14:18:54 - mirou25: Folds
+14:18:58 - chloe02: Calls 30
+14:19:00 - GhostLiner: Folds
+*** FLOP *** [8c Js 2d]
+14:19:04 - chloe02: Bets 20
+14:19:06 - Ryvex: Raises to 52
+14:19:07 - chloe02: Folds
+*** SUMMARY ***
+Ryvex wins main pot of 172
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZJYG7JTB2FJZ71399Q8RX
+Date & Time: 2026-10-22 14:17:36 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 930
+Rake: 0
+*** PLAYERS ***
+Seat 1: chloe02 (440, €1.50 bounty) [BB]
+Seat 2: GhostLiner (412, €1.50 bounty)
+Seat 3: Ryvex (590, €1.50 bounty)
+Seat 4: l_animal (578, €1.50 bounty) [Hero]
+Seat 5: eagle60 (440, €1.50 bounty) [BTN]
+Seat 6: mirou25 (540, €1.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Ts 4d]
+eagle60: [8d 8c]
+mirou25: [3h Ah]
+*** PRE-FLOP ***
+14:17:36 - mirou25: Posts SB 10
+14:17:36 - chloe02: Posts BB 20
+14:17:39 - GhostLiner: Folds
+14:17:39 - mirou25: Reconnected
+14:17:44 - Ryvex: Folds
+14:17:44 - l_animal: Folds
+14:17:46 - eagle60: Calls 20
+14:17:46 - mirou25: Calls 10
+14:17:50 - chloe02: Checks
+*** FLOP *** [8h 2h Ac]
+14:17:55 - mirou25: Bets 30
+14:18:01 - chloe02: Calls 30
+14:18:02 - eagle60: Calls 30
+*** TURN *** [8h 2h Ac Qh]
+14:18:09 - mirou25: Bets 70
+14:18:20 - chloe02: Folds
+14:18:21 - eagle60: Calls 70
+*** RIVER *** [8h 2h Ac Qh Kd]
+14:18:27 - mirou25: Bets 320
+14:18:28 - eagle60: Calls 320 and is all-in
+*** SHOWDOWN ***
+mirou25 shows [3h Ah] (Flush) [Ah Qh 8h 3h 2h]
+eagle60 shows [8d 8c] (Three of a Kind) [8h 8d 8c Ac Kd]
+*** SUMMARY ***
+mirou25 wins main pot of 930
+eagle60 finished 95th
+mirou25 wins €1.50 for eliminating eagle60 (x2), mirou25 own bounty increases from €1.50 to €3.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZHVQ82JC5NXVPQ2NT262V
+Date & Time: 2026-10-22 14:17:00 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 210
+Rake: 0
+*** PLAYERS ***
+Seat 1: chloe02 (480, €1.50 bounty)
+Seat 2: GhostLiner (412, €1.50 bounty)
+Seat 3: Ryvex (490, €1.50 bounty)
+Seat 4: l_animal (578, €1.50 bounty) [BTN Hero]
+Seat 5: eagle60 (480, €1.50 bounty) [SB]
+Seat 6: mirou25 (560, €1.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [8d 2h]
+*** PRE-FLOP ***
+14:17:00 - eagle60: Posts SB 10
+14:17:00 - mirou25: Posts BB 20
+14:17:04 - chloe02: Calls 20
+14:17:04 - GhostLiner: Folds
+14:17:13 - Ryvex: Raises to 40
+14:17:13 - l_animal: Folds
+14:17:16 - eagle60: Calls 30
+14:17:18 - mirou25: Folds
+14:17:23 - chloe02: Calls 20
+*** FLOP *** [7s Kd Th]
+14:17:26 - eagle60: Checks
+14:17:28 - chloe02: Checks
+14:17:30 - Ryvex: Bets 70
+14:17:32 - eagle60: Folds
+14:17:33 - chloe02: Folds
+*** SUMMARY ***
+Ryvex wins main pot of 210
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZFN1SVY9YDKY9BQBKARS8
+Date & Time: 2026-10-22 14:15:48 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 160
+Rake: 0
+*** PLAYERS ***
+Seat 1: chloe02 (500, €1.50 bounty)
+Seat 2: GhostLiner (412, €1.50 bounty)
+Seat 3: Ryvex (490, €1.50 bounty) [BTN]
+Seat 4: l_animal (598, €1.50 bounty) [SB Hero]
+Seat 5: eagle60 (500, €1.50 bounty) [BB]
+Seat 6: mirou25 (500, €1.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7c 4c]
+*** PRE-FLOP ***
+14:15:48 - l_animal: Posts SB 10
+14:15:48 - eagle60: Posts BB 20
+14:16:03 - mirou25: Calls 20
+14:16:03 - chloe02: Calls 20
+14:16:23 - GhostLiner: Folds
+14:16:23 - Ryvex: Folds
+14:16:26 - l_animal: Calls 10
+14:16:27 - eagle60: Checks
+*** FLOP *** [Ts 3h 4d]
+14:16:32 - l_animal: Checks
+14:16:33 - eagle60: Checks
+14:16:34 - mirou25: Checks
+14:16:35 - chloe02: Checks
+*** TURN *** [Ts 3h 4d 9d]
+14:16:38 - l_animal: Checks
+14:16:40 - eagle60: Checks
+14:16:41 - mirou25: Checks
+14:16:44 - chloe02: Checks
+*** RIVER *** [Ts 3h 4d 9d 5d]
+14:16:47 - l_animal: Checks
+14:16:48 - eagle60: Checks
+14:16:50 - mirou25: Bets 80
+14:16:54 - chloe02: Folds
+14:16:55 - l_animal: Folds
+14:16:57 - eagle60: Folds
+*** SUMMARY ***
+mirou25 wins main pot of 160
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: KRUSH SKO
+Game ID: 01M5GEGM00RASPHSM8N0C33GV1
+Buy In: 3.00€
+Hand ID: 01M5HZE7DJ6BSPPJYBG7EEHFM1
+Date & Time: 2026-10-22 14:15:01 (UTC)
+Table ID: 01M5HZB0BGJ2EP4SNCFW883ZRA
+Blinds: 10/20
+Total Pot: 251
+Rake: 0
+*** PLAYERS ***
+Seat 1: chloe02 (500, €1.50 bounty)
+Seat 2: GhostLiner (500, €1.50 bounty) [BTN]
+Seat 3: Ryvex (500, €1.50 bounty) [SB]
+Seat 4: l_animal (500, €1.50 bounty) [BB Hero]
+Seat 5: eagle60 (500, €1.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7s Ac]
+*** PRE-FLOP ***
+14:15:01 - Ryvex: Posts SB 10
+14:15:01 - l_animal: Posts BB 20
+14:15:05 - eagle60: Folds
+14:15:05 - chloe02: Folds
+14:15:21 - GhostLiner: Raises to 50
+14:15:21 - Ryvex: Folds
+14:15:29 - l_animal: Calls 30
+*** FLOP *** [2d 9d 8s]
+14:15:33 - l_animal: Bets 38
+14:15:36 - GhostLiner: Calls 38
+*** TURN *** [2d 9d 8s Kd]
+14:15:42 - l_animal: Bets 65
+14:15:45 - GhostLiner: Folds
+*** SUMMARY ***
+l_animal wins main pot of 251
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M5HGXHH85S1X5KW81MP828W7
+Hand ID: 01M5HZCPRCJY9HJ7KS09MBBTE9
+Date & Time: 2026-10-22 14:14:11 (UTC)
+Table ID: 01M5HGXHH8KERQNHZEGTHK6GYD
+Blinds: €0.02/€0.05
+Total Pot: €1.17
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: mergezkeb25 (€5.30) [BTN]
+Seat 2: xbx (€6.15) [SB]
+Seat 3: Chingoz (€5.21) [BB]
+Seat 4: l_animal (€4.77) [Hero]
+Seat 5: PeakyGrlnder (€5.10)
+Seat 6: spules (€3.81)
+*** HOLE CARDS ***
+l_animal: [2c 6s]
+*** PRE-FLOP ***
+14:14:11 - xbx: Posts SB €0.02
+14:14:11 - Chingoz: Posts BB €0.05
+14:14:13 - l_animal: Folds
+14:14:16 - PeakyGrlnder: Folds
+14:14:26 - spules: Raises to €0.12
+14:14:26 - mergezkeb25: Folds
+14:14:29 - xbx: Folds
+14:14:32 - Chingoz: Calls €0.07
+*** FLOP *** [Ad Kd 8h]
+14:14:38 - Chingoz: Checks
+14:14:49 - spules: Bets €0.13
+14:14:56 - Chingoz: Calls €0.13
+*** TURN *** [Ad Kd 8h 3s]
+14:15:11 - Chingoz: Checks
+14:15:21 - spules: Bets €0.65
+14:15:32 - Chingoz: Folds
+*** SUMMARY ***
+spules wins main pot of €1.15
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M5HGXHH85S1X5KW81MP828W7
+Hand ID: 01M5HZARE6NTKG62PDJ98HR4VT
+Date & Time: 2026-10-22 14:13:08 (UTC)
+Table ID: 01M5HGXHH8KERQNHZEGTHK6GYD
+Blinds: €0.02/€0.05
+Total Pot: €0.57
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: mergezkeb25 (€5.32) [SB]
+Seat 2: xbx (€6.35) [BB]
+Seat 3: Chingoz (€5.00)
+Seat 4: l_animal (€4.77) [Hero]
+Seat 5: PeakyGrlnder (€5.10)
+Seat 6: spules (€3.81) [BTN]
+*** HOLE CARDS ***
+l_animal: [3s 5h]
+*** PRE-FLOP ***
+14:13:08 - mergezkeb25: Posts SB €0.02
+14:13:08 - xbx: Posts BB €0.05
+14:13:17 - Chingoz: Raises to €0.15
+14:13:19 - l_animal: Folds
+14:13:19 - PeakyGrlnder: Folds
+14:13:30 - spules: Folds
+14:13:32 - Chingoz: Sits in
+14:13:34 - Chingoz: Sits in
+14:13:34 - mergezkeb25: Folds
+14:13:37 - xbx: Calls €0.10
+*** FLOP *** [5c 7d Kc]
+14:13:42 - xbx: Bets €0.05
+14:13:56 - Chingoz: Raises to €0.20
+14:14:08 - xbx: Folds
+*** SUMMARY ***
+Chingoz wins main pot of €0.56
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M5HGXHH85S1X5KW81MP828W7
+Hand ID: 01M5HZ9WDSBRS11V46B9MY0FEN
+Date & Time: 2026-10-22 14:12:39 (UTC)
+Table ID: 01M5HGXHH8KERQNHZEGTHK6GYD
+Blinds: €0.02/€0.05
+Total Pot: €1.07
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: mergezkeb25 (€5.00) [BB]
+Seat 2: xbx (€6.35)
+Seat 3: Chingoz (€5.00)
+Seat 4: l_animal (€4.77) [Hero]
+Seat 5: PeakyGrlnder (€5.25) [BTN]
+Seat 6: spules (€3.83) [SB]
+*** HOLE CARDS ***
+l_animal: [5d 8c]
+*** PRE-FLOP ***
+14:12:39 - spules: Posts SB €0.02
+14:12:39 - mergezkeb25: Posts BB €0.05
+14:12:42 - xbx: Folds
+14:12:49 - Chingoz: Raises to €0.15
+14:12:49 - l_animal: Folds
+14:12:51 - PeakyGrlnder: Calls €0.15
+14:12:54 - mergezkeb25: Sits in
+14:12:57 - spules: Folds
+14:13:00 - mergezkeb25: Raises to €0.75
+14:13:04 - Chingoz: Folds
+14:13:04 - PeakyGrlnder: Folds
+*** SUMMARY ***
+mergezkeb25 wins main pot of €1.07
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M5HGXHH85S1X5KW81MP828W7
+Hand ID: 01M5HZ8KY8E6PGWP02BR24MGTF
+Date & Time: 2026-10-22 14:11:58 (UTC)
+Table ID: 01M5HGXHH8KERQNHZEGTHK6GYD
+Blinds: €0.02/€0.05
+Total Pot: €0.85
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: mergezkeb25 (€5.00)
+Seat 2: xbx (€6.40)
+Seat 3: Chingoz (€5.00)
+Seat 4: l_animal (€4.92) [BTN Hero]
+Seat 5: PeakyGrlnder (€5.00) [SB]
+Seat 6: spules (€3.88) [BB]
+*** HOLE CARDS ***
+l_animal: [9h Qs]
+*** PRE-FLOP ***
+14:11:58 - PeakyGrlnder: Posts SB €0.02
+14:11:58 - spules: Posts BB €0.05
+14:12:13 - mergezkeb25: Folds
+14:12:15 - xbx: Calls €0.05
+14:12:24 - Chingoz: Folds
+14:12:27 - l_animal: Raises to €0.15
+14:12:32 - PeakyGrlnder: Raises to €0.60
+14:12:36 - spules: Folds
+14:12:36 - xbx: Folds
+14:12:36 - l_animal: Folds
+*** SUMMARY ***
+PeakyGrlnder wins main pot of €0.85
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M5HGXHH85S1X5KW81MP828W7
+Hand ID: 01M5HZ7EWY10AC51VM3MK088S9
+Date & Time: 2026-10-22 14:11:20 (UTC)
+Table ID: 01M5HGXHH8KERQNHZEGTHK6GYD
+Blinds: €0.02/€0.05
+Total Pot: €0.33
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: mergezkeb25 (€5.00)
+Seat 2: xbx (€6.26)
+Seat 3: Chingoz (€5.00) [BTN]
+Seat 4: l_animal (€5.02) [SB Hero]
+Seat 5: PeakyGrlnder (€5.00) [BB]
+Seat 6: spules (€3.88)
+*** HOLE CARDS ***
+l_animal: [6d 5d]
+*** PRE-FLOP ***
+14:11:20 - l_animal: Posts SB €0.02
+14:11:20 - PeakyGrlnder: Posts BB €0.05
+14:11:23 - spules: Folds
+14:11:25 - mergezkeb25: Folds
+14:11:27 - xbx: Raises to €0.10
+14:11:35 - Chingoz: Folds
+14:11:38 - l_animal: Calls €0.08
+14:11:41 - PeakyGrlnder: Folds
+*** FLOP *** [2c Jh Qc]
+14:11:50 - l_animal: Checks
+14:11:52 - xbx: Bets €0.08
+14:11:54 - l_animal: Folds
+*** SUMMARY ***
+xbx wins main pot of €0.32
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M5HGXHH85S1X5KW81MP828W7
+Hand ID: 01M5HZ6KXP79JND69KFH73Z5ZD
+Date & Time: 2026-10-22 14:10:52 (UTC)
+Table ID: 01M5HGXHH8KERQNHZEGTHK6GYD
+Blinds: €0.02/€0.05
+Total Pot: €0.07
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: mergezkeb25 (€5.00)
+Seat 2: xbx (€6.26) [BTN]
+Seat 3: Chingoz (€5.00) [SB]
+Seat 4: l_animal (€5.00) [BB Hero]
+Seat 5: PeakyGrlnder (€5.00)
+Seat 6: spules (€3.88)
+*** HOLE CARDS ***
+l_animal: [Kd 8d]
+*** PRE-FLOP ***
+14:10:52 - Chingoz: Posts SB €0.02
+14:10:52 - l_animal: Posts BB €0.05
+14:10:54 - PeakyGrlnder: Folds
+14:11:01 - mergezkeb25: Sits in
+14:11:05 - spules: Folds
+14:11:05 - mergezkeb25: Folds
+14:11:07 - xbx: Folds
+14:11:16 - Chingoz: Folds
+*** SUMMARY ***
+l_animal wins main pot of €0.07

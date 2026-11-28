@@ -1,0 +1,6996 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78PC4YYE9R1QKJKAQJZW7PK
+Date & Time: 2026-11-12 20:14:50 (UTC)
+Table ID: 01M78H356V4JWR8HQQJZ6RCTNP
+Ante: 500
+Blinds: 2500/5000
+Total Pot: 347840
+Rake: 0
+*** PLAYERS ***
+Seat 1: chandelier (391463, €8.25 bounty) [BTN]
+Seat 2: mimax (124632, €9.00 bounty) [SB]
+Seat 3: l_animal (92576, €9.25 bounty) [BB Hero]
+Seat 4: zzj (125393, €3.00 bounty)
+Seat 5: MVRi0 (52929, €5.00 bounty)
+*** HOLE CARDS ***
+chandelier: [Th 9h]
+mimax: [Jc Js]
+l_animal: [Qh Ks]
+*** PRE-FLOP ***
+20:14:50 - chandelier: Posts Ante 500
+20:14:50 - mimax: Posts Ante 500
+20:14:50 - l_animal: Posts Ante 500
+20:14:50 - zzj: Posts Ante 500
+20:14:50 - MVRi0: Posts Ante 500
+20:14:50 - mimax: Posts SB 2500
+20:14:50 - l_animal: Posts BB 5000
+20:14:53 - zzj: Calls 5000
+20:14:53 - MVRi0: Folds
+20:14:54 - chandelier: Calls 5000
+20:14:55 - mimax: Calls 2500
+20:15:15 - l_animal: Raises to 92076 and is all-in
+20:15:17 - zzj: Folds
+20:15:19 - chandelier: Calls 87076
+20:15:20 - mimax: Calls 87076
+*** FLOP *** [Ah Tc 8s]
+20:15:24 - mimax: Bets 32056 and is all-in
+20:15:25 - chandelier: Calls 32056
+*** TURN *** [Ah Tc 8s 9s]
+*** RIVER *** [Ah Tc 8s 9s Kd]
+*** SHOWDOWN ***
+mimax shows [Jc Js] (Pair) [Js Jc Ah Kd Tc]
+chandelier shows [Th 9h] (Two Pair) [Th Tc 9s 9h Ah]
+l_animal shows [Qh Ks] (Pair) [Ks Kd Ah Qh Tc]
+*** SUMMARY ***
+chandelier wins main pot of 283728
+chandelier wins 1st side pot of 64112
+mimax finished 18th
+l_animal finished 19th
+chandelier wins €4.63 for eliminating l_animal (x1), chandelier own bounty increases from €8.25 to €12.87
+chandelier wins €4.50 for eliminating mimax (x1), chandelier own bounty increases from €12.87 to €17.37
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78PB5W6Q0HF75VJFWG16YME
+Date & Time: 2026-11-12 20:14:18 (UTC)
+Table ID: 01M78H356V4JWR8HQQJZ6RCTNP
+Ante: 500
+Blinds: 2500/5000
+Total Pot: 31000
+Rake: 0
+*** PLAYERS ***
+Seat 1: chandelier (381463, €8.25 bounty) [BB]
+Seat 2: mimax (130132, €9.00 bounty)
+Seat 3: l_animal (93076, €9.25 bounty) [Hero]
+Seat 4: zzj (125893, €3.00 bounty)
+Seat 5: MVRi0 (53429, €5.00 bounty) [BTN]
+Seat 6: jasejeff (25161, €6.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Js 4d]
+*** PRE-FLOP ***
+20:14:18 - chandelier: Posts Ante 500
+20:14:18 - mimax: Posts Ante 500
+20:14:18 - l_animal: Posts Ante 500
+20:14:18 - zzj: Posts Ante 500
+20:14:18 - MVRi0: Posts Ante 500
+20:14:18 - jasejeff: Posts Ante 500
+20:14:18 - jasejeff: Posts SB 2500
+20:14:18 - chandelier: Posts BB 5000
+20:14:20 - mimax: Calls 5000
+20:14:32 - l_animal: Folds
+20:14:32 - zzj: Folds
+20:14:32 - MVRi0: Folds
+20:14:32 - jasejeff: Folds
+20:14:35 - chandelier: Checks
+*** FLOP *** [3s 3h 7d]
+20:14:45 - chandelier: Bets 15500
+20:14:46 - mimax: Folds
+*** SUMMARY ***
+chandelier wins main pot of 31000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78PA6VKY8D55QP9509YP0CA
+Date & Time: 2026-11-12 20:13:46 (UTC)
+Table ID: 01M78H356V4JWR8HQQJZ6RCTNP
+Ante: 500
+Blinds: 2500/5000
+Total Pot: 38000
+Rake: 0
+*** PLAYERS ***
+Seat 1: chandelier (381963, €8.25 bounty)
+Seat 2: mimax (107632, €9.00 bounty)
+Seat 3: l_animal (93576, €9.25 bounty) [Hero]
+Seat 4: zzj (126393, €3.00 bounty) [BTN]
+Seat 5: MVRi0 (68929, €5.00 bounty) [SB]
+Seat 6: jasejeff (30661, €6.50 bounty) [BB]
+*** HOLE CARDS ***
+mimax: [Tc 8d]
+l_animal: [Kh 6s]
+MVRi0: [6h 6d]
+*** PRE-FLOP ***
+20:13:46 - chandelier: Posts Ante 500
+20:13:46 - mimax: Posts Ante 500
+20:13:46 - l_animal: Posts Ante 500
+20:13:46 - zzj: Posts Ante 500
+20:13:46 - MVRi0: Posts Ante 500
+20:13:46 - jasejeff: Posts Ante 500
+20:13:46 - MVRi0: Posts SB 2500
+20:13:46 - jasejeff: Posts BB 5000
+20:13:48 - chandelier: Folds
+20:13:50 - mimax: Calls 5000
+20:13:54 - l_animal: Folds
+20:13:54 - zzj: Folds
+20:13:54 - MVRi0: Calls 2500
+20:13:56 - jasejeff: Checks
+*** FLOP *** [8s Qc 4d]
+20:13:59 - MVRi0: Checks
+20:14:00 - jasejeff: Checks
+20:14:01 - mimax: Bets 5000
+20:14:02 - MVRi0: Calls 5000
+20:14:03 - jasejeff: Folds
+*** TURN *** [8s Qc 4d 9h]
+20:14:06 - MVRi0: Checks
+20:14:07 - mimax: Bets 5000
+20:14:08 - MVRi0: Calls 5000
+*** RIVER *** [8s Qc 4d 9h 3d]
+20:14:10 - MVRi0: Checks
+20:14:12 - mimax: Checks
+*** SHOWDOWN ***
+MVRi0 shows [6h 6d] (Pair) [6h 6d Qc 9h 8s]
+mimax shows [Tc 8d] (Pair) [8s 8d Qc Tc 9h]
+*** SUMMARY ***
+mimax wins main pot of 38000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78P9CP08P5NB62JKCFE20KT
+Date & Time: 2026-11-12 20:13:19 (UTC)
+Table ID: 01M78H356V4JWR8HQQJZ6RCTNP
+Ante: 500
+Blinds: 2500/5000
+Total Pot: 24300
+Rake: 0
+*** PLAYERS ***
+Seat 1: chandelier (382463, €8.25 bounty)
+Seat 2: mimax (113132, €9.00 bounty)
+Seat 3: l_animal (94076, €9.25 bounty) [BTN Hero]
+Seat 4: zzj (131893, €3.00 bounty) [SB]
+Seat 5: MVRi0 (56429, €5.00 bounty) [BB]
+Seat 6: jasejeff (31161, €6.50 bounty)
+*** HOLE CARDS ***
+l_animal: [9s 4h]
+*** PRE-FLOP ***
+20:13:19 - chandelier: Posts Ante 500
+20:13:19 - mimax: Posts Ante 500
+20:13:19 - l_animal: Posts Ante 500
+20:13:19 - zzj: Posts Ante 500
+20:13:19 - MVRi0: Posts Ante 500
+20:13:19 - jasejeff: Posts Ante 500
+20:13:19 - zzj: Posts SB 2500
+20:13:19 - MVRi0: Posts BB 5000
+20:13:22 - jasejeff: Folds
+20:13:27 - chandelier: Folds
+20:13:29 - mimax: Calls 5000
+20:13:29 - l_animal: Folds
+20:13:30 - zzj: Calls 2500
+20:13:30 - MVRi0: Checks
+*** FLOP *** [3d Ac 8h]
+20:13:33 - zzj: Checks
+20:13:34 - MVRi0: Checks
+20:13:36 - mimax: Checks
+*** TURN *** [3d Ac 8h Kd]
+20:13:39 - zzj: Checks
+20:13:40 - MVRi0: Bets 6300
+20:13:42 - mimax: Folds
+20:13:43 - zzj: Folds
+*** SUMMARY ***
+MVRi0 wins main pot of 24300
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78P7XMBKT7XQXKHATD6X6EC
+Date & Time: 2026-11-12 20:12:31 (UTC)
+Table ID: 01M78H356V4JWR8HQQJZ6RCTNP
+Ante: 500
+Blinds: 2500/5000
+Total Pot: 104076
+Rake: 0
+*** PLAYERS ***
+Seat 1: chandelier (382963, €8.25 bounty)
+Seat 2: mimax (137324, €9.00 bounty) [BTN]
+Seat 3: l_animal (29192, €9.25 bounty) [SB Hero]
+Seat 4: zzj (137393, €3.00 bounty) [BB]
+Seat 5: MVRi0 (90621, €5.00 bounty)
+Seat 6: jasejeff (31661, €6.50 bounty)
+*** HOLE CARDS ***
+mimax: [9s Kd]
+l_animal: [Th 9h]
+MVRi0: [7s Js]
+*** PRE-FLOP ***
+20:12:31 - chandelier: Posts Ante 500
+20:12:31 - mimax: Posts Ante 500
+20:12:31 - l_animal: Posts Ante 500
+20:12:31 - zzj: Posts Ante 500
+20:12:31 - MVRi0: Posts Ante 500
+20:12:31 - jasejeff: Posts Ante 500
+20:12:31 - l_animal: Posts SB 2500
+20:12:31 - zzj: Posts BB 5000
+20:12:33 - MVRi0: Calls 5000
+20:12:33 - jasejeff: Folds
+20:12:34 - chandelier: Folds
+20:12:36 - mimax: Calls 5000
+20:12:50 - l_animal: Calls 2500
+20:12:51 - zzj: Checks
+*** FLOP *** [9c Tc 5h]
+20:12:58 - l_animal: Bets 23692 and is all-in
+20:12:59 - zzj: Folds
+20:13:00 - MVRi0: Calls 23692
+20:13:02 - mimax: Calls 23692
+*** TURN *** [9c Tc 5h Qd]
+20:13:05 - MVRi0: Bets 5000
+20:13:07 - mimax: Calls 5000
+*** RIVER *** [9c Tc 5h Qd 2c]
+20:13:11 - MVRi0: Checks
+20:13:12 - mimax: Checks
+*** SHOWDOWN ***
+MVRi0 shows [7s Js] (High Card) [Qd Js Tc 9c 7s]
+mimax shows [9s Kd] (Pair) [9s 9c Kd Qd Tc]
+l_animal shows [Th 9h] (Two Pair) [Th Tc 9h 9c Qd]
+*** SUMMARY ***
+l_animal wins main pot of 94076
+mimax wins 1st side pot of 10000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78P6KT7JETQ47H337ZY4544
+Date & Time: 2026-11-12 20:11:48 (UTC)
+Table ID: 01M78H356V4JWR8HQQJZ6RCTNP
+Ante: 400
+Blinds: 2000/4000
+Total Pot: 14400
+Rake: 0
+*** PLAYERS ***
+Seat 1: chandelier (383363, €8.25 bounty) [BTN]
+Seat 2: mimax (131324, €9.00 bounty) [SB]
+Seat 3: l_animal (33592, €9.25 bounty) [BB Hero]
+Seat 4: zzj (137793, €3.00 bounty)
+Seat 5: MVRi0 (91021, €5.00 bounty)
+Seat 6: jasejeff (32061, €6.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Qh 9d]
+*** PRE-FLOP ***
+20:11:48 - chandelier: Posts Ante 400
+20:11:48 - mimax: Posts Ante 400
+20:11:48 - l_animal: Posts Ante 400
+20:11:48 - zzj: Posts Ante 400
+20:11:48 - MVRi0: Posts Ante 400
+20:11:48 - jasejeff: Posts Ante 400
+20:11:48 - mimax: Posts SB 2000
+20:11:48 - l_animal: Posts BB 4000
+20:11:50 - zzj: Folds
+20:11:52 - MVRi0: Folds
+20:11:52 - jasejeff: Folds
+20:11:52 - chandelier: Folds
+20:11:53 - mimax: Calls 2000
+20:12:09 - l_animal: Checks
+*** FLOP *** [4s Kd 7s]
+20:12:12 - MVRi0: Sits in
+20:12:16 - mimax: Checks
+20:12:19 - l_animal: Checks
+*** TURN *** [4s Kd 7s 8c]
+20:12:21 - mimax: Bets 4000
+20:12:28 - l_animal: Folds
+*** SUMMARY ***
+mimax wins main pot of 14400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78P5Q0Z2Y7CB3TYV3TWHH35
+Date & Time: 2026-11-12 20:11:19 (UTC)
+Table ID: 01M78H356V4JWR8HQQJZ6RCTNP
+Ante: 400
+Blinds: 2000/4000
+Total Pot: 14400
+Rake: 0
+*** PLAYERS ***
+Seat 1: chandelier (387763, €8.25 bounty) [SB]
+Seat 2: mimax (125324, €9.00 bounty) [BB]
+Seat 3: l_animal (33992, €9.25 bounty) [Hero]
+Seat 4: zzj (138193, €3.00 bounty)
+Seat 5: MVRi0 (91421, €5.00 bounty)
+Seat 6: jasejeff (32461, €6.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [8d 9h]
+*** PRE-FLOP ***
+20:11:19 - chandelier: Posts Ante 400
+20:11:19 - mimax: Posts Ante 400
+20:11:19 - l_animal: Posts Ante 400
+20:11:19 - zzj: Posts Ante 400
+20:11:19 - MVRi0: Posts Ante 400
+20:11:19 - jasejeff: Posts Ante 400
+20:11:19 - chandelier: Posts SB 2000
+20:11:19 - mimax: Posts BB 4000
+20:11:24 - l_animal: Folds
+20:11:24 - zzj: Folds
+20:11:25 - MVRi0: Folds
+20:11:25 - jasejeff: Folds
+20:11:37 - chandelier: Calls 2000
+20:11:38 - mimax: Checks
+*** FLOP *** [Qs 4h Kc]
+20:11:42 - chandelier: Checks
+20:11:43 - mimax: Bets 4000
+20:11:45 - chandelier: Folds
+*** SUMMARY ***
+mimax wins main pot of 14400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78P4D022RE480EKYMFVTKDS
+Date & Time: 2026-11-12 20:10:36 (UTC)
+Table ID: 01M78H356V4JWR8HQQJZ6RCTNP
+Ante: 400
+Blinds: 2000/4000
+Total Pot: 74400
+Rake: 0
+*** PLAYERS ***
+Seat 1: chandelier (367363, €8.25 bounty) [BB]
+Seat 2: mimax (142124, €9.00 bounty)
+Seat 3: l_animal (34392, €9.25 bounty) [Hero]
+Seat 4: zzj (138593, €3.00 bounty)
+Seat 5: MVRi0 (91821, €5.00 bounty) [BTN]
+Seat 6: jasejeff (34861, €6.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [2c As]
+*** PRE-FLOP ***
+20:10:36 - chandelier: Posts Ante 400
+20:10:36 - mimax: Posts Ante 400
+20:10:36 - l_animal: Posts Ante 400
+20:10:36 - zzj: Posts Ante 400
+20:10:36 - MVRi0: Posts Ante 400
+20:10:36 - jasejeff: Posts Ante 400
+20:10:36 - jasejeff: Posts SB 2000
+20:10:36 - chandelier: Posts BB 4000
+20:10:39 - mimax: Calls 4000
+20:10:42 - l_animal: Folds
+20:10:42 - zzj: Folds
+20:10:43 - MVRi0: Folds
+20:10:43 - jasejeff: Folds
+20:10:45 - chandelier: Checks
+*** FLOP *** [Jd 5h 6s]
+20:10:50 - chandelier: Checks
+20:10:51 - mimax: Checks
+*** TURN *** [Jd 5h 6s 7c]
+20:10:59 - chandelier: Bets 12400
+20:11:04 - mimax: Calls 12400
+*** RIVER *** [Jd 5h 6s 7c 2s]
+20:11:11 - chandelier: Bets 37200
+20:11:16 - mimax: Folds
+*** SUMMARY ***
+chandelier wins main pot of 74400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78P3BSWQJZCWSJGZ7XFH0SY
+Date & Time: 2026-11-12 20:10:02 (UTC)
+Table ID: 01M78H356V4JWR8HQQJZ6RCTNP
+Ante: 400
+Blinds: 2000/4000
+Total Pot: 28400
+Rake: 0
+*** PLAYERS ***
+Seat 1: chandelier (367763, €8.25 bounty)
+Seat 2: mimax (126124, €9.00 bounty)
+Seat 3: l_animal (34792, €9.25 bounty) [Hero]
+Seat 4: zzj (146993, €3.00 bounty) [BTN]
+Seat 5: MVRi0 (94221, €5.00 bounty) [SB]
+Seat 6: jasejeff (39261, €6.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [3s As]
+*** PRE-FLOP ***
+20:10:02 - chandelier: Posts Ante 400
+20:10:02 - mimax: Posts Ante 400
+20:10:02 - l_animal: Posts Ante 400
+20:10:02 - zzj: Posts Ante 400
+20:10:02 - MVRi0: Posts Ante 400
+20:10:02 - jasejeff: Posts Ante 400
+20:10:02 - MVRi0: Posts SB 2000
+20:10:02 - jasejeff: Posts BB 4000
+20:10:05 - chandelier: Folds
+20:10:06 - mimax: Calls 4000
+20:10:11 - l_animal: Folds
+20:10:13 - zzj: Calls 4000
+20:10:14 - MVRi0: Folds
+20:10:16 - jasejeff: Checks
+*** FLOP *** [8h 6h Jh]
+20:10:20 - jasejeff: Checks
+20:10:22 - mimax: Checks
+20:10:23 - zzj: Checks
+*** TURN *** [8h 6h Jh 8s]
+20:10:26 - jasejeff: Checks
+20:10:27 - mimax: Bets 4000
+20:10:28 - zzj: Calls 4000
+20:10:29 - jasejeff: Folds
+*** RIVER *** [8h 6h Jh 8s Tc]
+20:10:31 - mimax: Bets 4000
+20:10:33 - zzj: Folds
+*** SUMMARY ***
+mimax wins main pot of 28400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78P2B4RJKW10YTNW9WJ882G
+Date & Time: 2026-11-12 20:09:28 (UTC)
+Table ID: 01M78H356V4JWR8HQQJZ6RCTNP
+Ante: 400
+Blinds: 2000/4000
+Total Pot: 14400
+Rake: 0
+*** PLAYERS ***
+Seat 1: chandelier (368163, €8.25 bounty)
+Seat 2: mimax (130524, €9.00 bounty)
+Seat 3: l_animal (35192, €9.25 bounty) [BTN Hero]
+Seat 4: zzj (136993, €3.00 bounty) [SB]
+Seat 5: MVRi0 (98621, €5.00 bounty) [BB]
+Seat 6: jasejeff (39661, €6.50 bounty)
+*** HOLE CARDS ***
+mimax: [Kh Jd]
+l_animal: [Jh 2c]
+zzj: [5d 9h]
+MVRi0: [9s 4c]
+*** PRE-FLOP ***
+20:09:28 - chandelier: Posts Ante 400
+20:09:28 - mimax: Posts Ante 400
+20:09:28 - l_animal: Posts Ante 400
+20:09:28 - zzj: Posts Ante 400
+20:09:28 - MVRi0: Posts Ante 400
+20:09:28 - jasejeff: Posts Ante 400
+20:09:28 - zzj: Posts SB 2000
+20:09:28 - MVRi0: Posts BB 4000
+20:09:30 - jasejeff: Folds
+20:09:31 - chandelier: Folds
+20:09:33 - mimax: Calls 4000
+20:09:35 - l_animal: Folds
+20:09:37 - zzj: Calls 2000
+20:09:38 - MVRi0: Checks
+*** FLOP *** [2h 8c 6c]
+20:09:41 - zzj: Checks
+20:09:43 - MVRi0: Checks
+20:09:45 - mimax: Checks
+*** TURN *** [2h 8c 6c Qs]
+20:09:47 - zzj: Checks
+20:09:49 - MVRi0: Checks
+20:09:50 - mimax: Checks
+*** RIVER *** [2h 8c 6c Qs 5s]
+20:09:52 - zzj: Checks
+20:09:54 - MVRi0: Checks
+20:09:56 - mimax: Checks
+*** SHOWDOWN ***
+zzj shows [5d 9h] (Pair) [5s 5d Qs 9h 8c]
+MVRi0 shows [9s 4c] (High Card) [Qs 9s 8c 6c 5s]
+mimax shows [Kh Jd] (High Card) [Kh Qs Jd 8c 6c]
+*** SUMMARY ***
+zzj wins main pot of 14400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78P0JGXTK0SCT8QNEYRT0P2
+Date & Time: 2026-11-12 20:08:31 (UTC)
+Table ID: 01M78H356V4JWR8HQQJZ6RCTNP
+Ante: 400
+Blinds: 2000/4000
+Total Pot: 84800
+Rake: 0
+*** PLAYERS ***
+Seat 1: chandelier (338163, €8.25 bounty)
+Seat 2: mimax (142924, €9.00 bounty) [BTN]
+Seat 3: l_animal (47592, €9.25 bounty) [SB Hero]
+Seat 4: zzj (141393, €3.00 bounty) [BB]
+Seat 5: MVRi0 (99021, €5.00 bounty)
+Seat 6: jasejeff (40061, €6.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7h Ac]
+*** PRE-FLOP ***
+20:08:31 - chandelier: Posts Ante 400
+20:08:31 - mimax: Posts Ante 400
+20:08:31 - l_animal: Posts Ante 400
+20:08:31 - zzj: Posts Ante 400
+20:08:31 - MVRi0: Posts Ante 400
+20:08:31 - jasejeff: Posts Ante 400
+20:08:31 - l_animal: Posts SB 2000
+20:08:31 - zzj: Posts BB 4000
+20:08:33 - MVRi0: Folds
+20:08:33 - jasejeff: Folds
+20:08:38 - chandelier: Calls 4000
+20:08:40 - mimax: Calls 4000
+20:09:00 - l_animal: Raises to 12000
+20:09:01 - zzj: Folds
+20:09:05 - chandelier: Calls 8000
+20:09:07 - mimax: Calls 8000
+*** FLOP *** [5h Qh 3d]
+20:09:11 - l_animal: Checks
+20:09:12 - chandelier: Checks
+20:09:14 - mimax: Checks
+*** TURN *** [5h Qh 3d 4d]
+20:09:20 - l_animal: Checks
+20:09:22 - chandelier: Bets 42400
+20:09:24 - mimax: Folds
+20:09:25 - l_animal: Folds
+*** SUMMARY ***
+chandelier wins main pot of 84800
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78NZFGQDP3K4RFW3FNNFS8Z
+Date & Time: 2026-11-12 20:07:55 (UTC)
+Table ID: 01M78H356V4JWR8HQQJZ6RCTNP
+Ante: 400
+Blinds: 2000/4000
+Total Pot: 47592
+Rake: 0
+*** PLAYERS ***
+Seat 1: chandelier (338563, €8.25 bounty) [BTN]
+Seat 2: mimax (165920, €9.00 bounty) [SB]
+Seat 3: l_animal (22996, €9.25 bounty) [BB Hero]
+Seat 4: zzj (141793, €3.00 bounty)
+Seat 5: MVRi0 (99421, €5.00 bounty)
+Seat 6: jasejeff (40461, €6.50 bounty)
+*** HOLE CARDS ***
+mimax: [7d 5s]
+l_animal: [5c As]
+*** PRE-FLOP ***
+20:07:55 - chandelier: Posts Ante 400
+20:07:55 - mimax: Posts Ante 400
+20:07:55 - l_animal: Posts Ante 400
+20:07:55 - zzj: Posts Ante 400
+20:07:55 - MVRi0: Posts Ante 400
+20:07:55 - jasejeff: Posts Ante 400
+20:07:55 - mimax: Posts SB 2000
+20:07:55 - l_animal: Posts BB 4000
+20:07:57 - zzj: Folds
+20:07:59 - MVRi0: Folds
+20:07:59 - jasejeff: Folds
+20:08:02 - chandelier: Folds
+20:08:04 - mimax: Calls 2000
+20:08:16 - l_animal: Raises to 22596 and is all-in
+20:08:19 - mimax: Calls 18596
+*** FLOP *** [2h 9h 8d]
+*** TURN *** [2h 9h 8d Js]
+*** RIVER *** [2h 9h 8d Js 8h]
+*** SHOWDOWN ***
+mimax shows [7d 5s] (Pair) [8h 8d Js 9h 7d]
+l_animal shows [5c As] (Pair) [8h 8d As Js 9h]
+*** SUMMARY ***
+l_animal wins main pot of 47592
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78NY8E3B5R6GJA17XB2REFF
+Date & Time: 2026-11-12 20:07:15 (UTC)
+Table ID: 01M78H356V4JWR8HQQJZ6RCTNP
+Ante: 400
+Blinds: 2000/4000
+Total Pot: 22400
+Rake: 0
+*** PLAYERS ***
+Seat 1: chandelier (324563, €8.25 bounty) [SB]
+Seat 2: mimax (170320, €9.00 bounty) [BB]
+Seat 3: l_animal (23396, €9.25 bounty) [Hero]
+Seat 4: zzj (146193, €3.00 bounty)
+Seat 5: MVRi0 (99821, €5.00 bounty)
+Seat 6: jasejeff (44861, €6.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Qs Kh]
+*** PRE-FLOP ***
+20:07:15 - chandelier: Posts Ante 400
+20:07:15 - mimax: Posts Ante 400
+20:07:15 - l_animal: Posts Ante 400
+20:07:15 - zzj: Posts Ante 400
+20:07:15 - MVRi0: Posts Ante 400
+20:07:15 - jasejeff: Posts Ante 400
+20:07:15 - chandelier: Posts SB 2000
+20:07:15 - mimax: Posts BB 4000
+20:07:32 - l_animal: Folds
+20:07:33 - zzj: Calls 4000
+20:07:35 - MVRi0: Folds
+20:07:37 - jasejeff: Calls 4000
+20:07:40 - chandelier: Calls 2000
+20:07:41 - mimax: Checks
+*** FLOP *** [8d 5d 5h]
+20:07:45 - chandelier: Bets 4000
+20:07:46 - mimax: Folds
+20:07:48 - zzj: Folds
+20:07:51 - jasejeff: Folds
+*** SUMMARY ***
+chandelier wins main pot of 22400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78NXJJTK0PBY9T2A2G1WGX6
+Date & Time: 2026-11-12 20:06:52 (UTC)
+Table ID: 01M78H356V4JWR8HQQJZ6RCTNP
+Ante: 350
+Blinds: 1750/3500
+Total Pot: 25200
+Rake: 0
+*** PLAYERS ***
+Seat 1: chandelier (315813, €8.25 bounty) [BB]
+Seat 2: mimax (174170, €9.00 bounty)
+Seat 3: l_animal (23746, €9.25 bounty) [Hero]
+Seat 4: zzj (146543, €3.00 bounty)
+Seat 5: MVRi0 (100171, €5.00 bounty) [BTN]
+Seat 6: jasejeff (48711, €6.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [5s 9d]
+*** PRE-FLOP ***
+20:06:52 - chandelier: Posts Ante 350
+20:06:52 - mimax: Posts Ante 350
+20:06:52 - l_animal: Posts Ante 350
+20:06:52 - zzj: Posts Ante 350
+20:06:52 - MVRi0: Posts Ante 350
+20:06:52 - jasejeff: Posts Ante 350
+20:06:52 - jasejeff: Posts SB 1750
+20:06:52 - chandelier: Posts BB 3500
+20:06:56 - mimax: Calls 3500
+20:06:56 - l_animal: Folds
+20:06:56 - zzj: Folds
+20:06:58 - MVRi0: Folds
+20:07:00 - jasejeff: Calls 1750
+20:07:02 - chandelier: Checks
+*** FLOP *** [As 2c 4d]
+20:07:05 - jasejeff: Checks
+20:07:09 - chandelier: Bets 12600
+20:07:11 - mimax: Folds
+20:07:11 - jasejeff: Folds
+*** SUMMARY ***
+chandelier wins main pot of 25200
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78NWCPEQVYCND2SMHRS293C
+Date & Time: 2026-11-12 20:06:13 (UTC)
+Table ID: 01M78H356V4JWR8HQQJZ6RCTNP
+Ante: 350
+Blinds: 1750/3500
+Total Pot: 38850
+Rake: 0
+*** PLAYERS ***
+Seat 1: chandelier (316163, €8.25 bounty)
+Seat 2: mimax (188520, €9.00 bounty)
+Seat 3: l_animal (24096, €9.25 bounty) [Hero]
+Seat 4: zzj (125543, €3.00 bounty) [BTN]
+Seat 5: MVRi0 (102271, €5.00 bounty) [SB]
+Seat 6: jasejeff (52561, €6.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [6c 3h]
+*** PRE-FLOP ***
+20:06:13 - chandelier: Posts Ante 350
+20:06:13 - mimax: Posts Ante 350
+20:06:13 - l_animal: Posts Ante 350
+20:06:13 - zzj: Posts Ante 350
+20:06:13 - MVRi0: Posts Ante 350
+20:06:13 - jasejeff: Posts Ante 350
+20:06:13 - MVRi0: Posts SB 1750
+20:06:13 - jasejeff: Posts BB 3500
+20:06:15 - chandelier: Folds
+20:06:18 - mimax: Calls 3500
+20:06:20 - l_animal: Folds
+20:06:21 - zzj: Calls 3500
+20:06:23 - MVRi0: Folds
+20:06:24 - jasejeff: Checks
+*** FLOP *** [9c 2d 3s]
+20:06:28 - jasejeff: Checks
+20:06:29 - mimax: Bets 3500
+20:06:30 - zzj: Calls 3500
+20:06:38 - jasejeff: Folds
+*** TURN *** [9c 2d 3s Tc]
+20:06:41 - mimax: Bets 3500
+20:06:41 - zzj: Calls 3500
+*** RIVER *** [9c 2d 3s Tc Qh]
+20:06:46 - mimax: Bets 3500
+20:06:47 - zzj: Raises to 7000
+20:06:49 - mimax: Folds
+*** SUMMARY ***
+zzj wins main pot of 38850
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78NRXRP72GCFV6DRR9KWRZ1
+Date & Time: 2026-11-12 20:04:20 (UTC)
+Table ID: 01M78FP93JT6S0X993R4NTDB1D
+Ante: 350
+Blinds: 1750/3500
+Total Pot: 36700
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomtom71500 (16075, €2.00 bounty) [SB]
+Seat 2: l_animal (27946, €9.25 bounty) [BB Hero]
+Seat 3: Bibo (266942, €5.75 bounty)
+Seat 5: gobeletprun (77146, €5.00 bounty)
+Seat 6: ValueBête (257432, €8.00 bounty) [BTN]
+*** HOLE CARDS ***
+tomtom71500: [Qc Js]
+l_animal: [8h 9s]
+Bibo: [9c 3c]
+*** PRE-FLOP ***
+20:04:20 - tomtom71500: Posts Ante 350
+20:04:20 - l_animal: Posts Ante 350
+20:04:20 - Bibo: Posts Ante 350
+20:04:20 - gobeletprun: Posts Ante 350
+20:04:20 - ValueBête: Posts Ante 350
+20:04:20 - tomtom71500: Posts SB 1750
+20:04:20 - l_animal: Posts BB 3500
+20:04:21 - Bibo: Calls 3500
+20:04:21 - gobeletprun: Folds
+20:04:22 - ValueBête: Folds
+20:04:26 - tomtom71500: Calls 1750
+20:04:28 - l_animal: Checks
+*** FLOP *** [Qs 3s 3h]
+20:04:33 - tomtom71500: Bets 12225 and is all-in
+20:04:50 - l_animal: Folds
+20:04:55 - Bibo: Calls 12225
+*** TURN *** [Qs 3s 3h 2h]
+*** RIVER *** [Qs 3s 3h 2h 5h]
+*** SHOWDOWN ***
+tomtom71500 shows [Qc Js] (Two Pair) [Qs Qc 3s 3h Js]
+Bibo shows [9c 3c] (Three of a Kind) [3s 3h 3c Qs 9c]
+*** SUMMARY ***
+Bibo wins main pot of 36700
+tomtom71500 finished 25th
+Bibo wins €1.00 for eliminating tomtom71500 (x1), Bibo own bounty increases from €5.75 to €6.75
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78NQF0CZTZEK7YP3FK7Z0CT
+Date & Time: 2026-11-12 20:03:32 (UTC)
+Table ID: 01M78FP93JT6S0X993R4NTDB1D
+Ante: 350
+Blinds: 1750/3500
+Total Pot: 23100
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomtom71500 (19925, €2.00 bounty) [BB]
+Seat 2: l_animal (28296, €9.25 bounty) [Hero]
+Seat 3: Bibo (256792, €5.75 bounty)
+Seat 5: gobeletprun (80996, €5.00 bounty) [BTN]
+Seat 6: ValueBête (259532, €8.00 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [3s 5c]
+*** PRE-FLOP ***
+20:03:32 - tomtom71500: Posts Ante 350
+20:03:32 - l_animal: Posts Ante 350
+20:03:32 - Bibo: Posts Ante 350
+20:03:32 - gobeletprun: Posts Ante 350
+20:03:32 - ValueBête: Posts Ante 350
+20:03:32 - ValueBête: Posts SB 1750
+20:03:32 - tomtom71500: Posts BB 3500
+20:03:35 - l_animal: Folds
+20:03:55 - Bibo: Calls 3500
+20:03:57 - gobeletprun: Calls 3500
+20:03:57 - ValueBête: Folds
+20:04:04 - tomtom71500: Checks
+*** FLOP *** [Tc Jc Ac]
+20:04:11 - tomtom71500: Checks
+20:04:14 - Bibo: Bets 9100
+20:04:15 - gobeletprun: Folds
+20:04:16 - tomtom71500: Folds
+*** SUMMARY ***
+Bibo wins main pot of 23100
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78NPP8MB8P682XBSB7MRJHE
+Date & Time: 2026-11-12 20:03:07 (UTC)
+Table ID: 01M78FP93JT6S0X993R4NTDB1D
+Ante: 350
+Blinds: 1750/3500
+Total Pot: 17430
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomtom71500 (20275, €2.00 bounty)
+Seat 2: l_animal (28646, €9.25 bounty) [Hero]
+Seat 3: Bibo (260642, €5.75 bounty) [BTN]
+Seat 5: gobeletprun (83096, €5.00 bounty) [SB]
+Seat 6: ValueBête (252882, €8.00 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [5c 8d]
+*** PRE-FLOP ***
+20:03:07 - tomtom71500: Posts Ante 350
+20:03:07 - l_animal: Posts Ante 350
+20:03:07 - Bibo: Posts Ante 350
+20:03:07 - gobeletprun: Posts Ante 350
+20:03:07 - ValueBête: Posts Ante 350
+20:03:07 - gobeletprun: Posts SB 1750
+20:03:07 - ValueBête: Posts BB 3500
+20:03:10 - tomtom71500: Folds
+20:03:10 - l_animal: Folds
+20:03:12 - Bibo: Calls 3500
+20:03:13 - gobeletprun: Folds
+20:03:17 - ValueBête: Checks
+*** FLOP *** [9s 3d Kc]
+20:03:22 - ValueBête: Checks
+20:03:23 - Bibo: Checks
+*** TURN *** [9s 3d Kc 3s]
+20:03:26 - ValueBête: Bets 6930
+20:03:29 - Bibo: Folds
+*** SUMMARY ***
+ValueBête wins main pot of 17430
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78NNAN6F73GM3Z2R5VMKCXF
+Date & Time: 2026-11-12 20:02:22 (UTC)
+Table ID: 01M78FP93JT6S0X993R4NTDB1D
+Ante: 350
+Blinds: 1750/3500
+Total Pot: 84000
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomtom71500 (20625, €2.00 bounty)
+Seat 2: l_animal (28996, €9.25 bounty) [BTN Hero]
+Seat 3: Bibo (298617, €5.75 bounty) [SB]
+Seat 5: gobeletprun (90446, €5.00 bounty) [BB]
+Seat 6: ValueBête (206857, €8.00 bounty)
+*** HOLE CARDS ***
+l_animal: [2s 5h]
+Bibo: [Tc Qc]
+ValueBête: [8h Th]
+*** PRE-FLOP ***
+20:02:22 - tomtom71500: Posts Ante 350
+20:02:22 - l_animal: Posts Ante 350
+20:02:22 - Bibo: Posts Ante 350
+20:02:22 - gobeletprun: Posts Ante 350
+20:02:22 - ValueBête: Posts Ante 350
+20:02:22 - Bibo: Posts SB 1750
+20:02:22 - gobeletprun: Posts BB 3500
+20:02:26 - ValueBête: Raises to 7000
+20:02:36 - tomtom71500: Folds
+20:02:36 - l_animal: Folds
+20:02:36 - Bibo: Calls 5250
+20:02:38 - gobeletprun: Calls 3500
+*** FLOP *** [7h Ts 9c]
+20:02:42 - Bibo: Bets 3500
+20:02:45 - gobeletprun: Folds
+20:02:46 - ValueBête: Calls 3500
+*** TURN *** [7h Ts 9c 3c]
+20:02:52 - Bibo: Bets 3500
+20:02:54 - ValueBête: Calls 3500
+*** RIVER *** [7h Ts 9c 3c Jh]
+20:02:56 - Bibo: Bets 3500
+20:02:59 - ValueBête: Raises to 23625
+20:03:01 - Bibo: Calls 20125
+*** SHOWDOWN ***
+Bibo shows [Tc Qc] (Pair) [Ts Tc Qc Jh 9c]
+ValueBête shows [8h Th] (Straight) [Jh Th 9c 8h 7h]
+*** SUMMARY ***
+ValueBête wins main pot of 84000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78NMY4HQ6148FDPN1PESJJJ
+Date & Time: 2026-11-12 20:02:09 (UTC)
+Table ID: 01M78FP93JT6S0X993R4NTDB1D
+Ante: 350
+Blinds: 1750/3500
+Total Pot: 14000
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomtom71500 (20975, €2.00 bounty) [BTN]
+Seat 2: l_animal (31096, €9.25 bounty) [SB Hero]
+Seat 3: Bibo (302467, €5.75 bounty) [BB]
+Seat 5: gobeletprun (83796, €5.00 bounty)
+Seat 6: ValueBête (207207, €8.00 bounty)
+*** HOLE CARDS ***
+l_animal: [8h 4h]
+*** PRE-FLOP ***
+20:02:09 - tomtom71500: Posts Ante 350
+20:02:09 - l_animal: Posts Ante 350
+20:02:09 - Bibo: Posts Ante 350
+20:02:09 - gobeletprun: Posts Ante 350
+20:02:09 - ValueBête: Posts Ante 350
+20:02:09 - l_animal: Posts SB 1750
+20:02:09 - Bibo: Posts BB 3500
+20:02:11 - gobeletprun: Raises to 7000
+20:02:13 - ValueBête: Folds
+20:02:13 - tomtom71500: Folds
+20:02:16 - l_animal: Folds
+20:02:19 - Bibo: Folds
+*** SUMMARY ***
+gobeletprun wins main pot of 14000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78NKR1NGTVVX1HKWNM4HTBC
+Date & Time: 2026-11-12 20:01:30 (UTC)
+Table ID: 01M78FP93JT6S0X993R4NTDB1D
+Ante: 300
+Blinds: 1500/3000
+Total Pot: 31096
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomtom71500 (27275, €2.00 bounty) [SB]
+Seat 2: l_animal (12098, €9.25 bounty) [BB Hero]
+Seat 3: Bibo (302767, €5.75 bounty)
+Seat 5: gobeletprun (95894, €5.00 bounty)
+Seat 6: ValueBête (207507, €8.00 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Ad Ac]
+gobeletprun: [Kc 6s]
+*** PRE-FLOP ***
+20:01:30 - tomtom71500: Posts Ante 300
+20:01:30 - l_animal: Posts Ante 300
+20:01:30 - Bibo: Posts Ante 300
+20:01:30 - gobeletprun: Posts Ante 300
+20:01:30 - ValueBête: Posts Ante 300
+20:01:30 - tomtom71500: Posts SB 1500
+20:01:30 - l_animal: Posts BB 3000
+20:01:36 - Bibo: Folds
+20:01:37 - gobeletprun: Raises to 6000
+20:01:37 - ValueBête: Folds
+20:01:45 - tomtom71500: Calls 4500
+20:01:47 - l_animal: Raises to 9000
+20:01:49 - gobeletprun: Raises to 95594 and is all-in
+20:01:57 - tomtom71500: Folds
+20:01:57 - l_animal: Calls 2798 and is all-in
+*** FLOP *** [Ts 9h Ks]
+*** TURN *** [Ts 9h Ks Qs]
+*** RIVER *** [Ts 9h Ks Qs 9c]
+*** SHOWDOWN ***
+l_animal shows [Ad Ac] (Two Pair) [Ad Ac 9h 9c Ks]
+gobeletprun shows [Kc 6s] (Two Pair) [Ks Kc 9h 9c Qs]
+*** SUMMARY ***
+l_animal wins main pot of 31096
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78NJT7RGJX66YSW25KW9V89
+Date & Time: 2026-11-12 20:01:00 (UTC)
+Table ID: 01M78FP93JT6S0X993R4NTDB1D
+Ante: 300
+Blinds: 1500/3000
+Total Pot: 302767
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomtom71500 (30575, €2.00 bounty) [BB]
+Seat 2: l_animal (12398, €9.25 bounty) [Hero]
+Seat 3: Bibo (297067, €5.75 bounty)
+Seat 5: gobeletprun (96194, €5.00 bounty) [BTN]
+Seat 6: ValueBête (209307, €8.00 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [2s 6s]
+*** PRE-FLOP ***
+20:01:00 - tomtom71500: Posts Ante 300
+20:01:00 - l_animal: Posts Ante 300
+20:01:00 - Bibo: Posts Ante 300
+20:01:00 - gobeletprun: Posts Ante 300
+20:01:00 - ValueBête: Posts Ante 300
+20:01:00 - ValueBête: Posts SB 1500
+20:01:00 - tomtom71500: Posts BB 3000
+20:01:06 - l_animal: Folds
+20:01:10 - Bibo: Raises to 296767 and is all-in
+20:01:10 - gobeletprun: Folds
+20:01:12 - ValueBête: Folds
+20:01:27 - tomtom71500: Folds
+*** SUMMARY ***
+Bibo wins main pot of 302767
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78N6P0611SATWM3XPENV2PJ
+Date & Time: 2026-11-12 19:54:22 (UTC)
+Table ID: 01M78FP93JT6S0X993R4NTDB1D
+Ante: 300
+Blinds: 1500/3000
+Total Pot: 297067
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomtom71500 (30875, €2.00 bounty)
+Seat 2: l_animal (144165, €9.25 bounty) [Hero]
+Seat 3: Bibo (131767, €4.75 bounty) [BTN]
+Seat 4: phl22 (29633, €2.00 bounty) [SB]
+Seat 5: gobeletprun (99494, €5.00 bounty) [BB]
+Seat 6: ValueBête (209607, €8.00 bounty)
+*** HOLE CARDS ***
+l_animal: [Jh Ac]
+Bibo: [Ah As]
+phl22: [Jc Ad]
+*** PRE-FLOP ***
+19:54:22 - tomtom71500: Posts Ante 300
+19:54:22 - l_animal: Posts Ante 300
+19:54:22 - Bibo: Posts Ante 300
+19:54:22 - phl22: Posts Ante 300
+19:54:22 - gobeletprun: Posts Ante 300
+19:54:22 - ValueBête: Posts Ante 300
+19:54:22 - phl22: Posts SB 1500
+19:54:22 - gobeletprun: Posts BB 3000
+19:54:24 - ValueBête: Folds
+19:54:27 - tomtom71500: Folds
+19:54:40 - l_animal: Raises to 6000
+19:54:42 - Bibo: Raises to 15000
+19:54:44 - phl22: Raises to 29333 and is all-in
+19:54:47 - gobeletprun: Folds
+19:55:03 - l_animal: Raises to 143865 and is all-in
+19:55:04 - Bibo: Calls 116467 and is all-in
+*** FLOP *** [8d 2h 9h]
+*** TURN *** [8d 2h 9h 2c]
+*** RIVER *** [8d 2h 9h 2c 8c]
+*** SHOWDOWN ***
+l_animal shows [Jh Ac] (Two Pair) [8d 8c 2h 2c Ac]
+Bibo shows [Ah As] (Two Pair) [As Ah 8d 8c 9h]
+phl22 shows [Jc Ad] (Two Pair) [8d 8c 2h 2c Ad]
+*** SUMMARY ***
+Bibo wins main pot of 92799
+Bibo wins 1st side pot of 204268
+phl22 finished 28th
+Bibo wins €1.00 for eliminating phl22 (x1), Bibo own bounty increases from €4.75 to €5.75
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78N3RVE9P7P95GBNK42NGFK
+Date & Time: 2026-11-12 19:52:47 (UTC)
+Table ID: 01M78FP93JT6S0X993R4NTDB1D
+Ante: 300
+Blinds: 1500/3000
+Total Pot: 58800
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomtom71500 (37175, €2.00 bounty)
+Seat 2: l_animal (159465, €9.25 bounty) [BTN Hero]
+Seat 3: Bibo (147067, €4.75 bounty) [SB]
+Seat 4: phl22 (35933, €2.00 bounty) [BB]
+Seat 5: gobeletprun (99794, €5.00 bounty)
+Seat 6: ValueBête (166107, €8.00 bounty)
+*** HOLE CARDS ***
+l_animal: [Qh 9c]
+Bibo: [Qd 9h]
+ValueBête: [Jc Qs]
+*** PRE-FLOP ***
+19:52:47 - tomtom71500: Posts Ante 300
+19:52:47 - l_animal: Posts Ante 300
+19:52:47 - Bibo: Posts Ante 300
+19:52:47 - phl22: Posts Ante 300
+19:52:47 - gobeletprun: Posts Ante 300
+19:52:47 - ValueBête: Posts Ante 300
+19:52:47 - Bibo: Posts SB 1500
+19:52:47 - phl22: Posts BB 3000
+19:52:48 - gobeletprun: Folds
+19:52:50 - ValueBête: Raises to 6000
+19:52:53 - tomtom71500: Calls 6000
+19:53:04 - l_animal: Calls 6000
+19:53:05 - Bibo: Calls 4500
+19:53:07 - phl22: Calls 3000
+*** FLOP *** [7h Kc Th]
+19:53:10 - Bibo: Bets 3000
+19:53:12 - phl22: Folds
+19:53:13 - ValueBête: Calls 3000
+19:53:39 - tomtom71500: Folds
+19:53:41 - l_animal: Calls 3000
+*** TURN *** [7h Kc Th 5c]
+19:53:43 - Bibo: Bets 3000
+19:53:46 - ValueBête: Calls 3000
+19:53:50 - l_animal: Calls 3000
+*** RIVER *** [7h Kc Th 5c Qc]
+19:53:53 - Bibo: Bets 3000
+19:53:59 - ValueBête: Calls 3000
+19:54:16 - l_animal: Calls 3000
+*** SHOWDOWN ***
+Bibo shows [Qd 9h] (Pair) [Qd Qc Kc Th 9h]
+ValueBête shows [Jc Qs] (Pair) [Qs Qc Kc Jc Th]
+l_animal shows [Qh 9c] (Pair) [Qh Qc Kc Th 9c]
+*** SUMMARY ***
+ValueBête wins main pot of 58800
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78N1PX1PWFRG78JKXZVGX48
+Date & Time: 2026-11-12 19:51:39 (UTC)
+Table ID: 01M78FP93JT6S0X993R4NTDB1D
+Ante: 300
+Blinds: 1500/3000
+Total Pot: 79865
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomtom71500 (37475, €2.00 bounty) [BTN]
+Seat 2: l_animal (127785, €9.25 bounty) [SB Hero]
+Seat 3: Bibo (150367, €4.75 bounty) [BB]
+Seat 4: phl22 (36233, €2.00 bounty)
+Seat 5: gobeletprun (100094, €5.00 bounty)
+Seat 6: ValueBête (193587, €8.00 bounty)
+*** HOLE CARDS ***
+l_animal: [Td Qd]
+*** PRE-FLOP ***
+19:51:39 - tomtom71500: Posts Ante 300
+19:51:39 - l_animal: Posts Ante 300
+19:51:39 - Bibo: Posts Ante 300
+19:51:39 - phl22: Posts Ante 300
+19:51:39 - gobeletprun: Posts Ante 300
+19:51:39 - ValueBête: Posts Ante 300
+19:51:39 - l_animal: Posts SB 1500
+19:51:39 - Bibo: Posts BB 3000
+19:51:45 - phl22: Folds
+19:51:45 - gobeletprun: Folds
+19:51:51 - ValueBête: Raises to 6000
+19:51:51 - tomtom71500: Folds
+19:51:58 - l_animal: Raises to 15000
+19:51:58 - Bibo: Folds
+19:52:09 - ValueBête: Calls 9000
+*** FLOP *** [Jh 8c Qc]
+19:52:17 - l_animal: Bets 12180
+19:52:24 - ValueBête: Calls 12180
+*** TURN *** [Jh 8c Qc Js]
+19:52:33 - l_animal: Bets 20705
+19:52:43 - ValueBête: Folds
+*** SUMMARY ***
+l_animal wins main pot of 79865
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78MYWMVZHRGJF5ZCDMEHD5P
+Date & Time: 2026-11-12 19:50:07 (UTC)
+Table ID: 01M78FP93JT6S0X993R4NTDB1D
+Ante: 250
+Blinds: 1250/2500
+Total Pot: 150367
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomtom71500 (38975, €2.00 bounty) [SB]
+Seat 2: l_animal (137497, €9.25 bounty) [BB Hero]
+Seat 3: Bibo (138405, €4.75 bounty)
+Seat 4: phl22 (36483, €2.00 bounty)
+Seat 5: gobeletprun (100344, €5.00 bounty)
+Seat 6: ValueBête (193837, €8.00 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [5h 5s]
+*** PRE-FLOP ***
+19:50:07 - tomtom71500: Posts Ante 250
+19:50:07 - l_animal: Posts Ante 250
+19:50:07 - Bibo: Posts Ante 250
+19:50:07 - phl22: Posts Ante 250
+19:50:07 - gobeletprun: Posts Ante 250
+19:50:07 - ValueBête: Posts Ante 250
+19:50:07 - tomtom71500: Posts SB 1250
+19:50:07 - l_animal: Posts BB 2500
+19:50:22 - Bibo: Calls 2500
+19:50:22 - phl22: Folds
+19:50:22 - gobeletprun: Folds
+19:50:22 - ValueBête: Folds
+19:50:23 - tomtom71500: Folds
+19:50:38 - l_animal: Raises to 5000
+19:50:55 - Bibo: Calls 2500
+*** FLOP *** [Jd Qc 7d]
+19:51:12 - l_animal: Checks
+19:51:12 - Bibo: Disconnected
+19:51:12 - Bibo: Checks
+*** TURN *** [Jd Qc 7d Td]
+19:51:13 - Bibo: Reconnected
+19:51:19 - l_animal: Bets 4462
+19:51:20 - Bibo: Calls 4462
+*** RIVER *** [Jd Qc 7d Td Ac]
+19:51:33 - l_animal: Checks
+19:51:34 - Bibo: Bets 128693 and is all-in
+19:51:36 - l_animal: Folds
+*** SUMMARY ***
+Bibo wins main pot of 150367
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78MYJ3CZG5WKMYXCMTDK1YM
+Date & Time: 2026-11-12 19:49:56 (UTC)
+Table ID: 01M78FP93JT6S0X993R4NTDB1D
+Ante: 250
+Blinds: 1250/2500
+Total Pot: 5250
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomtom71500 (36475, €2.00 bounty) [BB]
+Seat 2: l_animal (137747, €9.25 bounty) [Hero]
+Seat 3: Bibo (138655, €4.75 bounty)
+Seat 4: phl22 (36733, €2.00 bounty)
+Seat 5: gobeletprun (100594, €5.00 bounty) [BTN]
+Seat 6: ValueBête (195337, €8.00 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [3h Th]
+*** PRE-FLOP ***
+19:49:56 - tomtom71500: Posts Ante 250
+19:49:56 - l_animal: Posts Ante 250
+19:49:56 - Bibo: Posts Ante 250
+19:49:56 - phl22: Posts Ante 250
+19:49:56 - gobeletprun: Posts Ante 250
+19:49:56 - ValueBête: Posts Ante 250
+19:49:56 - ValueBête: Posts SB 1250
+19:49:56 - tomtom71500: Posts BB 2500
+19:50:00 - l_animal: Folds
+19:50:00 - Bibo: Folds
+19:50:01 - phl22: Folds
+19:50:01 - gobeletprun: Folds
+19:50:03 - ValueBête: Folds
+*** SUMMARY ***
+tomtom71500 wins main pot of 5250
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78MW641RZ9AT3XFC6S62DJW
+Date & Time: 2026-11-12 19:48:38 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 250
+Blinds: 1250/2500
+Total Pot: 221577
+Rake: 0
+*** PLAYERS ***
+Seat 2: LoeildeTaupe (24315, €2.00 bounty) [BTN]
+Seat 3: Céd PSG (97256, €3.50 bounty) [SB]
+Seat 4: l_animal (140497, €9.25 bounty) [BB Hero]
+Seat 6: chandelier (191942, €5.50 bounty)
+*** HOLE CARDS ***
+LoeildeTaupe: [Ad 8h]
+Céd PSG: [Qh Ac]
+l_animal: [Qc 9d]
+chandelier: [7h 7c]
+*** PRE-FLOP ***
+19:48:38 - LoeildeTaupe: Posts Ante 250
+19:48:38 - Céd PSG: Posts Ante 250
+19:48:38 - l_animal: Posts Ante 250
+19:48:38 - chandelier: Posts Ante 250
+19:48:38 - Céd PSG: Posts SB 1250
+19:48:38 - l_animal: Posts BB 2500
+19:48:54 - chandelier: Raises to 191692 and is all-in
+19:49:00 - LoeildeTaupe: Calls 24065 and is all-in
+19:49:00 - Céd PSG: Calls 95756 and is all-in
+19:49:00 - l_animal: Folds
+*** FLOP *** [Jc 6d 5d]
+*** TURN *** [Jc 6d 5d 5s]
+*** RIVER *** [Jc 6d 5d 5s Js]
+*** SHOWDOWN ***
+Céd PSG shows [Qh Ac] (Two Pair) [Js Jc 5s 5d Ac]
+chandelier shows [7h 7c] (Two Pair) [Js Jc 7h 7c 6d]
+LoeildeTaupe shows [Ad 8h] (Two Pair) [Js Jc 5s 5d Ad]
+*** SUMMARY ***
+chandelier wins main pot of 75695
+chandelier wins 1st side pot of 145882
+Céd PSG finished 36th
+LoeildeTaupe finished 37th
+chandelier wins €1.00 for eliminating LoeildeTaupe (x1), chandelier own bounty increases from €5.50 to €6.50
+chandelier wins €1.75 for eliminating Céd PSG (x1), chandelier own bounty increases from €6.50 to €8.25
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78MVRCP3YA9TR0BVS5SXQTX
+Date & Time: 2026-11-12 19:48:24 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 250
+Blinds: 1250/2500
+Total Pot: 9750
+Rake: 0
+*** PLAYERS ***
+Seat 2: LoeildeTaupe (21065, €2.00 bounty) [SB]
+Seat 3: Céd PSG (100006, €3.50 bounty) [BB]
+Seat 4: l_animal (140747, €9.25 bounty) [Hero]
+Seat 6: chandelier (192192, €5.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [7d 4h]
+*** PRE-FLOP ***
+19:48:24 - LoeildeTaupe: Posts Ante 250
+19:48:24 - Céd PSG: Posts Ante 250
+19:48:24 - l_animal: Posts Ante 250
+19:48:24 - chandelier: Posts Ante 250
+19:48:24 - LoeildeTaupe: Posts SB 1250
+19:48:24 - Céd PSG: Posts BB 2500
+19:48:29 - l_animal: Folds
+19:48:29 - chandelier: Folds
+19:48:35 - LoeildeTaupe: Raises to 6250
+19:48:35 - Céd PSG: Folds
+*** SUMMARY ***
+LoeildeTaupe wins main pot of 9750
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78MTEMZGWC47HV3F5N3070F
+Date & Time: 2026-11-12 19:47:41 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 250
+Blinds: 1250/2500
+Total Pot: 187622
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (93436, €2.00 bounty) [BB]
+Seat 2: LoeildeTaupe (21315, €2.00 bounty)
+Seat 3: Céd PSG (100256, €3.50 bounty)
+Seat 4: l_animal (140997, €9.25 bounty) [BTN Hero]
+Seat 6: chandelier (98006, €4.50 bounty) [SB]
+*** HOLE CARDS ***
+AsDestroyer: [Ad 9h]
+l_animal: [9s 5d]
+chandelier: [As 3d]
+*** PRE-FLOP ***
+19:47:41 - AsDestroyer: Posts Ante 250
+19:47:41 - LoeildeTaupe: Posts Ante 250
+19:47:41 - Céd PSG: Posts Ante 250
+19:47:41 - l_animal: Posts Ante 250
+19:47:41 - chandelier: Posts Ante 250
+19:47:41 - chandelier: Posts SB 1250
+19:47:41 - AsDestroyer: Posts BB 2500
+19:47:51 - LoeildeTaupe: Folds
+19:47:51 - Céd PSG: Folds
+19:47:55 - l_animal: Folds
+19:47:56 - chandelier: Calls 1250
+19:47:59 - AsDestroyer: Raises to 8750
+19:48:00 - chandelier: Calls 6250
+*** FLOP *** [3h 5c Ah]
+19:48:03 - chandelier: Checks
+19:48:06 - AsDestroyer: Bets 13437
+19:48:10 - chandelier: Raises to 89006 and is all-in
+19:48:11 - AsDestroyer: Calls 70999 and is all-in
+*** TURN *** [3h 5c Ah Kc]
+*** RIVER *** [3h 5c Ah Kc 8h]
+*** SHOWDOWN ***
+chandelier shows [As 3d] (Two Pair) [As Ah 3h 3d Kc]
+AsDestroyer shows [Ad 9h] (Pair) [Ah Ad Kc 9h 8h]
+*** SUMMARY ***
+chandelier wins main pot of 187622
+AsDestroyer finished 38th
+chandelier wins €1.00 for eliminating AsDestroyer (x1), chandelier own bounty increases from €4.50 to €5.50
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78MQYWTK9RNQ403FDHWP0N6
+Date & Time: 2026-11-12 19:46:20 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 250
+Blinds: 1250/2500
+Total Pot: 74486
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (93686, €2.00 bounty)
+Seat 2: LoeildeTaupe (21565, €2.00 bounty) [BTN]
+Seat 4: l_animal (99629, €6.50 bounty) [SB Hero]
+Seat 5: Waly15 (33118, €5.50 bounty) [BB]
+Seat 6: chandelier (105756, €4.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Qc 4d]
+Waly15: [Ah 3c]
+*** PRE-FLOP ***
+19:46:20 - AsDestroyer: Posts Ante 250
+19:46:20 - LoeildeTaupe: Posts Ante 250
+19:46:20 - l_animal: Posts Ante 250
+19:46:20 - Waly15: Posts Ante 250
+19:46:20 - chandelier: Posts Ante 250
+19:46:20 - l_animal: Posts SB 1250
+19:46:20 - Waly15: Posts BB 2500
+19:46:21 - chandelier: Calls 2500
+19:46:21 - AsDestroyer: Folds
+19:46:23 - LoeildeTaupe: Folds
+19:46:30 - l_animal: Raises to 7500
+19:46:38 - Waly15: Calls 5000
+19:46:42 - chandelier: Calls 5000
+*** FLOP *** [4c 7c 5c]
+19:46:57 - l_animal: Checks
+19:47:01 - Waly15: Checks
+19:47:02 - chandelier: Checks
+*** TURN *** [4c 7c 5c Ad]
+19:47:07 - l_animal: Bets 8312
+19:47:14 - Waly15: Calls 8312
+19:47:20 - chandelier: Folds
+*** RIVER *** [4c 7c 5c Ad 4s]
+19:47:26 - l_animal: Bets 83567 and is all-in
+19:47:31 - Waly15: Calls 17056 and is all-in
+*** SHOWDOWN ***
+l_animal shows [Qc 4d] (Three of a Kind) [4s 4d 4c Ad Qc]
+Waly15 shows [Ah 3c] (Two Pair) [Ah Ad 4s 4c 7c]
+*** SUMMARY ***
+l_animal wins main pot of 74486
+Waly15 finished 41th
+l_animal wins €2.75 for eliminating Waly15 (x1), l_animal own bounty increases from €6.50 to €9.25
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78MPHB8T7215KRDEE3FY5E6
+Date & Time: 2026-11-12 19:45:33 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 200
+Blinds: 1000/2000
+Total Pot: 99850
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (93886, €2.00 bounty) [BTN]
+Seat 2: LoeildeTaupe (22765, €2.00 bounty) [SB]
+Seat 3: achlor (49025, €2.00 bounty) [BB]
+Seat 4: l_animal (99829, €6.50 bounty) [Hero]
+Seat 5: Waly15 (33318, €5.50 bounty)
+Seat 6: chandelier (54931, €3.50 bounty)
+*** HOLE CARDS ***
+achlor: [Ac Qd]
+l_animal: [Ts 4s]
+chandelier: [As Kc]
+*** PRE-FLOP ***
+19:45:33 - AsDestroyer: Posts Ante 200
+19:45:33 - LoeildeTaupe: Posts Ante 200
+19:45:33 - achlor: Posts Ante 200
+19:45:33 - l_animal: Posts Ante 200
+19:45:33 - Waly15: Posts Ante 200
+19:45:33 - chandelier: Posts Ante 200
+19:45:33 - LoeildeTaupe: Posts SB 1000
+19:45:33 - achlor: Posts BB 2000
+19:45:36 - l_animal: Folds
+19:45:38 - Waly15: Folds
+19:45:39 - chandelier: Raises to 54731 and is all-in
+19:45:40 - AsDestroyer: Folds
+19:45:52 - LoeildeTaupe: Folds
+19:46:05 - achlor: Calls 46825 and is all-in
+*** FLOP *** [7c Ad 9s]
+*** TURN *** [7c Ad 9s 9d]
+*** RIVER *** [7c Ad 9s 9d 3s]
+*** SHOWDOWN ***
+achlor shows [Ac Qd] (Two Pair) [Ad Ac 9s 9d Qd]
+chandelier shows [As Kc] (Two Pair) [As Ad 9s 9d Kc]
+*** SUMMARY ***
+chandelier wins main pot of 99850
+achlor finished 44th
+chandelier wins €1.00 for eliminating achlor (x1), chandelier own bounty increases from €3.50 to €4.50
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78MMQJR9YSAWRR150S68C7A
+Date & Time: 2026-11-12 19:44:34 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 200
+Blinds: 1000/2000
+Total Pot: 45473
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (77866, €2.00 bounty) [SB]
+Seat 2: LoeildeTaupe (24965, €2.00 bounty) [BB]
+Seat 3: achlor (49225, €2.00 bounty)
+Seat 4: l_animal (100029, €6.50 bounty) [Hero]
+Seat 5: Waly15 (33518, €5.50 bounty)
+Seat 6: chandelier (68151, €3.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [5d 2d]
+*** PRE-FLOP ***
+19:44:34 - AsDestroyer: Posts Ante 200
+19:44:34 - LoeildeTaupe: Posts Ante 200
+19:44:34 - achlor: Posts Ante 200
+19:44:34 - l_animal: Posts Ante 200
+19:44:34 - Waly15: Posts Ante 200
+19:44:34 - chandelier: Posts Ante 200
+19:44:34 - AsDestroyer: Posts SB 1000
+19:44:34 - LoeildeTaupe: Posts BB 2000
+19:44:37 - achlor: Folds
+19:44:43 - l_animal: Folds
+19:44:44 - Waly15: Folds
+19:44:45 - chandelier: Calls 2000
+19:44:48 - AsDestroyer: Raises to 7000
+19:44:55 - Waly15: Sits in
+19:45:06 - LoeildeTaupe: Folds
+19:45:07 - chandelier: Calls 5000
+*** FLOP *** [Qs Qd 3c]
+19:45:11 - AsDestroyer: Bets 6020
+19:45:14 - chandelier: Calls 6020
+*** TURN *** [Qs Qd 3c 4s]
+19:45:17 - AsDestroyer: Checks
+19:45:22 - chandelier: Checks
+*** RIVER *** [Qs Qd 3c 4s 9h]
+19:45:28 - AsDestroyer: Bets 16233
+19:45:30 - chandelier: Folds
+*** SUMMARY ***
+AsDestroyer wins main pot of 45473
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78MKDD5M1XR76HMEPTAWDK3
+Date & Time: 2026-11-12 19:43:51 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 200
+Blinds: 1000/2000
+Total Pot: 33200
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (67866, €2.00 bounty) [BB]
+Seat 2: LoeildeTaupe (25165, €2.00 bounty)
+Seat 3: achlor (51425, €2.00 bounty)
+Seat 4: l_animal (106229, €6.50 bounty) [Hero]
+Seat 5: Waly15 (33718, €5.50 bounty) [BTN]
+Seat 6: chandelier (69351, €3.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [4d Jd]
+*** PRE-FLOP ***
+19:43:51 - AsDestroyer: Posts Ante 200
+19:43:51 - LoeildeTaupe: Posts Ante 200
+19:43:51 - achlor: Posts Ante 200
+19:43:51 - l_animal: Posts Ante 200
+19:43:51 - Waly15: Posts Ante 200
+19:43:51 - chandelier: Posts Ante 200
+19:43:51 - chandelier: Posts SB 1000
+19:43:51 - AsDestroyer: Posts BB 2000
+19:43:58 - LoeildeTaupe: Folds
+19:44:01 - achlor: Calls 2000
+19:44:10 - l_animal: Raises to 6000
+19:44:11 - Waly15: Folds
+19:44:15 - chandelier: Folds
+19:44:21 - AsDestroyer: Raises to 23000
+19:44:24 - achlor: Folds
+19:44:31 - l_animal: Folds
+*** SUMMARY ***
+AsDestroyer wins main pot of 33200
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78MHKPCMBB9J4RA91QKQ1RT
+Date & Time: 2026-11-12 19:42:52 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 200
+Blinds: 1000/2000
+Total Pot: 16830
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (68066, €2.00 bounty)
+Seat 2: LoeildeTaupe (25365, €2.00 bounty)
+Seat 3: achlor (51625, €2.00 bounty)
+Seat 4: l_animal (100229, €6.50 bounty) [BTN Hero]
+Seat 5: Waly15 (34918, €5.50 bounty) [SB]
+Seat 6: chandelier (73551, €3.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Jd 9d]
+*** PRE-FLOP ***
+19:42:52 - AsDestroyer: Posts Ante 200
+19:42:52 - LoeildeTaupe: Posts Ante 200
+19:42:52 - achlor: Posts Ante 200
+19:42:52 - l_animal: Posts Ante 200
+19:42:52 - Waly15: Posts Ante 200
+19:42:52 - chandelier: Posts Ante 200
+19:42:52 - Waly15: Posts SB 1000
+19:42:52 - chandelier: Posts BB 2000
+19:42:56 - AsDestroyer: Folds
+19:42:57 - LoeildeTaupe: Folds
+19:43:10 - achlor: Folds
+19:43:21 - l_animal: Raises to 4000
+19:43:23 - Waly15: Folds
+19:43:24 - chandelier: Calls 2000
+*** FLOP *** [4h 3h 7c]
+19:43:28 - chandelier: Checks
+19:43:31 - l_animal: Checks
+*** TURN *** [4h 3h 7c 2c]
+19:43:35 - AsDestroyer: Reconnected
+19:43:36 - chandelier: Checks
+19:43:38 - l_animal: Checks
+*** RIVER *** [4h 3h 7c 2c Ah]
+19:43:41 - chandelier: Checks
+19:43:44 - l_animal: Bets 6630
+19:43:47 - chandelier: Folds
+*** SUMMARY ***
+l_animal wins main pot of 16830
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78MF20Y1S0YZJ272B9QPW92
+Date & Time: 2026-11-12 19:41:28 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 200
+Blinds: 1000/2000
+Total Pot: 22100
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (55716, €2.00 bounty)
+Seat 2: LoeildeTaupe (25565, €2.00 bounty) [BTN]
+Seat 4: l_animal (109979, €6.50 bounty) [SB Hero]
+Seat 5: Waly15 (37118, €5.50 bounty) [BB]
+Seat 6: chandelier (73751, €3.50 bounty)
+*** HOLE CARDS ***
+AsDestroyer: [Jc Tc]
+l_animal: [4h 6s]
+*** PRE-FLOP ***
+19:41:28 - AsDestroyer: Posts Ante 200
+19:41:28 - LoeildeTaupe: Posts Ante 200
+19:41:28 - l_animal: Posts Ante 200
+19:41:28 - Waly15: Posts Ante 200
+19:41:28 - chandelier: Posts Ante 200
+19:41:28 - l_animal: Posts SB 1000
+19:41:28 - Waly15: Posts BB 2000
+19:41:31 - chandelier: Folds
+19:41:42 - AsDestroyer: Raises to 5000
+19:41:45 - LoeildeTaupe: Folds
+19:41:59 - l_animal: Calls 4000
+19:42:00 - Waly15: Folds
+*** FLOP *** [Jh Ah Kh]
+19:42:12 - l_animal: Checks
+19:42:15 - AsDestroyer: Checks
+*** TURN *** [Jh Ah Kh 7s]
+19:42:20 - l_animal: Checks
+19:42:23 - AsDestroyer: Bets 4550
+19:42:41 - l_animal: Calls 4550
+*** RIVER *** [Jh Ah Kh 7s 9d]
+19:42:45 - l_animal: Checks
+19:42:46 - AsDestroyer: Checks
+*** SHOWDOWN ***
+l_animal shows [4h 6s] (High Card) [Ah Kh Jh 9d 7s]
+AsDestroyer shows [Jc Tc] (Pair) [Jh Jc Ah Kh Tc]
+*** SUMMARY ***
+AsDestroyer wins main pot of 22100
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78MEDEY2RJ4W2X0PKJ8T4TZ
+Date & Time: 2026-11-12 19:41:07 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 200
+Blinds: 1000/2000
+Total Pot: 4000
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (55916, €2.00 bounty) [BTN]
+Seat 2: LoeildeTaupe (26765, €2.00 bounty) [SB]
+Seat 4: l_animal (108179, €6.50 bounty) [BB Hero]
+Seat 5: Waly15 (37318, €5.50 bounty)
+Seat 6: chandelier (73951, €3.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7c 9s]
+*** PRE-FLOP ***
+19:41:07 - AsDestroyer: Posts Ante 200
+19:41:07 - LoeildeTaupe: Posts Ante 200
+19:41:07 - l_animal: Posts Ante 200
+19:41:07 - Waly15: Posts Ante 200
+19:41:07 - chandelier: Posts Ante 200
+19:41:07 - LoeildeTaupe: Posts SB 1000
+19:41:07 - l_animal: Posts BB 2000
+19:41:09 - Waly15: Folds
+19:41:11 - chandelier: Folds
+19:41:12 - AsDestroyer: Folds
+19:41:25 - LoeildeTaupe: Folds
+*** SUMMARY ***
+l_animal wins main pot of 4000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78ME1ZZN8JSK2G1SCPW9FKD
+Date & Time: 2026-11-12 19:40:55 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 160
+Blinds: 800/1600
+Total Pot: 3200
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (56876, €2.00 bounty) [SB]
+Seat 2: LoeildeTaupe (25325, €2.00 bounty) [BB]
+Seat 4: l_animal (108339, €6.50 bounty) [Hero]
+Seat 5: Waly15 (37478, €5.50 bounty)
+Seat 6: chandelier (74111, €3.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [8d 4h]
+*** PRE-FLOP ***
+19:40:55 - AsDestroyer: Posts Ante 160
+19:40:55 - LoeildeTaupe: Posts Ante 160
+19:40:55 - l_animal: Posts Ante 160
+19:40:55 - Waly15: Posts Ante 160
+19:40:55 - chandelier: Posts Ante 160
+19:40:55 - AsDestroyer: Posts SB 800
+19:40:55 - LoeildeTaupe: Posts BB 1600
+19:40:58 - l_animal: Folds
+19:41:00 - Waly15: Folds
+19:41:00 - chandelier: Folds
+19:41:04 - AsDestroyer: Folds
+*** SUMMARY ***
+LoeildeTaupe wins main pot of 3200
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78MD0JM5H2D3NQ6G85ZZ3RB
+Date & Time: 2026-11-12 19:40:21 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 160
+Blinds: 800/1600
+Total Pot: 8160
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (58636, €2.00 bounty) [BB]
+Seat 2: LoeildeTaupe (25485, €2.00 bounty)
+Seat 3: FimaSobre (31680, €2.00 bounty)
+Seat 4: l_animal (105139, €6.50 bounty) [Hero]
+Seat 5: Waly15 (37638, €5.50 bounty) [BTN]
+Seat 6: chandelier (75071, €3.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Ac Ad]
+*** PRE-FLOP ***
+19:40:21 - AsDestroyer: Posts Ante 160
+19:40:21 - LoeildeTaupe: Posts Ante 160
+19:40:21 - FimaSobre: Posts Ante 160
+19:40:21 - l_animal: Posts Ante 160
+19:40:21 - Waly15: Posts Ante 160
+19:40:21 - chandelier: Posts Ante 160
+19:40:21 - chandelier: Posts SB 800
+19:40:21 - AsDestroyer: Posts BB 1600
+19:40:23 - LoeildeTaupe: Folds
+19:40:25 - FimaSobre: Folds
+19:40:33 - l_animal: Raises to 4800
+19:40:34 - Waly15: Folds
+19:40:43 - chandelier: Folds
+19:40:52 - AsDestroyer: Folds
+*** SUMMARY ***
+l_animal wins main pot of 8160
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78MBB8JAHFKABYR3PWFYT56
+Date & Time: 2026-11-12 19:39:26 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 160
+Blinds: 800/1600
+Total Pot: 9760
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (58796, €2.00 bounty)
+Seat 2: LoeildeTaupe (29645, €2.00 bounty)
+Seat 3: FimaSobre (31840, €2.00 bounty)
+Seat 4: l_animal (105299, €6.50 bounty) [BTN Hero]
+Seat 5: Waly15 (38598, €5.50 bounty) [SB]
+Seat 6: chandelier (69471, €3.50 bounty) [BB]
+*** HOLE CARDS ***
+LoeildeTaupe: [8h 9h]
+l_animal: [5d Tc]
+chandelier: [Td 5s]
+*** PRE-FLOP ***
+19:39:26 - AsDestroyer: Posts Ante 160
+19:39:26 - LoeildeTaupe: Posts Ante 160
+19:39:26 - FimaSobre: Posts Ante 160
+19:39:26 - l_animal: Posts Ante 160
+19:39:26 - Waly15: Posts Ante 160
+19:39:26 - chandelier: Posts Ante 160
+19:39:26 - Waly15: Posts SB 800
+19:39:26 - chandelier: Posts BB 1600
+19:39:30 - AsDestroyer: Folds
+19:39:40 - LoeildeTaupe: Raises to 4000
+19:39:40 - FimaSobre: Folds
+19:39:45 - l_animal: Folds
+19:39:47 - Waly15: Folds
+19:39:48 - chandelier: Calls 2400
+*** FLOP *** [Ah Qd 3d]
+19:39:52 - chandelier: Checks
+19:39:56 - LoeildeTaupe: Checks
+*** TURN *** [Ah Qd 3d 7c]
+19:40:00 - chandelier: Checks
+19:40:05 - LoeildeTaupe: Checks
+*** RIVER *** [Ah Qd 3d 7c 4h]
+19:40:10 - chandelier: Checks
+19:40:15 - LoeildeTaupe: Checks
+*** SHOWDOWN ***
+chandelier shows [Td 5s] (High Card) [Ah Qd Td 7c 5s]
+LoeildeTaupe shows [8h 9h] (High Card) [Ah Qd 9h 8h 7c]
+*** SUMMARY ***
+chandelier wins main pot of 9760
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78M9HW4M3PJNWR2TVN489Y8
+Date & Time: 2026-11-12 19:38:28 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 160
+Blinds: 800/1600
+Total Pot: 69471
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (58956, €2.00 bounty)
+Seat 2: LoeildeTaupe (29805, €2.00 bounty)
+Seat 3: FimaSobre (32000, €2.00 bounty) [BTN]
+Seat 4: l_animal (114515, €6.50 bounty) [SB Hero]
+Seat 5: Waly15 (40358, €5.50 bounty) [BB]
+Seat 6: chandelier (58015, €3.50 bounty)
+*** HOLE CARDS ***
+l_animal: [As 7s]
+*** PRE-FLOP ***
+19:38:28 - AsDestroyer: Posts Ante 160
+19:38:28 - LoeildeTaupe: Posts Ante 160
+19:38:28 - FimaSobre: Posts Ante 160
+19:38:28 - l_animal: Posts Ante 160
+19:38:28 - Waly15: Posts Ante 160
+19:38:28 - chandelier: Posts Ante 160
+19:38:28 - l_animal: Posts SB 800
+19:38:28 - Waly15: Posts BB 1600
+19:38:29 - chandelier: Calls 1600
+19:38:29 - AsDestroyer: Folds
+19:38:39 - LoeildeTaupe: Folds
+19:38:39 - FimaSobre: Folds
+19:38:55 - l_animal: Raises to 4800
+19:38:57 - Waly15: Folds
+19:38:58 - chandelier: Calls 3200
+*** FLOP *** [Jd Ks 7d]
+19:39:08 - l_animal: Bets 4256
+19:39:09 - chandelier: Calls 4256
+*** TURN *** [Jd Ks 7d 3d]
+19:39:14 - l_animal: Checks
+19:39:15 - chandelier: Bets 48799 and is all-in
+19:39:23 - l_animal: Folds
+*** SUMMARY ***
+chandelier wins main pot of 69471
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78M982B7A0N9YFRVGZAHB6K
+Date & Time: 2026-11-12 19:38:18 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 160
+Blinds: 800/1600
+Total Pot: 3360
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (59116, €2.00 bounty)
+Seat 2: LoeildeTaupe (29965, €2.00 bounty) [BTN]
+Seat 3: FimaSobre (32960, €2.00 bounty) [SB]
+Seat 4: l_animal (112915, €6.50 bounty) [BB Hero]
+Seat 5: Waly15 (40518, €5.50 bounty)
+Seat 6: chandelier (58175, €3.50 bounty)
+*** HOLE CARDS ***
+l_animal: [9s 5s]
+*** PRE-FLOP ***
+19:38:18 - AsDestroyer: Posts Ante 160
+19:38:18 - LoeildeTaupe: Posts Ante 160
+19:38:18 - FimaSobre: Posts Ante 160
+19:38:18 - l_animal: Posts Ante 160
+19:38:18 - Waly15: Posts Ante 160
+19:38:18 - chandelier: Posts Ante 160
+19:38:18 - FimaSobre: Posts SB 800
+19:38:18 - l_animal: Posts BB 1600
+19:38:20 - Waly15: Folds
+19:38:22 - chandelier: Folds
+19:38:23 - AsDestroyer: Folds
+19:38:24 - LoeildeTaupe: Folds
+19:38:24 - FimaSobre: Folds
+*** SUMMARY ***
+l_animal wins main pot of 3360
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78M8EE31PYC7B06C89C20E6
+Date & Time: 2026-11-12 19:37:51 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 160
+Blinds: 800/1600
+Total Pot: 8160
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (59276, €2.00 bounty) [BTN]
+Seat 2: LoeildeTaupe (30925, €2.00 bounty) [SB]
+Seat 3: FimaSobre (34720, €2.00 bounty) [BB]
+Seat 4: l_animal (109715, €6.50 bounty) [Hero]
+Seat 5: Waly15 (40678, €5.50 bounty)
+Seat 6: chandelier (58335, €3.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Ah 5c]
+*** PRE-FLOP ***
+19:37:51 - AsDestroyer: Posts Ante 160
+19:37:51 - LoeildeTaupe: Posts Ante 160
+19:37:51 - FimaSobre: Posts Ante 160
+19:37:51 - l_animal: Posts Ante 160
+19:37:51 - Waly15: Posts Ante 160
+19:37:51 - chandelier: Posts Ante 160
+19:37:51 - LoeildeTaupe: Posts SB 800
+19:37:51 - FimaSobre: Posts BB 1600
+19:38:01 - l_animal: Raises to 4800
+19:38:03 - Waly15: Folds
+19:38:07 - chandelier: Folds
+19:38:08 - AsDestroyer: Folds
+19:38:12 - LoeildeTaupe: Folds
+19:38:14 - FimaSobre: Folds
+*** SUMMARY ***
+l_animal wins main pot of 8160
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78M7TKMPXBNWXG3SS6TTNH2
+Date & Time: 2026-11-12 19:37:31 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 160
+Blinds: 800/1600
+Total Pot: 8160
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (60236, €2.00 bounty) [SB]
+Seat 2: LoeildeTaupe (32685, €2.00 bounty) [BB]
+Seat 3: FimaSobre (34880, €2.00 bounty)
+Seat 4: l_animal (106515, €6.50 bounty) [Hero]
+Seat 5: Waly15 (40838, €5.50 bounty)
+Seat 6: chandelier (58495, €3.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [4s 4d]
+*** PRE-FLOP ***
+19:37:31 - AsDestroyer: Posts Ante 160
+19:37:31 - LoeildeTaupe: Posts Ante 160
+19:37:31 - FimaSobre: Posts Ante 160
+19:37:31 - l_animal: Posts Ante 160
+19:37:31 - Waly15: Posts Ante 160
+19:37:31 - chandelier: Posts Ante 160
+19:37:31 - AsDestroyer: Posts SB 800
+19:37:31 - LoeildeTaupe: Posts BB 1600
+19:37:34 - FimaSobre: Folds
+19:37:38 - l_animal: Raises to 4800
+19:37:40 - Waly15: Folds
+19:37:40 - chandelier: Folds
+19:37:45 - AsDestroyer: Folds
+19:37:48 - LoeildeTaupe: Folds
+*** SUMMARY ***
+l_animal wins main pot of 8160
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78M6G0VCE7ZFXCD2Z2EE6SV
+Date & Time: 2026-11-12 19:36:47 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 160
+Blinds: 800/1600
+Total Pot: 20592
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (53676, €2.00 bounty) [BB]
+Seat 2: LoeildeTaupe (32845, €2.00 bounty)
+Seat 3: FimaSobre (35040, €2.00 bounty)
+Seat 4: l_animal (106675, €6.50 bounty) [Hero]
+Seat 5: Waly15 (40998, €5.50 bounty) [BTN]
+Seat 6: chandelier (64415, €3.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [5c Tc]
+*** PRE-FLOP ***
+19:36:47 - AsDestroyer: Posts Ante 160
+19:36:47 - LoeildeTaupe: Posts Ante 160
+19:36:47 - FimaSobre: Posts Ante 160
+19:36:47 - l_animal: Posts Ante 160
+19:36:47 - Waly15: Posts Ante 160
+19:36:47 - chandelier: Posts Ante 160
+19:36:47 - chandelier: Posts SB 800
+19:36:47 - AsDestroyer: Posts BB 1600
+19:36:52 - LoeildeTaupe: Folds
+19:36:52 - FimaSobre: Folds
+19:37:08 - l_animal: Folds
+19:37:09 - Waly15: Folds
+19:37:10 - chandelier: Calls 800
+19:37:15 - AsDestroyer: Raises to 5760
+19:37:19 - chandelier: Calls 4160
+*** FLOP *** [6h 8h Kc]
+19:37:23 - chandelier: Checks
+19:37:25 - AsDestroyer: Bets 8112
+19:37:28 - chandelier: Folds
+*** SUMMARY ***
+AsDestroyer wins main pot of 20592
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78M4Z062Z4B7M6M3T9H1WGN
+Date & Time: 2026-11-12 19:35:57 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 140
+Blinds: 700/1400
+Total Pot: 47397
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (53816, €2.00 bounty)
+Seat 2: LoeildeTaupe (32985, €2.00 bounty)
+Seat 3: FimaSobre (35180, €2.00 bounty)
+Seat 4: l_animal (120408, €6.50 bounty) [BTN Hero]
+Seat 5: Waly15 (41838, €5.50 bounty) [SB]
+Seat 6: chandelier (49422, €3.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Kd 2d]
+*** PRE-FLOP ***
+19:35:57 - AsDestroyer: Posts Ante 140
+19:35:57 - LoeildeTaupe: Posts Ante 140
+19:35:57 - FimaSobre: Posts Ante 140
+19:35:57 - l_animal: Posts Ante 140
+19:35:57 - Waly15: Posts Ante 140
+19:35:57 - chandelier: Posts Ante 140
+19:35:57 - Waly15: Posts SB 700
+19:35:57 - chandelier: Posts BB 1400
+19:35:58 - AsDestroyer: Folds
+19:36:01 - LoeildeTaupe: Folds
+19:36:01 - FimaSobre: Folds
+19:36:08 - l_animal: Raises to 4200
+19:36:09 - Waly15: Folds
+19:36:11 - chandelier: Calls 2800
+*** FLOP *** [As 3d 5c]
+19:36:14 - chandelier: Checks
+19:36:19 - l_animal: Bets 3479
+19:36:19 - chandelier: Calls 3479
+*** TURN *** [As 3d 5c 7d]
+19:36:22 - chandelier: Checks
+19:36:29 - l_animal: Bets 5914
+19:36:30 - chandelier: Calls 5914
+*** RIVER *** [As 3d 5c 7d Ah]
+19:36:34 - chandelier: Bets 18671
+19:36:44 - l_animal: Folds
+*** SUMMARY ***
+chandelier wins main pot of 47397
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78M3GD3Y196H1KPM7P2X2M9
+Date & Time: 2026-11-12 19:35:09 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 140
+Blinds: 700/1400
+Total Pot: 31374
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (64456, €2.00 bounty)
+Seat 2: LoeildeTaupe (33125, €2.00 bounty)
+Seat 3: FimaSobre (35320, €2.00 bounty) [BTN]
+Seat 4: l_animal (107808, €6.50 bounty) [SB Hero]
+Seat 5: Waly15 (43378, €5.50 bounty) [BB]
+Seat 6: chandelier (49562, €3.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Ad Qd]
+*** PRE-FLOP ***
+19:35:09 - AsDestroyer: Posts Ante 140
+19:35:09 - LoeildeTaupe: Posts Ante 140
+19:35:09 - FimaSobre: Posts Ante 140
+19:35:09 - l_animal: Posts Ante 140
+19:35:09 - Waly15: Posts Ante 140
+19:35:09 - chandelier: Posts Ante 140
+19:35:09 - l_animal: Posts SB 700
+19:35:09 - Waly15: Posts BB 1400
+19:35:12 - chandelier: Folds
+19:35:15 - AsDestroyer: Raises to 3500
+19:35:28 - LoeildeTaupe: Folds
+19:35:36 - FimaSobre: Folds
+19:35:38 - l_animal: Raises to 10500
+19:35:39 - Waly15: Folds
+19:35:46 - AsDestroyer: Calls 7000
+*** FLOP *** [Kc 3s Td]
+19:35:53 - l_animal: Bets 8134
+19:35:54 - AsDestroyer: Folds
+*** SUMMARY ***
+l_animal wins main pot of 31374
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78M29YESWJ2KMR9A6KJAT58
+Date & Time: 2026-11-12 19:34:30 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 140
+Blinds: 700/1400
+Total Pot: 49562
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (64596, €2.00 bounty)
+Seat 2: LoeildeTaupe (33265, €2.00 bounty) [BTN]
+Seat 3: FimaSobre (36160, €2.00 bounty) [SB]
+Seat 4: l_animal (109348, €6.50 bounty) [BB Hero]
+Seat 5: Waly15 (43518, €5.50 bounty)
+Seat 6: chandelier (46762, €3.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7d 2s]
+*** PRE-FLOP ***
+19:34:30 - AsDestroyer: Posts Ante 140
+19:34:30 - LoeildeTaupe: Posts Ante 140
+19:34:30 - FimaSobre: Posts Ante 140
+19:34:30 - l_animal: Posts Ante 140
+19:34:30 - Waly15: Posts Ante 140
+19:34:30 - chandelier: Posts Ante 140
+19:34:30 - FimaSobre: Posts SB 700
+19:34:30 - l_animal: Posts BB 1400
+19:34:33 - Waly15: Folds
+19:34:39 - chandelier: Raises to 46622 and is all-in
+19:34:41 - AsDestroyer: Folds
+19:34:53 - LoeildeTaupe: Folds
+19:35:06 - FimaSobre: Folds
+19:35:06 - l_animal: Folds
+*** SUMMARY ***
+chandelier wins main pot of 49562
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78M1HWWHM68ABDWDEMF01GM
+Date & Time: 2026-11-12 19:34:05 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 140
+Blinds: 700/1400
+Total Pot: 46762
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (64736, €2.00 bounty) [BTN]
+Seat 2: LoeildeTaupe (34105, €2.00 bounty) [SB]
+Seat 3: FimaSobre (37700, €2.00 bounty) [BB]
+Seat 4: l_animal (109488, €6.50 bounty) [Hero]
+Seat 5: Waly15 (43658, €5.50 bounty)
+Seat 6: chandelier (43962, €3.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Qh 8h]
+*** PRE-FLOP ***
+19:34:05 - AsDestroyer: Posts Ante 140
+19:34:05 - LoeildeTaupe: Posts Ante 140
+19:34:05 - FimaSobre: Posts Ante 140
+19:34:05 - l_animal: Posts Ante 140
+19:34:05 - Waly15: Posts Ante 140
+19:34:05 - chandelier: Posts Ante 140
+19:34:05 - LoeildeTaupe: Posts SB 700
+19:34:05 - FimaSobre: Posts BB 1400
+19:34:18 - l_animal: Folds
+19:34:19 - Waly15: Folds
+19:34:21 - chandelier: Raises to 43822 and is all-in
+19:34:22 - AsDestroyer: Folds
+19:34:27 - LoeildeTaupe: Folds
+19:34:27 - FimaSobre: Folds
+*** SUMMARY ***
+chandelier wins main pot of 46762
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78M0JJGGQR2Z8T3FYS9AWPR
+Date & Time: 2026-11-12 19:33:33 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 140
+Blinds: 700/1400
+Total Pot: 7140
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (65576, €2.00 bounty) [SB]
+Seat 2: LoeildeTaupe (35645, €2.00 bounty) [BB]
+Seat 3: FimaSobre (37840, €2.00 bounty)
+Seat 4: l_animal (106688, €6.50 bounty) [Hero]
+Seat 5: Waly15 (43798, €5.50 bounty)
+Seat 6: chandelier (44102, €3.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Kh Qs]
+*** PRE-FLOP ***
+19:33:33 - AsDestroyer: Posts Ante 140
+19:33:33 - LoeildeTaupe: Posts Ante 140
+19:33:33 - FimaSobre: Posts Ante 140
+19:33:33 - l_animal: Posts Ante 140
+19:33:33 - Waly15: Posts Ante 140
+19:33:33 - chandelier: Posts Ante 140
+19:33:33 - AsDestroyer: Posts SB 700
+19:33:33 - LoeildeTaupe: Posts BB 1400
+19:33:36 - FimaSobre: Folds
+19:33:40 - l_animal: Raises to 4200
+19:33:41 - Waly15: Folds
+19:33:41 - chandelier: Folds
+19:33:44 - AsDestroyer: Folds
+19:34:02 - LoeildeTaupe: Folds
+*** SUMMARY ***
+l_animal wins main pot of 7140
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78KYXH28KAE5WJ026RV78D1
+Date & Time: 2026-11-12 19:32:39 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 140
+Blinds: 700/1400
+Total Pot: 26656
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (71960, €2.00 bounty) [BB]
+Seat 2: LoeildeTaupe (35785, €2.00 bounty)
+Seat 3: FimaSobre (37980, €2.00 bounty)
+Seat 4: l_animal (106828, €6.50 bounty) [Hero]
+Seat 5: Waly15 (43938, €5.50 bounty) [BTN]
+Seat 6: chandelier (37158, €3.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [8s 4h]
+*** PRE-FLOP ***
+19:32:39 - AsDestroyer: Posts Ante 140
+19:32:39 - LoeildeTaupe: Posts Ante 140
+19:32:39 - FimaSobre: Posts Ante 140
+19:32:39 - l_animal: Posts Ante 140
+19:32:39 - Waly15: Posts Ante 140
+19:32:39 - chandelier: Posts Ante 140
+19:32:39 - chandelier: Posts SB 700
+19:32:39 - AsDestroyer: Posts BB 1400
+19:32:41 - LoeildeTaupe: Folds
+19:32:43 - FimaSobre: Folds
+19:32:51 - l_animal: Folds
+19:32:53 - Waly15: Folds
+19:32:54 - chandelier: Calls 700
+19:32:57 - AsDestroyer: Raises to 3500
+19:32:59 - chandelier: Calls 2100
+*** FLOP *** [8c 2s Qs]
+19:33:06 - chandelier: Checks
+19:33:14 - AsDestroyer: Checks
+*** TURN *** [8c 2s Qs Jc]
+19:33:18 - chandelier: Checks
+19:33:21 - AsDestroyer: Bets 2744
+19:33:26 - chandelier: Raises to 16072
+19:33:30 - AsDestroyer: Folds
+*** SUMMARY ***
+chandelier wins main pot of 26656
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78KWHDYVMHEFTWNVCJJZ59J
+Date & Time: 2026-11-12 19:31:21 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 140
+Blinds: 700/1400
+Total Pot: 106828
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (72100, €2.00 bounty)
+Seat 2: LoeildeTaupe (39425, €2.00 bounty)
+Seat 3: FimaSobre (38120, €2.00 bounty)
+Seat 4: l_animal (51034, €6.50 bounty) [BTN Hero]
+Seat 5: Waly15 (44778, €5.50 bounty) [SB]
+Seat 6: chandelier (88192, €3.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [8s 8d]
+chandelier: [Ah Ad]
+*** PRE-FLOP ***
+19:31:21 - AsDestroyer: Posts Ante 140
+19:31:21 - LoeildeTaupe: Posts Ante 140
+19:31:21 - FimaSobre: Posts Ante 140
+19:31:21 - l_animal: Posts Ante 140
+19:31:21 - Waly15: Posts Ante 140
+19:31:21 - chandelier: Posts Ante 140
+19:31:21 - Waly15: Posts SB 700
+19:31:21 - chandelier: Posts BB 1400
+19:31:26 - AsDestroyer: Folds
+19:31:31 - LoeildeTaupe: Raises to 3500
+19:31:31 - FimaSobre: Folds
+19:31:46 - l_animal: Calls 3500
+19:31:48 - Waly15: Folds
+19:31:50 - chandelier: Raises to 10500
+19:31:52 - LoeildeTaupe: Folds
+19:32:00 - l_animal: Calls 7000
+*** FLOP *** [Kd Qc Kc]
+19:32:03 - chandelier: Checks
+19:32:14 - l_animal: Bets 9114
+19:32:16 - chandelier: Calls 9114
+*** TURN *** [Kd Qc Kc 6d]
+19:32:20 - chandelier: Checks
+19:32:24 - l_animal: Bets 15493
+19:32:26 - chandelier: Raises to 68438 and is all-in
+19:32:31 - l_animal: Calls 15787 and is all-in
+*** RIVER *** [Kd Qc Kc 6d 8h]
+*** SHOWDOWN ***
+chandelier shows [Ah Ad] (Two Pair) [Ah Ad Kd Kc Qc]
+l_animal shows [8s 8d] (Full House) [Kd Kc 8s 8h 8d]
+*** SUMMARY ***
+l_animal wins main pot of 106828
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78KVJHHPPZXT9PEFNSJFPMX
+Date & Time: 2026-11-12 19:30:50 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 120
+Blinds: 600/1200
+Total Pot: 11400
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (74620, €2.00 bounty)
+Seat 2: LoeildeTaupe (39545, €2.00 bounty)
+Seat 3: FimaSobre (38240, €2.00 bounty) [BTN]
+Seat 4: l_animal (46954, €6.50 bounty) [SB Hero]
+Seat 5: Waly15 (46098, €5.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Ks Td]
+*** PRE-FLOP ***
+19:30:50 - AsDestroyer: Posts Ante 120
+19:30:50 - LoeildeTaupe: Posts Ante 120
+19:30:50 - FimaSobre: Posts Ante 120
+19:30:50 - l_animal: Posts Ante 120
+19:30:50 - Waly15: Posts Ante 120
+19:30:50 - l_animal: Posts SB 600
+19:30:50 - Waly15: Posts BB 1200
+19:30:51 - AsDestroyer: Raises to 2400
+19:30:55 - LoeildeTaupe: Folds
+19:30:55 - FimaSobre: Folds
+19:31:08 - l_animal: Raises to 7200
+19:31:10 - Waly15: Folds
+19:31:18 - AsDestroyer: Folds
+*** SUMMARY ***
+l_animal wins main pot of 11400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78KTKPTTP7XW1JT7NS07JEV
+Date & Time: 2026-11-12 19:30:18 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 120
+Blinds: 600/1200
+Total Pot: 5400
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (72340, €2.00 bounty)
+Seat 2: LoeildeTaupe (39665, €2.00 bounty) [BTN]
+Seat 3: FimaSobre (38960, €2.00 bounty) [SB]
+Seat 4: l_animal (48274, €6.50 bounty) [BB Hero]
+Seat 5: Waly15 (46218, €5.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Ts 3s]
+*** PRE-FLOP ***
+19:30:18 - AsDestroyer: Posts Ante 120
+19:30:18 - LoeildeTaupe: Posts Ante 120
+19:30:18 - FimaSobre: Posts Ante 120
+19:30:18 - l_animal: Posts Ante 120
+19:30:18 - Waly15: Posts Ante 120
+19:30:18 - FimaSobre: Posts SB 600
+19:30:18 - l_animal: Posts BB 1200
+19:30:20 - Waly15: Folds
+19:30:22 - AsDestroyer: Raises to 3000
+19:30:32 - LoeildeTaupe: Folds
+19:30:41 - FimaSobre: Folds
+19:30:46 - l_animal: Folds
+*** SUMMARY ***
+AsDestroyer wins main pot of 5400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78KSGMQ35RYZ5ESHMZ6Q24H
+Date & Time: 2026-11-12 19:29:42 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 120
+Blinds: 600/1200
+Total Pot: 72340
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (35090, €2.00 bounty) [BTN]
+Seat 2: LoeildeTaupe (40385, €2.00 bounty) [SB]
+Seat 3: FimaSobre (40280, €2.00 bounty) [BB]
+Seat 4: l_animal (83364, €6.50 bounty) [Hero]
+Seat 5: Waly15 (46338, €5.50 bounty)
+*** HOLE CARDS ***
+AsDestroyer: [Js As]
+l_animal: [7h 7s]
+*** PRE-FLOP ***
+19:29:42 - AsDestroyer: Posts Ante 120
+19:29:42 - LoeildeTaupe: Posts Ante 120
+19:29:42 - FimaSobre: Posts Ante 120
+19:29:42 - l_animal: Posts Ante 120
+19:29:42 - Waly15: Posts Ante 120
+19:29:42 - LoeildeTaupe: Posts SB 600
+19:29:42 - FimaSobre: Posts BB 1200
+19:29:47 - l_animal: Raises to 3600
+19:29:49 - Waly15: Folds
+19:29:58 - AsDestroyer: Raises to 34970 and is all-in
+19:30:01 - LoeildeTaupe: Folds
+19:30:04 - FimaSobre: Folds
+19:30:06 - l_animal: Calls 31370
+*** FLOP *** [8s Ad Th]
+*** TURN *** [8s Ad Th 4c]
+*** RIVER *** [8s Ad Th 4c Ac]
+*** SHOWDOWN ***
+l_animal shows [7h 7s] (Two Pair) [Ad Ac 7s 7h Th]
+AsDestroyer shows [Js As] (Three of a Kind) [As Ad Ac Js Th]
+*** SUMMARY ***
+AsDestroyer wins main pot of 72340
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78KR71TM429TA0E2MHE5ZVS
+Date & Time: 2026-11-12 19:28:59 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 120
+Blinds: 600/1200
+Total Pot: 40280
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (35810, €2.00 bounty) [SB]
+Seat 2: LoeildeTaupe (41705, €2.00 bounty) [BB]
+Seat 3: FimaSobre (19060, €2.00 bounty)
+Seat 4: l_animal (102424, €6.50 bounty) [Hero]
+Seat 5: Waly15 (46458, €5.50 bounty) [BTN]
+*** HOLE CARDS ***
+FimaSobre: [Ks Kd]
+l_animal: [Tc Th]
+*** PRE-FLOP ***
+19:28:59 - AsDestroyer: Posts Ante 120
+19:28:59 - LoeildeTaupe: Posts Ante 120
+19:28:59 - FimaSobre: Posts Ante 120
+19:28:59 - l_animal: Posts Ante 120
+19:28:59 - Waly15: Posts Ante 120
+19:28:59 - AsDestroyer: Posts SB 600
+19:28:59 - LoeildeTaupe: Posts BB 1200
+19:29:03 - FimaSobre: Calls 1200
+19:29:07 - l_animal: Raises to 4800
+19:29:09 - Waly15: Folds
+19:29:13 - AsDestroyer: Folds
+19:29:21 - LoeildeTaupe: Folds
+19:29:25 - FimaSobre: Raises to 18940 and is all-in
+19:29:30 - l_animal: Calls 14140
+*** FLOP *** [7c Ad 6s]
+*** TURN *** [7c Ad 6s 4h]
+*** RIVER *** [7c Ad 6s 4h 6h]
+*** SHOWDOWN ***
+FimaSobre shows [Ks Kd] (Two Pair) [Ks Kd 6s 6h Ad]
+l_animal shows [Tc Th] (Two Pair) [Th Tc 6s 6h Ad]
+*** SUMMARY ***
+FimaSobre wins main pot of 40280
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78KPN45CVT7YHP1XA778KPB
+Date & Time: 2026-11-12 19:28:08 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 120
+Blinds: 600/1200
+Total Pot: 35810
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (28730, €2.00 bounty) [BB]
+Seat 2: LoeildeTaupe (44825, €2.00 bounty)
+Seat 3: FimaSobre (19180, €2.00 bounty)
+Seat 4: l_animal (105544, €6.50 bounty) [BTN Hero]
+Seat 5: Waly15 (47178, €5.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [6c 4c]
+*** PRE-FLOP ***
+19:28:08 - AsDestroyer: Posts Ante 120
+19:28:08 - LoeildeTaupe: Posts Ante 120
+19:28:08 - FimaSobre: Posts Ante 120
+19:28:08 - l_animal: Posts Ante 120
+19:28:08 - Waly15: Posts Ante 120
+19:28:08 - Waly15: Posts SB 600
+19:28:08 - AsDestroyer: Posts BB 1200
+19:28:12 - LoeildeTaupe: Raises to 3000
+19:28:18 - FimaSobre: Folds
+19:28:31 - l_animal: Calls 3000
+19:28:33 - Waly15: Folds
+19:28:37 - AsDestroyer: Raises to 28610 and is all-in
+19:28:56 - LoeildeTaupe: Folds
+19:28:56 - l_animal: Folds
+*** SUMMARY ***
+AsDestroyer wins main pot of 35810
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78KK6SMT96YPYVF2KQZSGRW
+Date & Time: 2026-11-12 19:26:15 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 120
+Blinds: 600/1200
+Total Pot: 6930
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (28850, €2.00 bounty)
+Seat 2: LoeildeTaupe (44945, €2.00 bounty)
+Seat 3: FimaSobre (16300, €2.00 bounty) [BTN]
+Seat 4: l_animal (106864, €6.50 bounty) [SB Hero]
+Seat 5: Waly15 (48498, €5.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [4s 8h]
+*** PRE-FLOP ***
+19:26:15 - AsDestroyer: Posts Ante 120
+19:26:15 - LoeildeTaupe: Posts Ante 120
+19:26:15 - FimaSobre: Posts Ante 120
+19:26:15 - l_animal: Posts Ante 120
+19:26:15 - Waly15: Posts Ante 120
+19:26:15 - l_animal: Posts SB 600
+19:26:15 - Waly15: Posts BB 1200
+19:26:20 - AsDestroyer: Folds
+19:26:26 - LoeildeTaupe: Folds
+19:26:29 - FimaSobre: Calls 1200
+19:26:42 - l_animal: Calls 600
+19:26:48 - Waly15: Checks
+*** FLOP *** [3h Qc 2c]
+19:26:54 - l_animal: Checks
+19:26:55 - Waly15: Checks
+19:27:00 - FimaSobre: Checks
+*** TURN *** [3h Qc 2c 7s]
+19:27:04 - l_animal: Checks
+19:27:08 - Waly15: Checks
+19:27:09 - FimaSobre: Checks
+*** RIVER *** [3h Qc 2c 7s Ah]
+19:27:28 - l_animal: Checks
+19:27:30 - Waly15: Checks
+19:27:33 - FimaSobre: Bets 2730
+19:27:35 - l_animal: Folds
+19:28:05 - Waly15: Sits out
+19:28:05 - Waly15: Folds
+*** SUMMARY ***
+FimaSobre wins main pot of 6930
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78KHFTX1KFP2B6Z14YSH4S2
+Date & Time: 2026-11-12 19:25:19 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 100
+Blinds: 500/1000
+Total Pot: 28850
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (13525, €2.00 bounty)
+Seat 2: LoeildeTaupe (45045, €2.00 bounty) [BTN]
+Seat 3: FimaSobre (16900, €2.00 bounty) [SB]
+Seat 4: l_animal (107964, €6.50 bounty) [BB Hero]
+Seat 5: Waly15 (62023, €5.50 bounty)
+*** HOLE CARDS ***
+AsDestroyer: [Ad Tc]
+l_animal: [4d Jc]
+Waly15: [5d Ah]
+*** PRE-FLOP ***
+19:25:19 - AsDestroyer: Posts Ante 100
+19:25:19 - LoeildeTaupe: Posts Ante 100
+19:25:19 - FimaSobre: Posts Ante 100
+19:25:19 - l_animal: Posts Ante 100
+19:25:19 - Waly15: Posts Ante 100
+19:25:19 - FimaSobre: Posts SB 500
+19:25:19 - l_animal: Posts BB 1000
+19:25:38 - Waly15: Raises to 2000
+19:25:41 - AsDestroyer: Raises to 13425 and is all-in
+19:25:42 - LoeildeTaupe: Folds
+19:25:45 - FimaSobre: Folds
+19:26:02 - l_animal: Folds
+19:26:04 - Waly15: Calls 11425
+*** FLOP *** [4c 6c 9c]
+*** TURN *** [4c 6c 9c 8d]
+*** RIVER *** [4c 6c 9c 8d 4h]
+*** SHOWDOWN ***
+Waly15 shows [5d Ah] (Pair) [4h 4c Ah 9c 8d]
+AsDestroyer shows [Ad Tc] (Pair) [4h 4c Ad Tc 9c]
+*** SUMMARY ***
+AsDestroyer wins main pot of 28850
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78KF7CC0D5KTXRHQHTNF9X1
+Date & Time: 2026-11-12 19:24:05 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 100
+Blinds: 500/1000
+Total Pot: 24000
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (13625, €2.00 bounty) [BTN]
+Seat 2: LoeildeTaupe (45645, €2.00 bounty) [SB]
+Seat 3: FimaSobre (20000, €2.00 bounty) [BB]
+Seat 4: l_animal (104064, €6.50 bounty) [Hero]
+Seat 5: Waly15 (62123, €5.50 bounty)
+*** HOLE CARDS ***
+l_animal: [8s 9s]
+*** PRE-FLOP ***
+19:24:05 - AsDestroyer: Posts Ante 100
+19:24:05 - LoeildeTaupe: Posts Ante 100
+19:24:05 - FimaSobre: Posts Ante 100
+19:24:05 - l_animal: Posts Ante 100
+19:24:05 - Waly15: Posts Ante 100
+19:24:05 - LoeildeTaupe: Posts SB 500
+19:24:05 - FimaSobre: Posts BB 1000
+19:24:18 - l_animal: Raises to 3000
+19:24:20 - Waly15: Folds
+19:24:23 - AsDestroyer: Folds
+19:24:30 - LoeildeTaupe: Folds
+19:24:37 - FimaSobre: Calls 2000
+*** FLOP *** [5c Ad Qd]
+19:24:43 - FimaSobre: Checks
+19:24:59 - l_animal: Bets 17000
+19:25:16 - FimaSobre: Folds
+*** SUMMARY ***
+l_animal wins main pot of 24000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78KDGZGZH18M5YFANKEW74B
+Date & Time: 2026-11-12 19:23:09 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 100
+Blinds: 500/1000
+Total Pot: 45645
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (14225, €2.00 bounty) [SB]
+Seat 2: LoeildeTaupe (34345, €2.00 bounty) [BB]
+Seat 4: l_animal (104164, €6.50 bounty) [Hero]
+Seat 5: Waly15 (72723, €5.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Js 8h]
+*** PRE-FLOP ***
+19:23:09 - AsDestroyer: Posts Ante 100
+19:23:09 - LoeildeTaupe: Posts Ante 100
+19:23:09 - l_animal: Posts Ante 100
+19:23:09 - Waly15: Posts Ante 100
+19:23:09 - AsDestroyer: Posts SB 500
+19:23:09 - LoeildeTaupe: Posts BB 1000
+19:23:18 - l_animal: Folds
+19:23:21 - Waly15: Raises to 2000
+19:23:26 - AsDestroyer: Folds
+19:23:30 - LoeildeTaupe: Raises to 8000
+19:23:32 - Waly15: Calls 6000
+*** FLOP *** [Kd 7h 4h]
+19:23:43 - LoeildeTaupe: Checks
+19:23:45 - Waly15: Checks
+*** TURN *** [Kd 7h 4h Tc]
+19:23:50 - LoeildeTaupe: Bets 2500
+19:23:53 - Waly15: Calls 2500
+*** RIVER *** [Kd 7h 4h Tc Qh]
+19:24:00 - LoeildeTaupe: Bets 23745 and is all-in
+19:24:02 - Waly15: Folds
+*** SUMMARY ***
+LoeildeTaupe wins main pot of 45645
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78KC5N4RBP4XGCK0GB77N1K
+Date & Time: 2026-11-12 19:22:25 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 100
+Blinds: 500/1000
+Total Pot: 36348
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (15325, €2.00 bounty) [BB]
+Seat 2: LoeildeTaupe (34445, €2.00 bounty)
+Seat 4: l_animal (121738, €6.50 bounty) [BTN Hero]
+Seat 5: Waly15 (53949, €5.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [7s Jc]
+Waly15: [Ks Qh]
+*** PRE-FLOP ***
+19:22:25 - AsDestroyer: Posts Ante 100
+19:22:25 - LoeildeTaupe: Posts Ante 100
+19:22:25 - l_animal: Posts Ante 100
+19:22:25 - Waly15: Posts Ante 100
+19:22:25 - Waly15: Posts SB 500
+19:22:25 - AsDestroyer: Posts BB 1000
+19:22:28 - LoeildeTaupe: Folds
+19:22:29 - l_animal: Raises to 3000
+19:22:32 - Waly15: Calls 2500
+19:22:32 - AsDestroyer: Folds
+*** FLOP *** [7d Td Kd]
+19:22:36 - Waly15: Checks
+19:22:39 - l_animal: Bets 2589
+19:22:40 - Waly15: Calls 2589
+*** TURN *** [7d Td Kd 5s]
+19:22:43 - Waly15: Checks
+19:22:47 - l_animal: Bets 4402
+19:22:48 - Waly15: Calls 4402
+*** RIVER *** [7d Td Kd 5s Kh]
+19:22:54 - Waly15: Bets 7483
+19:23:03 - l_animal: Calls 7483
+*** SHOWDOWN ***
+Waly15 shows [Ks Qh] (Three of a Kind) [Ks Kh Kd Qh Td]
+l_animal shows [7s Jc] (Two Pair) [Kh Kd 7s 7d Jc]
+*** SUMMARY ***
+Waly15 wins main pot of 36348
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78KBWEW27YQ7ZJP2F6X3MNF
+Date & Time: 2026-11-12 19:22:15 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 100
+Blinds: 500/1000
+Total Pot: 1900
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (15425, €2.00 bounty)
+Seat 2: LoeildeTaupe (34545, €2.00 bounty) [BTN]
+Seat 4: l_animal (122338, €6.50 bounty) [SB Hero]
+Seat 5: Waly15 (53149, €5.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [2s Tc]
+*** PRE-FLOP ***
+19:22:15 - AsDestroyer: Posts Ante 100
+19:22:15 - LoeildeTaupe: Posts Ante 100
+19:22:15 - l_animal: Posts Ante 100
+19:22:15 - Waly15: Posts Ante 100
+19:22:15 - l_animal: Posts SB 500
+19:22:15 - Waly15: Posts BB 1000
+19:22:16 - AsDestroyer: Folds
+19:22:21 - LoeildeTaupe: Folds
+19:22:21 - l_animal: Folds
+*** SUMMARY ***
+Waly15 wins main pot of 1900
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78KBK6ZQG32R7KQHP0JAK42
+Date & Time: 2026-11-12 19:22:06 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 100
+Blinds: 500/1000
+Total Pot: 1900
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (15525, €2.00 bounty) [BTN]
+Seat 2: LoeildeTaupe (35145, €2.00 bounty) [SB]
+Seat 4: l_animal (121538, €6.50 bounty) [BB Hero]
+Seat 5: Waly15 (53249, €5.50 bounty)
+*** HOLE CARDS ***
+l_animal: [8s 2d]
+*** PRE-FLOP ***
+19:22:06 - AsDestroyer: Posts Ante 100
+19:22:06 - LoeildeTaupe: Posts Ante 100
+19:22:06 - l_animal: Posts Ante 100
+19:22:06 - Waly15: Posts Ante 100
+19:22:06 - LoeildeTaupe: Posts SB 500
+19:22:06 - l_animal: Posts BB 1000
+19:22:08 - Waly15: Folds
+19:22:08 - AsDestroyer: Folds
+19:22:12 - LoeildeTaupe: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1900
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78KA0W6KG7R7K09GAAA6YYB
+Date & Time: 2026-11-12 19:21:14 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 100
+Blinds: 500/1000
+Total Pot: 7480
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (19165, €2.00 bounty) [SB]
+Seat 2: LoeildeTaupe (31305, €2.00 bounty) [BB]
+Seat 4: l_animal (121638, €6.50 bounty) [Hero]
+Seat 5: Waly15 (53349, €5.50 bounty) [BTN]
+*** HOLE CARDS ***
+AsDestroyer: [7h Jd]
+LoeildeTaupe: [3s Ad]
+l_animal: [5d 3c]
+*** PRE-FLOP ***
+19:21:14 - AsDestroyer: Posts Ante 100
+19:21:14 - LoeildeTaupe: Posts Ante 100
+19:21:14 - l_animal: Posts Ante 100
+19:21:14 - Waly15: Posts Ante 100
+19:21:14 - AsDestroyer: Posts SB 500
+19:21:14 - LoeildeTaupe: Posts BB 1000
+19:21:18 - l_animal: Folds
+19:21:20 - Waly15: Folds
+19:21:21 - AsDestroyer: Calls 500
+19:21:28 - LoeildeTaupe: Checks
+*** FLOP *** [9d Ac Qd]
+19:21:31 - AsDestroyer: Bets 1000
+19:21:37 - LoeildeTaupe: Calls 1000
+*** TURN *** [9d Ac Qd Th]
+19:21:43 - AsDestroyer: Bets 1540
+19:21:49 - LoeildeTaupe: Calls 1540
+*** RIVER *** [9d Ac Qd Th Qc]
+19:21:53 - AsDestroyer: Checks
+19:22:00 - LoeildeTaupe: Checks
+*** SHOWDOWN ***
+AsDestroyer shows [7h Jd] (Pair) [Qd Qc Ac Jd Th]
+LoeildeTaupe shows [3s Ad] (Two Pair) [Ad Ac Qd Qc Th]
+*** SUMMARY ***
+LoeildeTaupe wins main pot of 7480
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78K8ZWP1EZKRA42JYMKKJ44
+Date & Time: 2026-11-12 19:20:41 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 80
+Blinds: 400/800
+Total Pot: 53349
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (20045, €2.00 bounty) [BB]
+Seat 2: LoeildeTaupe (31385, €2.00 bounty)
+Seat 3: B3tt3R_PaN (7015, €2.00 bounty)
+Seat 4: l_animal (144325, €6.50 bounty) [BTN Hero]
+Seat 5: Waly15 (22687, €4.50 bounty) [SB]
+*** HOLE CARDS ***
+B3tt3R_PaN: [Tc As]
+l_animal: [6h Kc]
+Waly15: [6s 6d]
+*** PRE-FLOP ***
+19:20:41 - AsDestroyer: Posts Ante 80
+19:20:41 - LoeildeTaupe: Posts Ante 80
+19:20:41 - B3tt3R_PaN: Posts Ante 80
+19:20:41 - l_animal: Posts Ante 80
+19:20:41 - Waly15: Posts Ante 80
+19:20:41 - Waly15: Posts SB 400
+19:20:41 - AsDestroyer: Posts BB 800
+19:20:45 - LoeildeTaupe: Folds
+19:20:47 - B3tt3R_PaN: Raises to 6935 and is all-in
+19:20:49 - l_animal: Calls 6935
+19:20:52 - Waly15: Raises to 22607 and is all-in
+19:20:57 - AsDestroyer: Folds
+19:20:59 - l_animal: Calls 15672
+*** FLOP *** [2c 6c 7d]
+*** TURN *** [2c 6c 7d Td]
+*** RIVER *** [2c 6c 7d Td 3s]
+*** SHOWDOWN ***
+Waly15 shows [6s 6d] (Three of a Kind) [6s 6d 6c Td 7d]
+l_animal shows [6h Kc] (Pair) [6h 6c Kc Td 7d]
+B3tt3R_PaN shows [Tc As] (Pair) [Td Tc As 7d 6c]
+*** SUMMARY ***
+Waly15 wins main pot of 22005
+Waly15 wins 1st side pot of 31344
+B3tt3R_PaN finished 111th
+Waly15 wins €1.00 for eliminating B3tt3R_PaN (x1), Waly15 own bounty increases from €4.50 to €5.50
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78K8BW5W61Z4PBW904WC971
+Date & Time: 2026-11-12 19:20:20 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 80
+Blinds: 400/800
+Total Pot: 7020
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (20125, €2.00 bounty)
+Seat 2: LoeildeTaupe (31465, €2.00 bounty)
+Seat 3: B3tt3R_PaN (7095, €2.00 bounty) [BTN]
+Seat 4: l_animal (141605, €6.50 bounty) [SB Hero]
+Seat 5: Waly15 (25167, €4.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Jc Qd]
+*** PRE-FLOP ***
+19:20:20 - AsDestroyer: Posts Ante 80
+19:20:20 - LoeildeTaupe: Posts Ante 80
+19:20:20 - B3tt3R_PaN: Posts Ante 80
+19:20:20 - l_animal: Posts Ante 80
+19:20:20 - Waly15: Posts Ante 80
+19:20:20 - l_animal: Posts SB 400
+19:20:20 - Waly15: Posts BB 800
+19:20:24 - AsDestroyer: Folds
+19:20:25 - LoeildeTaupe: Folds
+19:20:26 - B3tt3R_PaN: Folds
+19:20:29 - l_animal: Raises to 2400
+19:20:31 - Waly15: Calls 1600
+*** FLOP *** [Qs 9c 6c]
+19:20:36 - l_animal: Bets 1820
+19:20:37 - Waly15: Folds
+*** SUMMARY ***
+l_animal wins main pot of 7020
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78K6A91ND0GSFPW1PBBYDC1
+Date & Time: 2026-11-12 19:19:13 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 80
+Blinds: 400/800
+Total Pot: 15603
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (20205, €2.00 bounty)
+Seat 2: LoeildeTaupe (31545, €2.00 bounty) [BTN]
+Seat 3: B3tt3R_PaN (7575, €2.00 bounty) [SB]
+Seat 4: l_animal (135506, €6.50 bounty) [BB Hero]
+Seat 5: Waly15 (30626, €4.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Kc 5s]
+*** PRE-FLOP ***
+19:19:13 - AsDestroyer: Posts Ante 80
+19:19:13 - LoeildeTaupe: Posts Ante 80
+19:19:13 - B3tt3R_PaN: Posts Ante 80
+19:19:13 - l_animal: Posts Ante 80
+19:19:13 - Waly15: Posts Ante 80
+19:19:13 - B3tt3R_PaN: Posts SB 400
+19:19:13 - l_animal: Posts BB 800
+19:19:16 - Waly15: Raises to 1600
+19:19:21 - AsDestroyer: Folds
+19:19:35 - LoeildeTaupe: Folds
+19:19:38 - B3tt3R_PaN: Folds
+19:19:47 - l_animal: Calls 800
+*** FLOP *** [7s 3s 4h]
+19:19:57 - l_animal: Bets 1400
+19:19:59 - Waly15: Calls 1400
+*** TURN *** [7s 3s 4h 6h]
+19:20:04 - l_animal: Bets 2379
+19:20:05 - Waly15: Calls 2379
+*** RIVER *** [7s 3s 4h 6h 7h]
+19:20:16 - l_animal: Bets 4045
+19:20:17 - Waly15: Folds
+*** SUMMARY ***
+l_animal wins main pot of 15603
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78K5T5XVWRTPZ2FSJSQJ78K
+Date & Time: 2026-11-12 19:18:56 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 80
+Blinds: 400/800
+Total Pot: 4000
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (20285, €2.00 bounty) [BTN]
+Seat 2: LoeildeTaupe (32025, €2.00 bounty) [SB]
+Seat 3: B3tt3R_PaN (8455, €2.00 bounty) [BB]
+Seat 4: l_animal (133986, €6.50 bounty) [Hero]
+Seat 5: Waly15 (30706, €4.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Kd Qh]
+*** PRE-FLOP ***
+19:18:56 - AsDestroyer: Posts Ante 80
+19:18:56 - LoeildeTaupe: Posts Ante 80
+19:18:56 - B3tt3R_PaN: Posts Ante 80
+19:18:56 - l_animal: Posts Ante 80
+19:18:56 - Waly15: Posts Ante 80
+19:18:56 - LoeildeTaupe: Posts SB 400
+19:18:56 - B3tt3R_PaN: Posts BB 800
+19:19:00 - l_animal: Raises to 2400
+19:19:04 - Waly15: Folds
+19:19:06 - AsDestroyer: Folds
+19:19:10 - LoeildeTaupe: Folds
+19:19:10 - B3tt3R_PaN: Folds
+*** SUMMARY ***
+l_animal wins main pot of 4000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78K4WA6SSVMSQ4MSWSZSHQY
+Date & Time: 2026-11-12 19:18:26 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 80
+Blinds: 400/800
+Total Pot: 5600
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (20765, €2.00 bounty) [SB]
+Seat 2: LoeildeTaupe (32905, €2.00 bounty) [BB]
+Seat 3: B3tt3R_PaN (9335, €2.00 bounty)
+Seat 4: l_animal (131666, €6.50 bounty) [Hero]
+Seat 5: Waly15 (30786, €4.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [2s 2d]
+*** PRE-FLOP ***
+19:18:26 - AsDestroyer: Posts Ante 80
+19:18:26 - LoeildeTaupe: Posts Ante 80
+19:18:26 - B3tt3R_PaN: Posts Ante 80
+19:18:26 - l_animal: Posts Ante 80
+19:18:26 - Waly15: Posts Ante 80
+19:18:26 - AsDestroyer: Posts SB 400
+19:18:26 - LoeildeTaupe: Posts BB 800
+19:18:36 - B3tt3R_PaN: Calls 800
+19:18:43 - l_animal: Raises to 3200
+19:18:47 - Waly15: Folds
+19:18:48 - AsDestroyer: Folds
+19:18:50 - LoeildeTaupe: Folds
+19:18:53 - B3tt3R_PaN: Folds
+*** SUMMARY ***
+l_animal wins main pot of 5600
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78K4ABJN24EBK33JCAY88CZ
+Date & Time: 2026-11-12 19:18:07 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 80
+Blinds: 400/800
+Total Pot: 4000
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (21645, €2.00 bounty) [BB]
+Seat 2: LoeildeTaupe (32985, €2.00 bounty)
+Seat 3: B3tt3R_PaN (9415, €2.00 bounty)
+Seat 4: l_animal (130146, €6.50 bounty) [BTN Hero]
+Seat 5: Waly15 (31266, €4.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [4h As]
+*** PRE-FLOP ***
+19:18:07 - AsDestroyer: Posts Ante 80
+19:18:07 - LoeildeTaupe: Posts Ante 80
+19:18:07 - B3tt3R_PaN: Posts Ante 80
+19:18:07 - l_animal: Posts Ante 80
+19:18:07 - Waly15: Posts Ante 80
+19:18:07 - Waly15: Posts SB 400
+19:18:07 - AsDestroyer: Posts BB 800
+19:18:13 - LoeildeTaupe: Folds
+19:18:15 - B3tt3R_PaN: Folds
+19:18:20 - l_animal: Raises to 2400
+19:18:21 - Waly15: Folds
+19:18:22 - AsDestroyer: Folds
+*** SUMMARY ***
+l_animal wins main pot of 4000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78K3ES935TPXXCVN1Y12J4X
+Date & Time: 2026-11-12 19:17:39 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 80
+Blinds: 400/800
+Total Pot: 3600
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (21725, €2.00 bounty)
+Seat 2: LoeildeTaupe (33065, €2.00 bounty)
+Seat 3: B3tt3R_PaN (9495, €2.00 bounty) [BTN]
+Seat 4: l_animal (129026, €6.50 bounty) [SB Hero]
+Seat 5: Waly15 (32146, €4.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Kc 6h]
+*** PRE-FLOP ***
+19:17:39 - AsDestroyer: Posts Ante 80
+19:17:39 - LoeildeTaupe: Posts Ante 80
+19:17:39 - B3tt3R_PaN: Posts Ante 80
+19:17:39 - l_animal: Posts Ante 80
+19:17:39 - Waly15: Posts Ante 80
+19:17:39 - l_animal: Posts SB 400
+19:17:39 - Waly15: Posts BB 800
+19:17:42 - AsDestroyer: Folds
+19:17:49 - LoeildeTaupe: Folds
+19:17:49 - B3tt3R_PaN: Folds
+19:17:52 - l_animal: Raises to 2400
+19:18:04 - Waly15: Folds
+*** SUMMARY ***
+l_animal wins main pot of 3600
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78K1PGCJBGF47EH7SVY9CAH
+Date & Time: 2026-11-12 19:16:42 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 80
+Blinds: 400/800
+Total Pot: 14688
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (21805, €2.00 bounty)
+Seat 2: LoeildeTaupe (35145, €2.00 bounty) [BTN]
+Seat 3: B3tt3R_PaN (13815, €2.00 bounty) [SB]
+Seat 4: l_animal (122466, €6.50 bounty) [BB Hero]
+Seat 5: Waly15 (32226, €4.50 bounty)
+*** HOLE CARDS ***
+l_animal: [9c 4d]
+*** PRE-FLOP ***
+19:16:42 - AsDestroyer: Posts Ante 80
+19:16:42 - LoeildeTaupe: Posts Ante 80
+19:16:42 - B3tt3R_PaN: Posts Ante 80
+19:16:42 - l_animal: Posts Ante 80
+19:16:42 - Waly15: Posts Ante 80
+19:16:42 - B3tt3R_PaN: Posts SB 400
+19:16:42 - l_animal: Posts BB 800
+19:16:47 - Waly15: Folds
+19:16:48 - AsDestroyer: Folds
+19:16:57 - LoeildeTaupe: Raises to 2000
+19:17:00 - B3tt3R_PaN: Calls 1600
+19:17:05 - l_animal: Calls 1200
+*** FLOP *** [7d 2d 4s]
+19:17:14 - B3tt3R_PaN: Checks
+19:17:16 - l_animal: Bets 2240
+19:17:24 - LoeildeTaupe: Folds
+19:17:29 - B3tt3R_PaN: Calls 2240
+*** TURN *** [7d 2d 4s Js]
+19:17:31 - B3tt3R_PaN: Checks
+19:17:34 - l_animal: Bets 3808
+19:17:36 - B3tt3R_PaN: Folds
+*** SUMMARY ***
+l_animal wins main pot of 14688
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78K0KDX3H5E10HWE033NBNN
+Date & Time: 2026-11-12 19:16:06 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 80
+Blinds: 400/800
+Total Pot: 13815
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (23485, €2.00 bounty) [BTN]
+Seat 2: LoeildeTaupe (35625, €2.00 bounty) [SB]
+Seat 3: B3tt3R_PaN (11495, €2.00 bounty) [BB]
+Seat 4: l_animal (122546, €6.50 bounty) [Hero]
+Seat 5: Waly15 (32306, €4.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7s 3c]
+*** PRE-FLOP ***
+19:16:06 - AsDestroyer: Posts Ante 80
+19:16:06 - LoeildeTaupe: Posts Ante 80
+19:16:06 - B3tt3R_PaN: Posts Ante 80
+19:16:06 - l_animal: Posts Ante 80
+19:16:06 - Waly15: Posts Ante 80
+19:16:06 - LoeildeTaupe: Posts SB 400
+19:16:06 - B3tt3R_PaN: Posts BB 800
+19:16:10 - l_animal: Folds
+19:16:11 - Waly15: Folds
+19:16:16 - AsDestroyer: Raises to 1600
+19:16:24 - Waly15: Sits in
+19:16:26 - LoeildeTaupe: Folds
+19:16:29 - B3tt3R_PaN: Calls 800
+*** FLOP *** [8s 2h 2d]
+19:16:33 - B3tt3R_PaN: Bets 9815 and is all-in
+19:16:38 - AsDestroyer: Folds
+*** SUMMARY ***
+B3tt3R_PaN wins main pot of 13815
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78JZDJ8WERYWKVZ5HP1WMTW
+Date & Time: 2026-11-12 19:15:27 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 60
+Blinds: 300/600
+Total Pot: 4050
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (23845, €2.00 bounty) [SB]
+Seat 2: LoeildeTaupe (36885, €2.00 bounty) [BB]
+Seat 3: B3tt3R_PaN (9755, €2.00 bounty)
+Seat 4: l_animal (122606, €6.50 bounty) [Hero]
+Seat 5: Waly15 (32366, €4.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [6d Tc]
+*** PRE-FLOP ***
+19:15:27 - AsDestroyer: Posts Ante 60
+19:15:27 - LoeildeTaupe: Posts Ante 60
+19:15:27 - B3tt3R_PaN: Posts Ante 60
+19:15:27 - l_animal: Posts Ante 60
+19:15:27 - Waly15: Posts Ante 60
+19:15:27 - AsDestroyer: Posts SB 300
+19:15:27 - LoeildeTaupe: Posts BB 600
+19:15:31 - B3tt3R_PaN: Raises to 1200
+19:15:33 - l_animal: Folds
+19:15:35 - Waly15: Folds
+19:15:38 - AsDestroyer: Folds
+19:15:44 - LoeildeTaupe: Calls 600
+*** FLOP *** [2d 8d 7c]
+19:15:55 - LoeildeTaupe: Checks
+19:16:01 - B3tt3R_PaN: Bets 1050
+19:16:02 - LoeildeTaupe: Folds
+*** SUMMARY ***
+B3tt3R_PaN wins main pot of 4050
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78JYSFMEF2C5AJ3PMCKG9NM
+Date & Time: 2026-11-12 19:15:06 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 60
+Blinds: 300/600
+Total Pot: 2700
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (24505, €2.00 bounty) [BB]
+Seat 2: LoeildeTaupe (35745, €2.00 bounty)
+Seat 3: B3tt3R_PaN (9815, €2.00 bounty)
+Seat 4: l_animal (122666, €6.50 bounty) [BTN Hero]
+Seat 5: Waly15 (32726, €4.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [4s 8d]
+*** PRE-FLOP ***
+19:15:06 - AsDestroyer: Posts Ante 60
+19:15:06 - LoeildeTaupe: Posts Ante 60
+19:15:06 - B3tt3R_PaN: Posts Ante 60
+19:15:06 - l_animal: Posts Ante 60
+19:15:06 - Waly15: Posts Ante 60
+19:15:06 - Waly15: Posts SB 300
+19:15:06 - AsDestroyer: Posts BB 600
+19:15:09 - LoeildeTaupe: Raises to 1500
+19:15:12 - B3tt3R_PaN: Folds
+19:15:17 - l_animal: Folds
+19:15:18 - Waly15: Folds
+19:15:24 - AsDestroyer: Folds
+*** SUMMARY ***
+LoeildeTaupe wins main pot of 2700
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78JXBYJE15BF8YGFAN0JTBZ
+Date & Time: 2026-11-12 19:14:20 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 60
+Blinds: 300/600
+Total Pot: 12238
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (24565, €2.00 bounty)
+Seat 2: LoeildeTaupe (29086, €2.00 bounty)
+Seat 3: B3tt3R_PaN (15394, €2.00 bounty) [BTN]
+Seat 4: l_animal (123026, €6.50 bounty) [SB Hero]
+Seat 5: Waly15 (33386, €4.50 bounty) [BB]
+*** HOLE CARDS ***
+LoeildeTaupe: [Tc Qc]
+B3tt3R_PaN: [8c Jh]
+l_animal: [3c 9s]
+*** PRE-FLOP ***
+19:14:20 - AsDestroyer: Posts Ante 60
+19:14:20 - LoeildeTaupe: Posts Ante 60
+19:14:20 - B3tt3R_PaN: Posts Ante 60
+19:14:20 - l_animal: Posts Ante 60
+19:14:20 - Waly15: Posts Ante 60
+19:14:20 - l_animal: Posts SB 300
+19:14:20 - Waly15: Posts BB 600
+19:14:21 - AsDestroyer: Folds
+19:14:23 - LoeildeTaupe: Raises to 1500
+19:14:25 - B3tt3R_PaN: Calls 1500
+19:14:27 - l_animal: Folds
+19:14:29 - Waly15: Folds
+*** FLOP *** [3d 9h Td]
+19:14:33 - LoeildeTaupe: Bets 1500
+19:14:37 - B3tt3R_PaN: Calls 1500
+*** TURN *** [3d 9h Td 9c]
+19:14:50 - LoeildeTaupe: Bets 2519
+19:14:53 - B3tt3R_PaN: Calls 2519
+*** RIVER *** [3d 9h Td 9c As]
+19:14:58 - LoeildeTaupe: Checks
+19:15:00 - B3tt3R_PaN: Checks
+*** SHOWDOWN ***
+LoeildeTaupe shows [Tc Qc] (Two Pair) [Td Tc 9h 9c As]
+B3tt3R_PaN shows [8c Jh] (Pair) [9h 9c As Jh Td]
+*** SUMMARY ***
+LoeildeTaupe wins main pot of 12238
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78JW5B4HB9SG69HG3DB27QY
+Date & Time: 2026-11-12 19:13:40 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 60
+Blinds: 300/600
+Total Pot: 6240
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (22525, €2.00 bounty)
+Seat 2: LoeildeTaupe (29146, €2.00 bounty) [BTN]
+Seat 3: B3tt3R_PaN (15754, €2.00 bounty) [SB]
+Seat 4: l_animal (124586, €6.50 bounty) [BB Hero]
+Seat 5: Waly15 (33446, €4.50 bounty)
+*** HOLE CARDS ***
+l_animal: [4c 8h]
+*** PRE-FLOP ***
+19:13:40 - AsDestroyer: Posts Ante 60
+19:13:40 - LoeildeTaupe: Posts Ante 60
+19:13:40 - B3tt3R_PaN: Posts Ante 60
+19:13:40 - l_animal: Posts Ante 60
+19:13:40 - Waly15: Posts Ante 60
+19:13:40 - B3tt3R_PaN: Posts SB 300
+19:13:40 - l_animal: Posts BB 600
+19:13:43 - Waly15: Folds
+19:13:44 - AsDestroyer: Raises to 1500
+19:13:47 - LoeildeTaupe: Folds
+19:13:47 - B3tt3R_PaN: Folds
+19:13:55 - l_animal: Calls 900
+*** FLOP *** [Ac 5c Ad]
+19:14:01 - l_animal: Checks
+19:14:03 - AsDestroyer: Checks
+*** TURN *** [Ac 5c Ad 3s]
+19:14:08 - l_animal: Checks
+19:14:12 - AsDestroyer: Bets 2640
+19:14:16 - l_animal: Folds
+*** SUMMARY ***
+AsDestroyer wins main pot of 6240
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78JTTQ6NXYRYKKRQP2ZE018
+Date & Time: 2026-11-12 19:12:57 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 60
+Blinds: 300/600
+Total Pot: 6075
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (22585, €2.00 bounty) [BTN]
+Seat 2: LoeildeTaupe (31006, €2.00 bounty) [SB]
+Seat 3: B3tt3R_PaN (16414, €2.00 bounty) [BB]
+Seat 4: l_animal (121946, €6.50 bounty) [Hero]
+Seat 5: Waly15 (33506, €4.50 bounty)
+*** HOLE CARDS ***
+l_animal: [8s Qh]
+*** PRE-FLOP ***
+19:12:57 - AsDestroyer: Posts Ante 60
+19:12:57 - LoeildeTaupe: Posts Ante 60
+19:12:57 - B3tt3R_PaN: Posts Ante 60
+19:12:57 - l_animal: Posts Ante 60
+19:12:57 - Waly15: Posts Ante 60
+19:12:57 - LoeildeTaupe: Posts SB 300
+19:12:57 - B3tt3R_PaN: Posts BB 600
+19:13:06 - l_animal: Raises to 1800
+19:13:26 - Waly15: Sits out
+19:13:26 - Waly15: Folds
+19:13:26 - AsDestroyer: Folds
+19:13:29 - LoeildeTaupe: Calls 1500
+19:13:29 - B3tt3R_PaN: Folds
+*** FLOP *** [2s Qd 5s]
+19:13:32 - LoeildeTaupe: Checks
+19:13:34 - l_animal: Bets 1575
+19:13:37 - LoeildeTaupe: Folds
+*** SUMMARY ***
+l_animal wins main pot of 6075
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78JRSWEYAETS8T72P814RB9
+Date & Time: 2026-11-12 19:11:50 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 60
+Blinds: 300/600
+Total Pot: 66414
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (22945, €2.00 bounty) [SB]
+Seat 2: LoeildeTaupe (31666, €2.00 bounty) [BB]
+Seat 3: B3tt3R_PaN (21874, €2.00 bounty)
+Seat 4: l_animal (85469, €5.50 bounty) [Hero]
+Seat 5: Waly15 (33566, €4.50 bounty)
+Seat 6: RAPHGNNT (29937, €2.00 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [9d 9s]
+RAPHGNNT: [Ks Qd]
+*** PRE-FLOP ***
+19:11:50 - AsDestroyer: Posts Ante 60
+19:11:50 - LoeildeTaupe: Posts Ante 60
+19:11:50 - B3tt3R_PaN: Posts Ante 60
+19:11:50 - l_animal: Posts Ante 60
+19:11:50 - Waly15: Posts Ante 60
+19:11:50 - RAPHGNNT: Posts Ante 60
+19:11:50 - AsDestroyer: Posts SB 300
+19:11:50 - LoeildeTaupe: Posts BB 600
+19:11:52 - B3tt3R_PaN: Raises to 1800
+19:11:56 - l_animal: Raises to 5400
+19:11:57 - Waly15: Folds
+19:11:58 - RAPHGNNT: Calls 5400
+19:12:00 - AsDestroyer: Folds
+19:12:12 - LoeildeTaupe: Folds
+19:12:17 - B3tt3R_PaN: Calls 3600
+*** FLOP *** [2d 6s 5h]
+19:12:19 - B3tt3R_PaN: Checks
+19:12:32 - Waly15: Sits in
+19:12:33 - l_animal: Bets 6111
+19:12:34 - RAPHGNNT: Calls 6111
+19:12:36 - B3tt3R_PaN: Folds
+*** TURN *** [2d 6s 5h 3h]
+19:12:44 - l_animal: Bets 19293
+19:12:45 - RAPHGNNT: Calls 18366 and is all-in
+*** RIVER *** [2d 6s 5h 3h 5s]
+*** SHOWDOWN ***
+l_animal shows [9d 9s] (Two Pair) [9s 9d 5s 5h 6s]
+RAPHGNNT shows [Ks Qd] (Pair) [5s 5h Ks Qd 6s]
+*** SUMMARY ***
+l_animal wins main pot of 66414
+RAPHGNNT finished 130th
+l_animal wins €1.00 for eliminating RAPHGNNT (x1), l_animal own bounty increases from €5.50 to €6.50
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78JPZT36MMQ8NJGHPSW22SJ
+Date & Time: 2026-11-12 19:10:51 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 50
+Blinds: 250/500
+Total Pot: 8721
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (23495, €2.00 bounty) [BB]
+Seat 2: LoeildeTaupe (31716, €2.00 bounty)
+Seat 3: B3tt3R_PaN (21924, €2.00 bounty)
+Seat 4: l_animal (81889, €5.50 bounty) [Hero]
+Seat 5: Waly15 (33616, €4.50 bounty) [BTN]
+Seat 6: RAPHGNNT (32817, €2.00 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Jd Ac]
+*** PRE-FLOP ***
+19:10:51 - AsDestroyer: Posts Ante 50
+19:10:51 - LoeildeTaupe: Posts Ante 50
+19:10:51 - B3tt3R_PaN: Posts Ante 50
+19:10:51 - l_animal: Posts Ante 50
+19:10:51 - Waly15: Posts Ante 50
+19:10:51 - RAPHGNNT: Posts Ante 50
+19:10:51 - RAPHGNNT: Posts SB 250
+19:10:51 - AsDestroyer: Posts BB 500
+19:10:53 - LoeildeTaupe: Folds
+19:11:03 - B3tt3R_PaN: Folds
+19:11:05 - l_animal: Raises to 1500
+19:11:06 - Waly15: Folds
+19:11:08 - RAPHGNNT: Calls 1250
+19:11:28 - AsDestroyer: Sits out
+19:11:28 - AsDestroyer: Folds
+*** FLOP *** [3c Kh Th]
+19:11:28 - AsDestroyer: Sits in
+19:11:31 - RAPHGNNT: Checks
+19:11:37 - l_animal: Bets 1330
+19:11:39 - RAPHGNNT: Calls 1330
+*** TURN *** [3c Kh Th 9s]
+19:11:42 - RAPHGNNT: Checks
+19:11:45 - l_animal: Bets 2261
+19:11:47 - RAPHGNNT: Folds
+*** SUMMARY ***
+l_animal wins main pot of 8721
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78JM6MGQCK9W701KDMR8CE8
+Date & Time: 2026-11-12 19:09:19 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 50
+Blinds: 250/500
+Total Pot: 22784
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (23545, €2.00 bounty)
+Seat 2: LoeildeTaupe (33016, €2.00 bounty)
+Seat 3: B3tt3R_PaN (23224, €2.00 bounty)
+Seat 4: l_animal (91806, €5.50 bounty) [BTN Hero]
+Seat 5: Waly15 (33916, €4.50 bounty) [SB]
+Seat 6: RAPHGNNT (19950, €2.00 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [9s Ac]
+RAPHGNNT: [Kh Qd]
+*** PRE-FLOP ***
+19:09:19 - AsDestroyer: Posts Ante 50
+19:09:19 - LoeildeTaupe: Posts Ante 50
+19:09:19 - B3tt3R_PaN: Posts Ante 50
+19:09:19 - l_animal: Posts Ante 50
+19:09:19 - Waly15: Posts Ante 50
+19:09:19 - RAPHGNNT: Posts Ante 50
+19:09:19 - Waly15: Posts SB 250
+19:09:19 - RAPHGNNT: Posts BB 500
+19:09:23 - AsDestroyer: Folds
+19:09:30 - LoeildeTaupe: Raises to 1250
+19:09:32 - B3tt3R_PaN: Calls 1250
+19:09:38 - l_animal: Raises to 3750
+19:09:39 - Waly15: Folds
+19:09:39 - RAPHGNNT: Calls 3250
+19:09:55 - LoeildeTaupe: Folds
+19:09:55 - B3tt3R_PaN: Folds
+*** FLOP *** [Qh 6h Js]
+19:10:00 - RAPHGNNT: Checks
+19:10:06 - B3tt3R_PaN: Reconnected
+19:10:16 - l_animal: Checks
+*** TURN *** [Qh 6h Js 4c]
+19:10:20 - RAPHGNNT: Bets 500
+19:10:23 - l_animal: Calls 500
+*** RIVER *** [Qh 6h Js 4c 9c]
+19:10:27 - RAPHGNNT: Bets 1500
+19:10:43 - l_animal: Raises to 5617
+19:10:45 - RAPHGNNT: Calls 4117
+*** SHOWDOWN ***
+RAPHGNNT shows [Kh Qd] (Pair) [Qh Qd Kh Js 9c]
+l_animal shows [9s Ac] (Pair) [9s 9c Ac Qh Js]
+*** SUMMARY ***
+RAPHGNNT wins main pot of 22784
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78JJJPKCKS2N3JP8J6WP3SF
+Date & Time: 2026-11-12 19:08:26 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 50
+Blinds: 250/500
+Total Pot: 3300
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (23595, €2.00 bounty)
+Seat 2: LoeildeTaupe (31016, €2.00 bounty)
+Seat 3: B3tt3R_PaN (23274, €2.00 bounty) [BTN]
+Seat 4: l_animal (93106, €5.50 bounty) [SB Hero]
+Seat 5: Waly15 (34466, €4.50 bounty) [BB]
+Seat 6: RAPHGNNT (20000, €2.00 bounty)
+*** HOLE CARDS ***
+LoeildeTaupe: [3c Kc]
+l_animal: [2s Jh]
+*** PRE-FLOP ***
+19:08:26 - AsDestroyer: Posts Ante 50
+19:08:26 - LoeildeTaupe: Posts Ante 50
+19:08:26 - B3tt3R_PaN: Posts Ante 50
+19:08:26 - l_animal: Posts Ante 50
+19:08:26 - Waly15: Posts Ante 50
+19:08:26 - RAPHGNNT: Posts Ante 50
+19:08:26 - l_animal: Posts SB 250
+19:08:26 - Waly15: Posts BB 500
+19:08:28 - RAPHGNNT: Folds
+19:08:28 - AsDestroyer: Folds
+19:08:36 - LoeildeTaupe: Raises to 1250
+19:08:36 - B3tt3R_PaN: Folds
+19:08:47 - l_animal: Calls 1000
+19:08:49 - Waly15: Folds
+*** FLOP *** [8d Ah 9h]
+19:08:54 - l_animal: Checks
+19:08:55 - LoeildeTaupe: Checks
+*** TURN *** [8d Ah 9h 3h]
+19:09:00 - l_animal: Checks
+19:09:01 - LoeildeTaupe: Checks
+*** RIVER *** [8d Ah 9h 3h Qd]
+19:09:06 - l_animal: Checks
+19:09:13 - LoeildeTaupe: Checks
+*** SHOWDOWN ***
+l_animal shows [2s Jh] (High Card) [Ah Qd Jh 9h 8d]
+LoeildeTaupe shows [3c Kc] (Pair) [3h 3c Ah Kc Qd]
+*** SUMMARY ***
+LoeildeTaupe wins main pot of 3300
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78JGX3TTPYK151G0A21Q7AW
+Date & Time: 2026-11-12 19:07:31 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 50
+Blinds: 250/500
+Total Pot: 8670
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (19060, €2.00 bounty)
+Seat 2: LoeildeTaupe (31066, €2.00 bounty) [BTN]
+Seat 3: B3tt3R_PaN (23574, €2.00 bounty) [SB]
+Seat 4: l_animal (97241, €5.50 bounty) [BB Hero]
+Seat 5: Waly15 (34516, €4.50 bounty)
+*** HOLE CARDS ***
+AsDestroyer: [Jh Kd]
+l_animal: [5h 9h]
+*** PRE-FLOP ***
+19:07:31 - AsDestroyer: Posts Ante 50
+19:07:31 - LoeildeTaupe: Posts Ante 50
+19:07:31 - B3tt3R_PaN: Posts Ante 50
+19:07:31 - l_animal: Posts Ante 50
+19:07:31 - Waly15: Posts Ante 50
+19:07:31 - B3tt3R_PaN: Posts SB 250
+19:07:31 - l_animal: Posts BB 500
+19:07:34 - Waly15: Folds
+19:07:36 - AsDestroyer: Raises to 1250
+19:07:49 - LoeildeTaupe: Folds
+19:07:51 - B3tt3R_PaN: Folds
+19:07:54 - l_animal: Calls 750
+*** FLOP *** [8c 3h Ac]
+19:07:58 - l_animal: Checks
+19:08:02 - AsDestroyer: Checks
+*** TURN *** [8c 3h Ac Jc]
+19:08:12 - l_animal: Bets 1050
+19:08:15 - AsDestroyer: Calls 1050
+*** RIVER *** [8c 3h Ac Jc 7s]
+19:08:19 - l_animal: Bets 1785
+19:08:20 - AsDestroyer: Calls 1785
+*** SHOWDOWN ***
+l_animal shows [5h 9h] (High Card) [Ac Jc 9h 8c 7s]
+AsDestroyer shows [Jh Kd] (Pair) [Jh Jc Ac Kd 8c]
+*** SUMMARY ***
+AsDestroyer wins main pot of 8670
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78JGB2FTZ0FV8HQNZPEBJCV
+Date & Time: 2026-11-12 19:07:13 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 50
+Blinds: 250/500
+Total Pot: 1000
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (19110, €2.00 bounty) [BTN]
+Seat 2: LoeildeTaupe (31366, €2.00 bounty) [SB]
+Seat 3: B3tt3R_PaN (23124, €2.00 bounty) [BB]
+Seat 4: l_animal (97291, €5.50 bounty) [Hero]
+Seat 5: Waly15 (34566, €4.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7h 6d]
+*** PRE-FLOP ***
+19:07:13 - AsDestroyer: Posts Ante 50
+19:07:13 - LoeildeTaupe: Posts Ante 50
+19:07:13 - B3tt3R_PaN: Posts Ante 50
+19:07:13 - l_animal: Posts Ante 50
+19:07:13 - Waly15: Posts Ante 50
+19:07:13 - LoeildeTaupe: Posts SB 250
+19:07:13 - B3tt3R_PaN: Posts BB 500
+19:07:23 - l_animal: Folds
+19:07:24 - Waly15: Folds
+19:07:26 - AsDestroyer: Folds
+19:07:28 - LoeildeTaupe: Folds
+*** SUMMARY ***
+B3tt3R_PaN wins main pot of 1000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78JF1XY10J1WZ3FBQSXZ3XF
+Date & Time: 2026-11-12 19:06:31 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 50
+Blinds: 250/500
+Total Pot: 8029
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (19410, €2.00 bounty) [SB]
+Seat 2: LoeildeTaupe (34140, €2.00 bounty) [BB]
+Seat 3: B3tt3R_PaN (19950, €2.00 bounty)
+Seat 4: l_animal (97341, €5.50 bounty) [Hero]
+Seat 5: Waly15 (34616, €4.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [3s Th]
+*** PRE-FLOP ***
+19:06:31 - AsDestroyer: Posts Ante 50
+19:06:31 - LoeildeTaupe: Posts Ante 50
+19:06:31 - B3tt3R_PaN: Posts Ante 50
+19:06:31 - l_animal: Posts Ante 50
+19:06:31 - Waly15: Posts Ante 50
+19:06:31 - AsDestroyer: Posts SB 250
+19:06:31 - LoeildeTaupe: Posts BB 500
+19:06:39 - B3tt3R_PaN: Raises to 1500
+19:06:45 - l_animal: Folds
+19:06:47 - Waly15: Folds
+19:06:48 - AsDestroyer: Folds
+19:06:50 - LoeildeTaupe: Calls 1000
+*** FLOP *** [4c Kh 2d]
+19:06:54 - LoeildeTaupe: Checks
+19:06:56 - B3tt3R_PaN: Bets 1224
+19:06:58 - LoeildeTaupe: Calls 1224
+*** TURN *** [4c Kh 2d 2c]
+19:07:01 - LoeildeTaupe: Checks
+19:07:06 - B3tt3R_PaN: Bets 2081
+19:07:09 - LoeildeTaupe: Folds
+*** SUMMARY ***
+B3tt3R_PaN wins main pot of 8029
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78JE8BKH7P578AD9Y9TGBMY
+Date & Time: 2026-11-12 19:06:05 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 50
+Blinds: 250/500
+Total Pot: 2500
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (19960, €2.00 bounty) [BB]
+Seat 2: LoeildeTaupe (34190, €2.00 bounty)
+Seat 3: B3tt3R_PaN (20000, €2.00 bounty)
+Seat 4: l_animal (96391, €5.50 bounty) [BTN Hero]
+Seat 5: Waly15 (34916, €4.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [5c Jd]
+*** PRE-FLOP ***
+19:06:05 - AsDestroyer: Posts Ante 50
+19:06:05 - LoeildeTaupe: Posts Ante 50
+19:06:05 - B3tt3R_PaN: Posts Ante 50
+19:06:05 - l_animal: Posts Ante 50
+19:06:05 - Waly15: Posts Ante 50
+19:06:05 - Waly15: Posts SB 250
+19:06:05 - AsDestroyer: Posts BB 500
+19:06:07 - LoeildeTaupe: Folds
+19:06:15 - B3tt3R_PaN: Folds
+19:06:21 - l_animal: Raises to 1500
+19:06:22 - Waly15: Folds
+19:06:27 - AsDestroyer: Folds
+*** SUMMARY ***
+l_animal wins main pot of 2500
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78JD7YE43B6M0386MB9TWKX
+Date & Time: 2026-11-12 19:05:31 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 40
+Blinds: 200/400
+Total Pot: 1760
+Rake: 0
+*** PLAYERS ***
+Seat 1: AsDestroyer (20000, €2.00 bounty)
+Seat 2: LoeildeTaupe (34230, €2.00 bounty) [BTN]
+Seat 4: l_animal (95871, €5.50 bounty) [SB Hero]
+Seat 5: Waly15 (35356, €4.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Jd Js]
+*** PRE-FLOP ***
+19:05:31 - AsDestroyer: Posts Ante 40
+19:05:31 - LoeildeTaupe: Posts Ante 40
+19:05:31 - l_animal: Posts Ante 40
+19:05:31 - Waly15: Posts Ante 40
+19:05:31 - l_animal: Posts SB 200
+19:05:31 - Waly15: Posts BB 400
+19:05:37 - AsDestroyer: Folds
+19:05:38 - LoeildeTaupe: Folds
+19:05:41 - l_animal: Raises to 1200
+19:06:01 - Waly15: Sits out
+19:06:01 - Waly15: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1760
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78JBRGV1BZ1FAC5TXANRTEN
+Date & Time: 2026-11-12 19:04:43 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 40
+Blinds: 200/400
+Total Pot: 5946
+Rake: 0
+*** PLAYERS ***
+Seat 2: LoeildeTaupe (36012, €2.00 bounty) [SB]
+Seat 4: l_animal (94049, €5.50 bounty) [BB Hero]
+Seat 5: Waly15 (35396, €4.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [8s 9c]
+*** PRE-FLOP ***
+19:04:43 - LoeildeTaupe: Posts Ante 40
+19:04:43 - l_animal: Posts Ante 40
+19:04:43 - Waly15: Posts Ante 40
+19:04:43 - LoeildeTaupe: Posts SB 200
+19:04:43 - l_animal: Posts BB 400
+19:04:45 - Waly15: Folds
+19:04:48 - LoeildeTaupe: Raises to 1000
+19:04:55 - l_animal: Calls 600
+*** FLOP *** [Js 2d 2s]
+19:05:00 - LoeildeTaupe: Checks
+19:05:03 - l_animal: Bets 742
+19:05:05 - LoeildeTaupe: Calls 742
+*** TURN *** [Js 2d 2s 3h]
+19:05:08 - LoeildeTaupe: Checks
+19:05:11 - Waly15: Sits in
+19:05:14 - l_animal: Checks
+*** RIVER *** [Js 2d 2s 3h 9s]
+19:05:22 - LoeildeTaupe: Checks
+19:05:25 - l_animal: Bets 2342
+19:05:28 - LoeildeTaupe: Folds
+*** SUMMARY ***
+l_animal wins main pot of 5946
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78J987R8J4ACXWE6PMX1GHC
+Date & Time: 2026-11-12 19:03:21 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 40
+Blinds: 200/400
+Total Pot: 54328
+Rake: 0
+*** PLAYERS ***
+Seat 2: LoeildeTaupe (37052, €2.00 bounty)
+Seat 4: l_animal (66245, €4.50 bounty) [BTN Hero]
+Seat 5: Waly15 (35636, €4.50 bounty) [SB]
+Seat 6: BenjiPSG78 (26524, €2.00 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Th Ah]
+BenjiPSG78: [6d Ad]
+*** PRE-FLOP ***
+19:03:21 - LoeildeTaupe: Posts Ante 40
+19:03:21 - l_animal: Posts Ante 40
+19:03:21 - Waly15: Posts Ante 40
+19:03:21 - BenjiPSG78: Posts Ante 40
+19:03:21 - Waly15: Posts SB 200
+19:03:21 - BenjiPSG78: Posts BB 400
+19:03:27 - LoeildeTaupe: Raises to 1000
+19:03:32 - l_animal: Raises to 3000
+19:03:52 - Waly15: Sits out
+19:03:52 - Waly15: Folds
+19:03:54 - BenjiPSG78: Raises to 26484 and is all-in
+19:04:10 - LoeildeTaupe: Folds
+19:04:28 - l_animal: Calls 23484
+*** FLOP *** [Kc 7c 8d]
+*** TURN *** [Kc 7c 8d Jc]
+*** RIVER *** [Kc 7c 8d Jc 5h]
+*** SHOWDOWN ***
+BenjiPSG78 shows [6d Ad] (High Card) [Ad Kc Jc 8d 7c]
+l_animal shows [Th Ah] (High Card) [Ah Kc Jc Th 8d]
+*** SUMMARY ***
+l_animal wins main pot of 54328
+BenjiPSG78 finished 149th
+l_animal wins €1.00 for eliminating BenjiPSG78 (x1), l_animal own bounty increases from €4.50 to €5.50
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78J4YHQG06C2PPDV92H93WD
+Date & Time: 2026-11-12 19:01:00 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 30
+Blinds: 150/300
+Total Pot: 49490
+Rake: 0
+*** PLAYERS ***
+Seat 2: LoeildeTaupe (37082, €2.00 bounty) [BTN]
+Seat 3: thailande56 (24100, €2.00 bounty) [SB]
+Seat 4: l_animal (40855, €3.50 bounty) [BB Hero]
+Seat 5: Waly15 (35666, €4.50 bounty)
+Seat 6: BenjiPSG78 (27754, €2.00 bounty)
+*** HOLE CARDS ***
+thailande56: [Qh Td]
+l_animal: [9c Jh]
+*** PRE-FLOP ***
+19:01:00 - LoeildeTaupe: Posts Ante 30
+19:01:00 - thailande56: Posts Ante 30
+19:01:00 - l_animal: Posts Ante 30
+19:01:00 - Waly15: Posts Ante 30
+19:01:00 - BenjiPSG78: Posts Ante 30
+19:01:00 - thailande56: Posts SB 150
+19:01:00 - l_animal: Posts BB 300
+19:01:11 - LoeildeTaupe: Sits in
+19:01:21 - Waly15: Sits out
+19:01:21 - Waly15: Folds
+19:01:23 - BenjiPSG78: Calls 300
+19:01:35 - LoeildeTaupe: Folds
+19:01:40 - thailande56: Raises to 1200
+19:01:44 - Waly15: Sits in
+19:01:53 - l_animal: Calls 900
+19:01:55 - BenjiPSG78: Calls 900
+*** FLOP *** [Js 5h 4c]
+19:02:04 - thailande56: Bets 1237
+19:02:18 - l_animal: Calls 1237
+19:02:21 - BenjiPSG78: Folds
+*** TURN *** [Js 5h 4c 7h]
+19:02:31 - thailande56: Bets 4045
+19:02:49 - l_animal: Calls 4045
+*** RIVER *** [Js 5h 4c 7h 4d]
+19:03:02 - thailande56: Bets 14314
+19:03:07 - l_animal: Raises to 34343 and is all-in
+19:03:10 - thailande56: Calls 3274 and is all-in
+*** SHOWDOWN ***
+thailande56 shows [Qh Td] (Pair) [4d 4c Qh Js Td]
+l_animal shows [9c Jh] (Two Pair) [Js Jh 4d 4c 9c]
+*** SUMMARY ***
+l_animal wins main pot of 49490
+thailande56 finished 150th
+l_animal wins €1.00 for eliminating thailande56 (x1), l_animal own bounty increases from €3.50 to €4.50
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78HSTSCA5YMHMP9QBY9145Z
+Date & Time: 2026-11-12 18:54:55 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 30
+Blinds: 150/300
+Total Pot: 15480
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (38384, €2.00 bounty) [SB]
+Seat 2: LoeildeTaupe (37712, €2.00 bounty) [BB]
+Seat 3: thailande56 (24130, €2.00 bounty)
+Seat 4: l_animal (40885, €3.50 bounty) [Hero]
+Seat 5: Waly15 (38876, €4.50 bounty)
+Seat 6: BenjiPSG78 (23224, €2.00 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Ts 6d]
+*** PRE-FLOP ***
+18:54:55 - Laytaz: Posts Ante 30
+18:54:55 - LoeildeTaupe: Posts Ante 30
+18:54:55 - thailande56: Posts Ante 30
+18:54:55 - l_animal: Posts Ante 30
+18:54:55 - Waly15: Posts Ante 30
+18:54:55 - BenjiPSG78: Posts Ante 30
+18:54:55 - Laytaz: Posts SB 150
+18:54:55 - LoeildeTaupe: Posts BB 300
+18:54:58 - thailande56: Folds
+18:54:58 - l_animal: Folds
+18:55:08 - Waly15: Raises to 600
+18:55:09 - BenjiPSG78: Calls 600
+18:55:13 - Laytaz: Calls 450
+18:55:17 - LoeildeTaupe: Calls 300
+*** FLOP *** [Jd 4h Qh]
+18:55:22 - Laytaz: Checks
+18:55:25 - LoeildeTaupe: Checks
+18:55:27 - Waly15: Checks
+18:55:31 - BenjiPSG78: Bets 2580
+18:55:46 - Laytaz: Folds
+18:56:06 - LoeildeTaupe: Sits out
+18:56:06 - LoeildeTaupe: Folds
+18:56:08 - Waly15: Calls 2580
+*** TURN *** [Jd 4h Qh Kd]
+18:56:11 - Waly15: Checks
+18:56:13 - BenjiPSG78: Bets 7740
+18:56:14 - Waly15: Folds
+*** SUMMARY ***
+BenjiPSG78 wins main pot of 15480
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78HQT8H3MF7RB400SRDAMZ2
+Date & Time: 2026-11-12 18:53:49 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 30
+Blinds: 150/300
+Total Pot: 10320
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (38714, €2.00 bounty) [BB]
+Seat 2: LoeildeTaupe (39617, €2.00 bounty)
+Seat 3: thailande56 (19780, €2.00 bounty)
+Seat 4: l_animal (42790, €3.50 bounty) [Hero]
+Seat 5: Waly15 (38906, €4.50 bounty) [BTN]
+Seat 6: BenjiPSG78 (23404, €2.00 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Ad 7h]
+*** PRE-FLOP ***
+18:53:49 - Laytaz: Posts Ante 30
+18:53:49 - LoeildeTaupe: Posts Ante 30
+18:53:49 - thailande56: Posts Ante 30
+18:53:49 - l_animal: Posts Ante 30
+18:53:49 - Waly15: Posts Ante 30
+18:53:49 - BenjiPSG78: Posts Ante 30
+18:53:49 - BenjiPSG78: Posts SB 150
+18:53:49 - Laytaz: Posts BB 300
+18:53:54 - LoeildeTaupe: Raises to 750
+18:54:01 - thailande56: Raises to 1875
+18:54:18 - l_animal: Calls 1875
+18:54:25 - Waly15: Folds
+18:54:25 - BenjiPSG78: Folds
+18:54:25 - Laytaz: Folds
+18:54:29 - LoeildeTaupe: Calls 1125
+*** FLOP *** [Ks Jd 6d]
+18:54:41 - LoeildeTaupe: Checks
+18:54:47 - thailande56: Bets 4065
+18:54:50 - l_animal: Folds
+18:54:52 - LoeildeTaupe: Folds
+*** SUMMARY ***
+thailande56 wins main pot of 10320
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78HNK7K6NTTQY5A9WZP6483
+Date & Time: 2026-11-12 18:52:36 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 30
+Blinds: 150/300
+Total Pot: 15218
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (38744, €2.00 bounty)
+Seat 2: LoeildeTaupe (39647, €2.00 bounty)
+Seat 3: thailande56 (19810, €2.00 bounty)
+Seat 4: l_animal (49889, €3.50 bounty) [BTN Hero]
+Seat 5: Waly15 (30787, €4.50 bounty) [SB]
+Seat 6: BenjiPSG78 (24334, €2.00 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [7s 9s]
+Waly15: [Ks Tc]
+*** PRE-FLOP ***
+18:52:36 - Laytaz: Posts Ante 30
+18:52:36 - LoeildeTaupe: Posts Ante 30
+18:52:36 - thailande56: Posts Ante 30
+18:52:36 - l_animal: Posts Ante 30
+18:52:36 - Waly15: Posts Ante 30
+18:52:36 - BenjiPSG78: Posts Ante 30
+18:52:36 - Waly15: Posts SB 150
+18:52:36 - BenjiPSG78: Posts BB 300
+18:52:43 - Laytaz: Folds
+18:53:03 - LoeildeTaupe: Sits out
+18:53:03 - LoeildeTaupe: Folds
+18:53:03 - thailande56: Folds
+18:53:03 - LoeildeTaupe: Sits in
+18:53:08 - l_animal: Raises to 900
+18:53:10 - Waly15: Calls 750
+18:53:13 - BenjiPSG78: Calls 600
+*** FLOP *** [Ts 2s Qc]
+18:53:17 - Waly15: Checks
+18:53:19 - BenjiPSG78: Checks
+18:53:23 - l_animal: Bets 1008
+18:53:25 - Waly15: Calls 1008
+18:53:27 - BenjiPSG78: Folds
+*** TURN *** [Ts 2s Qc 2c]
+18:53:33 - Waly15: Bets 300
+18:53:35 - l_animal: Raises to 2028
+18:53:37 - Waly15: Calls 1728
+*** RIVER *** [Ts 2s Qc 2c 6c]
+18:53:40 - Waly15: Checks
+18:53:42 - l_animal: Bets 3133
+18:53:43 - Waly15: Calls 3133
+*** SHOWDOWN ***
+Waly15 shows [Ks Tc] (Two Pair) [Ts Tc 2s 2c Ks]
+l_animal shows [7s 9s] (Pair) [2s 2c Qc Ts 9s]
+*** SUMMARY ***
+Waly15 wins main pot of 15218
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78HK99KGWBS9K7FH7YQH3FX
+Date & Time: 2026-11-12 18:51:21 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 30
+Blinds: 150/300
+Total Pot: 38744
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (19162, €2.00 bounty)
+Seat 2: LoeildeTaupe (39677, €2.00 bounty)
+Seat 3: thailande56 (19840, €2.00 bounty) [BTN]
+Seat 4: l_animal (69051, €3.50 bounty) [SB Hero]
+Seat 5: Waly15 (31117, €4.50 bounty) [BB]
+Seat 6: BenjiPSG78 (24364, €2.00 bounty)
+*** HOLE CARDS ***
+Laytaz: [As 8s]
+l_animal: [6d Kc]
+*** PRE-FLOP ***
+18:51:21 - Laytaz: Posts Ante 30
+18:51:21 - LoeildeTaupe: Posts Ante 30
+18:51:21 - thailande56: Posts Ante 30
+18:51:21 - l_animal: Posts Ante 30
+18:51:21 - Waly15: Posts Ante 30
+18:51:21 - BenjiPSG78: Posts Ante 30
+18:51:21 - l_animal: Posts SB 150
+18:51:21 - Waly15: Posts BB 300
+18:51:23 - BenjiPSG78: Folds
+18:51:25 - Laytaz: Calls 300
+18:51:29 - LoeildeTaupe: Folds
+18:51:29 - thailande56: Folds
+18:51:35 - l_animal: Raises to 1200
+18:51:44 - Waly15: Folds
+18:51:54 - Laytaz: Calls 900
+*** FLOP *** [Ac 4d 3c]
+18:52:01 - l_animal: Bets 1008
+18:52:11 - Laytaz: Calls 1008
+*** TURN *** [Ac 4d 3c 6s]
+18:52:14 - l_animal: Bets 1713
+18:52:18 - Laytaz: Raises to 16924 and is all-in
+18:52:28 - l_animal: Calls 15211
+*** RIVER *** [Ac 4d 3c 6s Jd]
+*** SHOWDOWN ***
+l_animal shows [6d Kc] (Pair) [6s 6d Ac Kc Jd]
+Laytaz shows [As 8s] (Pair) [As Ac Jd 8s 6s]
+*** SUMMARY ***
+Laytaz wins main pot of 38744
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78HJ97JTSNF8QX2TXFT73HK
+Date & Time: 2026-11-12 18:50:48 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 30
+Blinds: 150/300
+Total Pot: 24364
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (19192, €2.00 bounty)
+Seat 2: LoeildeTaupe (39707, €2.00 bounty) [BTN]
+Seat 3: thailande56 (20020, €2.00 bounty) [SB]
+Seat 4: l_animal (69381, €3.50 bounty) [BB Hero]
+Seat 5: Waly15 (43014, €4.50 bounty)
+Seat 6: BenjiPSG78 (11897, €2.00 bounty)
+*** HOLE CARDS ***
+l_animal: [2h 4c]
+Waly15: [2d Kd]
+BenjiPSG78: [8c As]
+*** PRE-FLOP ***
+18:50:48 - Laytaz: Posts Ante 30
+18:50:48 - LoeildeTaupe: Posts Ante 30
+18:50:48 - thailande56: Posts Ante 30
+18:50:48 - l_animal: Posts Ante 30
+18:50:48 - Waly15: Posts Ante 30
+18:50:48 - BenjiPSG78: Posts Ante 30
+18:50:48 - thailande56: Posts SB 150
+18:50:48 - l_animal: Posts BB 300
+18:50:51 - Waly15: Raises to 600
+18:50:53 - BenjiPSG78: Raises to 11867 and is all-in
+18:50:55 - Laytaz: Folds
+18:51:05 - LoeildeTaupe: Folds
+18:51:05 - thailande56: Folds
+18:51:05 - l_animal: Folds
+18:51:09 - Waly15: Calls 11267
+*** FLOP *** [7h 7s 5h]
+*** TURN *** [7h 7s 5h Th]
+*** RIVER *** [7h 7s 5h Th 7c]
+*** SHOWDOWN ***
+Waly15 shows [2d Kd] (Three of a Kind) [7s 7h 7c Kd Th]
+BenjiPSG78 shows [8c As] (Three of a Kind) [7s 7h 7c As Th]
+*** SUMMARY ***
+BenjiPSG78 wins main pot of 24364
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78HGEVP4KHVKGWCMC7RW0TD
+Date & Time: 2026-11-12 18:49:48 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 25
+Blinds: 125/250
+Total Pot: 11897
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (19217, €2.00 bounty) [BTN]
+Seat 2: LoeildeTaupe (39857, €2.00 bounty) [SB]
+Seat 3: thailande56 (20295, €2.00 bounty) [BB]
+Seat 4: l_animal (75092, €3.50 bounty) [Hero]
+Seat 5: Waly15 (43039, €4.50 bounty)
+Seat 6: BenjiPSG78 (5711, €2.00 bounty)
+*** HOLE CARDS ***
+l_animal: [Tc Qd]
+BenjiPSG78: [Kd 7c]
+*** PRE-FLOP ***
+18:49:48 - Laytaz: Posts Ante 25
+18:49:48 - LoeildeTaupe: Posts Ante 25
+18:49:48 - thailande56: Posts Ante 25
+18:49:48 - l_animal: Posts Ante 25
+18:49:48 - Waly15: Posts Ante 25
+18:49:48 - BenjiPSG78: Posts Ante 25
+18:49:48 - LoeildeTaupe: Posts SB 125
+18:49:48 - thailande56: Posts BB 250
+18:49:53 - l_animal: Raises to 750
+18:50:05 - Waly15: Folds
+18:50:07 - BenjiPSG78: Raises to 5686 and is all-in
+18:50:15 - Laytaz: Folds
+18:50:27 - LoeildeTaupe: Folds
+18:50:30 - thailande56: Folds
+18:50:36 - l_animal: Calls 4936
+*** FLOP *** [5d 5c 2d]
+*** TURN *** [5d 5c 2d 4d]
+*** RIVER *** [5d 5c 2d 4d 6c]
+*** SHOWDOWN ***
+l_animal shows [Tc Qd] (Pair) [5d 5c Qd Tc 6c]
+BenjiPSG78 shows [Kd 7c] (Pair) [5d 5c Kd 7c 6c]
+*** SUMMARY ***
+BenjiPSG78 wins main pot of 11897
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78HE1WCZTC2AES12B5716YE
+Date & Time: 2026-11-12 18:48:29 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 25
+Blinds: 125/250
+Total Pot: 19738
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (19367, €2.00 bounty) [SB]
+Seat 2: LoeildeTaupe (40132, €2.00 bounty) [BB]
+Seat 3: thailande56 (20320, €2.00 bounty)
+Seat 4: l_animal (77809, €3.50 bounty) [Hero]
+Seat 5: Waly15 (34145, €4.50 bounty)
+Seat 6: BenjiPSG78 (11438, €2.00 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [9c Jh]
+*** PRE-FLOP ***
+18:48:29 - Laytaz: Posts Ante 25
+18:48:29 - LoeildeTaupe: Posts Ante 25
+18:48:29 - thailande56: Posts Ante 25
+18:48:29 - l_animal: Posts Ante 25
+18:48:29 - Waly15: Posts Ante 25
+18:48:29 - BenjiPSG78: Posts Ante 25
+18:48:29 - Laytaz: Posts SB 125
+18:48:29 - LoeildeTaupe: Posts BB 250
+18:48:32 - thailande56: Folds
+18:48:37 - l_animal: Raises to 750
+18:48:44 - Waly15: Calls 750
+18:48:45 - BenjiPSG78: Calls 750
+18:48:52 - Laytaz: Folds
+18:48:55 - LoeildeTaupe: Folds
+*** FLOP *** [7d 5d 8h]
+18:49:06 - l_animal: Checks
+18:49:08 - Waly15: Bets 971
+18:49:10 - BenjiPSG78: Raises to 1942
+18:49:20 - l_animal: Calls 1942
+18:49:24 - Waly15: Calls 971
+*** TURN *** [7d 5d 8h 3d]
+18:49:30 - l_animal: Checks
+18:49:33 - Waly15: Bets 3010
+18:49:34 - BenjiPSG78: Calls 3010
+18:49:36 - l_animal: Folds
+*** RIVER *** [7d 5d 8h 3d Ac]
+18:49:40 - Waly15: Bets 5117
+18:49:45 - BenjiPSG78: Folds
+*** SUMMARY ***
+Waly15 wins main pot of 19738
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78HBYC59TYB54TREA4HWSHM
+Date & Time: 2026-11-12 18:47:20 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 25
+Blinds: 125/250
+Total Pot: 4932
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (17115, €2.00 bounty) [BB]
+Seat 2: LoeildeTaupe (40157, €2.00 bounty)
+Seat 3: thailande56 (21722, €2.00 bounty)
+Seat 4: l_animal (77834, €3.50 bounty) [Hero]
+Seat 5: Waly15 (34795, €4.50 bounty) [BTN]
+Seat 6: BenjiPSG78 (11588, €2.00 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [4d 6h]
+*** PRE-FLOP ***
+18:47:20 - Laytaz: Posts Ante 25
+18:47:20 - LoeildeTaupe: Posts Ante 25
+18:47:20 - thailande56: Posts Ante 25
+18:47:20 - l_animal: Posts Ante 25
+18:47:20 - Waly15: Posts Ante 25
+18:47:20 - BenjiPSG78: Posts Ante 25
+18:47:20 - BenjiPSG78: Posts SB 125
+18:47:20 - Laytaz: Posts BB 250
+18:47:23 - LoeildeTaupe: Folds
+18:47:28 - thailande56: Raises to 625
+18:47:30 - l_animal: Folds
+18:47:32 - Waly15: Calls 625
+18:47:34 - BenjiPSG78: Folds
+18:47:38 - Laytaz: Calls 375
+*** FLOP *** [9c Tc Kd]
+18:47:42 - Laytaz: Checks
+18:47:46 - thailande56: Checks
+18:47:49 - Waly15: Checks
+*** TURN *** [9c Tc Kd 2c]
+18:47:53 - Laytaz: Bets 752
+18:47:56 - thailande56: Calls 752
+18:48:03 - Waly15: Folds
+*** RIVER *** [9c Tc Kd 2c Ah]
+18:48:13 - Laytaz: Bets 1278
+18:48:26 - thailande56: Folds
+*** SUMMARY ***
+Laytaz wins main pot of 4932
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78HAXT8J34YCV17N0NKKW0E
+Date & Time: 2026-11-12 18:46:47 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 25
+Blinds: 125/250
+Total Pot: 5509
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (17140, €2.00 bounty)
+Seat 2: LoeildeTaupe (40182, €2.00 bounty)
+Seat 3: thailande56 (21747, €2.00 bounty)
+Seat 4: l_animal (75681, €3.50 bounty) [BTN Hero]
+Seat 5: Waly15 (34945, €4.50 bounty) [SB]
+Seat 6: BenjiPSG78 (13516, €2.00 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Jd 3s]
+*** PRE-FLOP ***
+18:46:47 - Laytaz: Posts Ante 25
+18:46:47 - LoeildeTaupe: Posts Ante 25
+18:46:47 - thailande56: Posts Ante 25
+18:46:47 - l_animal: Posts Ante 25
+18:46:47 - Waly15: Posts Ante 25
+18:46:47 - BenjiPSG78: Posts Ante 25
+18:46:47 - Waly15: Posts SB 125
+18:46:47 - BenjiPSG78: Posts BB 250
+18:46:50 - Laytaz: Folds
+18:46:58 - LoeildeTaupe: Folds
+18:46:58 - thailande56: Folds
+18:47:00 - l_animal: Raises to 750
+18:47:02 - Waly15: Folds
+18:47:03 - BenjiPSG78: Calls 500
+*** FLOP *** [3d 7h Qc]
+18:47:07 - BenjiPSG78: Checks
+18:47:10 - l_animal: Bets 1153
+18:47:11 - BenjiPSG78: Calls 1153
+*** TURN *** [3d 7h Qc Ah]
+18:47:13 - BenjiPSG78: Checks
+18:47:16 - l_animal: Bets 1428
+18:47:17 - BenjiPSG78: Folds
+*** SUMMARY ***
+l_animal wins main pot of 5509
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78H8GNV44NBVVSAQ7QCMJ1D
+Date & Time: 2026-11-12 18:45:28 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 25
+Blinds: 125/250
+Total Pot: 1400
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (16390, €2.00 bounty)
+Seat 2: LoeildeTaupe (40207, €2.00 bounty)
+Seat 3: thailande56 (21772, €2.00 bounty) [BTN]
+Seat 4: l_animal (75831, €3.50 bounty) [SB Hero]
+Seat 5: Waly15 (35220, €4.50 bounty) [BB]
+Seat 6: BenjiPSG78 (13791, €2.00 bounty)
+*** HOLE CARDS ***
+l_animal: [5s 9d]
+*** PRE-FLOP ***
+18:45:28 - Laytaz: Posts Ante 25
+18:45:28 - LoeildeTaupe: Posts Ante 25
+18:45:28 - thailande56: Posts Ante 25
+18:45:28 - l_animal: Posts Ante 25
+18:45:28 - Waly15: Posts Ante 25
+18:45:28 - BenjiPSG78: Posts Ante 25
+18:45:28 - l_animal: Posts SB 125
+18:45:28 - Waly15: Posts BB 250
+18:45:30 - BenjiPSG78: Calls 250
+18:45:32 - Laytaz: Calls 250
+18:45:41 - LoeildeTaupe: Folds
+18:45:44 - thailande56: Folds
+18:45:44 - l_animal: Folds
+18:45:46 - Waly15: Checks
+*** FLOP *** [Td 8d 9s]
+18:45:54 - Waly15: Checks
+18:45:55 - BenjiPSG78: Checks
+18:45:57 - Laytaz: Checks
+*** TURN *** [Td 8d 9s 8h]
+18:46:01 - Waly15: Checks
+18:46:01 - BenjiPSG78: Checks
+18:46:01 - Laytaz: Checks
+*** RIVER *** [Td 8d 9s 8h 2d]
+18:46:12 - Waly15: Checks
+18:46:23 - BenjiPSG78: Checks
+18:46:29 - Laytaz: Bets 375
+18:46:33 - Waly15: Folds
+18:46:43 - BenjiPSG78: Folds
+*** SUMMARY ***
+Laytaz wins main pot of 1400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78H781QR943DX95JBV51MQG
+Date & Time: 2026-11-12 18:44:46 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 4920
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (16410, €2.00 bounty)
+Seat 2: LoeildeTaupe (40227, €2.00 bounty) [BTN]
+Seat 3: thailande56 (21892, €2.00 bounty) [SB]
+Seat 4: l_animal (76051, €3.50 bounty) [BB Hero]
+Seat 5: Waly15 (36260, €4.50 bounty)
+Seat 6: BenjiPSG78 (12371, €2.00 bounty)
+*** HOLE CARDS ***
+l_animal: [Jd 5h]
+*** PRE-FLOP ***
+18:44:46 - Laytaz: Posts Ante 20
+18:44:46 - LoeildeTaupe: Posts Ante 20
+18:44:46 - thailande56: Posts Ante 20
+18:44:46 - l_animal: Posts Ante 20
+18:44:46 - Waly15: Posts Ante 20
+18:44:46 - BenjiPSG78: Posts Ante 20
+18:44:46 - thailande56: Posts SB 100
+18:44:46 - l_animal: Posts BB 200
+18:44:49 - Waly15: Calls 200
+18:44:51 - BenjiPSG78: Raises to 1020
+18:45:07 - Laytaz: Folds
+18:45:10 - LoeildeTaupe: Folds
+18:45:10 - thailande56: Folds
+18:45:17 - l_animal: Folds
+18:45:18 - Waly15: Calls 820
+*** FLOP *** [Jc Js 7d]
+18:45:21 - Waly15: Checks
+18:45:23 - BenjiPSG78: Bets 2460
+18:45:25 - Waly15: Folds
+*** SUMMARY ***
+BenjiPSG78 wins main pot of 4920
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78H5773HG9CAT82EVE46HZ6
+Date & Time: 2026-11-12 18:43:40 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 7898
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (16430, €2.00 bounty) [BTN]
+Seat 2: LoeildeTaupe (40347, €2.00 bounty) [SB]
+Seat 3: thailande56 (17553, €2.00 bounty) [BB]
+Seat 4: l_animal (76071, €3.50 bounty) [Hero]
+Seat 5: Waly15 (39819, €4.50 bounty)
+Seat 6: BenjiPSG78 (12991, €2.00 bounty)
+*** HOLE CARDS ***
+thailande56: [9c Jc]
+l_animal: [6h Tc]
+Waly15: [Jh 7h]
+*** PRE-FLOP ***
+18:43:40 - Laytaz: Posts Ante 20
+18:43:40 - LoeildeTaupe: Posts Ante 20
+18:43:40 - thailande56: Posts Ante 20
+18:43:40 - l_animal: Posts Ante 20
+18:43:40 - Waly15: Posts Ante 20
+18:43:40 - BenjiPSG78: Posts Ante 20
+18:43:40 - LoeildeTaupe: Posts SB 100
+18:43:40 - thailande56: Posts BB 200
+18:43:45 - l_animal: Folds
+18:43:48 - Waly15: Raises to 400
+18:43:49 - BenjiPSG78: Raises to 600
+18:43:54 - Laytaz: Folds
+18:43:58 - LoeildeTaupe: Folds
+18:44:00 - thailande56: Calls 400
+18:44:07 - Waly15: Calls 200
+*** FLOP *** [5d Jd Qs]
+18:44:17 - thailande56: Bets 1313
+18:44:19 - Waly15: Calls 1313
+18:44:21 - BenjiPSG78: Folds
+*** TURN *** [5d Jd Qs 3d]
+18:44:29 - thailande56: Checks
+18:44:31 - Waly15: Bets 1626
+18:44:35 - thailande56: Calls 1626
+*** RIVER *** [5d Jd Qs 3d Kc]
+18:44:39 - thailande56: Checks
+18:44:40 - Waly15: Checks
+*** SHOWDOWN ***
+thailande56 shows [9c Jc] (Pair) [Jd Jc Kc Qs 9c]
+Waly15 shows [Jh 7h] (Pair) [Jh Jd Kc Qs 7h]
+*** SUMMARY ***
+thailande56 wins main pot of 7898
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78H3ZZ4J0Y2HFYTRVR8RTZP
+Date & Time: 2026-11-12 18:43:00 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 12991
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (16550, €2.00 bounty) [SB]
+Seat 2: LoeildeTaupe (40567, €2.00 bounty) [BB]
+Seat 3: thailande56 (18073, €2.00 bounty)
+Seat 4: l_animal (76591, €3.50 bounty) [Hero]
+Seat 5: Waly15 (39839, €4.50 bounty)
+Seat 6: BenjiPSG78 (11591, €2.00 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Kc 7d]
+*** PRE-FLOP ***
+18:43:00 - Laytaz: Posts Ante 20
+18:43:00 - LoeildeTaupe: Posts Ante 20
+18:43:00 - thailande56: Posts Ante 20
+18:43:00 - l_animal: Posts Ante 20
+18:43:00 - Waly15: Posts Ante 20
+18:43:00 - BenjiPSG78: Posts Ante 20
+18:43:00 - Laytaz: Posts SB 100
+18:43:00 - LoeildeTaupe: Posts BB 200
+18:43:06 - thailande56: Raises to 500
+18:43:09 - l_animal: Calls 500
+18:43:16 - Waly15: Folds
+18:43:17 - BenjiPSG78: Raises to 11571 and is all-in
+18:43:17 - Laytaz: Folds
+18:43:23 - LoeildeTaupe: Folds
+18:43:29 - thailande56: Folds
+18:43:37 - l_animal: Folds
+*** SUMMARY ***
+BenjiPSG78 wins main pot of 12991
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78H0NYYPNY76MAMCFJ8A2ZP
+Date & Time: 2026-11-12 18:41:11 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 30798
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (16770, €2.00 bounty) [BB]
+Seat 2: LoeildeTaupe (22422, €2.00 bounty)
+Seat 3: thailande56 (18093, €2.00 bounty)
+Seat 4: l_animal (80323, €3.50 bounty) [Hero]
+Seat 5: Waly15 (41359, €4.50 bounty) [BTN]
+Seat 6: BenjiPSG78 (24244, €2.00 bounty) [SB]
+*** HOLE CARDS ***
+LoeildeTaupe: [9s As]
+l_animal: [Qh Js]
+BenjiPSG78: [5s Kc]
+*** PRE-FLOP ***
+18:41:11 - Laytaz: Posts Ante 20
+18:41:11 - LoeildeTaupe: Posts Ante 20
+18:41:11 - thailande56: Posts Ante 20
+18:41:11 - l_animal: Posts Ante 20
+18:41:11 - Waly15: Posts Ante 20
+18:41:11 - BenjiPSG78: Posts Ante 20
+18:41:11 - BenjiPSG78: Posts SB 100
+18:41:11 - Laytaz: Posts BB 200
+18:41:21 - LoeildeTaupe: Raises to 500
+18:41:28 - thailande56: Folds
+18:41:31 - l_animal: Raises to 1500
+18:41:34 - Waly15: Calls 1500
+18:41:35 - BenjiPSG78: Calls 1400
+18:41:37 - Laytaz: Folds
+18:41:40 - LoeildeTaupe: Calls 1000
+*** FLOP *** [9d 4h Ks]
+18:41:43 - BenjiPSG78: Checks
+18:41:55 - LoeildeTaupe: Checks
+18:42:08 - l_animal: Checks
+18:42:10 - Waly15: Checks
+*** TURN *** [9d 4h Ks 3s]
+18:42:15 - BenjiPSG78: Bets 2212
+18:42:25 - LoeildeTaupe: Calls 2212
+18:42:30 - l_animal: Calls 2212
+18:42:32 - Waly15: Folds
+*** RIVER *** [9d 4h Ks 3s Ac]
+18:42:35 - BenjiPSG78: Checks
+18:42:49 - LoeildeTaupe: Bets 8921
+18:42:52 - l_animal: Folds
+18:42:54 - BenjiPSG78: Calls 8921
+*** SHOWDOWN ***
+BenjiPSG78 shows [5s Kc] (Pair) [Ks Kc Ac 9d 5s]
+LoeildeTaupe shows [9s As] (Two Pair) [As Ac 9s 9d Ks]
+*** SUMMARY ***
+LoeildeTaupe wins main pot of 30798
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78GXHA7N7VQD20Y2XDEDM6Z
+Date & Time: 2026-11-12 18:39:28 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 7576
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (16790, €2.00 bounty)
+Seat 2: LoeildeTaupe (19980, €2.00 bounty)
+Seat 3: thailande56 (18113, €2.00 bounty)
+Seat 4: l_animal (80843, €3.50 bounty) [BTN Hero]
+Seat 5: Waly15 (41879, €4.50 bounty) [SB]
+Seat 6: BenjiPSG78 (25606, €2.00 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [2h Js]
+*** PRE-FLOP ***
+18:39:28 - Laytaz: Posts Ante 20
+18:39:28 - LoeildeTaupe: Posts Ante 20
+18:39:28 - thailande56: Posts Ante 20
+18:39:28 - l_animal: Posts Ante 20
+18:39:28 - Waly15: Posts Ante 20
+18:39:28 - BenjiPSG78: Posts Ante 20
+18:39:28 - Waly15: Posts SB 100
+18:39:28 - BenjiPSG78: Posts BB 200
+18:39:31 - Laytaz: Folds
+18:39:33 - LoeildeTaupe: Raises to 500
+18:39:43 - thailande56: Folds
+18:39:49 - l_animal: Calls 500
+18:39:56 - Waly15: Calls 400
+18:39:58 - BenjiPSG78: Calls 300
+*** FLOP *** [9s 6h 6c]
+18:40:14 - Waly15: Checks
+18:40:15 - BenjiPSG78: Checks
+18:40:18 - LoeildeTaupe: Checks
+18:40:20 - l_animal: Checks
+*** TURN *** [9s 6h 6c 8c]
+18:40:42 - Waly15: Sits out
+18:40:42 - Waly15: Checks
+18:40:44 - BenjiPSG78: Checks
+18:40:47 - LoeildeTaupe: Bets 842
+18:40:49 - l_animal: Folds
+18:40:51 - Waly15: Folds
+18:40:52 - BenjiPSG78: Calls 842
+*** RIVER *** [9s 6h 6c 8c Jc]
+18:40:56 - BenjiPSG78: Checks
+18:40:59 - Waly15: Sits in
+18:41:06 - LoeildeTaupe: Bets 3772
+18:41:08 - BenjiPSG78: Folds
+*** SUMMARY ***
+LoeildeTaupe wins main pot of 7576
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78GWAR3E78P6ESW9A4Z8E4F
+Date & Time: 2026-11-12 18:38:49 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 5867
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (18152, €2.00 bounty)
+Seat 2: LoeildeTaupe (20000, €2.00 bounty)
+Seat 3: thailande56 (18133, €2.00 bounty) [BTN]
+Seat 4: l_animal (77859, €3.50 bounty) [SB Hero]
+Seat 5: Waly15 (42099, €4.50 bounty) [BB]
+Seat 6: BenjiPSG78 (26968, €2.00 bounty)
+*** HOLE CARDS ***
+l_animal: [Td Qd]
+*** PRE-FLOP ***
+18:38:49 - Laytaz: Posts Ante 20
+18:38:49 - LoeildeTaupe: Posts Ante 20
+18:38:49 - thailande56: Posts Ante 20
+18:38:49 - l_animal: Posts Ante 20
+18:38:49 - Waly15: Posts Ante 20
+18:38:49 - BenjiPSG78: Posts Ante 20
+18:38:49 - l_animal: Posts SB 100
+18:38:49 - Waly15: Posts BB 200
+18:38:52 - BenjiPSG78: Calls 200
+18:38:54 - Laytaz: Calls 200
+18:38:55 - LoeildeTaupe: Folds
+18:38:55 - thailande56: Folds
+18:38:59 - l_animal: Raises to 600
+18:39:03 - Waly15: Folds
+18:39:04 - BenjiPSG78: Calls 400
+18:39:08 - Laytaz: Calls 400
+*** FLOP *** [Tc 4d 5s]
+18:39:13 - l_animal: Bets 742
+18:39:15 - BenjiPSG78: Calls 742
+18:39:19 - Laytaz: Calls 742
+*** TURN *** [Tc 4d 5s Ks]
+18:39:23 - l_animal: Bets 1521
+18:39:25 - BenjiPSG78: Folds
+18:39:25 - Laytaz: Folds
+*** SUMMARY ***
+l_animal wins main pot of 5867
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78GSN5A6PJHCPDJV6PAX4AJ
+Date & Time: 2026-11-12 18:37:21 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 26968
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (18172, €2.00 bounty) [BTN]
+Seat 3: thailande56 (19380, €2.00 bounty) [SB]
+Seat 4: l_animal (83540, €3.50 bounty) [BB Hero]
+Seat 5: Waly15 (42119, €4.50 bounty)
+Seat 6: BenjiPSG78 (20000, €2.00 bounty)
+*** HOLE CARDS ***
+l_animal: [3c Kh]
+*** PRE-FLOP ***
+18:37:21 - Laytaz: Posts Ante 20
+18:37:21 - thailande56: Posts Ante 20
+18:37:21 - l_animal: Posts Ante 20
+18:37:21 - Waly15: Posts Ante 20
+18:37:21 - BenjiPSG78: Posts Ante 20
+18:37:21 - thailande56: Posts SB 100
+18:37:21 - l_animal: Posts BB 200
+18:37:26 - Waly15: Folds
+18:37:28 - BenjiPSG78: Calls 200
+18:37:28 - Laytaz: Folds
+18:37:33 - thailande56: Raises to 600
+18:37:39 - l_animal: Calls 400
+18:37:41 - BenjiPSG78: Calls 400
+*** FLOP *** [3h 5c 4c]
+18:37:52 - thailande56: Bets 627
+18:37:58 - l_animal: Raises to 2457
+18:38:00 - BenjiPSG78: Calls 2457
+18:38:14 - thailande56: Folds
+*** TURN *** [3h 5c 4c 9d]
+18:38:28 - l_animal: Bets 2604
+18:38:30 - BenjiPSG78: Raises to 16923 and is all-in
+18:38:45 - l_animal: Folds
+*** SUMMARY ***
+BenjiPSG78 wins main pot of 26968
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78GQDV0TG468VMKSTRHP71R
+Date & Time: 2026-11-12 18:36:08 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 5756
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (19520, €2.00 bounty) [SB]
+Seat 3: thailande56 (19600, €2.00 bounty) [BB]
+Seat 4: l_animal (84888, €3.50 bounty) [Hero]
+Seat 5: Waly15 (39203, €4.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [8c Qs]
+*** PRE-FLOP ***
+18:36:08 - Laytaz: Posts Ante 20
+18:36:08 - thailande56: Posts Ante 20
+18:36:08 - l_animal: Posts Ante 20
+18:36:08 - Waly15: Posts Ante 20
+18:36:08 - Laytaz: Posts SB 100
+18:36:08 - thailande56: Posts BB 200
+18:36:13 - l_animal: Raises to 600
+18:36:28 - Waly15: Calls 600
+18:36:28 - Laytaz: Calls 500
+18:36:28 - thailande56: Folds
+*** FLOP *** [4d 2h Jc]
+18:36:32 - Laytaz: Checks
+18:36:38 - l_animal: Checks
+18:36:42 - Waly15: Bets 728
+18:36:50 - Laytaz: Calls 728
+18:36:52 - l_animal: Calls 728
+*** TURN *** [4d 2h Jc 3d]
+18:36:56 - Laytaz: Checks
+18:37:00 - l_animal: Checks
+18:37:10 - Waly15: Bets 1492
+18:37:11 - Laytaz: Folds
+18:37:18 - l_animal: Folds
+*** SUMMARY ***
+Waly15 wins main pot of 5756
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78GPF0XY6TTWBPWE2HXJA7N
+Date & Time: 2026-11-12 18:35:36 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 1863
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (20140, €2.00 bounty) [BB]
+Seat 3: thailande56 (19620, €2.00 bounty)
+Seat 4: l_animal (84128, €3.50 bounty) [BTN Hero]
+Seat 5: Waly15 (39323, €4.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [9c 6d]
+*** PRE-FLOP ***
+18:35:36 - Laytaz: Posts Ante 20
+18:35:36 - thailande56: Posts Ante 20
+18:35:36 - l_animal: Posts Ante 20
+18:35:36 - Waly15: Posts Ante 20
+18:35:36 - Waly15: Posts SB 100
+18:35:36 - Laytaz: Posts BB 200
+18:35:42 - thailande56: Folds
+18:35:46 - l_animal: Raises to 600
+18:35:49 - Waly15: Folds
+18:35:52 - Laytaz: Calls 400
+*** FLOP *** [Ac 7d Kh]
+18:35:56 - Laytaz: Checks
+18:36:00 - l_animal: Bets 483
+18:36:05 - Laytaz: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1863
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78GMXJ05VPKEF345N3XV0V4
+Date & Time: 2026-11-12 18:34:46 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 11640
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (20160, €2.00 bounty)
+Seat 2: bamose (5740, €3.00 bounty)
+Seat 3: thailande56 (19640, €2.00 bounty) [BTN]
+Seat 4: l_animal (84248, €3.50 bounty) [SB Hero]
+Seat 5: Waly15 (33423, €3.00 bounty) [BB]
+*** HOLE CARDS ***
+bamose: [Jc Jd]
+l_animal: [4s 9h]
+Waly15: [Qc Qh]
+*** PRE-FLOP ***
+18:34:46 - Laytaz: Posts Ante 20
+18:34:46 - bamose: Posts Ante 20
+18:34:46 - thailande56: Posts Ante 20
+18:34:46 - l_animal: Posts Ante 20
+18:34:46 - Waly15: Posts Ante 20
+18:34:46 - l_animal: Posts SB 100
+18:34:46 - Waly15: Posts BB 200
+18:34:49 - Laytaz: Folds
+18:34:55 - bamose: Raises to 5720 and is all-in
+18:35:04 - thailande56: Folds
+18:35:20 - l_animal: Folds
+18:35:22 - Waly15: Calls 5520
+*** FLOP *** [Qd 9s 5d]
+*** TURN *** [Qd 9s 5d 8c]
+*** RIVER *** [Qd 9s 5d 8c 9d]
+*** SHOWDOWN ***
+Waly15 shows [Qc Qh] (Full House) [Qh Qd Qc 9s 9d]
+bamose shows [Jc Jd] (Two Pair) [Jd Jc 9s 9d Qd]
+*** SUMMARY ***
+Waly15 wins main pot of 11640
+bamose finished 173th
+Waly15 wins €1.50 for eliminating bamose (x1), Waly15 own bounty increases from €3.00 to €4.50
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78GM73QCGJ85B32NJJHXD71
+Date & Time: 2026-11-12 18:34:23 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 400
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (20180, €2.00 bounty)
+Seat 2: bamose (5760, €3.00 bounty) [BTN]
+Seat 3: thailande56 (19760, €2.00 bounty) [SB]
+Seat 4: l_animal (84068, €3.50 bounty) [BB Hero]
+Seat 5: Waly15 (33443, €3.00 bounty)
+*** HOLE CARDS ***
+l_animal: [7c 5h]
+*** PRE-FLOP ***
+18:34:23 - Laytaz: Posts Ante 20
+18:34:23 - bamose: Posts Ante 20
+18:34:23 - thailande56: Posts Ante 20
+18:34:23 - l_animal: Posts Ante 20
+18:34:23 - Waly15: Posts Ante 20
+18:34:23 - thailande56: Posts SB 100
+18:34:23 - l_animal: Posts BB 200
+18:34:38 - Waly15: Folds
+18:34:38 - Laytaz: Folds
+18:34:38 - bamose: Folds
+18:34:42 - thailande56: Folds
+*** SUMMARY ***
+l_animal wins main pot of 400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78GK0TCFXY00PQFCCBTNQFA
+Date & Time: 2026-11-12 18:33:44 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 25906
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (20200, €2.00 bounty) [BTN]
+Seat 2: bamose (5880, €3.00 bounty) [SB]
+Seat 3: thailande56 (19980, €2.00 bounty) [BB]
+Seat 4: l_animal (84688, €3.50 bounty) [Hero]
+Seat 5: Waly15 (20000, €2.00 bounty)
+Seat 6: ozmen (12463, €2.00 bounty)
+*** HOLE CARDS ***
+l_animal: [Qs 3h]
+Waly15: [9d 9h]
+ozmen: [Ac Td]
+*** PRE-FLOP ***
+18:33:44 - Laytaz: Posts Ante 20
+18:33:44 - bamose: Posts Ante 20
+18:33:44 - thailande56: Posts Ante 20
+18:33:44 - l_animal: Posts Ante 20
+18:33:44 - Waly15: Posts Ante 20
+18:33:44 - ozmen: Posts Ante 20
+18:33:44 - bamose: Posts SB 100
+18:33:44 - thailande56: Posts BB 200
+18:33:51 - l_animal: Raises to 600
+18:33:53 - Waly15: Raises to 19980 and is all-in
+18:33:55 - ozmen: Calls 12443 and is all-in
+18:33:55 - Laytaz: Folds
+18:34:00 - bamose: Folds
+18:34:04 - thailande56: Folds
+18:34:08 - l_animal: Folds
+*** FLOP *** [Qh 3d 2d]
+*** TURN *** [Qh 3d 2d 4h]
+*** RIVER *** [Qh 3d 2d 4h Jh]
+*** SHOWDOWN ***
+Waly15 shows [9d 9h] (Pair) [9h 9d Qh Jh 4h]
+ozmen shows [Ac Td] (High Card) [Ac Qh Jh Td 4h]
+*** SUMMARY ***
+Waly15 wins main pot of 25906
+ozmen finished 176th
+Waly15 wins €1.00 for eliminating ozmen (x1), Waly15 own bounty increases from €2.00 to €3.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78GH5BT8Y35Q85ZA5YTD3FA
+Date & Time: 2026-11-12 18:32:43 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 10634
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (20320, €2.00 bounty) [SB]
+Seat 2: bamose (6100, €3.00 bounty) [BB]
+Seat 3: thailande56 (20000, €2.00 bounty)
+Seat 4: l_animal (79191, €3.50 bounty) [Hero]
+Seat 6: ozmen (17600, €2.00 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Ac Ah]
+ozmen: [Tc Kd]
+*** PRE-FLOP ***
+18:32:43 - Laytaz: Posts Ante 20
+18:32:43 - bamose: Posts Ante 20
+18:32:43 - thailande56: Posts Ante 20
+18:32:43 - l_animal: Posts Ante 20
+18:32:43 - ozmen: Posts Ante 20
+18:32:43 - Laytaz: Posts SB 100
+18:32:43 - bamose: Posts BB 200
+18:32:52 - thailande56: Folds
+18:32:57 - l_animal: Raises to 600
+18:32:58 - ozmen: Calls 600
+18:33:08 - Laytaz: Folds
+18:33:14 - bamose: Folds
+*** FLOP *** [5d 4d Td]
+18:33:24 - l_animal: Bets 560
+18:33:25 - ozmen: Calls 560
+*** TURN *** [5d 4d Td 2s]
+18:33:29 - l_animal: Bets 952
+18:33:30 - ozmen: Calls 952
+*** RIVER *** [5d 4d Td 2s 8c]
+18:33:36 - l_animal: Bets 3005
+18:33:38 - ozmen: Calls 3005
+*** SHOWDOWN ***
+l_animal shows [Ac Ah] (Pair) [Ah Ac Td 8c 5d]
+ozmen shows [Tc Kd] (Pair) [Td Tc Kd 8c 5d]
+*** SUMMARY ***
+l_animal wins main pot of 10634
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78GF7SV9C9PGV3TS82HBYGH
+Date & Time: 2026-11-12 18:31:40 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 3200
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (18180, €2.00 bounty) [BB]
+Seat 2: bamose (7160, €3.00 bounty)
+Seat 4: l_animal (79211, €3.50 bounty) [BTN Hero]
+Seat 6: ozmen (18660, €2.00 bounty) [SB]
+*** HOLE CARDS ***
+Laytaz: [6s 8d]
+bamose: [Ah Jh]
+l_animal: [3h 4s]
+ozmen: [7s 3s]
+*** PRE-FLOP ***
+18:31:40 - Laytaz: Posts Ante 20
+18:31:40 - bamose: Posts Ante 20
+18:31:40 - l_animal: Posts Ante 20
+18:31:40 - ozmen: Posts Ante 20
+18:31:40 - ozmen: Posts SB 100
+18:31:40 - Laytaz: Posts BB 200
+18:31:45 - bamose: Raises to 400
+18:31:45 - l_animal: Folds
+18:31:48 - ozmen: Calls 300
+18:31:52 - Laytaz: Calls 200
+*** FLOP *** [Qd 8h 7h]
+18:31:55 - ozmen: Checks
+18:31:56 - Laytaz: Checks
+18:32:00 - bamose: Bets 640
+18:32:01 - ozmen: Calls 640
+18:32:10 - Laytaz: Calls 640
+*** TURN *** [Qd 8h 7h 2c]
+18:32:13 - ozmen: Checks
+18:32:15 - Laytaz: Checks
+18:32:17 - bamose: Checks
+*** RIVER *** [Qd 8h 7h 2c 9s]
+18:32:19 - ozmen: Checks
+18:32:32 - Laytaz: Checks
+18:32:37 - bamose: Checks
+*** SHOWDOWN ***
+ozmen shows [7s 3s] (Pair) [7s 7h Qd 9s 8h]
+Laytaz shows [6s 8d] (Pair) [8h 8d Qd 9s 7h]
+bamose shows [Ah Jh] (High Card) [Ah Qd Jh 9s 8h]
+*** SUMMARY ***
+Laytaz wins main pot of 3200
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78GBZTBAX5GQEYZSMF9ZJCY
+Date & Time: 2026-11-12 18:29:53 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 62602
+Rake: 0
+*** PLAYERS ***
+Seat 1: Laytaz (20000, €2.00 bounty)
+Seat 2: bamose (7180, €3.00 bounty)
+Seat 3: 972styl (30271, €3.00 bounty) [BTN]
+Seat 4: l_animal (46880, €2.00 bounty) [SB Hero]
+Seat 6: ozmen (18880, €2.00 bounty) [BB]
+*** HOLE CARDS ***
+972styl: [Jd 2c]
+l_animal: [6c 6h]
+*** PRE-FLOP ***
+18:29:53 - Laytaz: Posts Ante 20
+18:29:53 - bamose: Posts Ante 20
+18:29:53 - 972styl: Posts Ante 20
+18:29:53 - l_animal: Posts Ante 20
+18:29:53 - ozmen: Posts Ante 20
+18:29:53 - l_animal: Posts SB 100
+18:29:53 - ozmen: Posts BB 200
+18:29:59 - Laytaz: Calls 200
+18:30:03 - bamose: Folds
+18:30:05 - 972styl: Calls 200
+18:30:21 - l_animal: Raises to 1000
+18:30:21 - ozmen: Folds
+18:30:35 - Laytaz: Raises to 1800
+18:30:42 - 972styl: Calls 1600
+18:30:52 - l_animal: Calls 800
+*** FLOP *** [2d 8c Qd]
+18:30:57 - l_animal: Checks
+18:31:01 - Laytaz: Checks
+18:31:05 - 972styl: Bets 5800
+18:31:14 - l_animal: Calls 5800
+18:31:18 - Laytaz: Folds
+*** TURN *** [2d 8c Qd 6d]
+18:31:23 - l_animal: Checks
+18:31:27 - 972styl: Bets 22651 and is all-in
+18:31:28 - l_animal: Calls 22651
+*** RIVER *** [2d 8c Qd 6d 7c]
+*** SHOWDOWN ***
+l_animal shows [6c 6h] (Three of a Kind) [6h 6d 6c Qd 8c]
+972styl shows [Jd 2c] (Pair) [2d 2c Qd Jd 8c]
+*** SUMMARY ***
+l_animal wins main pot of 62602
+972styl finished 178th
+l_animal wins €1.50 for eliminating 972styl (x1), l_animal own bounty increases from €2.00 to €3.50
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78GA3H9PX7ZFTEY9WJ5YBHR
+Date & Time: 2026-11-12 18:28:51 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 40640
+Rake: 0
+*** PLAYERS ***
+Seat 2: bamose (7200, €3.00 bounty) [BTN]
+Seat 3: 972styl (49911, €3.00 bounty) [SB]
+Seat 4: l_animal (47100, €2.00 bounty) [BB Hero]
+Seat 5: marloninho (19640, €2.00 bounty)
+Seat 6: ozmen (20000, €2.00 bounty)
+*** HOLE CARDS ***
+972styl: [5s Ac]
+l_animal: [3s 2c]
+marloninho: [Ad 6h]
+*** PRE-FLOP ***
+18:28:51 - bamose: Posts Ante 20
+18:28:51 - 972styl: Posts Ante 20
+18:28:51 - l_animal: Posts Ante 20
+18:28:51 - marloninho: Posts Ante 20
+18:28:51 - ozmen: Posts Ante 20
+18:28:51 - 972styl: Posts SB 100
+18:28:51 - l_animal: Posts BB 200
+18:28:54 - marloninho: Calls 200
+18:28:55 - ozmen: Calls 200
+18:28:59 - bamose: Folds
+18:29:07 - 972styl: Raises to 1100
+18:29:10 - l_animal: Folds
+18:29:15 - marloninho: Calls 900
+18:29:16 - ozmen: Calls 900
+*** FLOP *** [6d Ah 2s]
+18:29:22 - 972styl: Checks
+18:29:29 - marloninho: Bets 800
+18:29:29 - ozmen: Folds
+18:29:34 - 972styl: Raises to 6000
+18:29:36 - marloninho: Calls 5200
+*** TURN *** [6d Ah 2s 5d]
+18:29:43 - 972styl: Bets 15600
+18:29:45 - marloninho: Calls 12520 and is all-in
+*** RIVER *** [6d Ah 2s 5d Qh]
+*** SHOWDOWN ***
+972styl shows [5s Ac] (Two Pair) [Ah Ac 5s 5d Qh]
+marloninho shows [Ad 6h] (Two Pair) [Ah Ad 6h 6d Qh]
+*** SUMMARY ***
+marloninho wins main pot of 40640
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78G8Y458AHKCY1NEZR0K550
+Date & Time: 2026-11-12 18:28:13 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 52660
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomlbz (18400, €2.00 bounty) [SB]
+Seat 2: bamose (20040, €2.00 bounty) [BB]
+Seat 3: 972styl (50131, €3.00 bounty)
+Seat 4: l_animal (15620, €2.00 bounty) [Hero]
+Seat 5: marloninho (19660, €2.00 bounty) [BTN]
+*** HOLE CARDS ***
+tomlbz: [As 7d]
+bamose: [Ac Ks]
+l_animal: [Kd Kh]
+*** PRE-FLOP ***
+18:28:13 - tomlbz: Posts Ante 20
+18:28:13 - bamose: Posts Ante 20
+18:28:13 - 972styl: Posts Ante 20
+18:28:13 - l_animal: Posts Ante 20
+18:28:13 - marloninho: Posts Ante 20
+18:28:13 - tomlbz: Posts SB 100
+18:28:13 - bamose: Posts BB 200
+18:28:16 - 972styl: Calls 200
+18:28:20 - l_animal: Raises to 800
+18:28:22 - marloninho: Folds
+18:28:24 - tomlbz: Raises to 18380 and is all-in
+18:28:27 - bamose: Raises to 20020 and is all-in
+18:28:34 - 972styl: Folds
+18:28:36 - l_animal: Calls 14800 and is all-in
+*** FLOP *** [6h 9h Tc]
+*** TURN *** [6h 9h Tc Th]
+*** RIVER *** [6h 9h Tc Th 3c]
+*** SHOWDOWN ***
+tomlbz shows [As 7d] (Pair) [Th Tc As 9h 7d]
+bamose shows [Ac Ks] (Pair) [Th Tc Ac Ks 9h]
+l_animal shows [Kd Kh] (Two Pair) [Kh Kd Th Tc 9h]
+*** SUMMARY ***
+l_animal wins main pot of 47100
+bamose wins 1st side pot of 5560
+tomlbz finished 182th
+bamose wins €1.00 for eliminating tomlbz (x1), bamose own bounty increases from €2.00 to €3.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78G7K6H6DMS3S51NJHP5ZAS
+Date & Time: 2026-11-12 18:27:29 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 5200
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomlbz (19220, €2.00 bounty) [BB]
+Seat 2: bamose (20060, €2.00 bounty)
+Seat 3: 972styl (48351, €3.00 bounty)
+Seat 4: l_animal (16440, €2.00 bounty) [BTN Hero]
+Seat 5: marloninho (19780, €2.00 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Qc 6s]
+*** PRE-FLOP ***
+18:27:29 - tomlbz: Posts Ante 20
+18:27:29 - bamose: Posts Ante 20
+18:27:29 - 972styl: Posts Ante 20
+18:27:29 - l_animal: Posts Ante 20
+18:27:29 - marloninho: Posts Ante 20
+18:27:29 - marloninho: Posts SB 100
+18:27:29 - tomlbz: Posts BB 200
+18:27:33 - bamose: Folds
+18:27:36 - 972styl: Calls 200
+18:27:42 - l_animal: Raises to 800
+18:27:44 - marloninho: Folds
+18:27:46 - tomlbz: Calls 600
+18:27:49 - 972styl: Calls 600
+*** FLOP *** [8h 9c 2d]
+18:27:51 - tomlbz: Checks
+18:27:54 - 972styl: Bets 2600
+18:28:09 - l_animal: Folds
+18:28:10 - tomlbz: Folds
+*** SUMMARY ***
+972styl wins main pot of 5200
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78G4YXVT3YGQSVQ5GHE5YTM
+Date & Time: 2026-11-12 18:26:03 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 48351
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomlbz (19740, €2.00 bounty)
+Seat 2: bamose (20080, €2.00 bounty)
+Seat 3: 972styl (41165, €3.00 bounty) [BTN]
+Seat 4: l_animal (18460, €2.00 bounty) [SB Hero]
+Seat 5: marloninho (20000, €2.00 bounty) [BB]
+Seat 6: oce71100 (24235, €2.00 bounty)
+*** HOLE CARDS ***
+l_animal: [9s Ac]
+*** PRE-FLOP ***
+18:26:03 - tomlbz: Posts Ante 20
+18:26:03 - bamose: Posts Ante 20
+18:26:03 - 972styl: Posts Ante 20
+18:26:03 - l_animal: Posts Ante 20
+18:26:03 - marloninho: Posts Ante 20
+18:26:03 - oce71100: Posts Ante 20
+18:26:03 - l_animal: Posts SB 100
+18:26:03 - marloninho: Posts BB 200
+18:26:08 - oce71100: Raises to 500
+18:26:09 - tomlbz: Calls 500
+18:26:11 - bamose: Folds
+18:26:16 - 972styl: Raises to 1250
+18:26:32 - l_animal: Calls 1150
+18:26:32 - marloninho: Folds
+18:26:34 - oce71100: Raises to 2000
+18:26:34 - tomlbz: Folds
+18:26:37 - 972styl: Calls 750
+18:26:40 - l_animal: Calls 750
+*** FLOP *** [7h 6h 3c]
+18:26:55 - l_animal: Checks
+18:26:59 - oce71100: Bets 2386
+18:27:04 - 972styl: Calls 2386
+18:27:13 - l_animal: Folds
+*** TURN *** [7h 6h 3c Js]
+18:27:16 - oce71100: Checks
+18:27:21 - 972styl: Bets 36759 and is all-in
+18:27:26 - oce71100: Folds
+*** SUMMARY ***
+972styl wins main pot of 48351
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78G376BM9ZX5W5MF9HYAZJT
+Date & Time: 2026-11-12 18:25:06 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 8210
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomlbz (19760, €2.00 bounty)
+Seat 2: bamose (20100, €2.00 bounty) [BTN]
+Seat 3: 972styl (45140, €3.00 bounty) [SB]
+Seat 4: l_animal (18680, €2.00 bounty) [BB Hero]
+Seat 6: oce71100 (20000, €2.00 bounty)
+*** HOLE CARDS ***
+972styl: [Qd 2d]
+l_animal: [Ts 2c]
+oce71100: [Qc 7h]
+*** PRE-FLOP ***
+18:25:06 - tomlbz: Posts Ante 20
+18:25:06 - bamose: Posts Ante 20
+18:25:06 - 972styl: Posts Ante 20
+18:25:06 - l_animal: Posts Ante 20
+18:25:06 - oce71100: Posts Ante 20
+18:25:06 - 972styl: Posts SB 100
+18:25:06 - l_animal: Posts BB 200
+18:25:09 - oce71100: Calls 200
+18:25:13 - tomlbz: Folds
+18:25:14 - bamose: Folds
+18:25:18 - 972styl: Raises to 900
+18:25:26 - l_animal: Folds
+18:25:28 - oce71100: Calls 700
+*** FLOP *** [5h 3h Ah]
+18:25:34 - 972styl: Bets 1365
+18:25:37 - oce71100: Calls 1365
+*** TURN *** [5h 3h Ah 9s]
+18:25:46 - 972styl: Bets 1690
+18:25:49 - oce71100: Calls 1690
+*** RIVER *** [5h 3h Ah 9s Jh]
+18:25:54 - 972styl: Checks
+18:25:57 - oce71100: Checks
+*** SHOWDOWN ***
+972styl shows [Qd 2d] (High Card) [Ah Qd Jh 9s 5h]
+oce71100 shows [Qc 7h] (Flush) [Ah Jh 7h 5h 3h]
+*** SUMMARY ***
+oce71100 wins main pot of 8210
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: PKO
+Game Name: KING KO
+Game ID: 01M76GVQ00E4FB4TKND1HE13N6
+Buy In: 3.00€
+Hand ID: 01M78G0G3RW0FQ3WJCY78SJ2M1
+Date & Time: 2026-11-12 18:23:37 (UTC)
+Table ID: 01M78FYHJR9N7PJDGXGS3XYXDA
+Ante: 20
+Blinds: 100/200
+Total Pot: 41460
+Rake: 0
+*** PLAYERS ***
+Seat 1: tomlbz (19780, €2.00 bounty) [BTN]
+Seat 2: bamose (20220, €2.00 bounty) [SB]
+Seat 3: 972styl (23680, €2.00 bounty) [BB]
+Seat 4: l_animal (20000, €2.00 bounty) [Hero]
+Seat 5: marloninho (20000, €2.00 bounty)
+*** HOLE CARDS ***
+972styl: [6d Qd]
+l_animal: [9d Kd]
+marloninho: [As Jd]
+*** PRE-FLOP ***
+18:23:37 - tomlbz: Posts Ante 20
+18:23:37 - bamose: Posts Ante 20
+18:23:37 - 972styl: Posts Ante 20
+18:23:37 - l_animal: Posts Ante 20
+18:23:37 - marloninho: Posts Ante 20
+18:23:37 - bamose: Posts SB 100
+18:23:37 - 972styl: Posts BB 200
+18:23:47 - l_animal: Raises to 600
+18:23:49 - marloninho: Calls 600
+18:23:52 - tomlbz: Folds
+18:23:55 - bamose: Folds
+18:23:59 - 972styl: Calls 400
+*** FLOP *** [Ks Ad Jc]
+18:24:05 - 972styl: Bets 700
+18:24:21 - l_animal: Calls 700
+18:24:28 - marloninho: Calls 700
+*** TURN *** [Ks Ad Jc Td]
+18:24:33 - 972styl: Bets 2665
+18:24:47 - l_animal: Folds
+18:24:49 - marloninho: Calls 2665
+*** RIVER *** [Ks Ad Jc Td Tc]
+18:24:54 - 972styl: Bets 19695 and is all-in
+18:24:56 - marloninho: Calls 16015 and is all-in
+*** SHOWDOWN ***
+972styl shows [6d Qd] (Straight) [Ad Ks Qd Jc Td]
+marloninho shows [As Jd] (Two Pair) [As Ad Jd Jc Ks]
+*** SUMMARY ***
+972styl wins main pot of 41460
+marloninho finished 185th
+972styl wins €1.00 for eliminating marloninho (x1), 972styl own bounty increases from €2.00 to €3.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01M76GVQ006GXMX8W1PZ5PN1T5
+Buy In: 3.00€
+Hand ID: 01M78DDM09EW0EP1RSX2K5V6PH
+Date & Time: 2026-11-12 17:38:21 (UTC)
+Table ID: 01M78CY6SN2RF9WVKP248TN9BA
+Ante: 20
+Blinds: 100/200
+Total Pot: 35096
+Rake: 0
+*** PLAYERS ***
+Seat 1: AP5 (22001, €1.50 bounty) [BTN]
+Seat 2: l_animal (17208, €1.50 bounty) [SB Hero]
+Seat 3: DarKVADams (21640, €1.50 bounty) [BB]
+Seat 4: tse22 (18361, €1.50 bounty)
+Seat 5: canette86 (19580, €1.50 bounty)
+Seat 6: DonkZiLAA (21310, €1.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Ac Ad]
+DarKVADams: [8d 8c]
+*** PRE-FLOP ***
+17:38:21 - AP5: Posts Ante 20
+17:38:21 - l_animal: Posts Ante 20
+17:38:21 - DarKVADams: Posts Ante 20
+17:38:21 - tse22: Posts Ante 20
+17:38:21 - canette86: Posts Ante 20
+17:38:21 - DonkZiLAA: Posts Ante 20
+17:38:21 - l_animal: Posts SB 100
+17:38:21 - DarKVADams: Posts BB 200
+17:38:22 - tse22: Disconnected
+17:38:52 - tse22: Reconnected
+17:38:54 - tse22: Calls 200
+17:38:54 - canette86: Folds
+17:38:58 - DonkZiLAA: Raises to 400
+17:38:58 - AP5: Folds
+17:39:06 - l_animal: Raises to 1600
+17:39:07 - DarKVADams: Calls 1400
+17:39:08 - tse22: Folds
+17:39:10 - DonkZiLAA: Folds
+*** FLOP *** [3d 5c Qc]
+17:39:17 - l_animal: Bets 1372
+17:39:20 - DarKVADams: Calls 1372
+*** TURN *** [3d 5c Qc 5h]
+17:39:28 - l_animal: Checks
+17:39:33 - DarKVADams: Bets 3300
+17:39:38 - l_animal: Raises to 10766
+17:39:41 - DarKVADams: Calls 7466
+*** RIVER *** [3d 5c Qc 5h 8h]
+17:39:44 - l_animal: Bets 3450 and is all-in
+17:39:46 - DarKVADams: Calls 3450
+*** SHOWDOWN ***
+l_animal shows [Ac Ad] (Two Pair) [Ad Ac 5h 5c Qc]
+DarKVADams shows [8d 8c] (Full House) [8h 8d 8c 5h 5c]
+*** SUMMARY ***
+DarKVADams wins main pot of 35096
+l_animal finished 330th
+DarKVADams wins €0.75 for eliminating l_animal (x1), DarKVADams own bounty increases from €1.50 to €2.25
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01M76GVQ006GXMX8W1PZ5PN1T5
+Buy In: 3.00€
+Hand ID: 01M78DCGRY4TJ65Z8ETYN641A8
+Date & Time: 2026-11-12 17:37:45 (UTC)
+Table ID: 01M78CY6SN2RF9WVKP248TN9BA
+Ante: 20
+Blinds: 100/200
+Total Pot: 4174
+Rake: 0
+*** PLAYERS ***
+Seat 1: AP5 (22121, €1.50 bounty) [SB]
+Seat 2: l_animal (15572, €1.50 bounty) [BB Hero]
+Seat 3: DarKVADams (23096, €1.50 bounty)
+Seat 4: tse22 (18381, €1.50 bounty)
+Seat 5: canette86 (19600, €1.50 bounty)
+Seat 6: DonkZiLAA (21330, €1.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Qs Kc]
+*** PRE-FLOP ***
+17:37:45 - AP5: Posts Ante 20
+17:37:45 - l_animal: Posts Ante 20
+17:37:45 - DarKVADams: Posts Ante 20
+17:37:45 - tse22: Posts Ante 20
+17:37:45 - canette86: Posts Ante 20
+17:37:45 - DonkZiLAA: Posts Ante 20
+17:37:45 - AP5: Posts SB 100
+17:37:45 - l_animal: Posts BB 200
+17:37:48 - DarKVADams: Calls 200
+17:37:48 - tse22: Folds
+17:37:50 - canette86: Folds
+17:37:56 - DonkZiLAA: Folds
+17:37:56 - AP5: Folds
+17:38:00 - l_animal: Raises to 800
+17:38:02 - DarKVADams: Calls 600
+*** FLOP *** [4s 2h Jh]
+17:38:05 - l_animal: Bets 636
+17:38:11 - DarKVADams: Calls 636
+*** TURN *** [4s 2h Jh 7s]
+17:38:13 - l_animal: Bets 1082
+17:38:17 - DarKVADams: Folds
+*** SUMMARY ***
+l_animal wins main pot of 4174
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01M76GVQ006GXMX8W1PZ5PN1T5
+Buy In: 3.00€
+Hand ID: 01M78DBB8W3DKQNMTTJRE491FM
+Date & Time: 2026-11-12 17:37:06 (UTC)
+Table ID: 01M78CY6SN2RF9WVKP248TN9BA
+Ante: 20
+Blinds: 100/200
+Total Pot: 5537
+Rake: 0
+*** PLAYERS ***
+Seat 1: AP5 (19980, €1.50 bounty) [BB]
+Seat 2: l_animal (15592, €1.50 bounty) [Hero]
+Seat 3: DarKVADams (23116, €1.50 bounty)
+Seat 4: tse22 (20342, €1.50 bounty)
+Seat 5: canette86 (19620, €1.50 bounty) [BTN]
+Seat 6: DonkZiLAA (21450, €1.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Ts 7s]
+*** PRE-FLOP ***
+17:37:06 - AP5: Posts Ante 20
+17:37:06 - l_animal: Posts Ante 20
+17:37:06 - DarKVADams: Posts Ante 20
+17:37:06 - tse22: Posts Ante 20
+17:37:06 - canette86: Posts Ante 20
+17:37:06 - DonkZiLAA: Posts Ante 20
+17:37:06 - DonkZiLAA: Posts SB 100
+17:37:06 - AP5: Posts BB 200
+17:37:09 - l_animal: Folds
+17:37:11 - DarKVADams: Folds
+17:37:15 - tse22: Raises to 600
+17:37:15 - canette86: Folds
+17:37:24 - DonkZiLAA: Folds
+17:37:26 - AP5: Calls 400
+*** FLOP *** [4c 8s 7d]
+17:37:29 - AP5: Bets 497
+17:37:31 - tse22: Calls 497
+*** TURN *** [4c 8s 7d 3s]
+17:37:33 - AP5: Bets 844
+17:37:35 - tse22: Calls 844
+*** RIVER *** [4c 8s 7d 3s 2s]
+17:37:38 - AP5: Bets 1435
+17:37:41 - tse22: Folds
+*** SUMMARY ***
+AP5 wins main pot of 5537
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01M76GVQ006GXMX8W1PZ5PN1T5
+Buy In: 3.00€
+Hand ID: 01M78D9ATW92KGB1D95RAWWKSV
+Date & Time: 2026-11-12 17:36:00 (UTC)
+Table ID: 01M78CY6SN2RF9WVKP248TN9BA
+Ante: 20
+Blinds: 100/200
+Total Pot: 8020
+Rake: 0
+*** PLAYERS ***
+Seat 1: AP5 (20000, €1.50 bounty)
+Seat 2: l_animal (18712, €1.50 bounty) [Hero]
+Seat 3: DarKVADams (18216, €1.50 bounty)
+Seat 4: tse22 (21762, €1.50 bounty) [BTN]
+Seat 5: canette86 (19740, €1.50 bounty) [SB]
+Seat 6: DonkZiLAA (21670, €1.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Ks As]
+DarKVADams: [Jh 2h]
+*** PRE-FLOP ***
+17:36:00 - AP5: Posts Ante 20
+17:36:00 - l_animal: Posts Ante 20
+17:36:00 - DarKVADams: Posts Ante 20
+17:36:00 - tse22: Posts Ante 20
+17:36:00 - canette86: Posts Ante 20
+17:36:00 - DonkZiLAA: Posts Ante 20
+17:36:00 - canette86: Posts SB 100
+17:36:00 - DonkZiLAA: Posts BB 200
+17:36:04 - AP5: Folds
+17:36:06 - l_animal: Raises to 600
+17:36:09 - DarKVADams: Calls 600
+17:36:11 - tse22: Calls 600
+17:36:11 - canette86: Folds
+17:36:12 - DonkZiLAA: Folds
+*** FLOP *** [Jc Qd 4d]
+17:36:19 - l_animal: Checks
+17:36:24 - DarKVADams: Bets 800
+17:36:26 - tse22: Calls 800
+17:36:28 - l_animal: Calls 800
+*** TURN *** [Jc Qd 4d 8c]
+17:36:31 - l_animal: Checks
+17:36:34 - DarKVADams: Bets 1700
+17:36:37 - tse22: Folds
+17:36:55 - l_animal: Calls 1700
+*** RIVER *** [Jc Qd 4d 8c 4s]
+17:36:59 - l_animal: Checks
+17:37:00 - DarKVADams: Checks
+*** SHOWDOWN ***
+l_animal shows [Ks As] (Pair) [4s 4d As Ks Qd]
+DarKVADams shows [Jh 2h] (Two Pair) [Jh Jc 4s 4d Qd]
+*** SUMMARY ***
+DarKVADams wins main pot of 8020
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01M76GVQ006GXMX8W1PZ5PN1T5
+Buy In: 3.00€
+Hand ID: 01M78D83C39ANYPGJCR6MN23AG
+Date & Time: 2026-11-12 17:35:20 (UTC)
+Table ID: 01M78CY6SN2RF9WVKP248TN9BA
+Ante: 20
+Blinds: 100/200
+Total Pot: 6242
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (16220, €1.50 bounty) [Hero]
+Seat 3: DarKVADams (20348, €1.50 bounty) [BTN]
+Seat 4: tse22 (21882, €1.50 bounty) [SB]
+Seat 5: canette86 (19960, €1.50 bounty) [BB]
+Seat 6: DonkZiLAA (21690, €1.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Ac Qh]
+*** PRE-FLOP ***
+17:35:20 - l_animal: Posts Ante 20
+17:35:20 - DarKVADams: Posts Ante 20
+17:35:20 - tse22: Posts Ante 20
+17:35:20 - canette86: Posts Ante 20
+17:35:20 - DonkZiLAA: Posts Ante 20
+17:35:20 - tse22: Posts SB 100
+17:35:20 - canette86: Posts BB 200
+17:35:22 - DonkZiLAA: Folds
+17:35:27 - l_animal: Raises to 600
+17:35:30 - DarKVADams: Calls 600
+17:35:36 - tse22: Folds
+17:35:36 - canette86: Folds
+*** FLOP *** [6d Td 9c]
+17:35:41 - l_animal: Bets 560
+17:35:44 - DarKVADams: Calls 560
+*** TURN *** [6d Td 9c 6c]
+17:35:46 - l_animal: Bets 952
+17:35:51 - DarKVADams: Calls 952
+*** RIVER *** [6d Td 9c 6c 4s]
+17:35:55 - l_animal: Bets 1618
+17:35:57 - DarKVADams: Folds
+*** SUMMARY ***
+l_animal wins main pot of 6242
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01M76GVQ006GXMX8W1PZ5PN1T5
+Buy In: 3.00€
+Hand ID: 01M78D6X52HD28FJPTGHFEJ750
+Date & Time: 2026-11-12 17:34:41 (UTC)
+Table ID: 01M78CY6SN2RF9WVKP248TN9BA
+Ante: 20
+Blinds: 100/200
+Total Pot: 21690
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (18420, €1.50 bounty) [BTN Hero]
+Seat 3: DarKVADams (20468, €1.50 bounty) [SB]
+Seat 4: tse22 (22102, €1.50 bounty) [BB]
+Seat 5: canette86 (19980, €1.50 bounty)
+Seat 6: DonkZiLAA (19130, €1.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Kh 2h]
+*** PRE-FLOP ***
+17:34:41 - l_animal: Posts Ante 20
+17:34:41 - DarKVADams: Posts Ante 20
+17:34:41 - tse22: Posts Ante 20
+17:34:41 - canette86: Posts Ante 20
+17:34:41 - DonkZiLAA: Posts Ante 20
+17:34:41 - DarKVADams: Posts SB 100
+17:34:41 - tse22: Posts BB 200
+17:34:45 - canette86: Folds
+17:34:47 - DonkZiLAA: Raises to 400
+17:34:57 - l_animal: Raises to 1200
+17:35:00 - DarKVADams: Folds
+17:35:00 - tse22: Folds
+17:35:01 - DonkZiLAA: Calls 800
+*** FLOP *** [Js 9c Qc]
+17:35:04 - DonkZiLAA: Checks
+17:35:06 - l_animal: Bets 980
+17:35:09 - DonkZiLAA: Raises to 17910 and is all-in
+17:35:17 - l_animal: Folds
+*** SUMMARY ***
+DonkZiLAA wins main pot of 21690
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01M76GVQ006GXMX8W1PZ5PN1T5
+Buy In: 3.00€
+Hand ID: 01M78D5Q63JVGH13TDTF2HD0YZ
+Date & Time: 2026-11-12 17:34:02 (UTC)
+Table ID: 01M78CY6SN2RF9WVKP248TN9BA
+Ante: 20
+Blinds: 100/200
+Total Pot: 3927
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (18540, €1.50 bounty) [SB Hero]
+Seat 3: DarKVADams (20688, €1.50 bounty) [BB]
+Seat 4: tse22 (20732, €1.50 bounty)
+Seat 5: canette86 (20000, €1.50 bounty)
+Seat 6: DonkZiLAA (20140, €1.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Jd 7h]
+*** PRE-FLOP ***
+17:34:02 - l_animal: Posts Ante 20
+17:34:02 - DarKVADams: Posts Ante 20
+17:34:02 - tse22: Posts Ante 20
+17:34:02 - canette86: Posts Ante 20
+17:34:02 - DonkZiLAA: Posts Ante 20
+17:34:02 - l_animal: Posts SB 100
+17:34:02 - DarKVADams: Posts BB 200
+17:34:06 - tse22: Raises to 500
+17:34:06 - canette86: Folds
+17:34:08 - DonkZiLAA: Calls 500
+17:34:13 - l_animal: Folds
+17:34:20 - DarKVADams: Folds
+*** FLOP *** [Qh Ac Tc]
+17:34:25 - tse22: Bets 490
+17:34:32 - DonkZiLAA: Calls 490
+*** TURN *** [Qh Ac Tc 7d]
+17:34:36 - tse22: Bets 1547
+17:34:37 - DonkZiLAA: Folds
+*** SUMMARY ***
+tse22 wins main pot of 3927
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01M76GVQ006GXMX8W1PZ5PN1T5
+Buy In: 3.00€
+Hand ID: 01M78D4XQFWB4WCNQYEJ681RE9
+Date & Time: 2026-11-12 17:33:36 (UTC)
+Table ID: 01M78CY6SN2RF9WVKP248TN9BA
+Ante: 20
+Blinds: 100/200
+Total Pot: 20140
+Rake: 0
+*** PLAYERS ***
+Seat 1: Dex2160 (19720, €1.50 bounty) [BB]
+Seat 2: l_animal (19160, €1.50 bounty) [Hero]
+Seat 3: DarKVADams (21308, €1.50 bounty)
+Seat 4: tse22 (21352, €1.50 bounty) [BTN]
+Seat 6: DonkZiLAA (18060, €1.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Ah 4h]
+*** PRE-FLOP ***
+17:33:36 - Dex2160: Posts Ante 20
+17:33:36 - l_animal: Posts Ante 20
+17:33:36 - DarKVADams: Posts Ante 20
+17:33:36 - tse22: Posts Ante 20
+17:33:36 - DonkZiLAA: Posts Ante 20
+17:33:36 - DonkZiLAA: Posts SB 100
+17:33:36 - Dex2160: Posts BB 200
+17:33:41 - l_animal: Raises to 600
+17:33:45 - DarKVADams: Calls 600
+17:33:47 - tse22: Calls 600
+17:33:49 - DonkZiLAA: Raises to 18040 and is all-in
+17:33:50 - Dex2160: Folds
+17:33:51 - l_animal: Folds
+17:33:59 - DarKVADams: Folds
+17:33:59 - tse22: Folds
+*** SUMMARY ***
+DonkZiLAA wins main pot of 20140
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01M76GVQ006GXMX8W1PZ5PN1T5
+Buy In: 3.00€
+Hand ID: 01M78D2GZMPRGBYXRW1KAAS44F
+Date & Time: 2026-11-12 17:32:17 (UTC)
+Table ID: 01M78CY6SN2RF9WVKP248TN9BA
+Ante: 20
+Blinds: 100/200
+Total Pot: 6210
+Rake: 0
+*** PLAYERS ***
+Seat 1: Dex2160 (19740, €1.50 bounty)
+Seat 2: l_animal (19780, €1.50 bounty) [Hero]
+Seat 3: DarKVADams (18628, €1.50 bounty) [BTN]
+Seat 4: tse22 (21472, €1.50 bounty) [SB]
+Seat 6: DonkZiLAA (19980, €1.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Th 9c]
+*** PRE-FLOP ***
+17:32:17 - Dex2160: Posts Ante 20
+17:32:17 - l_animal: Posts Ante 20
+17:32:17 - DarKVADams: Posts Ante 20
+17:32:17 - tse22: Posts Ante 20
+17:32:17 - DonkZiLAA: Posts Ante 20
+17:32:17 - tse22: Posts SB 100
+17:32:17 - DonkZiLAA: Posts BB 200
+17:32:22 - Dex2160: Folds
+17:32:32 - l_animal: Raises to 600
+17:32:40 - DarKVADams: Calls 600
+17:32:55 - tse22: Folds
+17:32:59 - DonkZiLAA: Calls 400
+*** FLOP *** [Jd 3c 7h]
+17:33:02 - DonkZiLAA: Checks
+17:33:05 - l_animal: Checks
+17:33:08 - DarKVADams: Bets 1300
+17:33:11 - DonkZiLAA: Calls 1300
+17:33:24 - l_animal: Folds
+*** TURN *** [Jd 3c 7h 5s]
+17:33:28 - DonkZiLAA: Checks
+17:33:31 - DarKVADams: Bets 1610
+17:33:32 - DonkZiLAA: Folds
+*** SUMMARY ***
+DarKVADams wins main pot of 6210
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01M76GVQ006GXMX8W1PZ5PN1T5
+Buy In: 3.00€
+Hand ID: 01M78D1QY0R9RAQ4V29ZFQMPBZ
+Date & Time: 2026-11-12 17:31:52 (UTC)
+Table ID: 01M78CY6SN2RF9WVKP248TN9BA
+Ante: 20
+Blinds: 100/200
+Total Pot: 1240
+Rake: 0
+*** PLAYERS ***
+Seat 1: Dex2160 (19760, €1.50 bounty)
+Seat 2: l_animal (19800, €1.50 bounty) [BTN Hero]
+Seat 3: DarKVADams (18748, €1.50 bounty) [SB]
+Seat 4: tse22 (21692, €1.50 bounty) [BB]
+Seat 5: Cyr0 (20000, €1.50 bounty)
+Seat 6: DonkZiLAA (20000, €1.50 bounty)
+*** HOLE CARDS ***
+l_animal: [2c 6h]
+*** PRE-FLOP ***
+17:31:52 - Dex2160: Posts Ante 20
+17:31:52 - l_animal: Posts Ante 20
+17:31:52 - DarKVADams: Posts Ante 20
+17:31:52 - tse22: Posts Ante 20
+17:31:52 - Cyr0: Posts Ante 20
+17:31:52 - DonkZiLAA: Posts Ante 20
+17:31:52 - DarKVADams: Posts SB 100
+17:31:52 - tse22: Posts BB 200
+17:31:57 - Cyr0: Raises to 820
+17:32:02 - DonkZiLAA: Folds
+17:32:02 - Dex2160: Folds
+17:32:02 - l_animal: Folds
+17:32:09 - DarKVADams: Folds
+17:32:14 - tse22: Folds
+*** SUMMARY ***
+Cyr0 wins main pot of 1240
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01M76GVQ006GXMX8W1PZ5PN1T5
+Buy In: 3.00€
+Hand ID: 01M78CZD5P4ZE9TAZ82KQQ57AW
+Date & Time: 2026-11-12 17:30:35 (UTC)
+Table ID: 01M78CY6SN2RF9WVKP248TN9BA
+Ante: 20
+Blinds: 100/200
+Total Pot: 3974
+Rake: 0
+*** PLAYERS ***
+Seat 1: Dex2160 (19780, €1.50 bounty) [BTN]
+Seat 2: l_animal (20220, €1.50 bounty) [SB Hero]
+Seat 3: DarKVADams (20000, €1.50 bounty) [BB]
+Seat 4: tse22 (20000, €1.50 bounty)
+*** HOLE CARDS ***
+l_animal: [5s Qc]
+*** PRE-FLOP ***
+17:30:35 - Dex2160: Posts Ante 20
+17:30:35 - l_animal: Posts Ante 20
+17:30:35 - DarKVADams: Posts Ante 20
+17:30:35 - tse22: Posts Ante 20
+17:30:35 - l_animal: Posts SB 100
+17:30:35 - DarKVADams: Posts BB 200
+17:30:38 - tse22: Calls 200
+17:30:57 - Dex2160: Folds
+17:31:01 - l_animal: Raises to 400
+17:31:04 - DarKVADams: Calls 200
+17:31:14 - tse22: Calls 200
+*** FLOP *** [3d Th 9h]
+17:31:20 - l_animal: Checks
+17:31:22 - DarKVADams: Checks
+17:31:24 - tse22: Bets 832
+17:31:26 - l_animal: Folds
+17:31:31 - DarKVADams: Calls 832
+*** TURN *** [3d Th 9h Jh]
+17:31:37 - DarKVADams: Checks
+17:31:40 - tse22: Bets 1030
+17:31:48 - DarKVADams: Folds
+*** SUMMARY ***
+tse22 wins main pot of 3974
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: SMASH KO
+Game ID: 01M76GVQ006GXMX8W1PZ5PN1T5
+Buy In: 3.00€
+Hand ID: 01M78CYV57SMGQ28CWVP3AV7AH
+Date & Time: 2026-11-12 17:30:17 (UTC)
+Table ID: 01M78CY6SN2RF9WVKP248TN9BA
+Ante: 20
+Blinds: 100/200
+Total Pot: 740
+Rake: 0
+*** PLAYERS ***
+Seat 1: Dex2160 (20000, €1.50 bounty) [BB]
+Seat 2: l_animal (20000, €1.50 bounty) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [Qs 5d]
+*** PRE-FLOP ***
+17:30:17 - Dex2160: Posts Ante 20
+17:30:17 - l_animal: Posts Ante 20
+17:30:17 - l_animal: Posts SB 100
+17:30:17 - Dex2160: Posts BB 200
+17:30:22 - l_animal: Raises to 500
+17:30:32 - Dex2160: Folds
+*** SUMMARY ***
+l_animal wins main pot of 740
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M77V7A6AB4Q5PTXMGRJ53BXC
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M77VA7ZWM2MFFTJA9Q7BSDHH
+Date & Time: 2026-11-12 12:21:56 (UTC)
+Table ID: 01M77V7A6P3Y3T9MZGR3237RMA
+Blinds: 15/30
+Total Pot: 311
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (148) [BB Hero]
+Seat 2: Daylas92140 (297) [BTN]
+Seat 3: BLEKRERE (1055) [SB]
+*** HOLE CARDS ***
+l_animal: [Ad 9c]
+Daylas92140: [Ah Qd]
+*** PRE-FLOP ***
+12:21:56 - BLEKRERE: Posts SB 15
+12:21:56 - l_animal: Posts BB 30
+12:22:01 - Daylas92140: Raises to 297 and is all-in
+12:22:01 - BLEKRERE: Folds
+12:22:02 - l_animal: Calls 118 and is all-in
+*** FLOP *** [6d 8h 5d]
+*** TURN *** [6d 8h 5d 3c]
+*** RIVER *** [6d 8h 5d 3c 6s]
+*** SHOWDOWN ***
+l_animal shows [Ad 9c] (Pair) [6s 6d Ad 9c 8h]
+Daylas92140 shows [Ah Qd] (Pair) [6s 6d Ah Qd 8h]
+*** SUMMARY ***
+Daylas92140 wins main pot of 311
+l_animal finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M77V7A6AB4Q5PTXMGRJ53BXC
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M77V9Q4VFP6JEG7CC6AS57EE
+Date & Time: 2026-11-12 12:21:39 (UTC)
+Table ID: 01M77V7A6P3Y3T9MZGR3237RMA
+Blinds: 15/30
+Total Pot: 1055
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (668) [BTN Hero]
+Seat 2: Daylas92140 (312) [SB]
+Seat 3: BLEKRERE (520) [BB]
+*** HOLE CARDS ***
+l_animal: [5c 5h]
+BLEKRERE: [6d Ad]
+*** PRE-FLOP ***
+12:21:39 - Daylas92140: Posts SB 15
+12:21:39 - BLEKRERE: Posts BB 30
+12:21:41 - l_animal: Raises to 668 and is all-in
+12:21:43 - Daylas92140: Folds
+12:21:44 - BLEKRERE: Calls 490 and is all-in
+*** FLOP *** [Qd 2c 6h]
+*** TURN *** [Qd 2c 6h 3c]
+*** RIVER *** [Qd 2c 6h 3c Td]
+*** SHOWDOWN ***
+BLEKRERE shows [6d Ad] (Pair) [6h 6d Ad Qd Td]
+l_animal shows [5c 5h] (Pair) [5h 5c Qd Td 6h]
+*** SUMMARY ***
+BLEKRERE wins main pot of 1055
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M77V7A6AB4Q5PTXMGRJ53BXC
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M77V921C9FMG2ZANRWVKBDTT
+Date & Time: 2026-11-12 12:21:17 (UTC)
+Table ID: 01M77V7A6P3Y3T9MZGR3237RMA
+Blinds: 10/20
+Total Pot: 455
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (530) [SB Hero]
+Seat 2: Daylas92140 (450) [BB]
+Seat 3: BLEKRERE (520) [BTN]
+*** HOLE CARDS ***
+l_animal: [2h Kd]
+*** PRE-FLOP ***
+12:21:17 - l_animal: Posts SB 10
+12:21:17 - Daylas92140: Posts BB 20
+12:21:19 - BLEKRERE: Folds
+12:21:20 - l_animal: Raises to 60
+12:21:22 - Daylas92140: Calls 40
+*** FLOP *** [Td 9s 9d]
+12:21:26 - l_animal: Bets 78
+12:21:26 - Daylas92140: Calls 78
+*** TURN *** [Td 9s 9d 2d]
+12:21:32 - l_animal: Checks
+12:21:32 - Daylas92140: Checks
+*** RIVER *** [Td 9s 9d 2d Jd]
+12:21:35 - l_animal: Bets 179
+12:21:35 - Daylas92140: Folds
+*** SUMMARY ***
+l_animal wins main pot of 455
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M77V7A6AB4Q5PTXMGRJ53BXC
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M77V88HYQY9ES2A33EV34SY5
+Date & Time: 2026-11-12 12:20:51 (UTC)
+Table ID: 01M77V7A6P3Y3T9MZGR3237RMA
+Blinds: 10/20
+Total Pot: 520
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (570) [BB Hero]
+Seat 2: Daylas92140 (450) [BTN]
+Seat 3: BLEKRERE (480) [SB]
+*** HOLE CARDS ***
+l_animal: [Js 5c]
+*** PRE-FLOP ***
+12:20:51 - BLEKRERE: Posts SB 10
+12:20:51 - l_animal: Posts BB 20
+12:20:53 - Daylas92140: Folds
+12:20:55 - BLEKRERE: Calls 10
+12:20:56 - l_animal: Checks
+*** FLOP *** [Qd As 3c]
+12:21:02 - BLEKRERE: Checks
+12:21:03 - l_animal: Checks
+*** TURN *** [Qd As 3c 3h]
+12:21:06 - BLEKRERE: Bets 20
+12:21:07 - l_animal: Calls 20
+*** RIVER *** [Qd As 3c 3h 6s]
+12:21:10 - BLEKRERE: Bets 440 and is all-in
+12:21:14 - l_animal: Folds
+*** SUMMARY ***
+BLEKRERE wins main pot of 520
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M77V7A6AB4Q5PTXMGRJ53BXC
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M77V7Q2R4VRVH5675FERCG94
+Date & Time: 2026-11-12 12:20:33 (UTC)
+Table ID: 01M77V7A6P3Y3T9MZGR3237RMA
+Blinds: 10/20
+Total Pot: 162
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [BTN Hero]
+Seat 2: Daylas92140 (500) [SB]
+Seat 3: BLEKRERE (500) [BB]
+*** HOLE CARDS ***
+l_animal: [Tc 9d]
+*** PRE-FLOP ***
+12:20:33 - Daylas92140: Posts SB 10
+12:20:33 - BLEKRERE: Posts BB 20
+12:20:37 - l_animal: Raises to 50
+12:20:39 - Daylas92140: Calls 40
+12:20:39 - BLEKRERE: Folds
+*** FLOP *** [5c 4h 4s]
+12:20:42 - Daylas92140: Checks
+12:20:45 - l_animal: Bets 42
+12:20:48 - Daylas92140: Folds
+*** SUMMARY ***
+l_animal wins main pot of 162

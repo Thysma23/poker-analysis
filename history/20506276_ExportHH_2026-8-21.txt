@@ -1,0 +1,479 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01M0K1TR0TT6D2FC3GYZ6QRAWV
+Prize pool: 3.00€
+Multiplier: x3
+Buy In: 1.00€
+Hand ID: 01M0K1VMBQ0B3C4J1TKCHJ7PEN
+Date & Time: 2026-08-21 20:58:03 (UTC)
+Table ID: 01M0K1TR15H173T1PBQN68X286
+Blinds: 10/20
+Total Pot: 1000
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (490) [BTN Hero]
+Seat 2: gwendvt (510) [SB]
+Seat 3: buboscope (500) [BB]
+*** HOLE CARDS ***
+l_animal: [Ts Jc]
+gwendvt: [Ah Qc]
+*** PRE-FLOP ***
+20:58:03 - gwendvt: Posts SB 10
+20:58:03 - buboscope: Posts BB 20
+20:58:06 - l_animal: Raises to 40
+20:58:07 - gwendvt: Calls 30
+20:58:12 - buboscope: Folds
+*** FLOP *** [5h Kd Ad]
+20:58:16 - gwendvt: Checks
+20:58:19 - l_animal: Checks
+*** TURN *** [5h Kd Ad Th]
+20:58:25 - gwendvt: Bets 65
+20:58:26 - l_animal: Calls 65
+*** RIVER *** [5h Kd Ad Th Js]
+20:58:31 - gwendvt: Bets 405 and is all-in
+20:58:32 - l_animal: Calls 385 and is all-in
+*** SHOWDOWN ***
+gwendvt shows [Ah Qc] (Straight) [Ah Kd Qc Js Th]
+l_animal shows [Ts Jc] (Two Pair) [Js Jc Ts Th Ad]
+*** SUMMARY ***
+gwendvt wins main pot of 1000
+l_animal finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01M0K1TR0TT6D2FC3GYZ6QRAWV
+Prize pool: 3.00€
+Multiplier: x3
+Buy In: 1.00€
+Hand ID: 01M0K1VDBT1QPCJ847V13N4R8T
+Date & Time: 2026-08-21 20:57:56 (UTC)
+Table ID: 01M0K1TR15H173T1PBQN68X286
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [SB Hero]
+Seat 2: gwendvt (500) [BB]
+Seat 3: buboscope (500) [BTN]
+*** HOLE CARDS ***
+l_animal: [5d 4c]
+*** PRE-FLOP ***
+20:57:56 - l_animal: Posts SB 10
+20:57:56 - gwendvt: Posts BB 20
+20:58:00 - buboscope: Folds
+20:58:00 - l_animal: Folds
+*** SUMMARY ***
+gwendvt wins main pot of 30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01M0K12RGY9DEDKBHMGJ0N2A6F
+Prize pool: 20.00€
+Multiplier: x4
+Buy In: 5.00€
+Hand ID: 01M0K18ZEMPC2J476PA9KKA4DW
+Date & Time: 2026-08-21 20:47:52 (UTC)
+Table ID: 01M0K12RH9HAG6X0FXWWCR5NHX
+Blinds: 20/40
+Total Pot: 820
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (390) [BTN Hero]
+Seat 2: bobbob (395) [SB]
+Seat 3: yeahhh (715) [BB]
+*** HOLE CARDS ***
+l_animal: [Jh 8d]
+bobbob: [5s As]
+*** PRE-FLOP ***
+20:47:52 - bobbob: Posts SB 20
+20:47:52 - yeahhh: Posts BB 40
+20:47:57 - l_animal: Raises to 120
+20:47:58 - bobbob: Raises to 200
+20:47:59 - yeahhh: Folds
+20:48:03 - l_animal: Raises to 390 and is all-in
+20:48:04 - bobbob: Calls 190
+*** FLOP *** [3c Ah Kc]
+*** TURN *** [3c Ah Kc Th]
+*** RIVER *** [3c Ah Kc Th Tc]
+*** SHOWDOWN ***
+bobbob shows [5s As] (Two Pair) [As Ah Th Tc Kc]
+l_animal shows [Jh 8d] (Pair) [Th Tc Ah Kc Jh]
+*** SUMMARY ***
+bobbob wins main pot of 820
+l_animal finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01M0K12RGY9DEDKBHMGJ0N2A6F
+Prize pool: 20.00€
+Multiplier: x4
+Buy In: 5.00€
+Hand ID: 01M0K184C2211WE1BMVR5PQD03
+Date & Time: 2026-08-21 20:47:24 (UTC)
+Table ID: 01M0K12RH9HAG6X0FXWWCR5NHX
+Blinds: 15/30
+Total Pot: 715
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (405) [SB Hero]
+Seat 2: bobbob (745) [BB]
+Seat 3: yeahhh (350) [BTN]
+*** HOLE CARDS ***
+l_animal: [9c 2d]
+bobbob: [9h Jc]
+yeahhh: [8h Kd]
+*** PRE-FLOP ***
+20:47:24 - l_animal: Posts SB 15
+20:47:24 - bobbob: Posts BB 30
+20:47:27 - yeahhh: Calls 30
+20:47:28 - l_animal: Folds
+20:47:29 - bobbob: Raises to 60
+20:47:31 - yeahhh: Calls 30
+*** FLOP *** [Qd Ks 6s]
+20:47:34 - bobbob: Bets 30
+20:47:35 - yeahhh: Raises to 60
+20:47:36 - bobbob: Calls 30
+*** TURN *** [Qd Ks 6s Ac]
+20:47:38 - bobbob: Bets 30
+20:47:40 - yeahhh: Raises to 224
+20:47:42 - bobbob: Calls 194
+*** RIVER *** [Qd Ks 6s Ac 8d]
+20:47:44 - bobbob: Bets 30
+20:47:45 - yeahhh: Calls 6 and is all-in
+*** SHOWDOWN ***
+bobbob shows [9h Jc] (High Card) [Ac Ks Qd Jc 9h]
+yeahhh shows [8h Kd] (Two Pair) [Ks Kd 8h 8d Ac]
+*** SUMMARY ***
+yeahhh wins main pot of 715
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01M0K12RGY9DEDKBHMGJ0N2A6F
+Prize pool: 20.00€
+Multiplier: x4
+Buy In: 5.00€
+Hand ID: 01M0K17M1JBBVZ6W4RDXFECF2H
+Date & Time: 2026-08-21 20:47:07 (UTC)
+Table ID: 01M0K12RH9HAG6X0FXWWCR5NHX
+Blinds: 15/30
+Total Pot: 148
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (345) [BB Hero]
+Seat 2: bobbob (775) [BTN]
+Seat 3: yeahhh (380) [SB]
+*** HOLE CARDS ***
+l_animal: [6s 8c]
+*** PRE-FLOP ***
+20:47:07 - yeahhh: Posts SB 15
+20:47:07 - l_animal: Posts BB 30
+20:47:09 - bobbob: Calls 30
+20:47:09 - yeahhh: Calls 15
+20:47:12 - l_animal: Checks
+*** FLOP *** [Qd 9s 8d]
+20:47:15 - yeahhh: Checks
+20:47:17 - l_animal: Bets 58
+20:47:18 - bobbob: Folds
+20:47:21 - yeahhh: Folds
+*** SUMMARY ***
+l_animal wins main pot of 148
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01M0K12RGY9DEDKBHMGJ0N2A6F
+Prize pool: 20.00€
+Multiplier: x4
+Buy In: 5.00€
+Hand ID: 01M0K171T6DPVA0E1CD0P61AYX
+Date & Time: 2026-08-21 20:46:49 (UTC)
+Table ID: 01M0K12RH9HAG6X0FXWWCR5NHX
+Blinds: 15/30
+Total Pot: 150
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (345) [BTN Hero]
+Seat 2: bobbob (745) [SB]
+Seat 3: yeahhh (410) [BB]
+*** HOLE CARDS ***
+l_animal: [2c Th]
+*** PRE-FLOP ***
+20:46:49 - bobbob: Posts SB 15
+20:46:49 - yeahhh: Posts BB 30
+20:46:51 - l_animal: Folds
+20:46:52 - bobbob: Calls 15
+20:46:53 - yeahhh: Checks
+*** FLOP *** [Jh 2d 2h]
+20:46:57 - bobbob: Checks
+20:46:58 - yeahhh: Checks
+*** TURN *** [Jh 2d 2h 3s]
+20:47:02 - bobbob: Bets 90
+20:47:04 - yeahhh: Folds
+*** SUMMARY ***
+bobbob wins main pot of 150
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01M0K12RGY9DEDKBHMGJ0N2A6F
+Prize pool: 20.00€
+Multiplier: x4
+Buy In: 5.00€
+Hand ID: 01M0K16WWPBT3EF6KHXB3N11EW
+Date & Time: 2026-08-21 20:46:44 (UTC)
+Table ID: 01M0K12RH9HAG6X0FXWWCR5NHX
+Blinds: 15/30
+Total Pot: 45
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (360) [SB Hero]
+Seat 2: bobbob (730) [BB]
+Seat 3: yeahhh (410) [BTN]
+*** HOLE CARDS ***
+l_animal: [4d 8c]
+*** PRE-FLOP ***
+20:46:44 - l_animal: Posts SB 15
+20:46:44 - bobbob: Posts BB 30
+20:46:45 - yeahhh: Folds
+20:46:45 - l_animal: Folds
+*** SUMMARY ***
+bobbob wins main pot of 45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01M0K12RGY9DEDKBHMGJ0N2A6F
+Prize pool: 20.00€
+Multiplier: x4
+Buy In: 5.00€
+Hand ID: 01M0K166SWNVZWMF24R5EJ8MZX
+Date & Time: 2026-08-21 20:46:21 (UTC)
+Table ID: 01M0K12RH9HAG6X0FXWWCR5NHX
+Blinds: 15/30
+Total Pot: 730
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (390) [BB Hero]
+Seat 2: bobbob (350) [BTN]
+Seat 3: yeahhh (760) [SB]
+*** HOLE CARDS ***
+l_animal: [Qd 2s]
+bobbob: [Ac 8d]
+yeahhh: [7c 7h]
+*** PRE-FLOP ***
+20:46:21 - yeahhh: Posts SB 15
+20:46:21 - l_animal: Posts BB 30
+20:46:23 - bobbob: Raises to 60
+20:46:24 - yeahhh: Calls 45
+20:46:27 - l_animal: Folds
+*** FLOP *** [3d 6h Ad]
+20:46:30 - yeahhh: Bets 97
+20:46:31 - bobbob: Raises to 194
+20:46:33 - yeahhh: Raises to 291
+20:46:34 - bobbob: Calls 96 and is all-in
+*** TURN *** [3d 6h Ad Kd]
+*** RIVER *** [3d 6h Ad Kd As]
+*** SHOWDOWN ***
+yeahhh shows [7c 7h] (Two Pair) [As Ad 7h 7c Kd]
+bobbob shows [Ac 8d] (Three of a Kind) [As Ad Ac Kd 8d]
+*** SUMMARY ***
+bobbob wins main pot of 730
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01M0K12RGY9DEDKBHMGJ0N2A6F
+Prize pool: 20.00€
+Multiplier: x4
+Buy In: 5.00€
+Hand ID: 01M0K15EKY129QWV61702B5TMC
+Date & Time: 2026-08-21 20:45:56 (UTC)
+Table ID: 01M0K12RH9HAG6X0FXWWCR5NHX
+Blinds: 10/20
+Total Pot: 210
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (450) [BTN Hero]
+Seat 2: bobbob (270) [SB]
+Seat 3: yeahhh (780) [BB]
+*** HOLE CARDS ***
+l_animal: [9h 6h]
+*** PRE-FLOP ***
+20:45:56 - bobbob: Posts SB 10
+20:45:56 - yeahhh: Posts BB 20
+20:46:02 - l_animal: Raises to 60
+20:46:04 - bobbob: Raises to 130
+20:46:06 - yeahhh: Folds
+20:46:18 - l_animal: Folds
+*** SUMMARY ***
+bobbob wins main pot of 210
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01M0K12RGY9DEDKBHMGJ0N2A6F
+Prize pool: 20.00€
+Multiplier: x4
+Buy In: 5.00€
+Hand ID: 01M0K14N63ESJRA8AK70CCKS8A
+Date & Time: 2026-08-21 20:45:30 (UTC)
+Table ID: 01M0K12RH9HAG6X0FXWWCR5NHX
+Blinds: 10/20
+Total Pot: 550
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (460) [SB Hero]
+Seat 2: bobbob (540) [BB]
+Seat 3: yeahhh (500) [BTN]
+*** HOLE CARDS ***
+l_animal: [5c Js]
+bobbob: [6d Tc]
+yeahhh: [9s Ah]
+*** PRE-FLOP ***
+20:45:30 - l_animal: Posts SB 10
+20:45:30 - bobbob: Posts BB 20
+20:45:32 - yeahhh: Raises to 40
+20:45:33 - l_animal: Folds
+20:45:35 - bobbob: Raises to 60
+20:45:36 - yeahhh: Calls 20
+*** FLOP *** [2h 5h 6c]
+20:45:41 - bobbob: Bets 70
+20:45:41 - yeahhh: Calls 70
+*** TURN *** [2h 5h 6c 9d]
+20:45:45 - bobbob: Bets 70
+20:45:46 - yeahhh: Calls 70
+*** RIVER *** [2h 5h 6c 9d Kd]
+20:45:49 - bobbob: Bets 70
+20:45:50 - yeahhh: Calls 70
+*** SHOWDOWN ***
+bobbob shows [6d Tc] (Pair) [6d 6c Kd Tc 9d]
+yeahhh shows [9s Ah] (Pair) [9s 9d Ah Kd 6c]
+*** SUMMARY ***
+yeahhh wins main pot of 550
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01M0K12RGY9DEDKBHMGJ0N2A6F
+Prize pool: 20.00€
+Multiplier: x4
+Buy In: 5.00€
+Hand ID: 01M0K1478YH9GG4EG64VJCZ55E
+Date & Time: 2026-08-21 20:45:16 (UTC)
+Table ID: 01M0K12RH9HAG6X0FXWWCR5NHX
+Blinds: 10/20
+Total Pot: 170
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [BB Hero]
+Seat 2: bobbob (460) [BTN]
+Seat 3: yeahhh (540) [SB]
+*** HOLE CARDS ***
+l_animal: [Jd 2c]
+*** PRE-FLOP ***
+20:45:16 - yeahhh: Posts SB 10
+20:45:16 - l_animal: Posts BB 20
+20:45:18 - bobbob: Raises to 40
+20:45:18 - yeahhh: Calls 30
+20:45:20 - l_animal: Calls 20
+*** FLOP *** [Qc 6s 6d]
+20:45:23 - yeahhh: Checks
+20:45:24 - l_animal: Checks
+20:45:25 - bobbob: Bets 50
+20:45:27 - yeahhh: Folds
+20:45:27 - l_animal: Folds
+*** SUMMARY ***
+bobbob wins main pot of 170
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 5€
+Game ID: 01M0K12RGY9DEDKBHMGJ0N2A6F
+Prize pool: 20.00€
+Multiplier: x4
+Buy In: 5.00€
+Hand ID: 01M0K13DT1FAANNR1B2SWAQWWF
+Date & Time: 2026-08-21 20:44:50 (UTC)
+Table ID: 01M0K12RH9HAG6X0FXWWCR5NHX
+Blinds: 10/20
+Total Pot: 80
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [BTN Hero]
+Seat 2: bobbob (500) [SB]
+Seat 3: yeahhh (500) [BB]
+*** HOLE CARDS ***
+l_animal: [2h Td]
+bobbob: [5h Qd]
+yeahhh: [4d 6h]
+*** PRE-FLOP ***
+20:44:50 - bobbob: Posts SB 10
+20:44:50 - yeahhh: Posts BB 20
+20:44:51 - l_animal: Folds
+20:44:53 - bobbob: Calls 10
+20:44:55 - yeahhh: Checks
+*** FLOP *** [7c Ts 6d]
+20:44:58 - bobbob: Checks
+20:45:00 - yeahhh: Checks
+*** TURN *** [7c Ts 6d 3h]
+20:45:02 - bobbob: Checks
+20:45:06 - yeahhh: Checks
+*** RIVER *** [7c Ts 6d 3h Jc]
+20:45:09 - bobbob: Bets 20
+20:45:10 - yeahhh: Calls 20
+*** SHOWDOWN ***
+bobbob shows [5h Qd] (High Card) [Qd Jc Ts 7c 6d]
+yeahhh shows [4d 6h] (Pair) [6h 6d Jc Ts 7c]
+*** SUMMARY ***
+yeahhh wins main pot of 80

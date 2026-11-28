@@ -1,0 +1,51 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M0ZR469VMVRH4HPEEB75BFE0
+Prize pool: 2.00€
+Multiplier: x10
+Buy In: 0.20€
+Hand ID: 01M0ZR4K36REHV7VTH342VYBEF
+Date & Time: 2026-08-26 19:18:18 (UTC)
+Table ID: 01M0ZR46A67C0NGRDGE1PHEBYK
+Blinds: 10/20
+Total Pot: 1204
+Rake: 0
+*** PLAYERS ***
+Seat 1: dzmafia357 (500) [BTN]
+Seat 2: dave_8 (500) [SB]
+Seat 3: l_animal (500) [BB Hero]
+*** HOLE CARDS ***
+dzmafia357: [4s 6s]
+l_animal: [Kd Ac]
+*** PRE-FLOP ***
+19:18:18 - dave_8: Posts SB 10
+19:18:18 - l_animal: Posts BB 20
+19:18:21 - dzmafia357: Calls 20
+19:18:22 - dave_8: Calls 10
+19:18:24 - l_animal: Raises to 80
+19:18:26 - dzmafia357: Calls 60
+19:18:26 - dave_8: Calls 60
+*** FLOP *** [6c 7c Js]
+19:18:31 - dave_8: Checks
+19:18:33 - l_animal: Bets 84
+19:18:34 - dzmafia357: Calls 84
+19:18:34 - dave_8: Calls 84
+*** TURN *** [6c 7c Js 9d]
+19:18:37 - dave_8: Bets 20
+19:18:38 - l_animal: Calls 20
+19:18:40 - dzmafia357: Calls 20
+*** RIVER *** [6c 7c Js 9d 6d]
+19:18:44 - dave_8: Bets 20
+19:18:46 - l_animal: Calls 20
+19:18:49 - dzmafia357: Raises to 316 and is all-in
+19:18:53 - dave_8: Folds
+19:18:54 - l_animal: Calls 296 and is all-in
+*** SHOWDOWN ***
+l_animal shows [Kd Ac] (Pair) [6d 6c Ac Kd Js]
+dzmafia357 shows [4s 6s] (Three of a Kind) [6s 6d 6c Js 9d]
+*** SUMMARY ***
+dzmafia357 wins main pot of 1204
+l_animal finished 3rd

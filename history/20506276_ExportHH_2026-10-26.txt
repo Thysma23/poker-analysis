@@ -1,0 +1,167 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M5WJS2HW4V353N3WHHCA8MK8
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M5WJVCS6MBB1D074Z3VGJTE0
+Date & Time: 2026-10-26 17:06:40 (UTC)
+Table ID: 01M5WJS2J6DTW92TCDGJF1X7ZV
+Blinds: 10/20
+Total Pot: 940
+Rake: 0
+*** PLAYERS ***
+Seat 2: mcfly25 (1030) [BB]
+Seat 3: l_animal (470) [BTN SB Hero]
+*** HOLE CARDS ***
+mcfly25: [Ah 4d]
+l_animal: [Jd 9s]
+*** PRE-FLOP ***
+17:06:40 - l_animal: Posts SB 10
+17:06:40 - mcfly25: Posts BB 20
+17:06:44 - l_animal: Raises to 60
+17:06:45 - mcfly25: Raises to 100
+17:06:47 - l_animal: Calls 40
+*** FLOP *** [7s 3c Kh]
+17:06:50 - mcfly25: Bets 20
+17:06:51 - l_animal: Raises to 169
+17:06:53 - mcfly25: Calls 149
+*** TURN *** [7s 3c Kh Ts]
+17:06:56 - mcfly25: Checks
+17:07:00 - l_animal: Checks
+*** RIVER *** [7s 3c Kh Ts 6c]
+17:07:02 - mcfly25: Checks
+17:07:04 - l_animal: Bets 201 and is all-in
+17:07:05 - mcfly25: Calls 201
+*** SHOWDOWN ***
+mcfly25 shows [Ah 4d] (High Card) [Ah Kh Ts 7s 6c]
+l_animal shows [Jd 9s] (High Card) [Kh Jd Ts 9s 7s]
+*** SUMMARY ***
+mcfly25 wins main pot of 940
+mcfly25 finished 1st and wins 6.00 EUR
+l_animal finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M5WJS2HW4V353N3WHHCA8MK8
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M5WJTRBZ07CMKQ7SB3MYVYV0
+Date & Time: 2026-10-26 17:06:19 (UTC)
+Table ID: 01M5WJS2J6DTW92TCDGJF1X7ZV
+Blinds: 10/20
+Total Pot: 940
+Rake: 0
+*** PLAYERS ***
+Seat 1: manyyyy (460) [BTN]
+Seat 2: mcfly25 (550) [SB]
+Seat 3: l_animal (490) [BB Hero]
+*** HOLE CARDS ***
+manyyyy: [Qc 9h]
+mcfly25: [As Td]
+l_animal: [6d 5h]
+*** PRE-FLOP ***
+17:06:19 - mcfly25: Posts SB 10
+17:06:19 - l_animal: Posts BB 20
+17:06:21 - manyyyy: Raises to 40
+17:06:22 - mcfly25: Raises to 140
+17:06:24 - l_animal: Folds
+17:06:25 - manyyyy: Calls 100
+*** FLOP *** [Ks 8s Kc]
+17:06:29 - mcfly25: Bets 410 and is all-in
+17:06:30 - manyyyy: Calls 320 and is all-in
+*** TURN *** [Ks 8s Kc 3d]
+*** RIVER *** [Ks 8s Kc 3d Ac]
+*** SHOWDOWN ***
+mcfly25 shows [As Td] (Two Pair) [As Ac Ks Kc Td]
+manyyyy shows [Qc 9h] (Pair) [Ks Kc Ac Qc 9h]
+*** SUMMARY ***
+mcfly25 wins main pot of 940
+manyyyy finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M5WJS2HW4V353N3WHHCA8MK8
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M5WJSTA6TCYY8HW18ZEJCADK
+Date & Time: 2026-10-26 17:05:48 (UTC)
+Table ID: 01M5WJS2J6DTW92TCDGJF1X7ZV
+Blinds: 10/20
+Total Pot: 40
+Rake: 0
+*** PLAYERS ***
+Seat 1: manyyyy (480) [SB]
+Seat 2: mcfly25 (530) [BB]
+Seat 3: l_animal (490) [BTN Hero]
+*** HOLE CARDS ***
+manyyyy: [Qd 7h]
+mcfly25: [3d Ts]
+l_animal: [Jh 3s]
+*** PRE-FLOP ***
+17:05:48 - manyyyy: Posts SB 10
+17:05:48 - mcfly25: Posts BB 20
+17:05:50 - l_animal: Folds
+17:05:52 - manyyyy: Calls 10
+17:05:52 - mcfly25: Checks
+*** FLOP *** [4s 3h 9c]
+17:05:58 - manyyyy: Checks
+17:05:58 - mcfly25: Checks
+*** TURN *** [4s 3h 9c 2d]
+17:06:02 - manyyyy: Checks
+17:06:02 - mcfly25: Checks
+*** RIVER *** [4s 3h 9c 2d 2s]
+17:06:11 - manyyyy: Checks
+17:06:13 - mcfly25: Checks
+*** SHOWDOWN ***
+manyyyy shows [Qd 7h] (Pair) [2s 2d Qd 9c 7h]
+mcfly25 shows [3d Ts] (Two Pair) [3h 3d 2s 2d Ts]
+*** SUMMARY ***
+mcfly25 wins main pot of 40
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M5WJS2HW4V353N3WHHCA8MK8
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01M5WJSFH377SMJHE6S83RMJ7Y
+Date & Time: 2026-10-26 17:05:37 (UTC)
+Table ID: 01M5WJS2J6DTW92TCDGJF1X7ZV
+Blinds: 10/20
+Total Pot: 530
+Rake: 0
+*** PLAYERS ***
+Seat 1: manyyyy (500) [BB]
+Seat 2: mcfly25 (500) [BTN]
+Seat 3: l_animal (500) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [Th Ks]
+*** PRE-FLOP ***
+17:05:37 - l_animal: Posts SB 10
+17:05:37 - manyyyy: Posts BB 20
+17:05:41 - mcfly25: Raises to 500 and is all-in
+17:05:44 - l_animal: Folds
+17:05:45 - manyyyy: Folds
+*** SUMMARY ***
+mcfly25 wins main pot of 530

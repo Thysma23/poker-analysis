@@ -1,0 +1,1807 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQFFSW3BC46ZFYR69H5AFV
+Date & Time: 2026-09-04 17:29:19 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 100/200
+Total Pot: 800
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (20) [SB Hero]
+Seat 2: matteo59135 (180) [BB]
+Seat 3: guinomo (30)
+Seat 4: cricri6259 (2070)
+Seat 5: eauctaveux (1554)
+Seat 6: mugi16 (4556) [BTN]
+*** HOLE CARDS ***
+l_animal: [Td 7d]
+matteo59135: [3h 4h]
+eauctaveux: [Qs Qd]
+*** PRE-FLOP ***
+17:29:19 - l_animal: Posts SB 20 and is all-in
+17:29:19 - matteo59135: Posts BB 180 and is all-in
+17:29:22 - guinomo: Folds
+17:29:27 - cricri6259: Calls 200
+17:29:28 - eauctaveux: Calls 200
+17:29:30 - mugi16: Folds
+*** FLOP *** [7h 9d Qh]
+17:29:33 - cricri6259: Checks
+17:29:40 - eauctaveux: Bets 200
+17:29:41 - cricri6259: Folds
+*** TURN *** [7h 9d Qh Ts]
+*** RIVER *** [7h 9d Qh Ts Js]
+*** SHOWDOWN ***
+eauctaveux shows [Qs Qd] (Three of a Kind) [Qs Qh Qd Js Ts]
+l_animal shows [Td 7d] (Two Pair) [Ts Td 7h 7d Qh]
+matteo59135 shows [3h 4h] (High Card) [Qh Js Ts 9d 7h]
+*** SUMMARY ***
+eauctaveux wins main pot of 80
+eauctaveux wins 1st side pot of 480
+eauctaveux wins 2nd side pot of 240
+matteo59135 finished 671th
+l_animal finished 672th
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQEPQA4882E7BSVKEY55G0
+Date & Time: 2026-09-04 17:28:53 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 100/200
+Total Pot: 1350
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (220) [BB Hero]
+Seat 2: matteo59135 (180)
+Seat 3: guinomo (30)
+Seat 4: cricri6259 (2470)
+Seat 5: eauctaveux (1554) [BTN]
+Seat 6: mugi16 (3956) [SB]
+*** HOLE CARDS ***
+l_animal: [Qd 2s]
+*** PRE-FLOP ***
+17:28:53 - mugi16: Posts SB 100
+17:28:53 - l_animal: Posts BB 200
+17:28:56 - matteo59135: Folds
+17:28:57 - guinomo: Folds
+17:28:58 - cricri6259: Calls 200
+17:29:00 - eauctaveux: Folds
+17:29:04 - mugi16: Raises to 400
+17:29:06 - l_animal: Folds
+17:29:07 - cricri6259: Calls 200
+*** FLOP *** [4s Jd 3s]
+17:29:14 - mugi16: Bets 350
+17:29:16 - cricri6259: Folds
+*** SUMMARY ***
+mugi16 wins main pot of 1350
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQE4JKRA0ARADZR3AEE2CP
+Date & Time: 2026-09-04 17:28:35 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 100/200
+Total Pot: 600
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (220) [Hero]
+Seat 2: matteo59135 (180)
+Seat 3: guinomo (30)
+Seat 4: cricri6259 (2470) [BTN]
+Seat 5: eauctaveux (1754) [SB]
+Seat 6: mugi16 (3756) [BB]
+*** HOLE CARDS ***
+l_animal: [2c 7d]
+*** PRE-FLOP ***
+17:28:35 - eauctaveux: Posts SB 100
+17:28:35 - mugi16: Posts BB 200
+17:28:37 - l_animal: Folds
+17:28:39 - matteo59135: Folds
+17:28:40 - guinomo: Folds
+17:28:40 - cricri6259: Folds
+17:28:45 - eauctaveux: Calls 100
+17:28:48 - mugi16: Raises to 400
+17:28:50 - eauctaveux: Folds
+*** SUMMARY ***
+mugi16 wins main pot of 600
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQDHGFHH27EARCC7BKAT3G
+Date & Time: 2026-09-04 17:28:15 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 100/200
+Total Pot: 600
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (220) [Hero]
+Seat 2: matteo59135 (180)
+Seat 3: guinomo (30) [BTN]
+Seat 4: cricri6259 (2670) [SB]
+Seat 5: eauctaveux (1554) [BB]
+Seat 6: mugi16 (3756)
+*** HOLE CARDS ***
+l_animal: [Ah Qc]
+*** PRE-FLOP ***
+17:28:15 - cricri6259: Posts SB 100
+17:28:15 - eauctaveux: Posts BB 200
+17:28:19 - mugi16: Folds
+17:28:21 - l_animal: Folds
+17:28:22 - matteo59135: Folds
+17:28:24 - guinomo: Folds
+17:28:24 - cricri6259: Calls 100
+17:28:26 - eauctaveux: Checks
+*** FLOP *** [Kc 4c Kd]
+17:28:29 - cricri6259: Checks
+17:28:30 - eauctaveux: Bets 200
+17:28:31 - cricri6259: Folds
+*** SUMMARY ***
+eauctaveux wins main pot of 600
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQCG9NEG1Z9103BM67DTSM
+Date & Time: 2026-09-04 17:27:41 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 80/160
+Total Pot: 2000
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (220) [BTN Hero]
+Seat 3: guinomo (110) [SB]
+Seat 4: cricri6259 (1630) [BB]
+Seat 5: eauctaveux (2514)
+Seat 6: mugi16 (3756)
+*** HOLE CARDS ***
+l_animal: [Kh Td]
+cricri6259: [9d 7s]
+eauctaveux: [Kc 8d]
+*** PRE-FLOP ***
+17:27:41 - guinomo: Posts SB 80
+17:27:41 - cricri6259: Posts BB 160
+17:27:44 - eauctaveux: Calls 160
+17:27:48 - mugi16: Folds
+17:27:49 - l_animal: Folds
+17:27:51 - guinomo: Folds
+17:27:52 - cricri6259: Checks
+*** FLOP *** [8s 4d Ts]
+17:27:55 - cricri6259: Checks
+17:27:57 - eauctaveux: Bets 160
+17:27:58 - cricri6259: Calls 160
+*** TURN *** [8s 4d Ts Jh]
+17:28:00 - cricri6259: Bets 160
+17:28:02 - eauctaveux: Raises to 320
+17:28:03 - cricri6259: Raises to 480
+17:28:06 - eauctaveux: Calls 160
+*** RIVER *** [8s 4d Ts Jh 3s]
+17:28:08 - cricri6259: Bets 160
+17:28:09 - eauctaveux: Calls 160
+*** SHOWDOWN ***
+cricri6259 shows [9d 7s] (Straight) [Jh Ts 9d 8s 7s]
+eauctaveux shows [Kc 8d] (Pair) [8s 8d Kc Jh Ts]
+*** SUMMARY ***
+cricri6259 wins main pot of 2000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQC5JD557N0SDQXEX73F83
+Date & Time: 2026-09-04 17:27:30 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 80/160
+Total Pot: 560
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (300) [SB Hero]
+Seat 3: guinomo (270) [BB]
+Seat 4: cricri6259 (1630)
+Seat 5: eauctaveux (2514)
+Seat 6: mugi16 (3516) [BTN]
+*** HOLE CARDS ***
+l_animal: [Kd 2s]
+*** PRE-FLOP ***
+17:27:30 - l_animal: Posts SB 80
+17:27:30 - guinomo: Posts BB 160
+17:27:32 - cricri6259: Folds
+17:27:32 - eauctaveux: Folds
+17:27:35 - mugi16: Raises to 320
+17:27:36 - l_animal: Folds
+17:27:38 - guinomo: Folds
+*** SUMMARY ***
+mugi16 wins main pot of 560
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQBGFW1VHSA4CD3ZA0PH8C
+Date & Time: 2026-09-04 17:27:09 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 80/160
+Total Pot: 1872
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (100) [BB Hero]
+Seat 2: fluffy271k (886)
+Seat 3: guinomo (270)
+Seat 4: cricri6259 (1630)
+Seat 5: eauctaveux (2514) [BTN]
+Seat 6: mugi16 (2830) [SB]
+*** HOLE CARDS ***
+l_animal: [Qs Jd]
+fluffy271k: [5d 8d]
+mugi16: [4s Ac]
+*** PRE-FLOP ***
+17:27:09 - mugi16: Posts SB 80
+17:27:09 - l_animal: Posts BB 100 and is all-in
+17:27:12 - fluffy271k: Raises to 886 and is all-in
+17:27:14 - guinomo: Folds
+17:27:14 - cricri6259: Folds
+17:27:16 - eauctaveux: Folds
+17:27:17 - mugi16: Calls 806
+*** FLOP *** [6s 9c 6h]
+*** TURN *** [6s 9c 6h Jh]
+*** RIVER *** [6s 9c 6h Jh Qc]
+*** SHOWDOWN ***
+mugi16 shows [4s Ac] (Pair) [6s 6h Ac Qc Jh]
+fluffy271k shows [5d 8d] (Pair) [6s 6h Qc Jh 9c]
+l_animal shows [Qs Jd] (Two Pair) [Qs Qc Jh Jd 9c]
+*** SUMMARY ***
+l_animal wins main pot of 300
+mugi16 wins 1st side pot of 1572
+fluffy271k finished 931th
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQAJD2ASSHGS6NN8WPJ0QW
+Date & Time: 2026-09-04 17:26:38 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 80/160
+Total Pot: 480
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (100) [Hero]
+Seat 2: fluffy271k (886)
+Seat 3: guinomo (270) [BTN]
+Seat 5: eauctaveux (2674) [SB]
+Seat 6: mugi16 (2670) [BB]
+*** HOLE CARDS ***
+l_animal: [Js 3h]
+*** PRE-FLOP ***
+17:26:38 - eauctaveux: Posts SB 80
+17:26:38 - mugi16: Posts BB 160
+17:26:40 - l_animal: Folds
+17:26:41 - fluffy271k: Folds
+17:26:43 - guinomo: Folds
+17:26:49 - eauctaveux: Calls 80
+17:26:53 - mugi16: Checks
+*** FLOP *** [5c 7h As]
+17:26:56 - fluffy271k: Reconnected
+17:27:00 - eauctaveux: Checks
+17:27:04 - mugi16: Bets 160
+17:27:05 - eauctaveux: Folds
+*** SUMMARY ***
+mugi16 wins main pot of 480
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQA2W88E2PTAA6AKKNVJ0K
+Date & Time: 2026-09-04 17:26:22 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 80/160
+Total Pot: 90
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (100) [Hero]
+Seat 2: fluffy271k (886) [BTN]
+Seat 3: guinomo (225) [SB]
+Seat 4: Kemizer974 (45) [BB]
+Seat 5: eauctaveux (2674)
+Seat 6: mugi16 (2670)
+*** HOLE CARDS ***
+l_animal: [3s 6h]
+guinomo: [Jc 8h]
+Kemizer974: [4h Ah]
+*** PRE-FLOP ***
+17:26:22 - guinomo: Posts SB 80
+17:26:22 - Kemizer974: Posts BB 45 and is all-in
+17:26:24 - eauctaveux: Folds
+17:26:24 - mugi16: Folds
+17:26:26 - l_animal: Folds
+17:26:26 - fluffy271k: Folds
+*** FLOP *** [Kd Ks 7d]
+*** TURN *** [Kd Ks 7d 2d]
+*** RIVER *** [Kd Ks 7d 2d 8s]
+*** SHOWDOWN ***
+guinomo shows [Jc 8h] (Two Pair) [Ks Kd 8s 8h Jc]
+Kemizer974 shows [4h Ah] (Pair) [Ks Kd Ah 8s 7d]
+*** SUMMARY ***
+guinomo wins main pot of 90
+Kemizer974 finished 1054th
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQ8YFWK52XHD7QP40S91EZ
+Date & Time: 2026-09-04 17:25:45 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 60/120
+Total Pot: 435
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (100) [BTN Hero]
+Seat 2: fluffy271k (1006) [SB]
+Seat 3: guinomo (75) [BB]
+Seat 4: Kemizer974 (45)
+Seat 5: eauctaveux (2674)
+Seat 6: mugi16 (2700)
+*** HOLE CARDS ***
+l_animal: [8s 7c]
+guinomo: [5s As]
+mugi16: [6d Th]
+*** PRE-FLOP ***
+17:25:45 - fluffy271k: Posts SB 60
+17:25:45 - guinomo: Posts BB 75 and is all-in
+17:25:47 - Kemizer974: Folds
+17:25:49 - eauctaveux: Folds
+17:25:58 - mugi16: Calls 120
+17:25:59 - l_animal: Folds
+17:26:00 - fluffy271k: Calls 60
+*** FLOP *** [7s 7h 2d]
+17:26:03 - fluffy271k: Checks
+17:26:07 - mugi16: Checks
+*** TURN *** [7s 7h 2d 4h]
+17:26:09 - fluffy271k: Checks
+17:26:11 - mugi16: Bets 120
+17:26:12 - fluffy271k: Folds
+*** RIVER *** [7s 7h 2d 4h Qs]
+*** SHOWDOWN ***
+mugi16 shows [6d Th] (Pair) [7s 7h Qs Th 6d]
+guinomo shows [5s As] (Pair) [7s 7h As Qs 5s]
+*** SUMMARY ***
+guinomo wins main pot of 225
+mugi16 wins 1st side pot of 210
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQ82PEP93DNSKKHV0ZP89Q
+Date & Time: 2026-09-04 17:25:16 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 60/120
+Total Pot: 1800
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (160) [SB Hero]
+Seat 2: fluffy271k (1246) [BB]
+Seat 3: guinomo (75)
+Seat 4: Kemizer974 (45)
+Seat 5: eauctaveux (2134)
+Seat 6: mugi16 (2940) [BTN]
+*** HOLE CARDS ***
+l_animal: [5c 8s]
+*** PRE-FLOP ***
+17:25:16 - l_animal: Posts SB 60
+17:25:16 - fluffy271k: Posts BB 120
+17:25:19 - guinomo: Folds
+17:25:20 - Kemizer974: Folds
+17:25:22 - eauctaveux: Calls 120
+17:25:26 - mugi16: Raises to 240
+17:25:27 - l_animal: Folds
+17:25:28 - fluffy271k: Calls 120
+17:25:30 - eauctaveux: Calls 120
+*** FLOP *** [Qc Qs Js]
+17:25:32 - fluffy271k: Checks
+17:25:38 - eauctaveux: Bets 1020
+17:25:41 - mugi16: Folds
+17:25:41 - fluffy271k: Folds
+*** SUMMARY ***
+eauctaveux wins main pot of 1800
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQ73MF9P1246PZYX42CK2X
+Date & Time: 2026-09-04 17:24:44 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 60/120
+Total Pot: 160
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (80) [BB Hero]
+Seat 2: fluffy271k (1246)
+Seat 3: guinomo (75)
+Seat 4: Kemizer974 (45)
+Seat 5: eauctaveux (2134) [BTN]
+Seat 6: mugi16 (3020) [SB]
+*** HOLE CARDS ***
+l_animal: [4h Js]
+mugi16: [3h Tc]
+*** PRE-FLOP ***
+17:24:44 - mugi16: Posts SB 60
+17:24:44 - l_animal: Posts BB 80 and is all-in
+17:24:46 - fluffy271k: Disconnected
+17:24:59 - fluffy271k: Sits out
+17:24:59 - fluffy271k: Folds
+17:25:00 - fluffy271k: Reconnected
+17:25:00 - fluffy271k: Sits in
+17:25:01 - guinomo: Folds
+17:25:03 - Kemizer974: Folds
+17:25:03 - eauctaveux: Folds
+17:25:04 - mugi16: Calls 60
+*** FLOP *** [Kc 8d 6h]
+*** TURN *** [Kc 8d 6h 7s]
+*** RIVER *** [Kc 8d 6h 7s 4d]
+*** SHOWDOWN ***
+mugi16 shows [3h Tc] (High Card) [Kc Tc 8d 7s 6h]
+l_animal shows [4h Js] (Pair) [4h 4d Kc Js 8d]
+*** SUMMARY ***
+l_animal wins main pot of 160
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQ6TRTRXGTDZTNGFVV0XGH
+Date & Time: 2026-09-04 17:24:35 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 60/120
+Total Pot: 180
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (80) [Hero]
+Seat 2: fluffy271k (1246)
+Seat 4: Kemizer974 (45) [BTN]
+Seat 5: eauctaveux (2194) [SB]
+Seat 6: mugi16 (2960) [BB]
+*** HOLE CARDS ***
+l_animal: [Kh Ac]
+*** PRE-FLOP ***
+17:24:35 - eauctaveux: Posts SB 60
+17:24:35 - mugi16: Posts BB 120
+17:24:38 - l_animal: Folds
+17:24:38 - fluffy271k: Folds
+17:24:39 - Kemizer974: Folds
+17:24:41 - eauctaveux: Folds
+*** SUMMARY ***
+mugi16 wins main pot of 180
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQ5YR492YBX0E7YJX86GYS
+Date & Time: 2026-09-04 17:24:07 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 60/120
+Total Pot: 1020
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (80) [Hero]
+Seat 2: fluffy271k (616) [BTN]
+Seat 3: celica777 (390) [SB]
+Seat 4: Kemizer974 (165) [BB]
+Seat 5: eauctaveux (2194)
+Seat 6: mugi16 (3080)
+*** HOLE CARDS ***
+l_animal: [6s 2h]
+fluffy271k: [5s Ah]
+celica777: [Tc Kd]
+*** PRE-FLOP ***
+17:24:07 - celica777: Posts SB 60
+17:24:07 - Kemizer974: Posts BB 120
+17:24:11 - eauctaveux: Folds
+17:24:15 - mugi16: Calls 120
+17:24:16 - l_animal: Folds
+17:24:17 - fluffy271k: Calls 120
+17:24:20 - celica777: Raises to 390 and is all-in
+17:24:22 - Kemizer974: Folds
+17:24:22 - mugi16: Folds
+17:24:23 - fluffy271k: Calls 270
+*** FLOP *** [Qh 4d 8d]
+*** TURN *** [Qh 4d 8d 9c]
+*** RIVER *** [Qh 4d 8d 9c 7s]
+*** SHOWDOWN ***
+celica777 shows [Tc Kd] (High Card) [Kd Qh Tc 9c 8d]
+fluffy271k shows [5s Ah] (High Card) [Ah Qh 9c 8d 7s]
+*** SUMMARY ***
+fluffy271k wins main pot of 1020
+celica777 finished 1401th
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQ5G7NJC3Y020Q24918FZ6
+Date & Time: 2026-09-04 17:23:52 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 50/100
+Total Pot: 616
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (80) [BTN Hero]
+Seat 2: fluffy271k (516) [SB]
+Seat 3: celica777 (490) [BB]
+Seat 4: Kemizer974 (165)
+Seat 5: eauctaveux (2194)
+Seat 6: mugi16 (3080)
+*** HOLE CARDS ***
+l_animal: [Jc Ks]
+*** PRE-FLOP ***
+17:23:52 - fluffy271k: Posts SB 50
+17:23:52 - celica777: Posts BB 100
+17:23:54 - Kemizer974: Folds
+17:23:54 - eauctaveux: Folds
+17:23:56 - mugi16: Folds
+17:23:58 - l_animal: Folds
+17:23:59 - fluffy271k: Raises to 516 and is all-in
+17:24:03 - celica777: Folds
+*** SUMMARY ***
+fluffy271k wins main pot of 616
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQ3G5845BZ1Y5BGQG40EK6
+Date & Time: 2026-09-04 17:22:46 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 50/100
+Total Pot: 1500
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (130) [SB Hero]
+Seat 2: fluffy271k (616) [BB]
+Seat 3: celica777 (590)
+Seat 4: Kemizer974 (165)
+Seat 5: eauctaveux (2544)
+Seat 6: mugi16 (2480) [BTN]
+*** HOLE CARDS ***
+l_animal: [7c As]
+*** PRE-FLOP ***
+17:22:46 - l_animal: Posts SB 50
+17:22:46 - fluffy271k: Posts BB 100
+17:22:48 - celica777: Calls 100
+17:22:50 - Kemizer974: Folds
+17:22:51 - eauctaveux: Calls 100
+17:22:56 - mugi16: Calls 100
+17:22:58 - l_animal: Folds
+17:22:58 - fluffy271k: Disconnected
+17:22:59 - fluffy271k: Reconnected
+17:23:00 - fluffy271k: Checks
+*** FLOP *** [6d Qs 9d]
+17:23:03 - fluffy271k: Checks
+17:23:06 - celica777: Checks
+17:23:07 - eauctaveux: Checks
+17:23:11 - mugi16: Checks
+*** TURN *** [6d Qs 9d Ts]
+17:23:13 - fluffy271k: Checks
+17:23:17 - celica777: Checks
+17:23:20 - eauctaveux: Bets 250
+17:23:30 - mugi16: Calls 250
+17:23:30 - fluffy271k: Folds
+17:23:32 - celica777: Folds
+*** RIVER *** [6d Qs 9d Ts 4h]
+17:23:36 - eauctaveux: Checks
+17:23:43 - mugi16: Bets 550
+17:23:48 - eauctaveux: Folds
+*** SUMMARY ***
+mugi16 wins main pot of 1500
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQ2FR0QJ4DKAW5VFGETV9E
+Date & Time: 2026-09-04 17:22:13 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 50/100
+Total Pot: 400
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (230) [BB Hero]
+Seat 2: fluffy271k (716)
+Seat 3: celica777 (590)
+Seat 4: Kemizer974 (165)
+Seat 5: eauctaveux (2544) [BTN]
+Seat 6: mugi16 (2280) [SB]
+*** HOLE CARDS ***
+l_animal: [6c Ad]
+*** PRE-FLOP ***
+17:22:13 - mugi16: Posts SB 50
+17:22:13 - l_animal: Posts BB 100
+17:22:15 - fluffy271k: Calls 100
+17:22:16 - celica777: Folds
+17:22:18 - Kemizer974: Folds
+17:22:18 - eauctaveux: Folds
+17:22:20 - mugi16: Calls 50
+17:22:22 - l_animal: Checks
+*** FLOP *** [Kd Jh 5c]
+17:22:27 - mugi16: Checks
+17:22:29 - fluffy271k: Reconnected
+17:22:29 - l_animal: Checks
+17:22:30 - fluffy271k: Checks
+*** TURN *** [Kd Jh 5c Qd]
+17:22:34 - mugi16: Checks
+17:22:36 - l_animal: Checks
+17:22:37 - fluffy271k: Checks
+*** RIVER *** [Kd Jh 5c Qd 7c]
+17:22:41 - mugi16: Bets 100
+17:22:43 - l_animal: Folds
+17:22:43 - fluffy271k: Folds
+*** SUMMARY ***
+mugi16 wins main pot of 400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQ1S6MP34QGWH4WA74K02H
+Date & Time: 2026-09-04 17:21:50 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 40/80
+Total Pot: 480
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (230) [Hero]
+Seat 2: fluffy271k (876)
+Seat 3: celica777 (590)
+Seat 4: Kemizer974 (165) [BTN]
+Seat 5: eauctaveux (2584) [SB]
+Seat 6: mugi16 (2080) [BB]
+*** HOLE CARDS ***
+l_animal: [9c Jh]
+*** PRE-FLOP ***
+17:21:50 - eauctaveux: Posts SB 40
+17:21:50 - mugi16: Posts BB 80
+17:21:52 - l_animal: Folds
+17:21:54 - fluffy271k: Calls 80
+17:21:54 - celica777: Folds
+17:21:56 - Kemizer974: Folds
+17:21:58 - eauctaveux: Folds
+17:22:00 - mugi16: Raises to 160
+17:22:01 - fluffy271k: Calls 80
+*** FLOP *** [6h 9h 8c]
+17:22:07 - mugi16: Bets 120
+17:22:09 - fluffy271k: Folds
+*** SUMMARY ***
+mugi16 wins main pot of 480
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PQ0N8G0R4BG7P35MQ716GE
+Date & Time: 2026-09-04 17:21:13 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 40/80
+Total Pot: 2584
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (230) [Hero]
+Seat 2: fluffy271k (876)
+Seat 3: Loa36 (834) [BTN]
+Seat 4: Kemizer974 (205) [SB]
+Seat 5: eauctaveux (855) [BB]
+Seat 6: mugi16 (2935)
+*** HOLE CARDS ***
+l_animal: [Jd 3h]
+Loa36: [8c 5c]
+eauctaveux: [Th Ad]
+mugi16: [Jh Js]
+*** PRE-FLOP ***
+17:21:13 - Kemizer974: Posts SB 40
+17:21:13 - eauctaveux: Posts BB 80
+17:21:16 - mugi16: Raises to 160
+17:21:18 - l_animal: Folds
+17:21:18 - fluffy271k: Folds
+17:21:22 - Loa36: Raises to 834 and is all-in
+17:21:24 - Kemizer974: Folds
+17:21:32 - eauctaveux: Calls 754
+17:21:35 - mugi16: Raises to 2935 and is all-in
+17:21:36 - fluffy271k: Reconnected
+17:21:37 - eauctaveux: Calls 21 and is all-in
+*** FLOP *** [Ah 7s Ac]
+*** TURN *** [Ah 7s Ac 4d]
+*** RIVER *** [Ah 7s Ac 4d 9c]
+*** SHOWDOWN ***
+eauctaveux shows [Th Ad] (Three of a Kind) [Ah Ad Ac Th 9c]
+mugi16 shows [Jh Js] (Two Pair) [Ah Ac Js Jh 9c]
+Loa36 shows [8c 5c] (Pair) [Ah Ac 9c 8c 7s]
+*** SUMMARY ***
+eauctaveux wins main pot of 2542
+eauctaveux wins 1st side pot of 42
+Loa36 finished 1885th
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPZGNWPHMMXEMSS1H9XQD7
+Date & Time: 2026-09-04 17:20:36 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 40/80
+Total Pot: 872
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (230) [Hero]
+Seat 2: fluffy271k (400) [BTN]
+Seat 3: Loa36 (1230) [SB]
+Seat 4: Kemizer974 (285) [BB]
+Seat 5: eauctaveux (855)
+Seat 6: mugi16 (2935)
+*** HOLE CARDS ***
+l_animal: [Qd 8h]
+fluffy271k: [Kd Kh]
+Loa36: [5s Qc]
+*** PRE-FLOP ***
+17:20:36 - Loa36: Posts SB 40
+17:20:36 - Kemizer974: Posts BB 80
+17:20:38 - eauctaveux: Folds
+17:20:38 - mugi16: Folds
+17:20:40 - l_animal: Folds
+17:20:41 - fluffy271k: Calls 80
+17:20:44 - Loa36: Calls 40
+17:20:46 - Kemizer974: Checks
+*** FLOP *** [7s As 9d]
+17:20:52 - Loa36: Bets 156
+17:20:53 - Kemizer974: Folds
+17:20:55 - fluffy271k: Calls 156
+*** TURN *** [7s As 9d Js]
+17:21:01 - Loa36: Bets 80
+17:21:02 - fluffy271k: Calls 80
+*** RIVER *** [7s As 9d Js 7c]
+17:21:06 - Loa36: Bets 80
+17:21:07 - fluffy271k: Calls 80
+*** SHOWDOWN ***
+Loa36 shows [5s Qc] (Pair) [7s 7c As Qc Js]
+fluffy271k shows [Kd Kh] (Two Pair) [Kh Kd 7s 7c As]
+*** SUMMARY ***
+fluffy271k wins main pot of 872
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPYQG1472VEP37BQV9HASJ
+Date & Time: 2026-09-04 17:20:10 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 40/80
+Total Pot: 1230
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (230) [BTN Hero]
+Seat 2: fluffy271k (480) [SB]
+Seat 3: Loa36 (1150) [BB]
+Seat 4: Kemizer974 (285)
+Seat 5: eauctaveux (855)
+Seat 6: mugi16 (2935)
+*** HOLE CARDS ***
+l_animal: [6s 2c]
+*** PRE-FLOP ***
+17:20:10 - fluffy271k: Posts SB 40
+17:20:10 - Loa36: Posts BB 80
+17:20:12 - Kemizer974: Folds
+17:20:13 - eauctaveux: Folds
+17:20:21 - mugi16: Folds
+17:20:22 - l_animal: Folds
+17:20:23 - fluffy271k: Calls 40
+17:20:26 - Loa36: Checks
+*** FLOP *** [6c Ks 8s]
+17:20:29 - fluffy271k: Checks
+17:20:31 - Loa36: Bets 1070 and is all-in
+17:20:32 - fluffy271k: Folds
+*** SUMMARY ***
+Loa36 wins main pot of 1230
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPYCSA72GNW3YG3EHJZSE8
+Date & Time: 2026-09-04 17:19:59 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 30/60
+Total Pot: 90
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (260) [SB Hero]
+Seat 2: fluffy271k (450) [BB]
+Seat 3: Loa36 (1150)
+Seat 4: Kemizer974 (285)
+Seat 5: eauctaveux (855) [BTN]
+*** HOLE CARDS ***
+l_animal: [8d Qc]
+*** PRE-FLOP ***
+17:19:59 - l_animal: Posts SB 30
+17:19:59 - fluffy271k: Posts BB 60
+17:20:02 - Loa36: Folds
+17:20:03 - Kemizer974: Folds
+17:20:05 - eauctaveux: Folds
+17:20:06 - l_animal: Folds
+*** SUMMARY ***
+fluffy271k wins main pot of 90
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPXDFRJ8DJNNFSQKZYW7QH
+Date & Time: 2026-09-04 17:19:27 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 30/60
+Total Pot: 1150
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (320) [BB Hero]
+Seat 2: fluffy271k (980)
+Seat 3: Loa36 (530)
+Seat 4: Kemizer974 (285) [BTN]
+Seat 5: eauctaveux (885) [SB]
+*** HOLE CARDS ***
+l_animal: [6d Ah]
+fluffy271k: [Ac 6c]
+Loa36: [Td Jh]
+*** PRE-FLOP ***
+17:19:27 - eauctaveux: Posts SB 30
+17:19:27 - l_animal: Posts BB 60
+17:19:28 - fluffy271k: Calls 60
+17:19:31 - Loa36: Raises to 120
+17:19:33 - Kemizer974: Folds
+17:19:41 - eauctaveux: Folds
+17:19:42 - l_animal: Folds
+17:19:43 - fluffy271k: Calls 60
+*** FLOP *** [8c 6s Tc]
+17:19:46 - fluffy271k: Bets 60
+17:19:48 - Loa36: Raises to 410 and is all-in
+17:19:49 - fluffy271k: Calls 350
+*** TURN *** [8c 6s Tc 2s]
+*** RIVER *** [8c 6s Tc 2s 8h]
+*** SHOWDOWN ***
+fluffy271k shows [Ac 6c] (Two Pair) [8h 8c 6s 6c Ac]
+Loa36 shows [Td Jh] (Two Pair) [Td Tc 8h 8c Jh]
+*** SUMMARY ***
+Loa36 wins main pot of 1150
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPWMSN1KCPKA1SGJPZYNWM
+Date & Time: 2026-09-04 17:19:01 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 30/60
+Total Pot: 270
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (320) [Hero]
+Seat 2: fluffy271k (980)
+Seat 3: Loa36 (590) [BTN]
+Seat 4: Kemizer974 (315) [SB]
+Seat 5: eauctaveux (795) [BB]
+*** HOLE CARDS ***
+l_animal: [6c 3s]
+*** PRE-FLOP ***
+17:19:01 - Kemizer974: Posts SB 30
+17:19:01 - eauctaveux: Posts BB 60
+17:19:04 - l_animal: Folds
+17:19:04 - fluffy271k: Folds
+17:19:11 - Loa36: Calls 60
+17:19:13 - Kemizer974: Folds
+17:19:14 - eauctaveux: Checks
+*** FLOP *** [9d 2s 7s]
+17:19:21 - eauctaveux: Bets 120
+17:19:22 - fluffy271k: Reconnected
+17:19:23 - Loa36: Folds
+*** SUMMARY ***
+eauctaveux wins main pot of 270
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPW1KNYJT0V8G1SXJ5FZ18
+Date & Time: 2026-09-04 17:18:42 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 30/60
+Total Pot: 210
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (320) [Hero]
+Seat 2: fluffy271k (890) [BTN]
+Seat 3: Loa36 (620) [SB]
+Seat 4: Kemizer974 (375) [BB]
+Seat 5: eauctaveux (795)
+*** HOLE CARDS ***
+l_animal: [8d Qd]
+*** PRE-FLOP ***
+17:18:42 - Loa36: Posts SB 30
+17:18:42 - Kemizer974: Posts BB 60
+17:18:44 - eauctaveux: Folds
+17:18:45 - l_animal: Folds
+17:18:46 - fluffy271k: Calls 60
+17:18:51 - Loa36: Folds
+17:18:52 - Kemizer974: Checks
+*** FLOP *** [Ac Qs 8s]
+17:18:56 - Kemizer974: Checks
+17:18:57 - fluffy271k: Bets 60
+17:18:58 - Kemizer974: Folds
+*** SUMMARY ***
+fluffy271k wins main pot of 210
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPVCTP2BHGRW20J2GE8YB0
+Date & Time: 2026-09-04 17:18:21 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 30/60
+Total Pot: 620
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (320) [BTN Hero]
+Seat 2: fluffy271k (950) [SB]
+Seat 3: Loa36 (560) [BB]
+Seat 4: Kemizer974 (375)
+Seat 5: eauctaveux (795)
+*** HOLE CARDS ***
+l_animal: [2s Qh]
+*** PRE-FLOP ***
+17:18:21 - fluffy271k: Posts SB 30
+17:18:21 - Loa36: Posts BB 60
+17:18:23 - Kemizer974: Folds
+17:18:31 - eauctaveux: Folds
+17:18:33 - l_animal: Folds
+17:18:34 - fluffy271k: Calls 30
+17:18:38 - Loa36: Raises to 560 and is all-in
+17:18:38 - fluffy271k: Folds
+*** SUMMARY ***
+Loa36 wins main pot of 620
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPTDEQ137YAS87JY3EPMB3
+Date & Time: 2026-09-04 17:17:48 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 25/50
+Total Pot: 950
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (345) [SB Hero]
+Seat 2: fluffy271k (625) [BB]
+Seat 3: Loa36 (860)
+Seat 4: Kemizer974 (375)
+Seat 5: eauctaveux (795) [BTN]
+*** HOLE CARDS ***
+l_animal: [Ah 8s]
+*** PRE-FLOP ***
+17:17:48 - l_animal: Posts SB 25
+17:17:48 - fluffy271k: Posts BB 50
+17:17:52 - Loa36: Calls 50
+17:17:53 - Kemizer974: Folds
+17:17:53 - eauctaveux: Folds
+17:17:55 - l_animal: Folds
+17:17:56 - fluffy271k: Checks
+*** FLOP *** [5s Kd 5d]
+17:17:58 - fluffy271k: Checks
+17:18:00 - Loa36: Bets 125
+17:18:02 - fluffy271k: Raises to 250
+17:18:05 - Loa36: Calls 125
+*** TURN *** [5s Kd 5d Qh]
+17:18:07 - fluffy271k: Checks
+17:18:10 - Loa36: Checks
+*** RIVER *** [5s Kd 5d Qh Jh]
+17:18:13 - fluffy271k: Bets 325 and is all-in
+17:18:17 - Loa36: Folds
+*** SUMMARY ***
+fluffy271k wins main pot of 950
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPSE6F6PF26NXMN7CYARX6
+Date & Time: 2026-09-04 17:17:16 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 25/50
+Total Pot: 625
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (395) [BB Hero]
+Seat 2: fluffy271k (275)
+Seat 3: Loa36 (1135)
+Seat 4: Kemizer974 (375) [BTN]
+Seat 5: eauctaveux (820) [SB]
+*** HOLE CARDS ***
+l_animal: [Ah Qs]
+fluffy271k: [3d Ad]
+Loa36: [Qh Jc]
+*** PRE-FLOP ***
+17:17:16 - eauctaveux: Posts SB 25
+17:17:16 - l_animal: Posts BB 50
+17:17:17 - fluffy271k: Disconnected
+17:17:28 - fluffy271k: Reconnected
+17:17:29 - fluffy271k: Raises to 275 and is all-in
+17:17:32 - Loa36: Calls 275
+17:17:34 - Kemizer974: Folds
+17:17:35 - eauctaveux: Folds
+17:17:37 - l_animal: Folds
+*** FLOP *** [6h 4s 8c]
+*** TURN *** [6h 4s 8c 6s]
+*** RIVER *** [6h 4s 8c 6s 5h]
+*** SHOWDOWN ***
+fluffy271k shows [3d Ad] (Pair) [6s 6h Ad 8c 5h]
+Loa36 shows [Qh Jc] (Pair) [6s 6h Qh Jc 8c]
+*** SUMMARY ***
+fluffy271k wins main pot of 625
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPS1TA2EAV6SKEF3C7M3VY
+Date & Time: 2026-09-04 17:17:04 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 25/50
+Total Pot: 75
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (395) [Hero]
+Seat 2: fluffy271k (275)
+Seat 3: Loa36 (1135) [BTN]
+Seat 4: Kemizer974 (400) [SB]
+Seat 5: eauctaveux (795) [BB]
+*** HOLE CARDS ***
+l_animal: [9c 8c]
+*** PRE-FLOP ***
+17:17:04 - Kemizer974: Posts SB 25
+17:17:04 - eauctaveux: Posts BB 50
+17:17:06 - l_animal: Folds
+17:17:06 - fluffy271k: Folds
+17:17:11 - Loa36: Folds
+17:17:13 - Kemizer974: Folds
+*** SUMMARY ***
+eauctaveux wins main pot of 75
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPR4QXMHFA5EAAGQGFKRPT
+Date & Time: 2026-09-04 17:16:34 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 25/50
+Total Pot: 412
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (395) [Hero]
+Seat 2: fluffy271k (375) [BTN]
+Seat 3: Loa36 (985) [SB]
+Seat 4: Kemizer974 (450) [BB]
+Seat 5: eauctaveux (795)
+*** HOLE CARDS ***
+l_animal: [Ah As]
+*** PRE-FLOP ***
+17:16:34 - Loa36: Posts SB 25
+17:16:34 - Kemizer974: Posts BB 50
+17:16:37 - eauctaveux: Folds
+17:16:38 - l_animal: Folds
+17:16:38 - fluffy271k: Calls 50
+17:16:42 - Loa36: Calls 25
+17:16:43 - Kemizer974: Checks
+*** FLOP *** [Qh 7c 9s]
+17:16:51 - Loa36: Bets 50
+17:16:52 - Kemizer974: Folds
+17:16:53 - fluffy271k: Calls 50
+*** TURN *** [Qh 7c 9s 4h]
+17:16:57 - Loa36: Bets 162
+17:17:00 - fluffy271k: Folds
+*** SUMMARY ***
+Loa36 wins main pot of 412
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPQCMC83HRY9MWWTQVZ0JZ
+Date & Time: 2026-09-04 17:16:09 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 25/50
+Total Pot: 200
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (395) [BTN Hero]
+Seat 2: fluffy271k (425) [SB]
+Seat 3: Loa36 (935) [BB]
+Seat 4: Kemizer974 (450)
+Seat 5: eauctaveux (795)
+*** HOLE CARDS ***
+l_animal: [5d 4c]
+*** PRE-FLOP ***
+17:16:09 - fluffy271k: Posts SB 25
+17:16:09 - Loa36: Posts BB 50
+17:16:12 - Kemizer974: Folds
+17:16:14 - eauctaveux: Folds
+17:16:16 - l_animal: Folds
+17:16:17 - fluffy271k: Calls 25
+17:16:21 - Loa36: Checks
+*** FLOP *** [9d Tc 7h]
+17:16:23 - fluffy271k: Checks
+17:16:30 - Loa36: Bets 100
+17:16:31 - fluffy271k: Folds
+*** SUMMARY ***
+Loa36 wins main pot of 200
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPPPQZ90ZR53F56ZBDSZV6
+Date & Time: 2026-09-04 17:15:47 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 20/40
+Total Pot: 165
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (415) [SB Hero]
+Seat 2: fluffy271k (465) [BB]
+Seat 3: Loa36 (875)
+Seat 4: Kemizer974 (450)
+Seat 5: eauctaveux (795) [BTN]
+*** HOLE CARDS ***
+l_animal: [Jh Kd]
+*** PRE-FLOP ***
+17:15:47 - l_animal: Posts SB 20
+17:15:47 - fluffy271k: Posts BB 40
+17:15:52 - Loa36: Calls 40
+17:15:54 - Kemizer974: Folds
+17:15:56 - eauctaveux: Folds
+17:15:58 - l_animal: Folds
+17:15:59 - fluffy271k: Checks
+*** FLOP *** [8h 9s 5c]
+17:16:02 - fluffy271k: Checks
+17:16:04 - Loa36: Bets 65
+17:16:06 - fluffy271k: Folds
+*** SUMMARY ***
+Loa36 wins main pot of 165
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPP1BRBAYVQMGG0FV4RW0J
+Date & Time: 2026-09-04 17:15:25 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 20/40
+Total Pot: 140
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (455) [BB Hero]
+Seat 2: fluffy271k (465)
+Seat 3: Loa36 (875)
+Seat 4: Kemizer974 (450) [BTN]
+Seat 5: eauctaveux (755) [SB]
+*** HOLE CARDS ***
+l_animal: [8d Kd]
+*** PRE-FLOP ***
+17:15:25 - eauctaveux: Posts SB 20
+17:15:25 - l_animal: Posts BB 40
+17:15:26 - fluffy271k: Folds
+17:15:31 - Loa36: Folds
+17:15:32 - Kemizer974: Folds
+17:15:34 - eauctaveux: Calls 20
+17:15:35 - l_animal: Checks
+*** FLOP *** [Ts 6h Js]
+17:15:42 - eauctaveux: Bets 60
+17:15:43 - l_animal: Folds
+*** SUMMARY ***
+eauctaveux wins main pot of 140
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPN6VKT7F2T2CYM5PSHAK4
+Date & Time: 2026-09-04 17:14:58 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 20/40
+Total Pot: 140
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (455) [Hero]
+Seat 2: fluffy271k (465)
+Seat 3: Loa36 (815) [BTN]
+Seat 4: Kemizer974 (470) [SB]
+Seat 5: eauctaveux (795) [BB]
+*** HOLE CARDS ***
+l_animal: [Qs 4h]
+*** PRE-FLOP ***
+17:14:58 - Kemizer974: Posts SB 20
+17:14:58 - eauctaveux: Posts BB 40
+17:15:00 - l_animal: Folds
+17:15:00 - fluffy271k: Folds
+17:15:06 - Loa36: Calls 40
+17:15:08 - Kemizer974: Folds
+17:15:09 - eauctaveux: Checks
+*** FLOP *** [Th 7s 5s]
+17:15:16 - eauctaveux: Checks
+17:15:19 - Loa36: Bets 40
+17:15:20 - fluffy271k: Reconnected
+17:15:22 - eauctaveux: Folds
+*** SUMMARY ***
+Loa36 wins main pot of 140
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPJYH5XWZF9T7Y7QZTH50H
+Date & Time: 2026-09-04 17:13:44 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 15/30
+Total Pot: 560
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (455) [Hero]
+Seat 2: fluffy271k (525) [BTN]
+Seat 3: Loa36 (1050) [SB]
+Seat 4: Kemizer974 (500) [BB]
+Seat 5: eauctaveux (470)
+*** HOLE CARDS ***
+l_animal: [Ac Qd]
+Loa36: [5s 4d]
+eauctaveux: [Ad 9d]
+*** PRE-FLOP ***
+17:13:44 - Loa36: Posts SB 15
+17:13:44 - Kemizer974: Posts BB 30
+17:13:46 - eauctaveux: Calls 30
+17:13:47 - l_animal: Folds
+17:13:48 - fluffy271k: Calls 30
+17:14:03 - Loa36: Calls 15
+17:14:05 - Kemizer974: Checks
+*** FLOP *** [Ah Th 4c]
+17:14:11 - Loa36: Bets 30
+17:14:13 - Kemizer974: Folds
+17:14:21 - eauctaveux: Calls 30
+17:14:22 - fluffy271k: Calls 30
+*** TURN *** [Ah Th 4c 9s]
+17:14:33 - Loa36: Checks
+17:14:38 - eauctaveux: Bets 60
+17:14:38 - fluffy271k: Folds
+17:14:46 - Loa36: Calls 60
+*** RIVER *** [Ah Th 4c 9s 8s]
+17:14:50 - Loa36: Bets 115
+17:14:52 - eauctaveux: Calls 115
+*** SHOWDOWN ***
+Loa36 shows [5s 4d] (Pair) [4d 4c Ah Th 9s]
+eauctaveux shows [Ad 9d] (Two Pair) [Ah Ad 9s 9d Th]
+*** SUMMARY ***
+eauctaveux wins main pot of 560
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPJCXK286CMDWH19TBPDF7
+Date & Time: 2026-09-04 17:13:26 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 15/30
+Total Pot: 45
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (455) [BTN Hero]
+Seat 2: fluffy271k (540) [SB]
+Seat 3: Loa36 (1035) [BB]
+Seat 4: Kemizer974 (500)
+Seat 5: eauctaveux (470)
+*** HOLE CARDS ***
+l_animal: [Ah Jh]
+*** PRE-FLOP ***
+17:13:26 - fluffy271k: Posts SB 15
+17:13:26 - Loa36: Posts BB 30
+17:13:28 - Kemizer974: Folds
+17:13:38 - eauctaveux: Folds
+17:13:39 - l_animal: Folds
+17:13:40 - fluffy271k: Folds
+*** SUMMARY ***
+Loa36 wins main pot of 45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPHBG71696YDHAJT832SXD
+Date & Time: 2026-09-04 17:12:51 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 15/30
+Total Pot: 1035
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (470) [SB Hero]
+Seat 2: fluffy271k (910) [BB]
+Seat 3: Loa36 (370)
+Seat 4: Kemizer974 (500)
+Seat 5: eauctaveux (470)
+Seat 6: ahwoyeee (280) [BTN]
+*** HOLE CARDS ***
+l_animal: [6d Qs]
+fluffy271k: [8s Ad]
+Loa36: [Ac As]
+ahwoyeee: [Qd 8d]
+*** PRE-FLOP ***
+17:12:51 - l_animal: Posts SB 15
+17:12:51 - fluffy271k: Posts BB 30
+17:12:56 - Loa36: Calls 30
+17:12:58 - Kemizer974: Folds
+17:12:58 - eauctaveux: Folds
+17:13:00 - ahwoyeee: Raises to 280 and is all-in
+17:13:01 - l_animal: Folds
+17:13:03 - fluffy271k: Calls 250
+17:13:05 - Loa36: Calls 250
+*** FLOP *** [4h 7c 2s]
+17:13:08 - fluffy271k: Checks
+17:13:14 - Loa36: Bets 90 and is all-in
+17:13:15 - fluffy271k: Calls 90
+*** TURN *** [4h 7c 2s Td]
+*** RIVER *** [4h 7c 2s Td Kc]
+*** SHOWDOWN ***
+fluffy271k shows [8s Ad] (High Card) [Ad Kc Td 8s 7c]
+Loa36 shows [Ac As] (Pair) [As Ac Kc Td 7c]
+ahwoyeee shows [Qd 8d] (High Card) [Kc Qd Td 8d 7c]
+*** SUMMARY ***
+Loa36 wins main pot of 855
+Loa36 wins 1st side pot of 180
+ahwoyeee finished 2686th
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPGKDTMK0XWBFH8G9FF4PH
+Date & Time: 2026-09-04 17:12:27 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 15/30
+Total Pot: 910
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [BB Hero]
+Seat 2: fluffy271k (440)
+Seat 3: Loa36 (370)
+Seat 4: Kemizer974 (500)
+Seat 5: eauctaveux (470) [BTN]
+Seat 6: ahwoyeee (720) [SB]
+*** HOLE CARDS ***
+l_animal: [5s Th]
+fluffy271k: [7h 7d]
+ahwoyeee: [Qs 9d]
+*** PRE-FLOP ***
+17:12:27 - ahwoyeee: Posts SB 15
+17:12:27 - l_animal: Posts BB 30
+17:12:29 - fluffy271k: Calls 30
+17:12:31 - Loa36: Folds
+17:12:32 - Kemizer974: Folds
+17:12:32 - eauctaveux: Folds
+17:12:35 - ahwoyeee: Raises to 120
+17:12:36 - l_animal: Folds
+17:12:37 - fluffy271k: Calls 90
+*** FLOP *** [Qd 8s 7c]
+17:12:41 - ahwoyeee: Bets 600 and is all-in
+17:12:42 - fluffy271k: Calls 320 and is all-in
+*** TURN *** [Qd 8s 7c Ks]
+*** RIVER *** [Qd 8s 7c Ks Ah]
+*** SHOWDOWN ***
+ahwoyeee shows [Qs 9d] (Pair) [Qs Qd Ah Ks 9d]
+fluffy271k shows [7h 7d] (Three of a Kind) [7h 7d 7c Ah Ks]
+*** SUMMARY ***
+fluffy271k wins main pot of 910
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPFRF71KEAZVZ2MMYDXPJ7
+Date & Time: 2026-09-04 17:11:59 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 10/20
+Total Pot: 420
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [Hero]
+Seat 2: fluffy271k (460)
+Seat 3: Loa36 (460)
+Seat 4: Kemizer974 (500) [BTN]
+Seat 5: eauctaveux (480) [SB]
+Seat 6: ahwoyeee (600) [BB]
+*** HOLE CARDS ***
+l_animal: [2h 5d]
+*** PRE-FLOP ***
+17:11:59 - eauctaveux: Posts SB 10
+17:11:59 - ahwoyeee: Posts BB 20
+17:12:02 - l_animal: Folds
+17:12:02 - fluffy271k: Disconnected
+17:12:03 - fluffy271k: Reconnected
+17:12:05 - fluffy271k: Calls 20
+17:12:07 - Loa36: Calls 20
+17:12:09 - Kemizer974: Folds
+17:12:09 - eauctaveux: Folds
+17:12:11 - ahwoyeee: Raises to 90
+17:12:12 - fluffy271k: Folds
+17:12:14 - Loa36: Calls 70
+*** FLOP *** [6h Tc Qh]
+17:12:18 - ahwoyeee: Bets 210
+17:12:23 - Loa36: Folds
+*** SUMMARY ***
+ahwoyeee wins main pot of 420
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPEX4ET7HG6DVCFARC3K6N
+Date & Time: 2026-09-04 17:11:31 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 10/20
+Total Pot: 600
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [Hero]
+Seat 2: fluffy271k (460)
+Seat 3: Loa36 (530) [BTN]
+Seat 4: Kemizer974 (510) [SB]
+Seat 5: eauctaveux (500) [BB]
+Seat 6: ahwoyeee (500)
+*** HOLE CARDS ***
+l_animal: [5s 2h]
+*** PRE-FLOP ***
+17:11:31 - Kemizer974: Posts SB 10
+17:11:31 - eauctaveux: Posts BB 20
+17:11:35 - ahwoyeee: Raises to 70
+17:11:37 - l_animal: Folds
+17:11:37 - fluffy271k: Disconnected
+17:11:40 - fluffy271k: Reconnected
+17:11:42 - fluffy271k: Folds
+17:11:46 - Loa36: Calls 70
+17:11:47 - Kemizer974: Folds
+17:11:49 - eauctaveux: Folds
+*** FLOP *** [Kh Ks 5h]
+17:11:53 - ahwoyeee: Bets 430 and is all-in
+17:11:56 - Loa36: Folds
+*** SUMMARY ***
+ahwoyeee wins main pot of 600
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPEGDBYFB03MV4YWHV9TF0
+Date & Time: 2026-09-04 17:11:18 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [Hero]
+Seat 2: fluffy271k (460) [BTN]
+Seat 3: Loa36 (540) [SB]
+Seat 4: Kemizer974 (500) [BB]
+Seat 5: eauctaveux (500)
+Seat 6: ahwoyeee (500)
+*** HOLE CARDS ***
+l_animal: [Qs Ks]
+*** PRE-FLOP ***
+17:11:18 - Loa36: Posts SB 10
+17:11:18 - Kemizer974: Posts BB 20
+17:11:20 - eauctaveux: Folds
+17:11:26 - ahwoyeee: Folds
+17:11:28 - l_animal: Folds
+17:11:28 - fluffy271k: Folds
+17:11:28 - Loa36: Folds
+*** SUMMARY ***
+Kemizer974 wins main pot of 30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: REGULAR
+Game Name:  🔴FREEROLL REDLINE 1000€
+Game ID: 01M1MVE400KJQPBMNTT4SY5CZE
+Buy In: 0.00€
+Hand ID: 01M1PPC5PG81Q8HDDNG5B2WDJ0
+Date & Time: 2026-09-04 17:10:02 (UTC)
+Table ID: 01M1PP9R2DZQ64TNPGRBW36YTS
+Blinds: 10/20
+Total Pot: 108
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [BTN Hero]
+Seat 2: fluffy271k (500) [SB]
+Seat 3: Loa36 (500) [BB]
+Seat 4: Kemizer974 (500)
+Seat 5: eauctaveux (500)
+*** HOLE CARDS ***
+l_animal: [Ts 9c]
+*** PRE-FLOP ***
+17:10:02 - fluffy271k: Posts SB 10
+17:10:02 - Loa36: Posts BB 20
+17:10:33 - Kemizer974: Sits out
+17:10:33 - Kemizer974: Folds
+17:10:33 - eauctaveux: Folds
+17:10:40 - fluffy271k: Reconnected
+17:11:01 - fluffy271k: Reconnected
+17:11:03 - l_animal: Sits out
+17:11:03 - l_animal: Folds
+17:11:04 - fluffy271k: Raises to 40
+17:11:06 - Loa36: Calls 20
+*** FLOP *** [3h Ks 4c]
+17:11:08 - fluffy271k: Checks
+17:11:14 - Loa36: Bets 28
+17:11:15 - fluffy271k: Folds
+*** SUMMARY ***
+Loa36 wins main pot of 108

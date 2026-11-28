@@ -1,0 +1,1704 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #146 - KRUSH SKO
+Game ID: 01KZP5P9ECNJV0ZJAK7E78EFFM
+Buy In: 5.00€
+Hand ID: 01M1MJSFNENWVJNFMKMWXGFN5S
+Date & Time: 2026-09-03 21:28:55 (UTC)
+Table ID: 01M1MJHV80HG140W24CVYB7N5A
+Blinds: 10/20
+Total Pot: 1160
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (560, €2.50 bounty) [Hero]
+Seat 2: queen86 (1422, €2.50 bounty)
+Seat 3: killian_RC (860, €2.50 bounty) [BTN]
+Seat 4: filou79 (599, €2.50 bounty) [SB]
+Seat 5: kabylturfu (469, €2.50 bounty) [BB]
+Seat 6: leo761 (390, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Tc 9c]
+filou79: [Js Jc]
+*** PRE-FLOP ***
+21:28:55 - filou79: Posts SB 10
+21:28:55 - kabylturfu: Posts BB 20
+21:28:57 - leo761: Calls 20
+21:29:06 - l_animal: Raises to 70
+21:29:06 - queen86: Folds
+21:29:06 - killian_RC: Folds
+21:29:09 - filou79: Raises to 599 and is all-in
+21:29:11 - kabylturfu: Folds
+21:29:11 - leo761: Folds
+21:29:25 - l_animal: Calls 490 and is all-in
+*** FLOP *** [7d 5h As]
+*** TURN *** [7d 5h As 2d]
+*** RIVER *** [7d 5h As 2d 2s]
+*** SHOWDOWN ***
+filou79 shows [Js Jc] (Two Pair) [Js Jc 2s 2d As]
+l_animal shows [Tc 9c] (Pair) [2s 2d As Tc 9c]
+*** SUMMARY ***
+filou79 wins main pot of 1160
+l_animal finished 345th
+filou79 wins €1.25 for eliminating l_animal (x1), filou79 own bounty increases from €2.50 to €3.75
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #146 - KRUSH SKO
+Game ID: 01KZP5P9ECNJV0ZJAK7E78EFFM
+Buy In: 5.00€
+Hand ID: 01M1MJR15A8CQNJ702V6FEKBMB
+Date & Time: 2026-09-03 21:28:07 (UTC)
+Table ID: 01M1MJHV80HG140W24CVYB7N5A
+Blinds: 10/20
+Total Pot: 320
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (560, €2.50 bounty) [Hero]
+Seat 2: queen86 (1502, €2.50 bounty) [BTN]
+Seat 3: killian_RC (620, €2.50 bounty) [SB]
+Seat 4: filou79 (619, €2.50 bounty) [BB]
+Seat 5: kabylturfu (529, €2.50 bounty)
+Seat 6: leo761 (470, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [6s Tc]
+queen86: [Ad 8c]
+killian_RC: [6c Qc]
+leo761: [Jd Jc]
+*** PRE-FLOP ***
+21:28:07 - killian_RC: Posts SB 10
+21:28:07 - filou79: Posts BB 20
+21:28:09 - kabylturfu: Calls 20
+21:28:11 - leo761: Calls 20
+21:28:12 - l_animal: Folds
+21:28:12 - queen86: Calls 20
+21:28:15 - killian_RC: Calls 10
+21:28:17 - filou79: Checks
+*** FLOP *** [2h 8h Qh]
+21:28:22 - killian_RC: Bets 20
+21:28:24 - filou79: Folds
+21:28:25 - kabylturfu: Calls 20
+21:28:25 - leo761: Calls 20
+21:28:27 - queen86: Calls 20
+*** TURN *** [2h 8h Qh 3d]
+21:28:36 - killian_RC: Bets 20
+21:28:37 - kabylturfu: Calls 20
+21:28:37 - leo761: Calls 20
+21:28:37 - queen86: Calls 20
+*** RIVER *** [2h 8h Qh 3d 2d]
+21:28:43 - killian_RC: Checks
+21:28:44 - kabylturfu: Checks
+21:28:45 - leo761: Checks
+21:28:46 - queen86: Bets 20
+21:28:47 - killian_RC: Calls 20
+21:28:49 - kabylturfu: Folds
+21:28:49 - leo761: Calls 20
+*** SHOWDOWN ***
+killian_RC shows [6c Qc] (Two Pair) [Qh Qc 2h 2d 8h]
+leo761 shows [Jd Jc] (Two Pair) [Jd Jc 2h 2d Qh]
+queen86 shows [Ad 8c] (Two Pair) [8h 8c 2h 2d Ad]
+*** SUMMARY ***
+killian_RC wins main pot of 320
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #146 - KRUSH SKO
+Game ID: 01KZP5P9ECNJV0ZJAK7E78EFFM
+Buy In: 5.00€
+Hand ID: 01M1MJQ28RAQ2FR1JCS6W0QX1R
+Date & Time: 2026-09-03 21:27:35 (UTC)
+Table ID: 01M1MJHV80HG140W24CVYB7N5A
+Blinds: 10/20
+Total Pot: 620
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (630, €2.50 bounty) [BTN Hero]
+Seat 2: queen86 (1512, €2.50 bounty) [SB]
+Seat 3: killian_RC (520, €2.50 bounty) [BB]
+Seat 4: filou79 (619, €2.50 bounty)
+Seat 5: kabylturfu (549, €2.50 bounty)
+Seat 6: leo761 (470, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Kc Ts]
+*** PRE-FLOP ***
+21:27:35 - queen86: Posts SB 10
+21:27:35 - killian_RC: Posts BB 20
+21:27:38 - filou79: Folds
+21:27:40 - kabylturfu: Calls 20
+21:27:40 - leo761: Folds
+21:27:46 - l_animal: Raises to 70
+21:27:49 - queen86: Folds
+21:27:53 - killian_RC: Raises to 520 and is all-in
+21:27:54 - kabylturfu: Folds
+21:28:04 - l_animal: Folds
+*** SUMMARY ***
+killian_RC wins main pot of 620
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #146 - KRUSH SKO
+Game ID: 01KZP5P9ECNJV0ZJAK7E78EFFM
+Buy In: 5.00€
+Hand ID: 01M1MJPGAVV58V9KKZ7C568E1K
+Date & Time: 2026-09-03 21:27:17 (UTC)
+Table ID: 01M1MJHV80HG140W24CVYB7N5A
+Blinds: 10/20
+Total Pot: 520
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (640, €2.50 bounty) [SB Hero]
+Seat 2: queen86 (1532, €2.50 bounty) [BB]
+Seat 3: killian_RC (490, €2.50 bounty)
+Seat 4: filou79 (619, €2.50 bounty)
+Seat 5: kabylturfu (549, €2.50 bounty)
+Seat 6: leo761 (470, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [5h 9h]
+*** PRE-FLOP ***
+21:27:17 - l_animal: Posts SB 10
+21:27:17 - queen86: Posts BB 20
+21:27:21 - killian_RC: Raises to 490 and is all-in
+21:27:21 - filou79: Folds
+21:27:28 - kabylturfu: Folds
+21:27:28 - leo761: Folds
+21:27:28 - l_animal: Folds
+21:27:32 - queen86: Folds
+*** SUMMARY ***
+killian_RC wins main pot of 520
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #146 - KRUSH SKO
+Game ID: 01KZP5P9ECNJV0ZJAK7E78EFFM
+Buy In: 5.00€
+Hand ID: 01M1MJP08GWRT1E45QTJ8VWJK7
+Date & Time: 2026-09-03 21:27:01 (UTC)
+Table ID: 01M1MJHV80HG140W24CVYB7N5A
+Blinds: 10/20
+Total Pot: 490
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (660, €2.50 bounty) [BB Hero]
+Seat 2: queen86 (1532, €2.50 bounty)
+Seat 3: killian_RC (460, €2.50 bounty)
+Seat 4: filou79 (619, €2.50 bounty)
+Seat 5: kabylturfu (549, €2.50 bounty) [BTN]
+Seat 6: leo761 (480, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [2s Ts]
+*** PRE-FLOP ***
+21:27:01 - leo761: Posts SB 10
+21:27:01 - l_animal: Posts BB 20
+21:27:02 - queen86: Folds
+21:27:04 - killian_RC: Raises to 460 and is all-in
+21:27:06 - filou79: Folds
+21:27:12 - kabylturfu: Folds
+21:27:12 - leo761: Folds
+21:27:14 - l_animal: Folds
+*** SUMMARY ***
+killian_RC wins main pot of 490
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #146 - KRUSH SKO
+Game ID: 01KZP5P9ECNJV0ZJAK7E78EFFM
+Buy In: 5.00€
+Hand ID: 01M1MJN5GJCQMJ49W8B437KSTH
+Date & Time: 2026-09-03 21:26:33 (UTC)
+Table ID: 01M1MJHV80HG140W24CVYB7N5A
+Blinds: 10/20
+Total Pot: 202
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (570, €2.50 bounty) [Hero]
+Seat 2: queen86 (1592, €2.50 bounty)
+Seat 3: killian_RC (460, €2.50 bounty)
+Seat 4: filou79 (619, €2.50 bounty) [BTN]
+Seat 5: kabylturfu (559, €2.50 bounty) [SB]
+Seat 6: leo761 (500, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Qh Tc]
+*** PRE-FLOP ***
+21:26:33 - kabylturfu: Posts SB 10
+21:26:33 - leo761: Posts BB 20
+21:26:42 - l_animal: Raises to 60
+21:26:45 - queen86: Calls 60
+21:26:45 - killian_RC: Folds
+21:26:47 - filou79: Folds
+21:26:47 - kabylturfu: Folds
+21:26:49 - leo761: Folds
+*** FLOP *** [3s Ts 2h]
+21:26:55 - l_animal: Bets 52
+21:26:57 - queen86: Folds
+*** SUMMARY ***
+l_animal wins main pot of 202
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #146 - KRUSH SKO
+Game ID: 01KZP5P9ECNJV0ZJAK7E78EFFM
+Buy In: 5.00€
+Hand ID: 01M1MJMQD121JP5FCK31WKWY8D
+Date & Time: 2026-09-03 21:26:19 (UTC)
+Table ID: 01M1MJHV80HG140W24CVYB7N5A
+Blinds: 10/20
+Total Pot: 90
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (540, €2.50 bounty) [Hero]
+Seat 2: queen86 (1592, €2.50 bounty)
+Seat 3: killian_RC (460, €2.50 bounty) [BTN]
+Seat 4: filou79 (629, €2.50 bounty) [SB]
+Seat 5: kabylturfu (579, €2.50 bounty) [BB]
+Seat 6: leo761 (500, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Js As]
+*** PRE-FLOP ***
+21:26:19 - filou79: Posts SB 10
+21:26:19 - kabylturfu: Posts BB 20
+21:26:21 - leo761: Folds
+21:26:25 - l_animal: Raises to 60
+21:26:25 - queen86: Folds
+21:26:28 - killian_RC: Folds
+21:26:30 - filou79: Folds
+21:26:30 - kabylturfu: Folds
+*** SUMMARY ***
+l_animal wins main pot of 90
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #146 - KRUSH SKO
+Game ID: 01KZP5P9ECNJV0ZJAK7E78EFFM
+Buy In: 5.00€
+Hand ID: 01M1MJKEEKJJJ7TRS6TJ384HKY
+Date & Time: 2026-09-03 21:25:37 (UTC)
+Table ID: 01M1MJHV80HG140W24CVYB7N5A
+Blinds: 10/20
+Total Pot: 238
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (540, €2.50 bounty) [Hero]
+Seat 2: queen86 (1592, €2.50 bounty) [BTN]
+Seat 3: killian_RC (480, €2.50 bounty) [SB]
+Seat 4: filou79 (688, €2.50 bounty) [BB]
+Seat 5: kabylturfu (500, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [2c 4c]
+*** PRE-FLOP ***
+21:25:37 - killian_RC: Posts SB 10
+21:25:37 - filou79: Posts BB 20
+21:25:40 - kabylturfu: Calls 20
+21:25:43 - l_animal: Folds
+21:25:43 - queen86: Folds
+21:25:44 - killian_RC: Disconnected
+21:25:52 - killian_RC: Reconnected
+21:25:54 - killian_RC: Calls 10
+21:25:56 - filou79: Checks
+*** FLOP *** [4d 2d Kc]
+21:25:59 - killian_RC: Checks
+21:26:00 - filou79: Checks
+21:26:02 - kabylturfu: Bets 39
+21:26:04 - killian_RC: Folds
+21:26:06 - filou79: Calls 39
+*** TURN *** [4d 2d Kc Qd]
+21:26:08 - filou79: Checks
+21:26:10 - kabylturfu: Bets 100
+21:26:15 - filou79: Folds
+*** SUMMARY ***
+kabylturfu wins main pot of 238
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #146 - KRUSH SKO
+Game ID: 01KZP5P9ECNJV0ZJAK7E78EFFM
+Buy In: 5.00€
+Hand ID: 01M1MJJX90V2X3A1VXEJA07V2Q
+Date & Time: 2026-09-03 21:25:19 (UTC)
+Table ID: 01M1MJHV80HG140W24CVYB7N5A
+Blinds: 10/20
+Total Pot: 70
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (540, €2.50 bounty) [BTN Hero]
+Seat 2: queen86 (1602, €2.50 bounty) [SB]
+Seat 3: killian_RC (500, €2.50 bounty) [BB]
+Seat 4: filou79 (658, €2.50 bounty)
+Seat 5: kabylturfu (500, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Ts 6c]
+*** PRE-FLOP ***
+21:25:19 - queen86: Posts SB 10
+21:25:19 - killian_RC: Posts BB 20
+21:25:24 - filou79: Raises to 40
+21:25:26 - kabylturfu: Folds
+21:25:29 - l_animal: Folds
+21:25:29 - queen86: Folds
+21:25:33 - killian_RC: Folds
+*** SUMMARY ***
+filou79 wins main pot of 70
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #146 - KRUSH SKO
+Game ID: 01KZP5P9ECNJV0ZJAK7E78EFFM
+Buy In: 5.00€
+Hand ID: 01M1MJJ6F3X53R7N06F01YVGPP
+Date & Time: 2026-09-03 21:24:56 (UTC)
+Table ID: 01M1MJHV80HG140W24CVYB7N5A
+Blinds: 10/20
+Total Pot: 66
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (520, €2.50 bounty) [BB Hero]
+Seat 2: queen86 (1622, €2.50 bounty) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [2d Td]
+*** PRE-FLOP ***
+21:24:56 - queen86: Posts SB 10
+21:24:56 - l_animal: Posts BB 20
+21:25:07 - queen86: Calls 10
+21:25:10 - l_animal: Checks
+*** FLOP *** [Qc 4d 3d]
+21:25:14 - l_animal: Bets 26
+21:25:16 - queen86: Folds
+*** SUMMARY ***
+l_animal wins main pot of 66
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: #146 - KRUSH SKO
+Game ID: 01KZP5P9ECNJV0ZJAK7E78EFFM
+Buy In: 5.00€
+Hand ID: 01M1MJHXYFGAMGXXWBQK0NXYR3
+Date & Time: 2026-09-03 21:24:47 (UTC)
+Table ID: 01M1MJHV80HG140W24CVYB7N5A
+Blinds: 10/20
+Total Pot: 80
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500, €2.50 bounty) [BTN SB Hero]
+Seat 2: queen86 (1642, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [Ac Jh]
+*** PRE-FLOP ***
+21:24:47 - l_animal: Posts SB 10
+21:24:47 - queen86: Posts BB 20
+21:24:53 - l_animal: Raises to 60
+21:24:53 - queen86: Folds
+*** SUMMARY ***
+l_animal wins main pot of 80
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ95MGJRD3TKF08G68J51K
+Date & Time: 2026-09-03 21:20:00 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 30/60
+Total Pot: 1030
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (515) [BB]
+Seat 2: l_animal (985) [BTN SB Hero]
+*** HOLE CARDS ***
+TheWeakHand: [4h Ac]
+l_animal: [8d 8s]
+*** PRE-FLOP ***
+21:20:00 - l_animal: Posts SB 30
+21:20:00 - TheWeakHand: Posts BB 60
+21:20:03 - l_animal: Raises to 180
+21:20:06 - TheWeakHand: Raises to 515 and is all-in
+21:20:07 - l_animal: Calls 335
+*** FLOP *** [Kd 3s 4c]
+*** TURN *** [Kd 3s 4c Qs]
+*** RIVER *** [Kd 3s 4c Qs Tc]
+*** SHOWDOWN ***
+TheWeakHand shows [4h Ac] (Pair) [4h 4c Ac Kd Qs]
+l_animal shows [8d 8s] (Pair) [8s 8d Kd Qs Tc]
+*** SUMMARY ***
+l_animal wins main pot of 1030
+l_animal finished 1st and wins 8.00 EUR
+TheWeakHand finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ8V1770GA0ADX4W0396K7
+Date & Time: 2026-09-03 21:19:49 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 30/60
+Total Pot: 515
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (455) [BTN SB]
+Seat 2: l_animal (1045) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [Ks 7h]
+*** PRE-FLOP ***
+21:19:49 - TheWeakHand: Posts SB 30
+21:19:49 - l_animal: Posts BB 60
+21:19:53 - TheWeakHand: Raises to 455 and is all-in
+21:19:57 - l_animal: Folds
+*** SUMMARY ***
+TheWeakHand wins main pot of 515
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ8P4V83K5R2ZJ0B3W16WA
+Date & Time: 2026-09-03 21:19:44 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 30/60
+Total Pot: 90
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (425) [BB]
+Seat 2: l_animal (1075) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [3h 5c]
+*** PRE-FLOP ***
+21:19:44 - l_animal: Posts SB 30
+21:19:44 - TheWeakHand: Posts BB 60
+21:19:46 - l_animal: Folds
+*** SUMMARY ***
+TheWeakHand wins main pot of 90
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ802N2P1W63A2P158JZ48
+Date & Time: 2026-09-03 21:19:22 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 20/40
+Total Pot: 200
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (345) [BTN SB]
+Seat 2: l_animal (1155) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [9s 3d]
+*** PRE-FLOP ***
+21:19:22 - TheWeakHand: Posts SB 20
+21:19:22 - l_animal: Posts BB 40
+21:19:25 - TheWeakHand: Raises to 80
+21:19:33 - l_animal: Calls 40
+*** FLOP *** [7h 8d Kc]
+21:19:38 - l_animal: Checks
+21:19:40 - TheWeakHand: Bets 40
+21:19:41 - l_animal: Folds
+*** SUMMARY ***
+TheWeakHand wins main pot of 200
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ7TXE22PRN1VEBBW7DQRJ
+Date & Time: 2026-09-03 21:19:16 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 20/40
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (325) [BB]
+Seat 2: l_animal (1175) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [9s 3c]
+*** PRE-FLOP ***
+21:19:16 - l_animal: Posts SB 20
+21:19:16 - TheWeakHand: Posts BB 40
+21:19:18 - l_animal: Folds
+*** SUMMARY ***
+TheWeakHand wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ729VCGE0A5XZ4B6DXE2A
+Date & Time: 2026-09-03 21:18:51 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 20/40
+Total Pot: 264
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (405) [BTN SB]
+Seat 2: l_animal (1095) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [3d 8c]
+*** PRE-FLOP ***
+21:18:51 - TheWeakHand: Posts SB 20
+21:18:51 - l_animal: Posts BB 40
+21:18:54 - TheWeakHand: Calls 20
+21:18:55 - l_animal: Checks
+*** FLOP *** [3h Js Qd]
+21:19:00 - l_animal: Checks
+21:19:01 - TheWeakHand: Bets 40
+21:19:03 - l_animal: Calls 40
+*** TURN *** [3h Js Qd 5h]
+21:19:06 - l_animal: Checks
+21:19:07 - TheWeakHand: Checks
+*** RIVER *** [3h Js Qd 5h 2c]
+21:19:12 - l_animal: Bets 104
+21:19:13 - TheWeakHand: Folds
+*** SUMMARY ***
+l_animal wins main pot of 264
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ6SZASWXXZEG6EB1AG4DY
+Date & Time: 2026-09-03 21:18:43 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 20/40
+Total Pot: 160
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (445) [BB]
+Seat 2: l_animal (1055) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [8d Th]
+*** PRE-FLOP ***
+21:18:43 - l_animal: Posts SB 20
+21:18:43 - TheWeakHand: Posts BB 40
+21:18:46 - l_animal: Raises to 120
+21:18:48 - TheWeakHand: Folds
+*** SUMMARY ***
+l_animal wins main pot of 160
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ6FAVBXH76KGYZEZFW44G
+Date & Time: 2026-09-03 21:18:32 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 20/40
+Total Pot: 445
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (405) [BTN SB]
+Seat 2: l_animal (1095) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [Td Jd]
+*** PRE-FLOP ***
+21:18:32 - TheWeakHand: Posts SB 20
+21:18:32 - l_animal: Posts BB 40
+21:18:38 - TheWeakHand: Raises to 405 and is all-in
+21:18:39 - l_animal: Folds
+*** SUMMARY ***
+TheWeakHand wins main pot of 445
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ69R8PG7FTP2RA56KSBA6
+Date & Time: 2026-09-03 21:18:26 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 20/40
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (385) [BB]
+Seat 2: l_animal (1115) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [7s 4d]
+*** PRE-FLOP ***
+21:18:26 - l_animal: Posts SB 20
+21:18:26 - TheWeakHand: Posts BB 40
+21:18:28 - l_animal: Folds
+*** SUMMARY ***
+TheWeakHand wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ641TB2DYYKSQARZHXYV2
+Date & Time: 2026-09-03 21:18:20 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 20/40
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (405) [BTN SB]
+Seat 2: l_animal (1095) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [Ac 5c]
+*** PRE-FLOP ***
+21:18:20 - TheWeakHand: Posts SB 20
+21:18:20 - l_animal: Posts BB 40
+21:18:23 - TheWeakHand: Folds
+*** SUMMARY ***
+l_animal wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ5SA0934Q7HDW7BQ7D5QC
+Date & Time: 2026-09-03 21:18:09 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 20/40
+Total Pot: 160
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (445) [BB]
+Seat 2: l_animal (1055) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [4d 8d]
+*** PRE-FLOP ***
+21:18:09 - l_animal: Posts SB 20
+21:18:09 - TheWeakHand: Posts BB 40
+21:18:15 - l_animal: Raises to 120
+21:18:17 - TheWeakHand: Folds
+*** SUMMARY ***
+l_animal wins main pot of 160
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ5HEBKE2VD4VM2Z46QDZG
+Date & Time: 2026-09-03 21:18:01 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 20/40
+Total Pot: 120
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (405) [BTN SB]
+Seat 2: l_animal (1095) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [5h 7d]
+*** PRE-FLOP ***
+21:18:01 - TheWeakHand: Posts SB 20
+21:18:01 - l_animal: Posts BB 40
+21:18:04 - TheWeakHand: Raises to 80
+21:18:06 - l_animal: Folds
+*** SUMMARY ***
+TheWeakHand wins main pot of 120
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ4SQGQ1R1HA3GPHTFX80R
+Date & Time: 2026-09-03 21:17:37 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 15/30
+Total Pot: 360
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (435) [BB]
+Seat 2: l_animal (900) [BTN Hero]
+Seat 3: latrick0 (165) [SB]
+*** HOLE CARDS ***
+l_animal: [As Ac]
+latrick0: [4c Kh]
+*** PRE-FLOP ***
+21:17:37 - latrick0: Posts SB 15
+21:17:37 - TheWeakHand: Posts BB 30
+21:17:40 - l_animal: Raises to 90
+21:17:42 - latrick0: Calls 75
+21:17:43 - TheWeakHand: Folds
+*** FLOP *** [7d 6d Qd]
+21:17:47 - latrick0: Bets 30
+21:17:49 - l_animal: Raises to 195
+21:17:51 - latrick0: Calls 45 and is all-in
+*** TURN *** [7d 6d Qd 7c]
+*** RIVER *** [7d 6d Qd 7c 3c]
+*** SHOWDOWN ***
+latrick0 shows [4c Kh] (Pair) [7d 7c Kh Qd 6d]
+l_animal shows [As Ac] (Two Pair) [As Ac 7d 7c Qd]
+*** SUMMARY ***
+l_animal wins main pot of 360
+latrick0 finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ4MQXYJZHQTA8GM5J9ZM9
+Date & Time: 2026-09-03 21:17:32 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 15/30
+Total Pot: 45
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (435) [BTN]
+Seat 2: l_animal (915) [SB Hero]
+Seat 3: latrick0 (150) [BB]
+*** HOLE CARDS ***
+l_animal: [8d Th]
+*** PRE-FLOP ***
+21:17:32 - l_animal: Posts SB 15
+21:17:32 - latrick0: Posts BB 30
+21:17:34 - TheWeakHand: Folds
+21:17:34 - l_animal: Folds
+*** SUMMARY ***
+latrick0 wins main pot of 45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ3W3J8WBSACSM9X1627RG
+Date & Time: 2026-09-03 21:17:07 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 15/30
+Total Pot: 915
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (450) [SB]
+Seat 2: l_animal (450) [BB Hero]
+Seat 3: latrick0 (600) [BTN]
+*** HOLE CARDS ***
+l_animal: [Qh 4s]
+latrick0: [Jh Kh]
+*** PRE-FLOP ***
+21:17:07 - TheWeakHand: Posts SB 15
+21:17:07 - l_animal: Posts BB 30
+21:17:08 - latrick0: Calls 30
+21:17:09 - TheWeakHand: Folds
+21:17:13 - l_animal: Checks
+*** FLOP *** [Ac Ks Qd]
+21:17:21 - l_animal: Bets 420 and is all-in
+21:17:22 - latrick0: Calls 420
+*** TURN *** [Ac Ks Qd Js]
+*** RIVER *** [Ac Ks Qd Js Qs]
+*** SHOWDOWN ***
+l_animal shows [Qh 4s] (Three of a Kind) [Qs Qh Qd Ac Ks]
+latrick0 shows [Jh Kh] (Two Pair) [Ks Kh Qs Qd Ac]
+*** SUMMARY ***
+l_animal wins main pot of 915
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ2MM3M261FMP3PJZMZV2E
+Date & Time: 2026-09-03 21:16:26 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 10/20
+Total Pot: 506
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (470) [BB]
+Seat 2: l_animal (693) [BTN Hero]
+Seat 3: latrick0 (337) [SB]
+*** HOLE CARDS ***
+l_animal: [9h 5h]
+latrick0: [Qc Th]
+*** PRE-FLOP ***
+21:16:26 - latrick0: Posts SB 10
+21:16:26 - TheWeakHand: Posts BB 20
+21:16:34 - l_animal: Raises to 60
+21:16:35 - latrick0: Calls 50
+21:16:38 - TheWeakHand: Folds
+*** FLOP *** [2h 6c 4s]
+21:16:41 - latrick0: Bets 20
+21:16:49 - l_animal: Calls 20
+*** TURN *** [2h 6c 4s 9s]
+21:16:51 - latrick0: Bets 20
+21:16:56 - l_animal: Calls 20
+*** RIVER *** [2h 6c 4s 9s Qs]
+21:16:58 - latrick0: Bets 143
+21:17:01 - l_animal: Calls 143
+*** SHOWDOWN ***
+latrick0 shows [Qc Th] (Pair) [Qs Qc Th 9s 6c]
+l_animal shows [9h 5h] (Pair) [9s 9h Qs 6c 5h]
+*** SUMMARY ***
+latrick0 wins main pot of 506
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ2E06DDTTP0ZQE511A1WH
+Date & Time: 2026-09-03 21:16:19 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (470) [BTN]
+Seat 2: l_animal (703) [SB Hero]
+Seat 3: latrick0 (327) [BB]
+*** HOLE CARDS ***
+l_animal: [9h 4s]
+*** PRE-FLOP ***
+21:16:19 - l_animal: Posts SB 10
+21:16:19 - latrick0: Posts BB 20
+21:16:21 - TheWeakHand: Folds
+21:16:23 - l_animal: Folds
+*** SUMMARY ***
+latrick0 wins main pot of 30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MJ0WASG4AHVZ04M7VEEKKM
+Date & Time: 2026-09-03 21:15:28 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 10/20
+Total Pot: 327
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (480) [SB]
+Seat 2: l_animal (803) [BB Hero]
+Seat 3: latrick0 (217) [BTN]
+*** HOLE CARDS ***
+l_animal: [7s Qc]
+*** PRE-FLOP ***
+21:15:28 - TheWeakHand: Posts SB 10
+21:15:28 - l_animal: Posts BB 20
+21:15:34 - latrick0: Calls 20
+21:15:39 - TheWeakHand: Folds
+21:15:47 - l_animal: Raises to 60
+21:15:49 - latrick0: Raises to 100
+21:16:02 - l_animal: Calls 40
+*** FLOP *** [5s 2s 5h]
+21:16:11 - l_animal: Checks
+21:16:13 - latrick0: Bets 117 and is all-in
+21:16:16 - l_animal: Folds
+*** SUMMARY ***
+latrick0 wins main pot of 327
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M1MHZEEQDPFX32RTHAKDC9XB
+Prize pool: 8.00€
+Multiplier: x4
+Buy In: 2.00€
+Hand ID: 01M1MHZV9RJTGKBDE64EJ86Z1E
+Date & Time: 2026-09-03 21:14:55 (UTC)
+Table ID: 01M1MHZEF53GQME1NSZBQV35BN
+Blinds: 10/20
+Total Pot: 586
+Rake: 0
+*** PLAYERS ***
+Seat 1: TheWeakHand (500) [BB]
+Seat 2: l_animal (500) [BTN Hero]
+Seat 3: latrick0 (500) [SB]
+*** HOLE CARDS ***
+l_animal: [6c Ac]
+latrick0: [Ts Qc]
+*** PRE-FLOP ***
+21:14:55 - latrick0: Posts SB 10
+21:14:55 - TheWeakHand: Posts BB 20
+21:14:57 - l_animal: Raises to 60
+21:15:04 - latrick0: Calls 50
+21:15:06 - TheWeakHand: Folds
+*** FLOP *** [9s 3c 3h]
+21:15:08 - latrick0: Checks
+21:15:10 - l_animal: Bets 91
+21:15:11 - latrick0: Calls 91
+*** TURN *** [9s 3c 3h Jh]
+21:15:13 - latrick0: Checks
+21:15:17 - l_animal: Bets 112
+21:15:18 - latrick0: Calls 112
+*** RIVER *** [9s 3c 3h Jh 5s]
+21:15:21 - latrick0: Bets 20
+21:15:23 - l_animal: Calls 20
+*** SHOWDOWN ***
+latrick0 shows [Ts Qc] (Pair) [3h 3c Qc Jh Ts]
+l_animal shows [6c Ac] (Pair) [3h 3c Ac Jh 9s]
+*** SUMMARY ***
+l_animal wins main pot of 586
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01M1KZWKWDC6B0ZMSXP0G0M2YZ
+Prize pool: 4.00€
+Multiplier: x4
+Buy In: 1.00€
+Hand ID: 01M1M01V9Q34KKFDD23S36D29B
+Date & Time: 2026-09-03 16:01:26 (UTC)
+Table ID: 01M1KZWKWRBEPV9BZN391T2826
+Blinds: 15/30
+Total Pot: 628
+Rake: 0
+*** PLAYERS ***
+Seat 1: loooool46 (314) [BTN SB]
+Seat 3: l_animal (1186) [BB Hero]
+*** HOLE CARDS ***
+loooool46: [Ts 3s]
+l_animal: [Kh 9c]
+*** PRE-FLOP ***
+16:01:26 - loooool46: Posts SB 15
+16:01:26 - l_animal: Posts BB 30
+16:01:27 - loooool46: Calls 15
+16:01:31 - l_animal: Raises to 120
+16:01:32 - loooool46: Calls 90
+*** FLOP *** [8c Th Kd]
+16:01:37 - l_animal: Bets 156
+16:01:40 - loooool46: Raises to 194 and is all-in
+16:01:41 - l_animal: Calls 38
+*** TURN *** [8c Th Kd Qd]
+*** RIVER *** [8c Th Kd Qd Jd]
+*** SHOWDOWN ***
+l_animal shows [Kh 9c] (Straight) [Kh Qd Jd Th 9c]
+loooool46 shows [Ts 3s] (Pair) [Ts Th Kd Qd Jd]
+*** SUMMARY ***
+l_animal wins main pot of 628
+l_animal finished 1st and wins 4.00 EUR
+loooool46 finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01M1KZWKWDC6B0ZMSXP0G0M2YZ
+Prize pool: 4.00€
+Multiplier: x4
+Buy In: 1.00€
+Hand ID: 01M1M00E6N3P5PYQ7S5KQ697CE
+Date & Time: 2026-09-03 16:00:40 (UTC)
+Table ID: 01M1KZWKWRBEPV9BZN391T2826
+Blinds: 15/30
+Total Pot: 877
+Rake: 0
+*** PLAYERS ***
+Seat 1: loooool46 (560) [BB]
+Seat 2: jokir (190) [BTN]
+Seat 3: l_animal (750) [SB Hero]
+*** HOLE CARDS ***
+jokir: [Tc 2d]
+l_animal: [Ks Th]
+*** PRE-FLOP ***
+16:00:40 - l_animal: Posts SB 15
+16:00:40 - loooool46: Posts BB 30
+16:00:43 - jokir: Calls 30
+16:00:44 - l_animal: Raises to 120
+16:00:49 - loooool46: Calls 90
+16:00:52 - jokir: Calls 90
+*** FLOP *** [Td 4c 9c]
+16:00:58 - l_animal: Bets 126
+16:00:59 - loooool46: Calls 126
+16:00:59 - jokir: Calls 70 and is all-in
+*** TURN *** [Td 4c 9c 7c]
+16:01:11 - l_animal: Bets 195
+16:01:16 - loooool46: Folds
+*** RIVER *** [Td 4c 9c 7c 6h]
+*** SHOWDOWN ***
+l_animal shows [Ks Th] (Pair) [Th Td Ks 9c 7c]
+jokir shows [Tc 2d] (Pair) [Td Tc 9c 7c 6h]
+*** SUMMARY ***
+l_animal wins main pot of 570
+l_animal wins 1st side pot of 307
+jokir finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01M1KZWKWDC6B0ZMSXP0G0M2YZ
+Prize pool: 4.00€
+Multiplier: x4
+Buy In: 1.00€
+Hand ID: 01M1KZZ18H1G9WT5A82YW1EZC3
+Date & Time: 2026-09-03 15:59:54 (UTC)
+Table ID: 01M1KZWKWRBEPV9BZN391T2826
+Blinds: 10/20
+Total Pot: 593
+Rake: 0
+*** PLAYERS ***
+Seat 1: loooool46 (660) [BTN]
+Seat 2: jokir (360) [SB]
+Seat 3: l_animal (480) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [3s Ad]
+*** PRE-FLOP ***
+15:59:54 - jokir: Posts SB 10
+15:59:54 - l_animal: Posts BB 20
+15:59:58 - loooool46: Calls 20
+15:59:59 - jokir: Calls 10
+16:00:01 - l_animal: Raises to 100
+16:00:03 - loooool46: Calls 80
+16:00:05 - jokir: Calls 80
+*** FLOP *** [3h Kd 9c]
+16:00:09 - jokir: Checks
+16:00:12 - l_animal: Bets 70
+16:00:20 - loooool46: Folds
+16:00:24 - jokir: Calls 70
+*** TURN *** [3h Kd 9c 7d]
+16:00:28 - jokir: Checks
+16:00:30 - l_animal: Checks
+*** RIVER *** [3h Kd 9c 7d 4c]
+16:00:33 - jokir: Checks
+16:00:35 - l_animal: Bets 153
+16:00:36 - jokir: Folds
+*** SUMMARY ***
+l_animal wins main pot of 593
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01M1KZWKWDC6B0ZMSXP0G0M2YZ
+Prize pool: 4.00€
+Multiplier: x4
+Buy In: 1.00€
+Hand ID: 01M1KZYRY2Y54X2BN7Y9CNDN16
+Date & Time: 2026-09-03 15:59:45 (UTC)
+Table ID: 01M1KZWKWRBEPV9BZN391T2826
+Blinds: 10/20
+Total Pot: 660
+Rake: 0
+*** PLAYERS ***
+Seat 1: loooool46 (580) [SB]
+Seat 2: jokir (380) [BB]
+Seat 3: l_animal (540) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [6c Qs]
+*** PRE-FLOP ***
+15:59:45 - loooool46: Posts SB 10
+15:59:45 - jokir: Posts BB 20
+15:59:47 - l_animal: Raises to 60
+15:59:49 - loooool46: Raises to 580 and is all-in
+15:59:50 - jokir: Folds
+15:59:50 - l_animal: Folds
+*** SUMMARY ***
+loooool46 wins main pot of 660
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01M1KZWKWDC6B0ZMSXP0G0M2YZ
+Prize pool: 4.00€
+Multiplier: x4
+Buy In: 1.00€
+Hand ID: 01M1KZYDAQWD1B809MS65047X6
+Date & Time: 2026-09-03 15:59:33 (UTC)
+Table ID: 01M1KZWKWRBEPV9BZN391T2826
+Blinds: 10/20
+Total Pot: 70
+Rake: 0
+*** PLAYERS ***
+Seat 1: loooool46 (550) [BB]
+Seat 2: jokir (400) [BTN]
+Seat 3: l_animal (550) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [3d 8c]
+*** PRE-FLOP ***
+15:59:33 - l_animal: Posts SB 10
+15:59:33 - loooool46: Posts BB 20
+15:59:37 - jokir: Calls 20
+15:59:37 - l_animal: Folds
+15:59:37 - loooool46: Checks
+*** FLOP *** [Jh 5h 9h]
+15:59:40 - loooool46: Bets 20
+15:59:42 - jokir: Folds
+*** SUMMARY ***
+loooool46 wins main pot of 70
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01M1KZWKWDC6B0ZMSXP0G0M2YZ
+Prize pool: 4.00€
+Multiplier: x4
+Buy In: 1.00€
+Hand ID: 01M1KZX8F1PMGY18WM4WGDWRAC
+Date & Time: 2026-09-03 15:58:55 (UTC)
+Table ID: 01M1KZWKWRBEPV9BZN391T2826
+Blinds: 10/20
+Total Pot: 510
+Rake: 0
+*** PLAYERS ***
+Seat 1: loooool46 (500) [BTN]
+Seat 2: jokir (500) [SB]
+Seat 3: l_animal (500) [BB Hero]
+*** HOLE CARDS ***
+loooool46: [Kh 8h]
+l_animal: [5h Ks]
+*** PRE-FLOP ***
+15:58:55 - jokir: Posts SB 10
+15:58:55 - l_animal: Posts BB 20
+15:58:58 - loooool46: Calls 20
+15:58:59 - jokir: Calls 10
+15:59:03 - l_animal: Raises to 100
+15:59:04 - loooool46: Calls 80
+15:59:06 - jokir: Calls 80
+*** FLOP *** [4h Qh 4c]
+15:59:09 - jokir: Checks
+15:59:13 - l_animal: Checks
+15:59:14 - loooool46: Checks
+*** TURN *** [4h Qh 4c 2c]
+15:59:17 - jokir: Checks
+15:59:18 - l_animal: Checks
+15:59:19 - loooool46: Checks
+*** RIVER *** [4h Qh 4c 2c Kd]
+15:59:22 - jokir: Checks
+15:59:25 - l_animal: Bets 105
+15:59:26 - loooool46: Calls 105
+15:59:27 - jokir: Folds
+*** SHOWDOWN ***
+l_animal shows [5h Ks] (Two Pair) [Ks Kd 4h 4c Qh]
+loooool46 shows [Kh 8h] (Two Pair) [Kh Kd 4h 4c Qh]
+*** SUMMARY ***
+loooool46 wins main pot of 255
+l_animal wins main pot of 255
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M1KZK57TZVC01BRYQFDV2B40
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M1KZS9384RWYPD61BYY04TYX
+Date & Time: 2026-09-03 15:56:45 (UTC)
+Table ID: 01M1KZK586BX0J0ED692KRB2RA
+Blinds: 30/60
+Total Pot: 468
+Rake: 0
+*** PLAYERS ***
+Seat 2: MaceoVain (234) [BB]
+Seat 3: l_animal (1266) [BTN SB Hero]
+*** HOLE CARDS ***
+MaceoVain: [2s 4h]
+l_animal: [6d 6s]
+*** PRE-FLOP ***
+15:56:45 - l_animal: Posts SB 30
+15:56:45 - MaceoVain: Posts BB 60
+15:56:50 - l_animal: Raises to 120
+15:56:57 - MaceoVain: Raises to 234 and is all-in
+15:56:58 - l_animal: Calls 114
+*** FLOP *** [5s Qd 8h]
+*** TURN *** [5s Qd 8h 2d]
+*** RIVER *** [5s Qd 8h 2d 7d]
+*** SHOWDOWN ***
+MaceoVain shows [2s 4h] (Pair) [2s 2d Qd 8h 7d]
+l_animal shows [6d 6s] (Pair) [6s 6d Qd 8h 7d]
+*** SUMMARY ***
+l_animal wins main pot of 468
+l_animal finished 1st and wins 0.60 EUR
+MaceoVain finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M1KZK57TZVC01BRYQFDV2B40
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M1KZRZ9J3266BVBF3270DFJ0
+Date & Time: 2026-09-03 15:56:35 (UTC)
+Table ID: 01M1KZK586BX0J0ED692KRB2RA
+Blinds: 20/40
+Total Pot: 1266
+Rake: 0
+*** PLAYERS ***
+Seat 2: MaceoVain (274) [BTN SB]
+Seat 3: l_animal (1226) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [Jd Ac]
+*** PRE-FLOP ***
+15:56:35 - MaceoVain: Posts SB 20
+15:56:35 - l_animal: Posts BB 40
+15:56:38 - MaceoVain: Calls 20
+15:56:40 - l_animal: Raises to 1226 and is all-in
+15:56:42 - MaceoVain: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1266
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M1KZK57TZVC01BRYQFDV2B40
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M1KZRRHGKK69Z62W33R9DP88
+Date & Time: 2026-09-03 15:56:28 (UTC)
+Table ID: 01M1KZK586BX0J0ED692KRB2RA
+Blinds: 20/40
+Total Pot: 1226
+Rake: 0
+*** PLAYERS ***
+Seat 2: MaceoVain (314) [BB]
+Seat 3: l_animal (1186) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [7h 7s]
+*** PRE-FLOP ***
+15:56:28 - l_animal: Posts SB 20
+15:56:28 - MaceoVain: Posts BB 40
+15:56:30 - l_animal: Raises to 1186 and is all-in
+15:56:32 - MaceoVain: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1226
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M1KZK57TZVC01BRYQFDV2B40
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M1KZRC7A9N87XSR072R79F46
+Date & Time: 2026-09-03 15:56:15 (UTC)
+Table ID: 01M1KZK586BX0J0ED692KRB2RA
+Blinds: 20/40
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 2: MaceoVain (334) [BTN SB]
+Seat 3: l_animal (1166) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [9c Jc]
+*** PRE-FLOP ***
+15:56:15 - MaceoVain: Posts SB 20
+15:56:15 - l_animal: Posts BB 40
+15:56:25 - MaceoVain: Folds
+*** SUMMARY ***
+l_animal wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M1KZK57TZVC01BRYQFDV2B40
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M1KZPHFG6F6XWDRV60N1X0YX
+Date & Time: 2026-09-03 15:55:15 (UTC)
+Table ID: 01M1KZK586BX0J0ED692KRB2RA
+Blinds: 15/30
+Total Pot: 702
+Rake: 0
+*** PLAYERS ***
+Seat 2: MaceoVain (685) [BB]
+Seat 3: l_animal (815) [BTN SB Hero]
+*** HOLE CARDS ***
+MaceoVain: [Ts Qc]
+l_animal: [9h Ac]
+*** PRE-FLOP ***
+15:55:15 - l_animal: Posts SB 15
+15:55:15 - MaceoVain: Posts BB 30
+15:55:17 - l_animal: Raises to 90
+15:55:19 - MaceoVain: Calls 60
+*** FLOP *** [8h Ad Qd]
+15:55:28 - MaceoVain: Checks
+15:55:30 - l_animal: Bets 117
+15:55:38 - MaceoVain: Calls 117
+*** TURN *** [8h Ad Qd Js]
+15:55:50 - MaceoVain: Checks
+15:55:57 - l_animal: Bets 144
+15:56:05 - MaceoVain: Calls 144
+*** RIVER *** [8h Ad Qd Js 5s]
+15:56:08 - MaceoVain: Checks
+15:56:10 - l_animal: Checks
+*** SHOWDOWN ***
+MaceoVain shows [Ts Qc] (Pair) [Qd Qc Ad Js Ts]
+l_animal shows [9h Ac] (Pair) [Ad Ac Qd Js 9h]
+*** SUMMARY ***
+l_animal wins main pot of 702
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M1KZK57TZVC01BRYQFDV2B40
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M1KZPBGN3B772H0W6BR47SQN
+Date & Time: 2026-09-03 15:55:09 (UTC)
+Table ID: 01M1KZK586BX0J0ED692KRB2RA
+Blinds: 15/30
+Total Pot: 45
+Rake: 0
+*** PLAYERS ***
+Seat 2: MaceoVain (700) [BTN SB]
+Seat 3: l_animal (800) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [7c 9h]
+*** PRE-FLOP ***
+15:55:09 - MaceoVain: Posts SB 15
+15:55:09 - l_animal: Posts BB 30
+15:55:12 - MaceoVain: Folds
+*** SUMMARY ***
+l_animal wins main pot of 45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M1KZK57TZVC01BRYQFDV2B40
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M1KZNXJA89ZY5F6NEB1Q138T
+Date & Time: 2026-09-03 15:54:55 (UTC)
+Table ID: 01M1KZK586BX0J0ED692KRB2RA
+Blinds: 15/30
+Total Pot: 700
+Rake: 0
+*** PLAYERS ***
+Seat 2: MaceoVain (610) [BB]
+Seat 3: l_animal (890) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [2d Qc]
+*** PRE-FLOP ***
+15:54:55 - l_animal: Posts SB 15
+15:54:55 - MaceoVain: Posts BB 30
+15:54:58 - l_animal: Raises to 90
+15:55:04 - MaceoVain: Raises to 610 and is all-in
+15:55:06 - l_animal: Folds
+*** SUMMARY ***
+MaceoVain wins main pot of 700
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M1KZK57TZVC01BRYQFDV2B40
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M1KZNDTTRZD7C5N4ED58N0AS
+Date & Time: 2026-09-03 15:54:39 (UTC)
+Table ID: 01M1KZK586BX0J0ED692KRB2RA
+Blinds: 10/20
+Total Pot: 720
+Rake: 0
+*** PLAYERS ***
+Seat 1: Clayzz (360) [BB]
+Seat 2: MaceoVain (610) [BTN]
+Seat 3: l_animal (530) [SB Hero]
+*** HOLE CARDS ***
+Clayzz: [As 7d]
+l_animal: [4s 4h]
+*** PRE-FLOP ***
+15:54:39 - l_animal: Posts SB 10
+15:54:39 - Clayzz: Posts BB 20
+15:54:41 - MaceoVain: Folds
+15:54:42 - l_animal: Raises to 530 and is all-in
+15:54:43 - Clayzz: Calls 340 and is all-in
+*** FLOP *** [8h Kd 8s]
+*** TURN *** [8h Kd 8s Tc]
+*** RIVER *** [8h Kd 8s Tc 9d]
+*** SHOWDOWN ***
+l_animal shows [4s 4h] (Two Pair) [8s 8h 4s 4h Kd]
+Clayzz shows [As 7d] (Pair) [8s 8h As Kd Tc]
+*** SUMMARY ***
+l_animal wins main pot of 720
+Clayzz finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M1KZK57TZVC01BRYQFDV2B40
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M1KZMN8RV4CRA2KAYFYBE2GY
+Date & Time: 2026-09-03 15:54:14 (UTC)
+Table ID: 01M1KZK586BX0J0ED692KRB2RA
+Blinds: 10/20
+Total Pot: 229
+Rake: 0
+*** PLAYERS ***
+Seat 1: Clayzz (440) [BTN]
+Seat 2: MaceoVain (620) [SB]
+Seat 3: l_animal (440) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [Ks Jc]
+*** PRE-FLOP ***
+15:54:14 - MaceoVain: Posts SB 10
+15:54:14 - l_animal: Posts BB 20
+15:54:15 - Clayzz: Calls 20
+15:54:21 - MaceoVain: Folds
+15:54:24 - l_animal: Raises to 80
+15:54:26 - Clayzz: Calls 60
+*** FLOP *** [3d 3c Qc]
+15:54:30 - l_animal: Checks
+15:54:32 - Clayzz: Checks
+*** TURN *** [3d 3c Qc 6h]
+15:54:35 - l_animal: Bets 59
+15:54:35 - Clayzz: Folds
+*** SUMMARY ***
+l_animal wins main pot of 229
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M1KZK57TZVC01BRYQFDV2B40
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M1KZKNGZ9SBTB5YJ3GH8EHMZ
+Date & Time: 2026-09-03 15:53:41 (UTC)
+Table ID: 01M1KZK586BX0J0ED692KRB2RA
+Blinds: 10/20
+Total Pot: 297
+Rake: 0
+*** PLAYERS ***
+Seat 1: Clayzz (500) [SB]
+Seat 2: MaceoVain (500) [BB]
+Seat 3: l_animal (500) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [Jd 8d]
+*** PRE-FLOP ***
+15:53:41 - Clayzz: Posts SB 10
+15:53:41 - MaceoVain: Posts BB 20
+15:53:46 - l_animal: Raises to 60
+15:53:49 - Clayzz: Calls 50
+15:53:51 - MaceoVain: Calls 40
+*** FLOP *** [Kc Qs Tc]
+15:53:57 - Clayzz: Checks
+15:54:03 - MaceoVain: Bets 117
+15:54:08 - l_animal: Folds
+15:54:10 - Clayzz: Folds
+*** SUMMARY ***
+MaceoVain wins main pot of 297

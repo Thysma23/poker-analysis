@@ -1,0 +1,58 @@
+name: Analyse poker
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: poker-analysis
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Calcul des statistiques
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Tests (évaluateur, équités, cohérence des pots)
+        run: node scripts/test.js
+
+      - name: Analyse de l'historique
+        # Also writes the full LLM report into the job summary.
+        run: node scripts/build.js
+
+      - name: Dashboard téléchargeable (fonctionne hors ligne)
+        uses: actions/upload-artifact@v4
+        with:
+          name: poker-dashboard
+          path: dist/
+          retention-days: 90
+
+      - name: Préparer GitHub Pages
+        if: ${{ !github.event.repository.private || vars.ENABLE_PAGES == 'true' }}
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/
+
+  deploy:
+    name: Publication GitHub Pages
+    needs: build
+    if: ${{ !github.event.repository.private || vars.ENABLE_PAGES == 'true' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

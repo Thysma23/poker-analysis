@@ -1,0 +1,373 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXS1VN2ZK07X8TWHER0WJ2KR
+Hand ID: 01KXS3VDRBNTFN4586KHTHY7DJ
+Date & Time: 2026-07-17 22:41:15 (UTC)
+Table ID: 01KXS1VN2ZEWJZ9Y41TX1K7NHA
+Blinds: €0.02/€0.05
+Total Pot: €3.45
+Rake: €0.18
+*** PLAYERS ***
+Seat 1: l_animal (€1.69) [Hero]
+Seat 2: Jouuul (€5.89)
+Seat 3: noksukao (€2.98) [BTN]
+Seat 4: Diver (€8.52) [SB]
+Seat 5: FlushPur (€5.42) [BB]
+*** HOLE CARDS ***
+l_animal: [Ac Td]
+noksukao: [6s 6c]
+*** PRE-FLOP ***
+22:41:15 - Diver: Posts SB €0.02
+22:41:15 - FlushPur: Posts BB €0.05
+22:41:18 - l_animal: Raises to €0.15
+22:41:18 - Jouuul: Folds
+22:41:22 - noksukao: Calls €0.15
+22:41:22 - Diver: Folds
+22:41:24 - FlushPur: Folds
+*** FLOP *** [6h Js 5c]
+22:41:28 - l_animal: Checks
+22:41:30 - noksukao: Checks
+*** TURN *** [6h Js 5c Th]
+22:41:33 - l_animal: Bets €0.24
+22:41:39 - noksukao: Calls €0.24
+*** RIVER *** [6h Js 5c Th 2c]
+22:41:43 - l_animal: Bets €0.55
+22:41:47 - noksukao: Raises to €2.59 and is all-in
+22:41:48 - l_animal: Calls €0.75 and is all-in
+*** SHOWDOWN ***
+l_animal shows [Ac Td] (Pair) [Th Td Ac Js 6h]
+noksukao shows [6s 6c] (Three of a Kind) [6s 6h 6c Js Th]
+*** SUMMARY ***
+noksukao wins main pot of €3.27
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXS1VN2ZK07X8TWHER0WJ2KR
+Hand ID: 01KXS3TN3KPT6JZK3J78QMM9SC
+Date & Time: 2026-07-17 22:40:49 (UTC)
+Table ID: 01KXS1VN2ZEWJZ9Y41TX1K7NHA
+Blinds: €0.02/€0.05
+Total Pot: €0.25
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: l_animal (€1.69) [Hero]
+Seat 2: Jouuul (€5.89) [BTN]
+Seat 3: noksukao (€3.03) [SB]
+Seat 4: Diver (€8.47) [BB]
+Seat 5: FlushPur (€5.42)
+*** HOLE CARDS ***
+l_animal: [Qh 4s]
+*** PRE-FLOP ***
+22:40:49 - noksukao: Posts SB €0.02
+22:40:49 - Diver: Posts BB €0.05
+22:40:52 - FlushPur: Folds
+22:41:00 - l_animal: Folds
+22:41:04 - Jouuul: Folds
+22:41:06 - noksukao: Calls €0.03
+22:41:07 - Diver: Raises to €0.20
+22:41:11 - noksukao: Folds
+*** SUMMARY ***
+Diver wins main pot of €0.25
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXS1VN2ZK07X8TWHER0WJ2KR
+Hand ID: 01KXS3T6V0PXY29XXHF0YJFJJV
+Date & Time: 2026-07-17 22:40:35 (UTC)
+Table ID: 01KXS1VN2ZEWJZ9Y41TX1K7NHA
+Blinds: €0.02/€0.05
+Total Pot: €0.09
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: l_animal (€1.69) [BTN Hero]
+Seat 2: Jouuul (€5.91) [SB]
+Seat 3: noksukao (€3.01) [BB]
+Seat 4: Diver (€8.47)
+Seat 5: FlushPur (€5.42)
+*** HOLE CARDS ***
+l_animal: [8d 3d]
+*** PRE-FLOP ***
+22:40:35 - noksukao: Posts SB €0.02
+22:40:35 - Jouuul: Posts SB €0.02
+22:40:35 - noksukao: Posts BB €0.05
+22:40:44 - Diver: Folds
+22:40:46 - FlushPur: Folds
+22:40:46 - l_animal: Folds
+22:40:46 - Jouuul: Folds
+*** SUMMARY ***
+noksukao wins main pot of €0.09
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXS1VN2ZK07X8TWHER0WJ2KR
+Hand ID: 01KXS3SRHA70EKK77N6DPGS62W
+Date & Time: 2026-07-17 22:40:20 (UTC)
+Table ID: 01KXS1VN2ZEWJZ9Y41TX1K7NHA
+Blinds: €0.02/€0.05
+Total Pot: €0.20
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: l_animal (€1.64) [SB Hero]
+Seat 2: Jouuul (€5.96) [BB]
+Seat 4: Diver (€8.47)
+Seat 5: FlushPur (€5.42) [BTN]
+*** HOLE CARDS ***
+l_animal: [9h Ah]
+*** PRE-FLOP ***
+22:40:20 - l_animal: Posts SB €0.02
+22:40:20 - Jouuul: Posts BB €0.05
+22:40:26 - Diver: Folds
+22:40:28 - FlushPur: Folds
+22:40:30 - l_animal: Raises to €0.15
+22:40:31 - Jouuul: Folds
+*** SUMMARY ***
+l_animal wins main pot of €0.20
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXS1VN2ZK07X8TWHER0WJ2KR
+Hand ID: 01KXS3QSWF1PWZR2YP8C20BNWD
+Date & Time: 2026-07-17 22:39:16 (UTC)
+Table ID: 01KXS1VN2ZEWJZ9Y41TX1K7NHA
+Blinds: €0.02/€0.05
+Total Pot: €7.48
+Rake: €0.41
+*** PLAYERS ***
+Seat 1: l_animal (€5.37) [BB Hero]
+Seat 2: Jouuul (€5.96)
+Seat 4: Diver (€5.13) [BTN]
+Seat 5: FlushPur (€5.44) [SB]
+*** HOLE CARDS ***
+l_animal: [9d Kd]
+Diver: [8c 8s]
+*** PRE-FLOP ***
+22:39:16 - FlushPur: Posts SB €0.02
+22:39:16 - l_animal: Posts BB €0.05
+22:39:18 - Jouuul: Folds
+22:39:23 - Jouuul: Sits in
+22:39:25 - Diver: Raises to €0.15
+22:39:28 - FlushPur: Folds
+22:39:29 - l_animal: Calls €0.10
+*** FLOP *** [8d Th 2d]
+22:39:34 - l_animal: Bets €0.20
+22:39:42 - Diver: Raises to €0.60
+22:39:43 - l_animal: Calls €0.40
+*** TURN *** [8d Th 2d 8h]
+22:39:48 - l_animal: Checks
+22:39:59 - Diver: Checks
+*** RIVER *** [8d Th 2d 8h Kh]
+22:40:04 - l_animal: Bets €0.98
+22:40:12 - Diver: Raises to €2.98
+22:40:14 - l_animal: Calls €2.00
+*** SHOWDOWN ***
+l_animal shows [9d Kd] (Two Pair) [Kh Kd 8h 8d Th]
+Diver shows [8c 8s] (Four of a Kind) [8s 8h 8d 8c Kh]
+*** SUMMARY ***
+Diver wins main pot of €7.07
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXS1VN2ZK07X8TWHER0WJ2KR
+Hand ID: 01KXS3PBRZ5ZKHSTCGR5KGARDN
+Date & Time: 2026-07-17 22:38:29 (UTC)
+Table ID: 01KXS1VN2ZEWJZ9Y41TX1K7NHA
+Blinds: €0.02/€0.05
+Total Pot: €0.51
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: l_animal (€5.37) [Hero]
+Seat 2: Jouuul (€5.69) [BTN]
+Seat 4: Diver (€5.15) [SB]
+Seat 5: FlushPur (€5.49) [BB]
+Seat 6: skyzo_frene6 (€5.39)
+*** HOLE CARDS ***
+l_animal: [2s 6s]
+Jouuul: [Ah Js]
+skyzo_frene6: [Jh 9d]
+*** PRE-FLOP ***
+22:38:29 - Diver: Posts SB €0.02
+22:38:29 - FlushPur: Posts BB €0.05
+22:38:36 - skyzo_frene6: Calls €0.05
+22:38:38 - l_animal: Folds
+22:38:40 - Jouuul: Raises to €0.22
+22:38:41 - Diver: Folds
+22:38:49 - FlushPur: Folds
+22:38:50 - skyzo_frene6: Calls €0.17
+*** FLOP *** [Kd 2d 3h]
+22:38:54 - skyzo_frene6: Checks
+22:38:56 - Jouuul: Checks
+*** TURN *** [Kd 2d 3h 8h]
+22:38:58 - FlushPur: Sits in
+22:39:00 - skyzo_frene6: Checks
+22:39:05 - Jouuul: Checks
+*** RIVER *** [Kd 2d 3h 8h 7h]
+22:39:08 - skyzo_frene6: Checks
+22:39:10 - Jouuul: Checks
+*** SHOWDOWN ***
+skyzo_frene6 shows [Jh 9d] (High Card) [Kd Jh 9d 8h 7h]
+Jouuul shows [Ah Js] (High Card) [Ah Kd Js 8h 7h]
+*** SUMMARY ***
+Jouuul wins main pot of €0.49
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXS1VN2ZK07X8TWHER0WJ2KR
+Hand ID: 01KXS3MQN2E1MXWZK7E7H20W76
+Date & Time: 2026-07-17 22:37:35 (UTC)
+Table ID: 01KXS1VN2ZEWJZ9Y41TX1K7NHA
+Blinds: €0.02/€0.05
+Total Pot: €0.43
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: l_animal (€5.21) [BTN Hero]
+Seat 2: Jouuul (€5.71) [SB]
+Seat 4: Diver (€5.30) [BB]
+Seat 5: FlushPur (€5.49)
+Seat 6: skyzo_frene6 (€5.39)
+*** HOLE CARDS ***
+l_animal: [8d Jd]
+*** PRE-FLOP ***
+22:37:35 - Jouuul: Posts SB €0.02
+22:37:35 - Diver: Posts BB €0.05
+22:37:38 - FlushPur: Folds
+22:37:42 - skyzo_frene6: Folds
+22:37:44 - l_animal: Raises to €0.15
+22:37:46 - Jouuul: Folds
+22:37:49 - Diver: Calls €0.10
+*** FLOP *** [2c 3d Js]
+22:38:12 - Diver: Checks
+22:38:14 - l_animal: Bets €0.11
+22:38:25 - Diver: Folds
+*** SUMMARY ***
+l_animal wins main pot of €0.42
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXS1VN2ZK07X8TWHER0WJ2KR
+Hand ID: 01KXS3JY5N3QN5N5SSVT6G80NG
+Date & Time: 2026-07-17 22:36:36 (UTC)
+Table ID: 01KXS1VN2ZEWJZ9Y41TX1K7NHA
+Blinds: €0.02/€0.05
+Total Pot: €1.01
+Rake: €0.05
+*** PLAYERS ***
+Seat 1: l_animal (€5.23) [SB Hero]
+Seat 2: Jouuul (€5.76) [BB]
+Seat 4: Diver (€5.30)
+Seat 5: FlushPur (€5.00)
+Seat 6: skyzo_frene6 (€5.86) [BTN]
+*** HOLE CARDS ***
+l_animal: [5h 8h]
+FlushPur: [As 9s]
+skyzo_frene6: [Qh 5d]
+*** PRE-FLOP ***
+22:36:36 - l_animal: Posts SB €0.02
+22:36:36 - Jouuul: Posts BB €0.05
+22:36:40 - Jouuul: Sits in
+22:36:40 - Diver: Folds
+22:36:43 - FlushPur: Raises to €0.15
+22:36:46 - skyzo_frene6: Calls €0.15
+22:36:46 - l_animal: Folds
+22:36:50 - Jouuul: Folds
+*** FLOP *** [Jc 2h Th]
+22:36:54 - FlushPur: Checks
+22:36:56 - skyzo_frene6: Checks
+*** TURN *** [Jc 2h Th Ah]
+22:37:16 - FlushPur: Bets €0.12
+22:37:20 - skyzo_frene6: Calls €0.12
+*** RIVER *** [Jc 2h Th Ah 7c]
+22:37:27 - FlushPur: Bets €0.20
+22:37:29 - skyzo_frene6: Calls €0.20
+*** SHOWDOWN ***
+FlushPur shows [As 9s] (Pair) [As Ah Jc Th 9s]
+skyzo_frene6 shows [Qh 5d] (High Card) [Ah Qh Jc Th 7c]
+*** SUMMARY ***
+FlushPur wins main pot of €0.96
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXS1VN2ZK07X8TWHER0WJ2KR
+Hand ID: 01KXS3HQG41JD2A66BBJJAQ6XM
+Date & Time: 2026-07-17 22:35:57 (UTC)
+Table ID: 01KXS1VN2ZEWJZ9Y41TX1K7NHA
+Blinds: €0.02/€0.05
+Total Pot: €0.50
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: l_animal (€5.00) [BB Hero]
+Seat 2: Jouuul (€5.76)
+Seat 4: Diver (€5.30)
+Seat 5: FlushPur (€5.00) [BTN]
+Seat 6: skyzo_frene6 (€6.11) [SB]
+*** HOLE CARDS ***
+l_animal: [Th 9h]
+skyzo_frene6: [Qd 7d]
+*** PRE-FLOP ***
+22:35:57 - skyzo_frene6: Posts SB €0.02
+22:35:57 - l_animal: Posts BB €0.05
+22:35:59 - Jouuul: Folds
+22:35:59 - Diver: Folds
+22:36:05 - FlushPur: Folds
+22:36:05 - skyzo_frene6: Calls €0.03
+22:36:07 - l_animal: Checks
+*** FLOP *** [Tc Qc 5h]
+22:36:12 - skyzo_frene6: Checks
+22:36:13 - l_animal: Checks
+*** TURN *** [Tc Qc 5h 2c]
+22:36:17 - skyzo_frene6: Checks
+22:36:18 - l_animal: Bets €0.06
+22:36:21 - skyzo_frene6: Calls €0.06
+*** RIVER *** [Tc Qc 5h 2c 9d]
+22:36:25 - Jouuul: Sits in
+22:36:25 - skyzo_frene6: Checks
+22:36:27 - Jouuul: Sits in
+22:36:28 - l_animal: Bets €0.14
+22:36:30 - skyzo_frene6: Calls €0.14
+*** SHOWDOWN ***
+skyzo_frene6 shows [Qd 7d] (Pair) [Qd Qc Tc 9d 7d]
+l_animal shows [Th 9h] (Two Pair) [Th Tc 9h 9d Qc]
+*** SUMMARY ***
+l_animal wins main pot of €0.48

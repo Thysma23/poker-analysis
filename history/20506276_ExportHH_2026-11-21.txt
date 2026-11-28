@@ -1,0 +1,566 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M7Y4RMRSRQFJ2ZFN9EVBZZEF
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M7Y540X48NQ6YKCP452E69BH
+Date & Time: 2026-11-21 04:16:35 (UTC)
+Table ID: 01M7Y4RMS77VCZT5D9AD9B2X22
+Blinds: 50/100
+Total Pot: 1402
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mahon78 (581) [SB]
+Seat 2: drunm (240) [BB]
+Seat 3: l_animal (679) [BTN Hero]
+*** HOLE CARDS ***
+Mahon78: [Qc Th]
+drunm: [9s 8d]
+l_animal: [Qd Kd]
+*** PRE-FLOP ***
+04:16:35 - Mahon78: Posts SB 50
+04:16:35 - drunm: Posts BB 100
+04:16:39 - l_animal: Raises to 679 and is all-in
+04:16:40 - Mahon78: Calls 531 and is all-in
+04:16:43 - drunm: Calls 140 and is all-in
+*** FLOP *** [3c 7c Jc]
+*** TURN *** [3c 7c Jc 5s]
+*** RIVER *** [3c 7c Jc 5s Js]
+*** SHOWDOWN ***
+Mahon78 shows [Qc Th] (Pair) [Js Jc Qc Th 7c]
+l_animal shows [Qd Kd] (Pair) [Js Jc Kd Qd 7c]
+drunm shows [9s 8d] (Pair) [Js Jc 9s 8d 7c]
+*** SUMMARY ***
+l_animal wins main pot of 720
+l_animal wins 1st side pot of 682
+l_animal finished 1st and wins 4.00 EUR
+Mahon78 finished 2nd
+drunm finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M7Y4RMRSRQFJ2ZFN9EVBZZEF
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M7Y53D6C3P1ZN3SEZVE94JPZ
+Date & Time: 2026-11-21 04:16:15 (UTC)
+Table ID: 01M7Y4RMS77VCZT5D9AD9B2X22
+Blinds: 50/100
+Total Pot: 679
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mahon78 (681) [BB]
+Seat 2: drunm (340) [BTN]
+Seat 3: l_animal (479) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [Ts Qc]
+*** PRE-FLOP ***
+04:16:15 - l_animal: Posts SB 50
+04:16:15 - Mahon78: Posts BB 100
+04:16:17 - drunm: Calls 100
+04:16:22 - l_animal: Raises to 479 and is all-in
+04:16:30 - Mahon78: Folds
+04:16:32 - drunm: Folds
+*** SUMMARY ***
+l_animal wins main pot of 679
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M7Y4RMRSRQFJ2ZFN9EVBZZEF
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M7Y532CBHTQKK74D7X24D22S
+Date & Time: 2026-11-21 04:16:04 (UTC)
+Table ID: 01M7Y4RMS77VCZT5D9AD9B2X22
+Blinds: 50/100
+Total Pot: 350
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mahon78 (531) [BTN]
+Seat 2: drunm (390) [SB]
+Seat 3: l_animal (579) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [8c 5h]
+*** PRE-FLOP ***
+04:16:04 - drunm: Posts SB 50
+04:16:04 - l_animal: Posts BB 100
+04:16:08 - Mahon78: Raises to 200
+04:16:10 - drunm: Folds
+04:16:12 - l_animal: Folds
+*** SUMMARY ***
+Mahon78 wins main pot of 350
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M7Y4RMRSRQFJ2ZFN9EVBZZEF
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M7Y52ARNNQXF3SSYEHHWEAGF
+Date & Time: 2026-11-21 04:15:40 (UTC)
+Table ID: 01M7Y4RMS77VCZT5D9AD9B2X22
+Blinds: 40/80
+Total Pot: 120
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mahon78 (571) [SB]
+Seat 2: drunm (350) [BB]
+Seat 3: l_animal (579) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [4c 8c]
+*** PRE-FLOP ***
+04:15:40 - Mahon78: Posts SB 40
+04:15:40 - drunm: Posts BB 80
+04:15:47 - l_animal: Folds
+04:16:01 - Mahon78: Folds
+*** SUMMARY ***
+drunm wins main pot of 120
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M7Y4RMRSRQFJ2ZFN9EVBZZEF
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M7Y517AH6G23NZ5BST1AB8ZN
+Date & Time: 2026-11-21 04:15:04 (UTC)
+Table ID: 01M7Y4RMS77VCZT5D9AD9B2X22
+Blinds: 40/80
+Total Pot: 579
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mahon78 (764) [BB]
+Seat 2: drunm (543) [BTN]
+Seat 3: l_animal (193) [SB Hero]
+*** HOLE CARDS ***
+drunm: [8c As]
+l_animal: [Kh 7d]
+*** PRE-FLOP ***
+04:15:04 - l_animal: Posts SB 40
+04:15:04 - Mahon78: Posts BB 80
+04:15:05 - drunm: Raises to 160
+04:15:08 - l_animal: Raises to 193 and is all-in
+04:15:12 - Mahon78: Calls 113
+04:15:12 - drunm: Calls 33
+*** FLOP *** [9h 6c 5d]
+04:15:29 - Mahon78: Sits out
+04:15:29 - Mahon78: Checks
+04:15:29 - drunm: Bets 80
+04:15:30 - Mahon78: Folds
+04:15:31 - Mahon78: Sits in
+*** TURN *** [9h 6c 5d 8h]
+*** RIVER *** [9h 6c 5d 8h 4h]
+*** SHOWDOWN ***
+l_animal shows [Kh 7d] (Straight) [9h 8h 7d 6c 5d]
+drunm shows [8c As] (Pair) [8h 8c As 9h 6c]
+*** SUMMARY ***
+l_animal wins main pot of 579
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M7Y4RMRSRQFJ2ZFN9EVBZZEF
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M7Y50YYEM4JJY2SNJWB11TSW
+Date & Time: 2026-11-21 04:14:55 (UTC)
+Table ID: 01M7Y4RMS77VCZT5D9AD9B2X22
+Blinds: 40/80
+Total Pot: 120
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mahon78 (764) [BTN]
+Seat 2: drunm (583) [SB]
+Seat 3: l_animal (153) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [Kd 4d]
+*** PRE-FLOP ***
+04:14:55 - drunm: Posts SB 40
+04:14:55 - l_animal: Posts BB 80
+04:14:58 - Mahon78: Folds
+04:15:00 - drunm: Folds
+*** SUMMARY ***
+l_animal wins main pot of 120
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M7Y4RMRSRQFJ2ZFN9EVBZZEF
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M7Y4ZZTJANTFWZ6W5BMYHYEY
+Date & Time: 2026-11-21 04:14:23 (UTC)
+Table ID: 01M7Y4RMS77VCZT5D9AD9B2X22
+Blinds: 30/60
+Total Pot: 240
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mahon78 (704) [SB]
+Seat 2: drunm (643) [BB]
+Seat 3: l_animal (153) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [2d 5d]
+*** PRE-FLOP ***
+04:14:23 - Mahon78: Posts SB 30
+04:14:23 - drunm: Posts BB 60
+04:14:31 - l_animal: Folds
+04:14:40 - Mahon78: Calls 30
+04:14:43 - drunm: Checks
+*** FLOP *** [4c 8d 6s]
+04:14:47 - Mahon78: Bets 120
+04:14:52 - drunm: Folds
+*** SUMMARY ***
+Mahon78 wins main pot of 240
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M7Y4RMRSRQFJ2ZFN9EVBZZEF
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M7Y4ZA2WHC2EA2YB8KHNR3KA
+Date & Time: 2026-11-21 04:14:01 (UTC)
+Table ID: 01M7Y4RMS77VCZT5D9AD9B2X22
+Blinds: 30/60
+Total Pot: 704
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mahon78 (644) [BB]
+Seat 2: drunm (643) [BTN]
+Seat 3: l_animal (213) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [4h Ah]
+*** PRE-FLOP ***
+04:14:01 - l_animal: Posts SB 30
+04:14:01 - Mahon78: Posts BB 60
+04:14:03 - drunm: Folds
+04:14:04 - l_animal: Calls 30
+04:14:06 - Mahon78: Checks
+*** FLOP *** [7c Kc 9c]
+04:14:11 - l_animal: Checks
+04:14:15 - Mahon78: Bets 584 and is all-in
+04:14:20 - l_animal: Folds
+*** SUMMARY ***
+Mahon78 wins main pot of 704
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M7Y4RMRSRQFJ2ZFN9EVBZZEF
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M7Y4YGY3C2NNYPRYKAA1XD2V
+Date & Time: 2026-11-21 04:13:35 (UTC)
+Table ID: 01M7Y4RMS77VCZT5D9AD9B2X22
+Blinds: 20/40
+Total Pot: 120
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mahon78 (644) [BTN]
+Seat 2: drunm (603) [SB]
+Seat 3: l_animal (253) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [Qh 9c]
+*** PRE-FLOP ***
+04:13:35 - drunm: Posts SB 20
+04:13:35 - l_animal: Posts BB 40
+04:13:40 - Mahon78: Folds
+04:13:40 - drunm: Calls 20
+04:13:42 - l_animal: Checks
+*** FLOP *** [Jd Ac 5s]
+04:13:45 - drunm: Bets 40
+04:13:57 - l_animal: Folds
+*** SUMMARY ***
+drunm wins main pot of 120
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M7Y4RMRSRQFJ2ZFN9EVBZZEF
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M7Y4XNCJZTVAJW7MD2D4FJBJ
+Date & Time: 2026-11-21 04:13:07 (UTC)
+Table ID: 01M7Y4RMS77VCZT5D9AD9B2X22
+Blinds: 20/40
+Total Pot: 644
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mahon78 (322) [SB]
+Seat 2: drunm (925) [BB]
+Seat 3: l_animal (253) [BTN Hero]
+*** HOLE CARDS ***
+Mahon78: [Th 9h]
+drunm: [3s Ah]
+l_animal: [6d 8h]
+*** PRE-FLOP ***
+04:13:07 - Mahon78: Posts SB 20
+04:13:07 - drunm: Posts BB 40
+04:13:13 - l_animal: Folds
+04:13:14 - Mahon78: Calls 20
+04:13:16 - drunm: Raises to 80
+04:13:19 - Mahon78: Calls 40
+*** FLOP *** [8s 2c 5h]
+04:13:22 - Mahon78: Checks
+04:13:24 - drunm: Bets 845 and is all-in
+04:13:25 - Mahon78: Calls 242 and is all-in
+*** TURN *** [8s 2c 5h Qh]
+*** RIVER *** [8s 2c 5h Qh 9s]
+*** SHOWDOWN ***
+Mahon78 shows [Th 9h] (Pair) [9s 9h Qh Th 8s]
+drunm shows [3s Ah] (High Card) [Ah Qh 9s 8s 5h]
+*** SUMMARY ***
+Mahon78 wins main pot of 644
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M7Y4RMRSRQFJ2ZFN9EVBZZEF
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M7Y4WSHBKW3QC5WFSH8W5KPZ
+Date & Time: 2026-11-21 04:12:38 (UTC)
+Table ID: 01M7Y4RMS77VCZT5D9AD9B2X22
+Blinds: 15/30
+Total Pot: 474
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mahon78 (445) [BB]
+Seat 2: drunm (742) [BTN]
+Seat 3: l_animal (313) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [Ac 2s]
+*** PRE-FLOP ***
+04:12:38 - l_animal: Posts SB 15
+04:12:38 - Mahon78: Posts BB 30
+04:12:40 - drunm: Raises to 60
+04:12:46 - l_animal: Calls 45
+04:12:53 - Mahon78: Calls 30
+*** FLOP *** [Kh Jd 9h]
+04:12:56 - l_animal: Checks
+04:12:58 - Mahon78: Bets 63
+04:13:00 - drunm: Raises to 231
+04:13:01 - l_animal: Folds
+04:13:03 - Mahon78: Folds
+*** SUMMARY ***
+drunm wins main pot of 474
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M7Y4RMRSRQFJ2ZFN9EVBZZEF
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M7Y4W2YTFQ7MT1VRC5X1H8X1
+Date & Time: 2026-11-21 04:12:15 (UTC)
+Table ID: 01M7Y4RMS77VCZT5D9AD9B2X22
+Blinds: 15/30
+Total Pot: 195
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mahon78 (475) [BTN]
+Seat 2: drunm (772) [SB]
+Seat 3: l_animal (253) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [9d 8d]
+*** PRE-FLOP ***
+04:12:15 - drunm: Posts SB 15
+04:12:15 - l_animal: Posts BB 30
+04:12:20 - Mahon78: Calls 30
+04:12:21 - drunm: Calls 15
+04:12:27 - l_animal: Raises to 135
+04:12:35 - Mahon78: Folds
+04:12:35 - drunm: Folds
+*** SUMMARY ***
+l_animal wins main pot of 195
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M7Y4RMRSRQFJ2ZFN9EVBZZEF
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M7Y4VEY8M4W9NES1QX8TPBEH
+Date & Time: 2026-11-21 04:11:55 (UTC)
+Table ID: 01M7Y4RMS77VCZT5D9AD9B2X22
+Blinds: 15/30
+Total Pot: 120
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mahon78 (490) [SB]
+Seat 2: drunm (802) [BB]
+Seat 3: l_animal (208) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [2d Qd]
+*** PRE-FLOP ***
+04:11:55 - Mahon78: Posts SB 15
+04:11:55 - drunm: Posts BB 30
+04:11:58 - l_animal: Raises to 75
+04:12:12 - Mahon78: Folds
+04:12:12 - drunm: Folds
+*** SUMMARY ***
+l_animal wins main pot of 120
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M7Y4RMRSRQFJ2ZFN9EVBZZEF
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M7Y4T9G8X6ZE46KKYAP803YT
+Date & Time: 2026-11-21 04:11:16 (UTC)
+Table ID: 01M7Y4RMS77VCZT5D9AD9B2X22
+Blinds: 10/20
+Total Pot: 624
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mahon78 (510) [BB]
+Seat 2: drunm (480) [BTN]
+Seat 3: l_animal (510) [SB Hero]
+*** HOLE CARDS ***
+drunm: [Js Ts]
+l_animal: [Ad 4s]
+*** PRE-FLOP ***
+04:11:16 - l_animal: Posts SB 10
+04:11:16 - Mahon78: Posts BB 20
+04:11:18 - drunm: Raises to 40
+04:11:20 - l_animal: Raises to 120
+04:11:24 - Mahon78: Folds
+04:11:24 - drunm: Calls 80
+*** FLOP *** [3d 9s 2h]
+04:11:31 - l_animal: Bets 91
+04:11:32 - drunm: Raises to 182
+04:11:34 - l_animal: Calls 91
+*** TURN *** [3d 9s 2h Qs]
+04:11:38 - l_animal: Checks
+04:11:39 - drunm: Checks
+*** RIVER *** [3d 9s 2h Qs Th]
+04:11:46 - l_animal: Checks
+04:11:49 - drunm: Checks
+*** SHOWDOWN ***
+l_animal shows [Ad 4s] (High Card) [Ad Qs Th 9s 4s]
+drunm shows [Js Ts] (Pair) [Ts Th Qs Js 9s]
+*** SUMMARY ***
+drunm wins main pot of 624
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M7Y4RMRSRQFJ2ZFN9EVBZZEF
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M7Y4S1KBMECR841GMH81QCC9
+Date & Time: 2026-11-21 04:10:36 (UTC)
+Table ID: 01M7Y4RMS77VCZT5D9AD9B2X22
+Blinds: 10/20
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 1: Mahon78 (500) [BTN]
+Seat 2: drunm (500) [SB]
+Seat 3: l_animal (500) [BB Hero]
+*** HOLE CARDS ***
+Mahon78: [Tc 3c]
+drunm: [9c 8c]
+l_animal: [8h Td]
+*** PRE-FLOP ***
+04:10:36 - drunm: Posts SB 10
+04:10:36 - l_animal: Posts BB 20
+04:10:39 - Mahon78: Calls 20
+04:10:40 - drunm: Calls 10
+04:10:42 - l_animal: Checks
+*** FLOP *** [2c Jh Ah]
+04:10:45 - drunm: Checks
+04:10:46 - l_animal: Checks
+04:10:58 - Mahon78: Checks
+*** TURN *** [2c Jh Ah 4s]
+04:11:00 - drunm: Checks
+04:11:01 - l_animal: Checks
+04:11:04 - Mahon78: Checks
+*** RIVER *** [2c Jh Ah 4s 4c]
+04:11:07 - drunm: Checks
+04:11:08 - l_animal: Checks
+04:11:10 - Mahon78: Checks
+*** SHOWDOWN ***
+drunm shows [9c 8c] (Pair) [4s 4c Ah Jh 9c]
+l_animal shows [8h Td] (Pair) [4s 4c Ah Jh Td]
+Mahon78 shows [Tc 3c] (Pair) [4s 4c Ah Jh Tc]
+*** SUMMARY ***
+Mahon78 wins main pot of 30
+l_animal wins main pot of 30

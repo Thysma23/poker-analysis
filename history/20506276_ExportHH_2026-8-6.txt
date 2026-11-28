@@ -1,0 +1,1500 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA6Q8CTHZMJEEN004T2D72M
+Date & Time: 2026-08-06 00:14:11 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 80
+Blinds: 400/800
+Total Pot: 30500
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (12330, €2.50 bounty) [Hero]
+Seat 2: alexGrt22 (115939, €8.37 bounty) [BTN]
+Seat 3: -RushHour- (36106, €6.75 bounty) [SB]
+Seat 4: Seven-mouss (37960, €2.50 bounty) [BB]
+Seat 6: Dmgg (52557, €3.00 bounty)
+*** HOLE CARDS ***
+l_animal: [Qc Ac]
+Seven-mouss: [Js Jh]
+*** PRE-FLOP ***
+00:14:11 - l_animal: Posts Ante 80
+00:14:11 - alexGrt22: Posts Ante 80
+00:14:11 - -RushHour-: Posts Ante 80
+00:14:11 - Seven-mouss: Posts Ante 80
+00:14:11 - Dmgg: Posts Ante 80
+00:14:11 - -RushHour-: Posts SB 400
+00:14:11 - Seven-mouss: Posts BB 800
+00:14:13 - Dmgg: Folds
+00:14:16 - l_animal: Raises to 2400
+00:14:17 - alexGrt22: Calls 2400
+00:14:20 - l_animal: Reconnected
+00:14:26 - -RushHour-: Folds
+00:14:31 - Seven-mouss: Calls 1600
+*** FLOP *** [4d Td 6d]
+00:14:35 - Seven-mouss: Checks
+00:14:39 - l_animal: Bets 2800
+00:14:40 - alexGrt22: Calls 2800
+00:14:44 - Seven-mouss: Raises to 35480 and is all-in
+00:14:49 - l_animal: Calls 7050 and is all-in
+00:14:49 - alexGrt22: Folds
+*** TURN *** [4d Td 6d 2d]
+*** RIVER *** [4d Td 6d 2d 7h]
+*** SHOWDOWN ***
+Seven-mouss shows [Js Jh] (Pair) [Js Jh Td 7h 6d]
+l_animal shows [Qc Ac] (High Card) [Ac Qc Td 7h 6d]
+*** SUMMARY ***
+Seven-mouss wins main pot of 30500
+l_animal finished 134th
+Seven-mouss wins €0.50 for eliminating l_animal (x0.4), Seven-mouss own bounty increases from €2.50 to €3.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA6N38A9Q36VF8ZJS9JVFTG
+Date & Time: 2026-08-06 00:13:00 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 80
+Blinds: 400/800
+Total Pot: 115939
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (14810, €2.50 bounty) [BTN Hero]
+Seat 2: alexGrt22 (103219, €8.37 bounty) [SB]
+Seat 3: -RushHour- (36986, €6.75 bounty) [BB]
+Seat 4: Seven-mouss (47240, €2.50 bounty)
+Seat 6: Dmgg (52637, €3.00 bounty)
+*** HOLE CARDS ***
+l_animal: [Jd 5d]
+*** PRE-FLOP ***
+00:13:00 - l_animal: Posts Ante 80
+00:13:00 - alexGrt22: Posts Ante 80
+00:13:00 - -RushHour-: Posts Ante 80
+00:13:00 - Seven-mouss: Posts Ante 80
+00:13:00 - Dmgg: Posts Ante 80
+00:13:00 - alexGrt22: Posts SB 400
+00:13:00 - -RushHour-: Posts BB 800
+00:13:06 - Seven-mouss: Calls 800
+00:13:26 - Dmgg: Sits out
+00:13:26 - Dmgg: Folds
+00:13:30 - Dmgg: Sits in
+00:13:36 - l_animal: Raises to 2400
+00:13:37 - alexGrt22: Raises to 9200
+00:13:42 - -RushHour-: Folds
+00:13:49 - Seven-mouss: Calls 8400
+00:13:51 - l_animal: Folds
+*** FLOP *** [Qs 9h Td]
+00:13:55 - alexGrt22: Bets 93939 and is all-in
+00:14:07 - Seven-mouss: Folds
+*** SUMMARY ***
+alexGrt22 wins main pot of 115939
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA6KA5JNJ8C5WWSN994W8CG
+Date & Time: 2026-08-06 00:12:02 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 80
+Blinds: 400/800
+Total Pot: 4859
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (12090, €2.50 bounty) [SB Hero]
+Seat 2: alexGrt22 (104099, €8.37 bounty) [BB]
+Seat 3: -RushHour- (37066, €6.75 bounty)
+Seat 4: Seven-mouss (48120, €2.50 bounty)
+Seat 6: Dmgg (53517, €3.00 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Th Qd]
+*** PRE-FLOP ***
+00:12:02 - l_animal: Posts Ante 80
+00:12:02 - alexGrt22: Posts Ante 80
+00:12:02 - -RushHour-: Posts Ante 80
+00:12:02 - Seven-mouss: Posts Ante 80
+00:12:02 - Dmgg: Posts Ante 80
+00:12:02 - l_animal: Posts SB 400
+00:12:02 - alexGrt22: Posts BB 800
+00:12:09 - -RushHour-: Folds
+00:12:12 - Seven-mouss: Calls 800
+00:12:15 - Dmgg: Calls 800
+00:12:19 - l_animal: Calls 400
+00:12:20 - alexGrt22: Checks
+*** FLOP *** [Ks 9d 2h]
+00:12:27 - l_animal: Checks
+00:12:28 - alexGrt22: Checks
+00:12:33 - Seven-mouss: Checks
+00:12:35 - Dmgg: Checks
+*** TURN *** [Ks 9d 2h Js]
+00:12:46 - l_animal: Bets 1259
+00:12:47 - alexGrt22: Folds
+00:12:54 - Seven-mouss: Folds
+00:12:57 - Dmgg: Folds
+*** SUMMARY ***
+l_animal wins main pot of 4859
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA6HM354218AXR6RW8APEBD
+Date & Time: 2026-08-06 00:11:06 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 70
+Blinds: 350/700
+Total Pot: 43040
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (12860, €2.50 bounty) [BB Hero]
+Seat 2: alexGrt22 (104169, €8.37 bounty)
+Seat 3: -RushHour- (37136, €6.75 bounty)
+Seat 4: Seven-mouss (48190, €2.50 bounty)
+Seat 5: Atlas69 (21030, €2.50 bounty) [BTN]
+Seat 6: Dmgg (31507, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [9s 3h]
+Atlas69: [8s Ts]
+Dmgg: [Kc Jc]
+*** PRE-FLOP ***
+00:11:06 - l_animal: Posts Ante 70
+00:11:06 - alexGrt22: Posts Ante 70
+00:11:06 - -RushHour-: Posts Ante 70
+00:11:06 - Seven-mouss: Posts Ante 70
+00:11:06 - Atlas69: Posts Ante 70
+00:11:06 - Dmgg: Posts Ante 70
+00:11:06 - Dmgg: Posts SB 350
+00:11:06 - l_animal: Posts BB 700
+00:11:08 - alexGrt22: Folds
+00:11:15 - -RushHour-: Folds
+00:11:15 - Seven-mouss: Folds
+00:11:18 - Atlas69: Raises to 2100
+00:11:28 - Dmgg: Calls 1750
+00:11:30 - l_animal: Folds
+*** FLOP *** [7s 7h Jh]
+00:11:34 - Dmgg: Checks
+00:11:36 - Atlas69: Bets 5320
+00:11:39 - Dmgg: Raises to 10640
+00:11:41 - Atlas69: Raises to 18860 and is all-in
+00:11:42 - Dmgg: Calls 8220
+*** TURN *** [7s 7h Jh Jd]
+*** RIVER *** [7s 7h Jh Jd Qd]
+*** SHOWDOWN ***
+Dmgg shows [Kc Jc] (Full House) [Jh Jd Jc 7s 7h]
+Atlas69 shows [8s Ts] (Two Pair) [Jh Jd 7s 7h Qd]
+*** SUMMARY ***
+Dmgg wins main pot of 43040
+Atlas69 finished 147th
+Dmgg wins €0.50 for eliminating Atlas69 (x0.4), Dmgg own bounty increases from €2.50 to €3.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA6GESQNF9EWYZT40SRCK8J
+Date & Time: 2026-08-06 00:10:28 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 70
+Blinds: 350/700
+Total Pot: 5040
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (12930, €2.50 bounty) [Hero]
+Seat 2: alexGrt22 (102419, €8.37 bounty)
+Seat 3: -RushHour- (37206, €6.75 bounty)
+Seat 4: Seven-mouss (48260, €2.50 bounty) [BTN]
+Seat 5: Atlas69 (21800, €2.50 bounty) [SB]
+Seat 6: Dmgg (32277, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [3d 4d]
+*** PRE-FLOP ***
+00:10:28 - l_animal: Posts Ante 70
+00:10:28 - alexGrt22: Posts Ante 70
+00:10:28 - -RushHour-: Posts Ante 70
+00:10:28 - Seven-mouss: Posts Ante 70
+00:10:28 - Atlas69: Posts Ante 70
+00:10:28 - Dmgg: Posts Ante 70
+00:10:28 - Atlas69: Posts SB 350
+00:10:28 - Dmgg: Posts BB 700
+00:10:35 - l_animal: Folds
+00:10:36 - alexGrt22: Calls 700
+00:10:46 - -RushHour-: Folds
+00:10:46 - Seven-mouss: Folds
+00:10:48 - Atlas69: Calls 350
+00:10:50 - Dmgg: Checks
+*** FLOP *** [Kd 3h 2c]
+00:10:54 - Atlas69: Checks
+00:10:56 - Dmgg: Checks
+00:10:57 - alexGrt22: Bets 2520
+00:10:59 - Atlas69: Folds
+00:11:03 - Dmgg: Folds
+*** SUMMARY ***
+alexGrt22 wins main pot of 5040
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA6FSZ6Q9W1CFGDAP6HWMA8
+Date & Time: 2026-08-06 00:10:07 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 70
+Blinds: 350/700
+Total Pot: 3570
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (11530, €2.50 bounty) [Hero]
+Seat 2: alexGrt22 (102489, €8.37 bounty)
+Seat 3: -RushHour- (37276, €6.75 bounty) [BTN]
+Seat 4: Seven-mouss (48680, €2.50 bounty) [SB]
+Seat 5: Atlas69 (22570, €2.50 bounty) [BB]
+Seat 6: Dmgg (32347, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [9h As]
+*** PRE-FLOP ***
+00:10:07 - l_animal: Posts Ante 70
+00:10:07 - alexGrt22: Posts Ante 70
+00:10:07 - -RushHour-: Posts Ante 70
+00:10:07 - Seven-mouss: Posts Ante 70
+00:10:07 - Atlas69: Posts Ante 70
+00:10:07 - Dmgg: Posts Ante 70
+00:10:07 - Seven-mouss: Posts SB 350
+00:10:07 - Atlas69: Posts BB 700
+00:10:10 - Dmgg: Folds
+00:10:16 - l_animal: Raises to 2100
+00:10:17 - alexGrt22: Folds
+00:10:21 - -RushHour-: Folds
+00:10:21 - Seven-mouss: Folds
+00:10:25 - Atlas69: Folds
+*** SUMMARY ***
+l_animal wins main pot of 3570
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA6DQ7VKA2AGE17Q5FR6R8F
+Date & Time: 2026-08-06 00:08:58 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 60
+Blinds: 300/600
+Total Pot: 48680
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (19750, €2.50 bounty) [Hero]
+Seat 2: alexGrt22 (122179, €8.37 bounty) [BTN]
+Seat 3: -RushHour- (37636, €6.75 bounty) [SB]
+Seat 4: Seven-mouss (19690, €2.50 bounty) [BB]
+Seat 5: Atlas69 (23230, €2.50 bounty)
+Seat 6: Dmgg (32407, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Qs Td]
+alexGrt22: [Jh Qc]
+Seven-mouss: [8d Ad]
+*** PRE-FLOP ***
+00:08:58 - l_animal: Posts Ante 60
+00:08:58 - alexGrt22: Posts Ante 60
+00:08:58 - -RushHour-: Posts Ante 60
+00:08:58 - Seven-mouss: Posts Ante 60
+00:08:58 - Atlas69: Posts Ante 60
+00:08:58 - Dmgg: Posts Ante 60
+00:08:58 - -RushHour-: Posts SB 300
+00:08:58 - Seven-mouss: Posts BB 600
+00:09:03 - Atlas69: Calls 600
+00:09:08 - Dmgg: Folds
+00:09:18 - l_animal: Raises to 2100
+00:09:19 - alexGrt22: Raises to 8160
+00:09:25 - -RushHour-: Folds
+00:09:27 - Seven-mouss: Calls 7560
+00:09:27 - Atlas69: Folds
+00:09:45 - l_animal: Calls 6060
+*** FLOP *** [Ac 2h 9s]
+00:09:51 - Seven-mouss: Bets 11470 and is all-in
+00:09:56 - l_animal: Folds
+00:09:57 - alexGrt22: Calls 11470
+*** TURN *** [Ac 2h 9s Jd]
+*** RIVER *** [Ac 2h 9s Jd 6c]
+*** SHOWDOWN ***
+Seven-mouss shows [8d Ad] (Pair) [Ad Ac Jd 9s 8d]
+alexGrt22 shows [Jh Qc] (Pair) [Jh Jd Ac Qc 9s]
+*** SUMMARY ***
+Seven-mouss wins main pot of 48680
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA6C3GJMYNSTW7PN9K09CTG
+Date & Time: 2026-08-06 00:08:05 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 60
+Blinds: 300/600
+Total Pot: 11484
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (19810, €2.50 bounty) [BTN Hero]
+Seat 2: alexGrt22 (124039, €8.37 bounty) [SB]
+Seat 3: -RushHour- (38296, €6.75 bounty) [BB]
+Seat 4: Seven-mouss (21550, €2.50 bounty)
+Seat 5: Atlas69 (23890, €2.50 bounty)
+Seat 6: Dmgg (27307, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [6c 5d]
+*** PRE-FLOP ***
+00:08:05 - l_animal: Posts Ante 60
+00:08:05 - alexGrt22: Posts Ante 60
+00:08:05 - -RushHour-: Posts Ante 60
+00:08:05 - Seven-mouss: Posts Ante 60
+00:08:05 - Atlas69: Posts Ante 60
+00:08:05 - Dmgg: Posts Ante 60
+00:08:05 - alexGrt22: Posts SB 300
+00:08:05 - -RushHour-: Posts BB 600
+00:08:10 - Seven-mouss: Calls 600
+00:08:12 - Atlas69: Calls 600
+00:08:15 - Dmgg: Raises to 1800
+00:08:17 - l_animal: Folds
+00:08:22 - alexGrt22: Calls 1500
+00:08:25 - -RushHour-: Folds
+00:08:34 - Seven-mouss: Calls 1200
+00:08:34 - Atlas69: Folds
+*** FLOP *** [2c Qc Kd]
+00:08:37 - alexGrt22: Checks
+00:08:42 - Seven-mouss: Checks
+00:08:46 - Dmgg: Bets 4524
+00:08:47 - alexGrt22: Folds
+00:08:55 - Seven-mouss: Folds
+*** SUMMARY ***
+Dmgg wins main pot of 11484
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA6AK4RWVKNSYW5Z1W2YNME
+Date & Time: 2026-08-06 00:07:16 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 60
+Blinds: 300/600
+Total Pot: 23890
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (20170, €2.50 bounty) [SB Hero]
+Seat 2: alexGrt22 (125899, €8.37 bounty) [BB]
+Seat 3: -RushHour- (38356, €6.75 bounty)
+Seat 4: Seven-mouss (23410, €2.50 bounty)
+Seat 5: Atlas69 (19690, €2.50 bounty)
+Seat 6: Dmgg (27367, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [4c 8d]
+*** PRE-FLOP ***
+00:07:16 - l_animal: Posts Ante 60
+00:07:16 - alexGrt22: Posts Ante 60
+00:07:16 - -RushHour-: Posts Ante 60
+00:07:16 - Seven-mouss: Posts Ante 60
+00:07:16 - Atlas69: Posts Ante 60
+00:07:16 - Dmgg: Posts Ante 60
+00:07:16 - l_animal: Posts SB 300
+00:07:16 - alexGrt22: Posts BB 600
+00:07:18 - -RushHour-: Folds
+00:07:26 - Seven-mouss: Calls 600
+00:07:29 - Atlas69: Raises to 1800
+00:07:31 - Dmgg: Folds
+00:07:31 - l_animal: Folds
+00:07:32 - alexGrt22: Calls 1200
+00:07:38 - Seven-mouss: Calls 1200
+*** FLOP *** [3s 6h 5h]
+00:07:42 - alexGrt22: Checks
+00:07:49 - Seven-mouss: Checks
+00:07:52 - Atlas69: Bets 17830 and is all-in
+00:07:53 - alexGrt22: Folds
+00:08:02 - Seven-mouss: Folds
+*** SUMMARY ***
+Atlas69 wins main pot of 23890
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA692XH9A16JZE2Z2DRVCA3
+Date & Time: 2026-08-06 00:06:26 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 60
+Blinds: 300/600
+Total Pot: 40340
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (19900, €2.50 bounty) [BB Hero]
+Seat 2: alexGrt22 (125959, €8.37 bounty)
+Seat 3: -RushHour- (38086, €6.75 bounty)
+Seat 4: Seven-mouss (23470, €2.50 bounty)
+Seat 5: Atlas69 (19750, €2.50 bounty) [BTN]
+Seat 6: Dmgg (27727, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Ah Td]
+-RushHour-: [Qs As]
+*** PRE-FLOP ***
+00:06:26 - l_animal: Posts Ante 60
+00:06:26 - alexGrt22: Posts Ante 60
+00:06:26 - -RushHour-: Posts Ante 60
+00:06:26 - Seven-mouss: Posts Ante 60
+00:06:26 - Atlas69: Posts Ante 60
+00:06:26 - Dmgg: Posts Ante 60
+00:06:26 - Dmgg: Posts SB 300
+00:06:26 - l_animal: Posts BB 600
+00:06:29 - alexGrt22: Folds
+00:06:34 - -RushHour-: Raises to 1500
+00:06:34 - Seven-mouss: Folds
+00:06:36 - Atlas69: Folds
+00:06:42 - Dmgg: Folds
+00:06:45 - l_animal: Raises to 4500
+00:06:56 - -RushHour-: Raises to 38026 and is all-in
+00:07:04 - l_animal: Calls 15340 and is all-in
+*** FLOP *** [6s 4c Ac]
+*** TURN *** [6s 4c Ac 4d]
+*** RIVER *** [6s 4c Ac 4d Kc]
+*** SHOWDOWN ***
+l_animal shows [Ah Td] (Two Pair) [Ah Ac 4d 4c Kc]
+-RushHour- shows [Qs As] (Two Pair) [As Ac 4d 4c Kc]
+*** SUMMARY ***
+l_animal wins main pot of 20170
+-RushHour- wins main pot of 20170
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA675EAWZZB4FPMDK1D1AB1
+Date & Time: 2026-08-06 00:05:24 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 50
+Blinds: 250/500
+Total Pot: 4800
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (19950, €2.50 bounty) [Hero]
+Seat 2: alexGrt22 (126009, €8.37 bounty)
+Seat 3: -RushHour- (38136, €6.75 bounty)
+Seat 4: Seven-mouss (23120, €2.50 bounty) [BTN]
+Seat 5: Atlas69 (19400, €2.50 bounty) [SB]
+Seat 6: Dmgg (28277, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [7c 9d]
+Seven-mouss: [7h 8h]
+Atlas69: [8s 7d]
+*** PRE-FLOP ***
+00:05:24 - l_animal: Posts Ante 50
+00:05:24 - alexGrt22: Posts Ante 50
+00:05:24 - -RushHour-: Posts Ante 50
+00:05:24 - Seven-mouss: Posts Ante 50
+00:05:24 - Atlas69: Posts Ante 50
+00:05:24 - Dmgg: Posts Ante 50
+00:05:24 - Atlas69: Posts SB 250
+00:05:24 - Dmgg: Posts BB 500
+00:05:29 - l_animal: Folds
+00:05:29 - alexGrt22: Folds
+00:05:30 - -RushHour-: Folds
+00:05:39 - Seven-mouss: Calls 500
+00:05:45 - Atlas69: Calls 250
+00:05:47 - Dmgg: Checks
+*** FLOP *** [8d As Qc]
+00:05:51 - Atlas69: Checks
+00:05:53 - Dmgg: Checks
+00:05:56 - Seven-mouss: Bets 500
+00:05:57 - Atlas69: Calls 500
+00:06:02 - Dmgg: Folds
+*** TURN *** [8d As Qc 2s]
+00:06:10 - Atlas69: Checks
+00:06:13 - Seven-mouss: Bets 500
+00:06:14 - Atlas69: Calls 500
+*** RIVER *** [8d As Qc 2s Qs]
+00:06:17 - Atlas69: Bets 500
+00:06:21 - Seven-mouss: Calls 500
+*** SHOWDOWN ***
+Atlas69 shows [8s 7d] (Two Pair) [Qs Qc 8s 8d As]
+Seven-mouss shows [7h 8h] (Two Pair) [Qs Qc 8h 8d As]
+*** SUMMARY ***
+Seven-mouss wins main pot of 2400
+Atlas69 wins main pot of 2400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA65K5ZZBYMAWJ2VPJ22BGB
+Date & Time: 2026-08-06 00:04:32 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 50
+Blinds: 250/500
+Total Pot: 2300
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (20000, €2.50 bounty) [Hero]
+Seat 2: alexGrt22 (126559, €8.37 bounty)
+Seat 3: -RushHour- (38186, €6.75 bounty) [BTN]
+Seat 4: Seven-mouss (21870, €2.50 bounty) [SB]
+Seat 5: Atlas69 (19950, €2.50 bounty) [BB]
+Seat 6: Dmgg (28327, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7c 9d]
+*** PRE-FLOP ***
+00:04:32 - l_animal: Posts Ante 50
+00:04:32 - alexGrt22: Posts Ante 50
+00:04:32 - -RushHour-: Posts Ante 50
+00:04:32 - Seven-mouss: Posts Ante 50
+00:04:32 - Atlas69: Posts Ante 50
+00:04:32 - Dmgg: Posts Ante 50
+00:04:32 - Seven-mouss: Posts SB 250
+00:04:32 - Atlas69: Posts BB 500
+00:04:35 - Dmgg: Folds
+00:04:35 - l_animal: Folds
+00:04:36 - alexGrt22: Calls 500
+00:04:41 - -RushHour-: Folds
+00:04:48 - Seven-mouss: Calls 250
+00:04:48 - Atlas69: Checks
+*** FLOP *** [4s Ad 4h]
+00:04:55 - Seven-mouss: Checks
+00:04:57 - Atlas69: Checks
+00:04:58 - alexGrt22: Checks
+*** TURN *** [4s Ad 4h 8d]
+00:05:05 - Seven-mouss: Checks
+00:05:10 - Atlas69: Checks
+00:05:12 - alexGrt22: Checks
+*** RIVER *** [4s Ad 4h 8d Kd]
+00:05:19 - Seven-mouss: Bets 500
+00:05:19 - Atlas69: Folds
+00:05:20 - alexGrt22: Folds
+*** SUMMARY ***
+Seven-mouss wins main pot of 2300
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA6194QF38VEDW56YFVSPPJ
+Date & Time: 2026-08-06 00:02:11 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 40
+Blinds: 200/400
+Total Pot: 31425
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (10723, €2.50 bounty) [BTN Hero]
+Seat 2: alexGrt22 (127349, €8.37 bounty) [SB]
+Seat 3: -RushHour- (47161, €6.25 bounty) [BB]
+Seat 4: Seven-mouss (19960, €2.50 bounty)
+Seat 6: Dmgg (9699, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Th Kd]
+-RushHour-: [As Ks]
+Dmgg: [8h Kh]
+*** PRE-FLOP ***
+00:02:11 - l_animal: Posts Ante 40
+00:02:11 - alexGrt22: Posts Ante 40
+00:02:11 - -RushHour-: Posts Ante 40
+00:02:11 - Seven-mouss: Posts Ante 40
+00:02:11 - Dmgg: Posts Ante 40
+00:02:11 - alexGrt22: Posts SB 200
+00:02:11 - -RushHour-: Posts BB 400
+00:02:16 - Seven-mouss: Folds
+00:02:22 - Dmgg: Calls 400
+00:02:28 - l_animal: Raises to 1400
+00:02:30 - alexGrt22: Folds
+00:02:37 - -RushHour-: Raises to 47121 and is all-in
+00:02:42 - Dmgg: Calls 9259 and is all-in
+00:03:01 - l_animal: Calls 9283 and is all-in
+*** FLOP *** [4h 3d Qs]
+*** TURN *** [4h 3d Qs 8c]
+*** RIVER *** [4h 3d Qs 8c 4d]
+*** SHOWDOWN ***
+-RushHour- shows [As Ks] (Pair) [4h 4d As Ks Qs]
+l_animal shows [Th Kd] (Pair) [4h 4d Kd Qs Th]
+Dmgg shows [8h Kh] (Two Pair) [8h 8c 4h 4d Kh]
+*** SUMMARY ***
+Dmgg wins main pot of 29377
+-RushHour- wins 1st side pot of 2048
+l_animal finished 178th
+-RushHour- wins €0.50 for eliminating l_animal (x0.4), -RushHour- own bounty increases from €6.25 to €6.75
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA5Z3NC4GS4NQA6WR1WBT9Q
+Date & Time: 2026-08-06 00:01:00 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 40
+Blinds: 200/400
+Total Pot: 7480
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (12533, €2.50 bounty) [SB Hero]
+Seat 2: alexGrt22 (125419, €8.37 bounty) [BB]
+Seat 3: -RushHour- (47201, €6.25 bounty)
+Seat 4: Seven-mouss (20000, €2.50 bounty)
+Seat 6: Dmgg (9739, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [Js Kd]
+*** PRE-FLOP ***
+00:01:00 - l_animal: Posts Ante 40
+00:01:00 - alexGrt22: Posts Ante 40
+00:01:00 - -RushHour-: Posts Ante 40
+00:01:00 - Seven-mouss: Posts Ante 40
+00:01:00 - Dmgg: Posts Ante 40
+00:01:00 - l_animal: Posts SB 200
+00:01:00 - alexGrt22: Posts BB 400
+00:01:15 - -RushHour-: Folds
+00:01:15 - Seven-mouss: Folds
+00:01:23 - Dmgg: Folds
+00:01:31 - l_animal: Raises to 1000
+00:01:33 - alexGrt22: Calls 600
+*** FLOP *** [3h 7h 2d]
+00:01:44 - l_animal: Bets 770
+00:01:48 - alexGrt22: Raises to 4510
+00:02:07 - l_animal: Folds
+*** SUMMARY ***
+alexGrt22 wins main pot of 7480
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA5M12S1MJRXDMW0W3GHHBQ
+Date & Time: 2026-08-05 23:54:56 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 40
+Blinds: 200/400
+Total Pot: 15660
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (12973, €2.50 bounty) [BB Hero]
+Seat 2: alexGrt22 (117229, €6.25 bounty)
+Seat 3: -RushHour- (47241, €6.25 bounty)
+Seat 5: Seven-mouss (7470, €4.25 bounty) [BTN]
+Seat 6: Dmgg (9979, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [6d Th]
+alexGrt22: [Ad Jc]
+Seven-mouss: [2s Kd]
+*** PRE-FLOP ***
+23:54:56 - l_animal: Posts Ante 40
+23:54:56 - alexGrt22: Posts Ante 40
+23:54:56 - -RushHour-: Posts Ante 40
+23:54:56 - Seven-mouss: Posts Ante 40
+23:54:56 - Dmgg: Posts Ante 40
+23:54:56 - Dmgg: Posts SB 200
+23:54:56 - l_animal: Posts BB 400
+23:54:59 - alexGrt22: Raises to 1600
+23:55:05 - -RushHour-: Folds
+23:55:07 - Seven-mouss: Calls 1600
+23:55:09 - Dmgg: Folds
+23:55:09 - l_animal: Folds
+*** FLOP *** [Jd 2h 3s]
+23:55:13 - alexGrt22: Bets 115589 and is all-in
+23:55:14 - Seven-mouss: Calls 5830 and is all-in
+*** TURN *** [Jd 2h 3s Jh]
+*** RIVER *** [Jd 2h 3s Jh 6c]
+*** SHOWDOWN ***
+alexGrt22 shows [Ad Jc] (Three of a Kind) [Jh Jd Jc Ad 6c]
+Seven-mouss shows [2s Kd] (Two Pair) [Jh Jd 2s 2h Kd]
+*** SUMMARY ***
+alexGrt22 wins main pot of 15660
+Seven-mouss finished 185th
+alexGrt22 wins €2.13 for eliminating Seven-mouss (x1), alexGrt22 own bounty increases from €6.25 to €8.37
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA5JT6ZFHP0KTN6ABCM8Z56
+Date & Time: 2026-08-05 23:54:17 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 40
+Blinds: 200/400
+Total Pot: 1400
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (13013, €2.50 bounty) [Hero]
+Seat 2: alexGrt22 (117269, €6.25 bounty)
+Seat 3: -RushHour- (47281, €6.25 bounty) [BTN]
+Seat 5: Seven-mouss (7910, €4.25 bounty) [SB]
+Seat 6: Dmgg (9419, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [8h 9d]
+*** PRE-FLOP ***
+23:54:17 - l_animal: Posts Ante 40
+23:54:17 - alexGrt22: Posts Ante 40
+23:54:17 - -RushHour-: Posts Ante 40
+23:54:17 - Seven-mouss: Posts Ante 40
+23:54:17 - Dmgg: Posts Ante 40
+23:54:17 - Seven-mouss: Posts SB 200
+23:54:17 - Dmgg: Posts BB 400
+23:54:26 - l_animal: Folds
+23:54:26 - alexGrt22: Folds
+23:54:30 - -RushHour-: Folds
+23:54:31 - Seven-mouss: Calls 200
+23:54:35 - Dmgg: Checks
+*** FLOP *** [2h 9h 9c]
+23:54:39 - Seven-mouss: Checks
+23:54:43 - Dmgg: Checks
+*** TURN *** [2h 9h 9c 4d]
+23:54:46 - Seven-mouss: Checks
+23:54:48 - Dmgg: Bets 400
+23:54:53 - Seven-mouss: Folds
+*** SUMMARY ***
+Dmgg wins main pot of 1400
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA5H21RYF7MPG09FP9QHANK
+Date & Time: 2026-08-05 23:53:19 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 35
+Blinds: 175/350
+Total Pot: 15819
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (12261, €2.50 bounty) [Hero]
+Seat 2: alexGrt22 (117304, €6.25 bounty) [BTN]
+Seat 3: -RushHour- (47491, €6.25 bounty) [SB]
+Seat 5: Seven-mouss (7157, €4.25 bounty) [BB]
+Seat 6: Dmgg (10679, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [5s Qs]
+Seven-mouss: [5c Qd]
+*** PRE-FLOP ***
+23:53:19 - l_animal: Posts Ante 35
+23:53:19 - alexGrt22: Posts Ante 35
+23:53:19 - -RushHour-: Posts Ante 35
+23:53:19 - Seven-mouss: Posts Ante 35
+23:53:19 - Dmgg: Posts Ante 35
+23:53:19 - -RushHour-: Posts SB 175
+23:53:19 - Seven-mouss: Posts BB 350
+23:53:25 - Dmgg: Calls 350
+23:53:35 - l_animal: Raises to 1225
+23:53:36 - alexGrt22: Folds
+23:53:38 - -RushHour-: Folds
+23:53:40 - Seven-mouss: Calls 875
+23:53:42 - Dmgg: Calls 875
+*** FLOP *** [9h Tc 5d]
+23:53:47 - Seven-mouss: Bets 5897 and is all-in
+23:53:49 - Dmgg: Folds
+23:54:07 - l_animal: Calls 5897
+*** TURN *** [9h Tc 5d Ks]
+*** RIVER *** [9h Tc 5d Ks Ad]
+*** SHOWDOWN ***
+Seven-mouss shows [5c Qd] (Pair) [5d 5c Ad Ks Qd]
+l_animal shows [5s Qs] (Pair) [5s 5d Ad Ks Qs]
+*** SUMMARY ***
+l_animal wins main pot of 7909
+Seven-mouss wins main pot of 7910
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA5F6Q35R1WZFH03V2NNYJM
+Date & Time: 2026-08-05 23:52:18 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 35
+Blinds: 175/350
+Total Pot: 117304
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (12296, €2.50 bounty) [BTN Hero]
+Seat 2: alexGrt22 (57812, €6.25 bounty) [SB]
+Seat 3: -RushHour- (49101, €6.25 bounty) [BB]
+Seat 5: Seven-mouss (64969, €4.25 bounty)
+Seat 6: Dmgg (10714, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [3s 4d]
+alexGrt22: [6d 5c]
+Seven-mouss: [Ts 2s]
+*** PRE-FLOP ***
+23:52:18 - l_animal: Posts Ante 35
+23:52:18 - alexGrt22: Posts Ante 35
+23:52:18 - -RushHour-: Posts Ante 35
+23:52:18 - Seven-mouss: Posts Ante 35
+23:52:18 - Dmgg: Posts Ante 35
+23:52:18 - alexGrt22: Posts SB 175
+23:52:18 - -RushHour-: Posts BB 350
+23:52:26 - Seven-mouss: Calls 350
+23:52:28 - Dmgg: Folds
+23:52:28 - l_animal: Folds
+23:52:29 - alexGrt22: Calls 175
+23:52:31 - -RushHour-: Checks
+*** FLOP *** [3h Tc 7d]
+23:52:35 - alexGrt22: Checks
+23:52:46 - -RushHour-: Checks
+23:52:49 - Seven-mouss: Checks
+*** TURN *** [3h Tc 7d 4h]
+23:52:52 - alexGrt22: Bets 1225
+23:52:55 - -RushHour-: Calls 1225
+23:53:00 - Seven-mouss: Calls 1225
+*** RIVER *** [3h Tc 7d 4h Td]
+23:53:03 - alexGrt22: Bets 56202 and is all-in
+23:53:06 - -RushHour-: Folds
+23:53:12 - Seven-mouss: Calls 56202
+*** SHOWDOWN ***
+alexGrt22 shows [6d 5c] (Straight) [7d 6d 5c 4h 3h]
+Seven-mouss shows [Ts 2s] (Three of a Kind) [Ts Td Tc 7d 4h]
+*** SUMMARY ***
+alexGrt22 wins main pot of 117304
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA5D6VJR7PPA968KRGZCB4A
+Date & Time: 2026-08-05 23:51:13 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 35
+Blinds: 175/350
+Total Pot: 41595
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (12506, €2.50 bounty) [SB Hero]
+Seat 2: alexGrt22 (35107, €3.75 bounty) [BB]
+Seat 3: -RushHour- (50886, €6.25 bounty)
+Seat 4: in-fernal (18890, €2.50 bounty)
+Seat 5: Seven-mouss (65004, €4.25 bounty)
+Seat 6: Dmgg (12499, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [2h 7c]
+alexGrt22: [Ad 9c]
+in-fernal: [Jh Js]
+*** PRE-FLOP ***
+23:51:13 - l_animal: Posts Ante 35
+23:51:13 - alexGrt22: Posts Ante 35
+23:51:13 - -RushHour-: Posts Ante 35
+23:51:13 - in-fernal: Posts Ante 35
+23:51:13 - Seven-mouss: Posts Ante 35
+23:51:13 - Dmgg: Posts Ante 35
+23:51:13 - l_animal: Posts SB 175
+23:51:13 - alexGrt22: Posts BB 350
+23:51:18 - -RushHour-: Raises to 700
+23:51:21 - in-fernal: Raises to 1750
+23:51:21 - Seven-mouss: Folds
+23:51:30 - Dmgg: Calls 1750
+23:51:30 - l_animal: Folds
+23:51:31 - alexGrt22: Calls 1400
+23:51:37 - -RushHour-: Calls 1050
+*** FLOP *** [Td Ts As]
+23:51:41 - alexGrt22: Bets 7385
+23:51:43 - -RushHour-: Folds
+23:51:44 - in-fernal: Raises to 17105 and is all-in
+23:51:58 - Dmgg: Folds
+23:51:59 - alexGrt22: Calls 9720
+*** TURN *** [Td Ts As 4s]
+*** RIVER *** [Td Ts As 4s 7d]
+*** SHOWDOWN ***
+alexGrt22 shows [Ad 9c] (Two Pair) [As Ad Ts Td 9c]
+in-fernal shows [Jh Js] (Two Pair) [Js Jh Ts Td As]
+*** SUMMARY ***
+alexGrt22 wins main pot of 41595
+in-fernal finished 192th
+alexGrt22 wins €2.50 for eliminating in-fernal (x2), alexGrt22 own bounty increases from €3.75 to €6.25
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA59PVF2J2N6Q44YEMHRRFT
+Date & Time: 2026-08-05 23:49:18 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 30
+Blinds: 150/300
+Total Pot: 13986
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (16888, €2.50 bounty) [BB Hero]
+Seat 2: alexGrt22 (35137, €3.75 bounty)
+Seat 3: -RushHour- (41282, €6.25 bounty)
+Seat 4: in-fernal (19520, €2.50 bounty)
+Seat 5: Seven-mouss (69386, €4.25 bounty) [BTN]
+Seat 6: Dmgg (12679, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [Jh Ac]
+-RushHour-: [Jc Qd]
+Seven-mouss: [8c 9h]
+*** PRE-FLOP ***
+23:49:18 - l_animal: Posts Ante 30
+23:49:18 - alexGrt22: Posts Ante 30
+23:49:18 - -RushHour-: Posts Ante 30
+23:49:18 - in-fernal: Posts Ante 30
+23:49:18 - Seven-mouss: Posts Ante 30
+23:49:18 - Dmgg: Posts Ante 30
+23:49:18 - Dmgg: Posts SB 150
+23:49:18 - l_animal: Posts BB 300
+23:49:21 - alexGrt22: Folds
+23:49:30 - -RushHour-: Raises to 600
+23:49:32 - in-fernal: Calls 600
+23:49:38 - Seven-mouss: Calls 600
+23:49:38 - Dmgg: Folds
+23:49:51 - l_animal: Calls 300
+*** FLOP *** [7s 9c Tc]
+23:50:00 - l_animal: Checks
+23:50:09 - -RushHour-: Checks
+23:50:09 - in-fernal: Checks
+23:50:14 - Seven-mouss: Checks
+*** TURN *** [7s 9c Tc Jd]
+23:50:23 - l_animal: Bets 955
+23:50:30 - -RushHour-: Calls 955
+23:50:31 - in-fernal: Folds
+23:50:35 - Seven-mouss: Calls 955
+*** RIVER *** [7s 9c Tc Jd Kh]
+23:50:44 - l_animal: Checks
+23:50:53 - -RushHour-: Bets 2797
+23:50:57 - Seven-mouss: Calls 2797
+23:51:07 - l_animal: Calls 2797
+*** SHOWDOWN ***
+l_animal shows [Jh Ac] (Pair) [Jh Jd Ac Kh Tc]
+-RushHour- shows [Jc Qd] (Straight) [Kh Qd Jc Tc 9c]
+Seven-mouss shows [8c 9h] (Straight) [Jd Tc 9h 8c 7s]
+*** SUMMARY ***
+-RushHour- wins main pot of 13986
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA58THH4AKR0BGWD3BJSHBF
+Date & Time: 2026-08-05 23:48:49 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 30
+Blinds: 150/300
+Total Pot: 1380
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (16288, €2.50 bounty) [Hero]
+Seat 2: alexGrt22 (35167, €3.75 bounty)
+Seat 3: -RushHour- (41312, €6.25 bounty)
+Seat 4: in-fernal (19550, €2.50 bounty) [BTN]
+Seat 5: Seven-mouss (69566, €4.25 bounty) [SB]
+Seat 6: Dmgg (13009, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [7c 7d]
+*** PRE-FLOP ***
+23:48:49 - l_animal: Posts Ante 30
+23:48:49 - alexGrt22: Posts Ante 30
+23:48:49 - -RushHour-: Posts Ante 30
+23:48:49 - in-fernal: Posts Ante 30
+23:48:49 - Seven-mouss: Posts Ante 30
+23:48:49 - Dmgg: Posts Ante 30
+23:48:49 - Seven-mouss: Posts SB 150
+23:48:49 - Dmgg: Posts BB 300
+23:48:55 - Seven-mouss: Reconnected
+23:48:57 - l_animal: Raises to 750
+23:49:00 - alexGrt22: Folds
+23:49:09 - -RushHour-: Folds
+23:49:11 - in-fernal: Folds
+23:49:11 - Seven-mouss: Folds
+23:49:15 - Dmgg: Folds
+*** SUMMARY ***
+l_animal wins main pot of 1380
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA576EWKZDT61W52EQF1H0M
+Date & Time: 2026-08-05 23:47:56 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 25
+Blinds: 125/250
+Total Pot: 2150
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (16313, €2.50 bounty) [Hero]
+Seat 2: alexGrt22 (35692, €3.75 bounty)
+Seat 3: -RushHour- (41337, €6.25 bounty) [BTN]
+Seat 4: in-fernal (20325, €2.50 bounty) [SB]
+Seat 5: Seven-mouss (68191, €4.25 bounty) [BB]
+Seat 6: Dmgg (13034, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [2s 8d]
+in-fernal: [4h 9s]
+Seven-mouss: [7h Kc]
+*** PRE-FLOP ***
+23:47:56 - l_animal: Posts Ante 25
+23:47:56 - alexGrt22: Posts Ante 25
+23:47:56 - -RushHour-: Posts Ante 25
+23:47:56 - in-fernal: Posts Ante 25
+23:47:56 - Seven-mouss: Posts Ante 25
+23:47:56 - Dmgg: Posts Ante 25
+23:47:56 - in-fernal: Posts SB 125
+23:47:56 - Seven-mouss: Posts BB 250
+23:48:00 - Dmgg: Folds
+23:48:02 - l_animal: Folds
+23:48:04 - alexGrt22: Calls 250
+23:48:09 - -RushHour-: Folds
+23:48:09 - in-fernal: Calls 125
+23:48:18 - Seven-mouss: Checks
+*** FLOP *** [Td 4d Ts]
+23:48:21 - in-fernal: Checks
+23:48:25 - Seven-mouss: Checks
+23:48:27 - alexGrt22: Checks
+*** TURN *** [Td 4d Ts Ks]
+23:48:29 - in-fernal: Bets 250
+23:48:36 - Seven-mouss: Calls 250
+23:48:37 - alexGrt22: Calls 250
+*** RIVER *** [Td 4d Ts Ks 8h]
+23:48:40 - in-fernal: Bets 250
+23:48:42 - Seven-mouss: Calls 250
+23:48:43 - alexGrt22: Folds
+*** SHOWDOWN ***
+in-fernal shows [4h 9s] (Two Pair) [Ts Td 4h 4d Ks]
+Seven-mouss shows [7h Kc] (Two Pair) [Ks Kc Ts Td 8h]
+*** SUMMARY ***
+Seven-mouss wins main pot of 2150
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA55DDMY6BQEBBV8DCD8BHS
+Date & Time: 2026-08-05 23:46:58 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 25
+Blinds: 125/250
+Total Pot: 34328
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (18315, €2.50 bounty) [Hero]
+Seat 2: alexGrt22 (25884, €3.75 bounty) [BTN]
+Seat 3: -RushHour- (41487, €6.25 bounty) [SB]
+Seat 4: in-fernal (20600, €2.50 bounty) [BB]
+Seat 5: Seven-mouss (68216, €4.25 bounty)
+Seat 6: Dmgg (20390, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7c Kd]
+*** PRE-FLOP ***
+23:46:58 - l_animal: Posts Ante 25
+23:46:58 - alexGrt22: Posts Ante 25
+23:46:58 - -RushHour-: Posts Ante 25
+23:46:58 - in-fernal: Posts Ante 25
+23:46:58 - Seven-mouss: Posts Ante 25
+23:46:58 - Dmgg: Posts Ante 25
+23:46:58 - -RushHour-: Posts SB 125
+23:46:58 - in-fernal: Posts BB 250
+23:47:03 - Seven-mouss: Folds
+23:47:04 - Dmgg: Calls 250
+23:47:14 - l_animal: Raises to 875
+23:47:16 - alexGrt22: Calls 875
+23:47:20 - -RushHour-: Folds
+23:47:20 - in-fernal: Folds
+23:47:23 - Dmgg: Calls 625
+*** FLOP *** [Jd Qd 4s]
+23:47:26 - Dmgg: Checks
+23:47:31 - l_animal: Bets 1102
+23:47:33 - alexGrt22: Raises to 6456
+23:47:41 - Dmgg: Calls 6456
+23:47:45 - l_animal: Folds
+*** TURN *** [Jd Qd 4s 4c]
+23:47:48 - Dmgg: Checks
+23:47:50 - alexGrt22: Bets 17164
+23:47:53 - Dmgg: Folds
+*** SUMMARY ***
+alexGrt22 wins main pot of 34328
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA53TSSPNK2YZP7HEJX7D7S
+Date & Time: 2026-08-05 23:46:06 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 25
+Blinds: 125/250
+Total Pot: 41487
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (19590, €2.50 bounty) [BTN Hero]
+Seat 2: alexGrt22 (26034, €3.75 bounty) [SB]
+Seat 3: -RushHour- (39487, €6.25 bounty) [BB]
+Seat 4: in-fernal (20875, €2.50 bounty)
+Seat 5: Seven-mouss (68491, €4.25 bounty)
+Seat 6: Dmgg (20415, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [Ks 2d]
+*** PRE-FLOP ***
+23:46:06 - l_animal: Posts Ante 25
+23:46:06 - alexGrt22: Posts Ante 25
+23:46:06 - -RushHour-: Posts Ante 25
+23:46:06 - in-fernal: Posts Ante 25
+23:46:06 - Seven-mouss: Posts Ante 25
+23:46:06 - Dmgg: Posts Ante 25
+23:46:06 - alexGrt22: Posts SB 125
+23:46:06 - -RushHour-: Posts BB 250
+23:46:08 - in-fernal: Calls 250
+23:46:12 - Seven-mouss: Calls 250
+23:46:16 - Dmgg: Folds
+23:46:26 - l_animal: Raises to 1250
+23:46:27 - alexGrt22: Folds
+23:46:45 - -RushHour-: Raises to 39462 and is all-in
+23:46:45 - in-fernal: Folds
+23:46:53 - Seven-mouss: Folds
+23:46:54 - l_animal: Folds
+*** SUMMARY ***
+-RushHour- wins main pot of 41487
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA5299E2FRAAZCRNSDHF2NR
+Date & Time: 2026-08-05 23:45:15 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 25
+Blinds: 125/250
+Total Pot: 26034
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (19740, €2.50 bounty) [SB Hero]
+Seat 2: alexGrt22 (24784, €3.75 bounty) [BB]
+Seat 3: -RushHour- (40012, €6.25 bounty)
+Seat 4: in-fernal (20900, €2.50 bounty)
+Seat 5: Seven-mouss (68516, €4.25 bounty)
+Seat 6: Dmgg (20940, €2.50 bounty) [BTN]
+*** HOLE CARDS ***
+l_animal: [4d Ks]
+*** PRE-FLOP ***
+23:45:15 - l_animal: Posts Ante 25
+23:45:15 - alexGrt22: Posts Ante 25
+23:45:15 - -RushHour-: Posts Ante 25
+23:45:15 - in-fernal: Posts Ante 25
+23:45:15 - Seven-mouss: Posts Ante 25
+23:45:15 - Dmgg: Posts Ante 25
+23:45:15 - l_animal: Posts SB 125
+23:45:15 - alexGrt22: Posts BB 250
+23:45:24 - -RushHour-: Raises to 500
+23:45:27 - in-fernal: Folds
+23:45:29 - Seven-mouss: Folds
+23:45:32 - Dmgg: Calls 500
+23:45:36 - l_animal: Folds
+23:45:37 - alexGrt22: Raises to 24759 and is all-in
+23:45:47 - -RushHour-: Folds
+23:46:02 - Dmgg: Folds
+*** SUMMARY ***
+alexGrt22 wins main pot of 26034
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA50BDP6R5X6NY0R7EEG042
+Date & Time: 2026-08-05 23:44:12 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 20
+Blinds: 100/200
+Total Pot: 1520
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (19960, €2.50 bounty) [BB Hero]
+Seat 2: alexGrt22 (24804, €3.75 bounty)
+Seat 3: -RushHour- (40032, €6.25 bounty)
+Seat 4: in-fernal (20000, €2.50 bounty)
+Seat 5: Seven-mouss (68936, €4.25 bounty) [BTN]
+Seat 6: Dmgg (21160, €2.50 bounty) [SB]
+*** HOLE CARDS ***
+l_animal: [9c 2c]
+*** PRE-FLOP ***
+23:44:12 - l_animal: Posts Ante 20
+23:44:12 - alexGrt22: Posts Ante 20
+23:44:12 - -RushHour-: Posts Ante 20
+23:44:12 - in-fernal: Posts Ante 20
+23:44:12 - Seven-mouss: Posts Ante 20
+23:44:12 - Dmgg: Posts Ante 20
+23:44:12 - Dmgg: Posts SB 100
+23:44:12 - l_animal: Posts BB 200
+23:44:13 - alexGrt22: Folds
+23:44:18 - -RushHour-: Folds
+23:44:20 - in-fernal: Calls 200
+23:44:27 - Seven-mouss: Calls 200
+23:44:30 - Dmgg: Calls 100
+23:44:30 - l_animal: Checks
+*** FLOP *** [5h Jd 4s]
+23:44:35 - Dmgg: Checks
+23:44:39 - l_animal: Checks
+23:44:41 - in-fernal: Bets 200
+23:44:51 - Seven-mouss: Calls 200
+23:44:54 - Dmgg: Folds
+23:45:03 - l_animal: Folds
+*** TURN *** [5h Jd 4s Qs]
+23:45:05 - in-fernal: Bets 200
+23:45:12 - Seven-mouss: Folds
+*** SUMMARY ***
+in-fernal wins main pot of 1520
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA4Z2T6VE1NR37BJ0HJ4XYX
+Date & Time: 2026-08-05 23:43:30 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 20
+Blinds: 100/200
+Total Pot: 1000
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (19980, €2.50 bounty) [Hero]
+Seat 2: alexGrt22 (25224, €3.75 bounty)
+Seat 3: -RushHour- (40052, €6.25 bounty) [BTN]
+Seat 5: Seven-mouss (69056, €4.25 bounty) [SB]
+Seat 6: Dmgg (20580, €2.50 bounty) [BB]
+*** HOLE CARDS ***
+l_animal: [3c 9h]
+alexGrt22: [Kd 2s]
+Dmgg: [Ac Th]
+*** PRE-FLOP ***
+23:43:30 - l_animal: Posts Ante 20
+23:43:30 - alexGrt22: Posts Ante 20
+23:43:30 - -RushHour-: Posts Ante 20
+23:43:30 - Seven-mouss: Posts Ante 20
+23:43:30 - Dmgg: Posts Ante 20
+23:43:30 - Seven-mouss: Posts SB 100
+23:43:30 - Dmgg: Posts BB 200
+23:43:34 - l_animal: Folds
+23:43:35 - alexGrt22: Calls 200
+23:43:42 - -RushHour-: Folds
+23:43:42 - Seven-mouss: Folds
+23:43:50 - Dmgg: Checks
+*** FLOP *** [8h 9s 2d]
+23:43:54 - Dmgg: Checks
+23:43:55 - alexGrt22: Bets 200
+23:43:57 - Dmgg: Calls 200
+*** TURN *** [8h 9s 2d 8s]
+23:44:00 - Dmgg: Checks
+23:44:01 - alexGrt22: Checks
+*** RIVER *** [8h 9s 2d 8s Ad]
+23:44:05 - Dmgg: Checks
+23:44:06 - alexGrt22: Checks
+*** SHOWDOWN ***
+Dmgg shows [Ac Th] (Two Pair) [Ad Ac 8s 8h Th]
+alexGrt22 shows [Kd 2s] (Two Pair) [8s 8h 2s 2d Ad]
+*** SUMMARY ***
+Dmgg wins main pot of 1000
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Tournament
+Game Type: NL Texas Hold'em
+Tournament Type: SKO
+Game Name: FINAL FLASH
+Game ID: 01KZA5X900C9S8QFQ8YEXFR6AB
+Buy In: 5.00€
+Hand ID: 01KZA4XJ3K75ST2M1YXSZSJAW7
+Date & Time: 2026-08-05 23:42:40 (UTC)
+Table ID: 01KZA4PA0TC6K5CJQ67A5V7469
+Ante: 20
+Blinds: 100/200
+Total Pot: 800
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (20000, €2.50 bounty) [Hero]
+Seat 2: alexGrt22 (25444, €3.75 bounty) [BTN]
+Seat 3: -RushHour- (40172, €6.25 bounty) [SB]
+Seat 5: Seven-mouss (69276, €4.25 bounty) [BB]
+Seat 6: Dmgg (20000, €2.50 bounty)
+*** HOLE CARDS ***
+l_animal: [7c 5h]
+alexGrt22: [5s 8s]
+Seven-mouss: [2d Kc]
+Dmgg: [3h As]
+*** PRE-FLOP ***
+23:42:40 - l_animal: Posts Ante 20
+23:42:40 - alexGrt22: Posts Ante 20
+23:42:40 - -RushHour-: Posts Ante 20
+23:42:40 - Seven-mouss: Posts Ante 20
+23:42:40 - Dmgg: Posts Ante 20
+23:42:40 - -RushHour-: Posts SB 100
+23:42:40 - Seven-mouss: Posts BB 200
+23:42:43 - Dmgg: Calls 200
+23:42:46 - l_animal: Folds
+23:42:47 - alexGrt22: Calls 200
+23:42:54 - -RushHour-: Folds
+23:42:57 - Seven-mouss: Checks
+*** FLOP *** [4c 9h Qs]
+23:43:07 - Seven-mouss: Checks
+23:43:10 - Dmgg: Checks
+23:43:11 - alexGrt22: Checks
+*** TURN *** [4c 9h Qs Td]
+23:43:15 - Seven-mouss: Checks
+23:43:18 - Dmgg: Checks
+23:43:18 - alexGrt22: Checks
+*** RIVER *** [4c 9h Qs Td 4h]
+23:43:22 - Seven-mouss: Checks
+23:43:23 - Dmgg: Checks
+23:43:24 - alexGrt22: Checks
+*** SHOWDOWN ***
+Seven-mouss shows [2d Kc] (Pair) [4h 4c Kc Qs Td]
+Dmgg shows [3h As] (Pair) [4h 4c As Qs Td]
+alexGrt22 shows [5s 8s] (Pair) [4h 4c Qs Td 9h]
+*** SUMMARY ***
+Dmgg wins main pot of 800

@@ -1,0 +1,52 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M1PZ95YS0NBPHRW3MR36SCJ0
+Hand ID: 01M1QJZXS89Y708SY9QCVQSN1P
+Date & Time: 2026-09-05 01:30:09 (UTC)
+Table ID: 01M1PZ95YSKTYT55XXTY26FDZ0
+Blinds: €0.02/€0.05
+Total Pot: €11.08
+Rake: €0.60
+*** PLAYERS ***
+Seat 1: DodgeMM5 (€10.22)
+Seat 2: mergezkeb25 (€5.00)
+Seat 3: scp023 (€4.73) [BTN]
+Seat 4: Miam miam (€10.83) [SB]
+Seat 5: haïlé (€4.95) [BB]
+Seat 6: l_animal (€5.00) [Hero]
+*** HOLE CARDS ***
+haïlé: [Kc Tc]
+l_animal: [Jc Qd]
+*** PRE-FLOP ***
+01:30:09 - Miam miam: Posts SB €0.02
+01:30:09 - haïlé: Posts BB €0.05
+01:30:09 - l_animal: Posts BB €0.05
+01:30:16 - l_animal: Raises to €0.15
+01:30:19 - DodgeMM5: Calls €0.15
+01:30:24 - mergezkeb25: Folds
+01:30:24 - scp023: Calls €0.15
+01:30:25 - Miam miam: Folds
+01:30:27 - haïlé: Raises to €0.25
+01:30:29 - l_animal: Calls €0.10
+01:30:33 - DodgeMM5: Calls €0.10
+01:30:35 - scp023: Calls €0.10
+*** FLOP *** [4s Td Kd]
+01:30:47 - haïlé: Bets €0.66
+01:30:56 - l_animal: Calls €0.66
+01:31:00 - DodgeMM5: Folds
+01:31:00 - scp023: Calls €0.66
+*** TURN *** [4s Td Kd Ts]
+01:31:10 - haïlé: Bets €1.95
+01:31:16 - l_animal: Calls €1.95
+01:31:16 - scp023: Folds
+*** RIVER *** [4s Td Kd Ts 9s]
+01:31:22 - haïlé: Bets €2.09 and is all-in
+01:31:23 - l_animal: Calls €2.09
+*** SHOWDOWN ***
+haïlé shows [Kc Tc] (Full House) [Kd Kc Ts Td Tc]
+l_animal shows [Jc Qd] (Straight) [Kd Qd Jc Td 9s]
+*** SUMMARY ***
+haïlé wins main pot of €10.48

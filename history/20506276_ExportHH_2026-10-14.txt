@@ -1,0 +1,2441 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y352TW3N96QZKHVZQ4BMQ7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y3D536WB1GJHHJEYZ0XNVF
+Date & Time: 2026-10-14 20:59:32 (UTC)
+Table ID: 01M4Y352V81JZH45QE06S2Q7S8
+Blinds: 40/80
+Total Pot: 488
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (244) [BTN SB Hero]
+Seat 3: JNUGEL (1256) [BB]
+*** HOLE CARDS ***
+l_animal: [Qd 2s]
+JNUGEL: [Ks Td]
+*** PRE-FLOP ***
+20:59:32 - l_animal: Posts SB 40
+20:59:32 - JNUGEL: Posts BB 80
+20:59:36 - l_animal: Raises to 240
+20:59:37 - JNUGEL: Raises to 1256 and is all-in
+20:59:38 - l_animal: Calls 4 and is all-in
+*** FLOP *** [9d 7c Ad]
+*** TURN *** [9d 7c Ad 8h]
+*** RIVER *** [9d 7c Ad 8h Tc]
+*** SHOWDOWN ***
+JNUGEL shows [Ks Td] (Pair) [Td Tc Ad Ks 9d]
+l_animal shows [Qd 2s] (High Card) [Ad Qd Tc 9d 8h]
+*** SUMMARY ***
+JNUGEL wins main pot of 488
+JNUGEL finished 1st and wins 0.40 EUR
+l_animal finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y352TW3N96QZKHVZQ4BMQ7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y3CQ2KJXNW9DBHRDCDW94W
+Date & Time: 2026-10-14 20:59:17 (UTC)
+Table ID: 01M4Y352V81JZH45QE06S2Q7S8
+Blinds: 30/60
+Total Pot: 240
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (304) [BB Hero]
+Seat 3: JNUGEL (1196) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [2h Tc]
+*** PRE-FLOP ***
+20:59:17 - JNUGEL: Posts SB 30
+20:59:17 - l_animal: Posts BB 60
+20:59:21 - JNUGEL: Calls 30
+20:59:23 - l_animal: Checks
+*** FLOP *** [6d 4h Qh]
+20:59:26 - l_animal: Checks
+20:59:27 - JNUGEL: Bets 120
+20:59:28 - l_animal: Folds
+*** SUMMARY ***
+JNUGEL wins main pot of 240
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y352TW3N96QZKHVZQ4BMQ7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y3BZXQSYEJVAXXCW91HKPE
+Date & Time: 2026-10-14 20:58:54 (UTC)
+Table ID: 01M4Y352V81JZH45QE06S2Q7S8
+Blinds: 30/60
+Total Pot: 1196
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (610) [BTN SB Hero]
+Seat 3: JNUGEL (890) [BB]
+*** HOLE CARDS ***
+l_animal: [Ah Tc]
+*** PRE-FLOP ***
+20:58:54 - l_animal: Posts SB 30
+20:58:54 - JNUGEL: Posts BB 60
+20:58:55 - l_animal: Raises to 180
+20:58:57 - JNUGEL: Calls 120
+*** FLOP *** [5c 6c 8d]
+20:59:00 - JNUGEL: Checks
+20:59:02 - l_animal: Bets 126
+20:59:03 - JNUGEL: Calls 126
+*** TURN *** [5c 6c 8d Qs]
+20:59:05 - JNUGEL: Bets 584 and is all-in
+20:59:14 - l_animal: Folds
+*** SUMMARY ***
+JNUGEL wins main pot of 1196
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y352TW3N96QZKHVZQ4BMQ7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y3BPJ3ZA1TN1H0MMR79V5N
+Date & Time: 2026-10-14 20:58:44 (UTC)
+Table ID: 01M4Y352V81JZH45QE06S2Q7S8
+Blinds: 30/60
+Total Pot: 890
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (670) [BB Hero]
+Seat 3: JNUGEL (830) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [Tc 5d]
+*** PRE-FLOP ***
+20:58:44 - JNUGEL: Posts SB 30
+20:58:44 - l_animal: Posts BB 60
+20:58:46 - JNUGEL: Raises to 830 and is all-in
+20:58:50 - l_animal: Folds
+*** SUMMARY ***
+JNUGEL wins main pot of 890
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y352TW3N96QZKHVZQ4BMQ7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y3BFNWZFS5QK809FPRVJEH
+Date & Time: 2026-10-14 20:58:37 (UTC)
+Table ID: 01M4Y352V81JZH45QE06S2Q7S8
+Blinds: 30/60
+Total Pot: 90
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (700) [BTN SB Hero]
+Seat 3: JNUGEL (800) [BB]
+*** HOLE CARDS ***
+l_animal: [3d 4h]
+*** PRE-FLOP ***
+20:58:37 - l_animal: Posts SB 30
+20:58:37 - JNUGEL: Posts BB 60
+20:58:41 - l_animal: Folds
+*** SUMMARY ***
+JNUGEL wins main pot of 90
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y352TW3N96QZKHVZQ4BMQ7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y3BAYMG34QPF1C0CDBX6RK
+Date & Time: 2026-10-14 20:58:32 (UTC)
+Table ID: 01M4Y352V81JZH45QE06S2Q7S8
+Blinds: 30/60
+Total Pot: 90
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (670) [BB Hero]
+Seat 3: JNUGEL (830) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [9h 5c]
+*** PRE-FLOP ***
+20:58:32 - JNUGEL: Posts SB 30
+20:58:32 - l_animal: Posts BB 60
+20:58:34 - JNUGEL: Folds
+*** SUMMARY ***
+l_animal wins main pot of 90
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y358RJKSHRTXWZQ7NND3YT
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y3ANCP9YS2QY0QH1V8T65F
+Date & Time: 2026-10-14 20:58:10 (UTC)
+Table ID: 01M4Y358RY5NE2FXK6V1G1EYJZ
+Blinds: 20/40
+Total Pot: 400
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (1300) [BB Hero]
+Seat 3: perou (200) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [Qc Qs]
+perou: [Jc Ts]
+*** PRE-FLOP ***
+20:58:10 - perou: Posts SB 20
+20:58:10 - l_animal: Posts BB 40
+20:58:13 - perou: Calls 20
+20:58:16 - l_animal: Raises to 120
+20:58:20 - perou: Raises to 200 and is all-in
+20:58:21 - l_animal: Calls 80
+*** FLOP *** [5s Qd As]
+*** TURN *** [5s Qd As 3d]
+*** RIVER *** [5s Qd As 3d 3c]
+*** SHOWDOWN ***
+l_animal shows [Qc Qs] (Full House) [Qs Qd Qc 3d 3c]
+perou shows [Jc Ts] (Pair) [3d 3c As Qd Jc]
+*** SUMMARY ***
+l_animal wins main pot of 400
+l_animal finished 1st and wins 0.40 EUR
+perou finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y352TW3N96QZKHVZQ4BMQ7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y3AM9WFKCS390SCS9QB1HK
+Date & Time: 2026-10-14 20:58:09 (UTC)
+Table ID: 01M4Y352V81JZH45QE06S2Q7S8
+Blinds: 20/40
+Total Pot: 406
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (510) [BTN SB Hero]
+Seat 3: JNUGEL (990) [BB]
+*** HOLE CARDS ***
+l_animal: [Jh Js]
+*** PRE-FLOP ***
+20:58:09 - l_animal: Posts SB 20
+20:58:09 - JNUGEL: Posts BB 40
+20:58:12 - l_animal: Raises to 120
+20:58:13 - JNUGEL: Calls 80
+*** FLOP *** [Kh 6s Qh]
+20:58:17 - JNUGEL: Checks
+20:58:20 - l_animal: Checks
+*** TURN *** [Kh 6s Qh Kd]
+20:58:23 - JNUGEL: Bets 40
+20:58:28 - l_animal: Raises to 126
+20:58:29 - JNUGEL: Folds
+*** SUMMARY ***
+l_animal wins main pot of 406
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y358RJKSHRTXWZQ7NND3YT
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y3ADJGG6W3JWKQ2JFCPF7Z
+Date & Time: 2026-10-14 20:58:02 (UTC)
+Table ID: 01M4Y358RY5NE2FXK6V1G1EYJZ
+Blinds: 20/40
+Total Pot: 160
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (1260) [BTN SB Hero]
+Seat 3: perou (240) [BB]
+*** HOLE CARDS ***
+l_animal: [8s Kc]
+*** PRE-FLOP ***
+20:58:02 - l_animal: Posts SB 20
+20:58:02 - perou: Posts BB 40
+20:58:05 - l_animal: Raises to 120
+20:58:07 - perou: Folds
+*** SUMMARY ***
+l_animal wins main pot of 160
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y356SKKEH87SQ6BTDHBEXF
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y3A90BHW9H5A860ABMEQD2
+Date & Time: 2026-10-14 20:57:58 (UTC)
+Table ID: 01M4Y356SXV0W7FKB52J77YDYM
+Blinds: 20/40
+Total Pot: 980
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1010) [BTN SB Hero]
+Seat 3: Dylan51 (490) [BB]
+*** HOLE CARDS ***
+l_animal: [Qc 8c]
+Dylan51: [8d Jd]
+*** PRE-FLOP ***
+20:57:58 - l_animal: Posts SB 20
+20:57:58 - Dylan51: Posts BB 40
+20:58:01 - l_animal: Raises to 120
+20:58:02 - Dylan51: Calls 80
+*** FLOP *** [8s Ah Ts]
+20:58:05 - Dylan51: Checks
+20:58:06 - l_animal: Bets 156
+20:58:07 - Dylan51: Raises to 370 and is all-in
+20:58:09 - l_animal: Calls 214
+*** TURN *** [8s Ah Ts 5d]
+*** RIVER *** [8s Ah Ts 5d Ad]
+*** SHOWDOWN ***
+Dylan51 shows [8d Jd] (Two Pair) [Ah Ad 8s 8d Jd]
+l_animal shows [Qc 8c] (Two Pair) [Ah Ad 8s 8c Qc]
+*** SUMMARY ***
+l_animal wins main pot of 980
+l_animal finished 1st and wins 0.40 EUR
+Dylan51 finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y352TW3N96QZKHVZQ4BMQ7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y3A7EZ61892A07TB7WHDQK
+Date & Time: 2026-10-14 20:57:56 (UTC)
+Table ID: 01M4Y352V81JZH45QE06S2Q7S8
+Blinds: 20/40
+Total Pot: 160
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (470) [BB Hero]
+Seat 3: JNUGEL (1030) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [As Td]
+*** PRE-FLOP ***
+20:57:56 - JNUGEL: Posts SB 20
+20:57:56 - l_animal: Posts BB 40
+20:58:01 - JNUGEL: Calls 20
+20:58:04 - l_animal: Raises to 120
+20:58:06 - JNUGEL: Folds
+*** SUMMARY ***
+l_animal wins main pot of 160
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y352TW3N96QZKHVZQ4BMQ7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y3A1JR2X4W2BKPN64F6WFG
+Date & Time: 2026-10-14 20:57:50 (UTC)
+Table ID: 01M4Y352V81JZH45QE06S2Q7S8
+Blinds: 20/40
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (490) [BTN SB Hero]
+Seat 3: JNUGEL (1010) [BB]
+*** HOLE CARDS ***
+l_animal: [8d 5s]
+*** PRE-FLOP ***
+20:57:50 - l_animal: Posts SB 20
+20:57:50 - JNUGEL: Posts BB 40
+20:57:53 - l_animal: Folds
+*** SUMMARY ***
+JNUGEL wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y356SKKEH87SQ6BTDHBEXF
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y3A0JWJ1610N549CAVQCZX
+Date & Time: 2026-10-14 20:57:49 (UTC)
+Table ID: 01M4Y356SXV0W7FKB52J77YDYM
+Blinds: 20/40
+Total Pot: 490
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1050) [BB Hero]
+Seat 3: Dylan51 (450) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [4h Js]
+*** PRE-FLOP ***
+20:57:49 - Dylan51: Posts SB 20
+20:57:49 - l_animal: Posts BB 40
+20:57:51 - Dylan51: Raises to 450 and is all-in
+20:57:54 - l_animal: Folds
+*** SUMMARY ***
+Dylan51 wins main pot of 490
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y358RJKSHRTXWZQ7NND3YT
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y39QGRNK696428CXYE6EP4
+Date & Time: 2026-10-14 20:57:40 (UTC)
+Table ID: 01M4Y358RY5NE2FXK6V1G1EYJZ
+Blinds: 20/40
+Total Pot: 324
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (1140) [BB Hero]
+Seat 3: perou (360) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [Ac 5c]
+*** PRE-FLOP ***
+20:57:40 - perou: Posts SB 20
+20:57:40 - l_animal: Posts BB 40
+20:57:42 - perou: Calls 20
+20:57:47 - l_animal: Raises to 120
+20:57:49 - perou: Calls 80
+*** FLOP *** [9h 6h 4d]
+20:57:56 - l_animal: Bets 84
+20:57:59 - perou: Folds
+*** SUMMARY ***
+l_animal wins main pot of 324
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y356SKKEH87SQ6BTDHBEXF
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y39E3ZB2MKABBP4M7A5K2N
+Date & Time: 2026-10-14 20:57:30 (UTC)
+Table ID: 01M4Y356SXV0W7FKB52J77YDYM
+Blinds: 20/40
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1070) [BTN SB Hero]
+Seat 3: Dylan51 (430) [BB]
+*** HOLE CARDS ***
+l_animal: [9s 6c]
+*** PRE-FLOP ***
+20:57:30 - l_animal: Posts SB 20
+20:57:30 - Dylan51: Posts BB 40
+20:57:46 - l_animal: Folds
+*** SUMMARY ***
+Dylan51 wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y358RJKSHRTXWZQ7NND3YT
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y3973NJJM1QE7RDPPD4Y91
+Date & Time: 2026-10-14 20:57:23 (UTC)
+Table ID: 01M4Y358RY5NE2FXK6V1G1EYJZ
+Blinds: 15/30
+Total Pot: 120
+Rake: 0
+*** PLAYERS ***
+Seat 2: l_animal (1110) [BTN SB Hero]
+Seat 3: perou (390) [BB]
+*** HOLE CARDS ***
+l_animal: [As 4c]
+*** PRE-FLOP ***
+20:57:23 - l_animal: Posts SB 15
+20:57:23 - perou: Posts BB 30
+20:57:30 - l_animal: Raises to 90
+20:57:36 - perou: Folds
+*** SUMMARY ***
+l_animal wins main pot of 120
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y356SKKEH87SQ6BTDHBEXF
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y394P20H3E78KEYPD8384G
+Date & Time: 2026-10-14 20:57:20 (UTC)
+Table ID: 01M4Y356SXV0W7FKB52J77YDYM
+Blinds: 15/30
+Total Pot: 430
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1100) [BB Hero]
+Seat 3: Dylan51 (400) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [9c 7c]
+*** PRE-FLOP ***
+20:57:20 - Dylan51: Posts SB 15
+20:57:20 - l_animal: Posts BB 30
+20:57:22 - Dylan51: Raises to 400 and is all-in
+20:57:27 - l_animal: Folds
+*** SUMMARY ***
+Dylan51 wins main pot of 430
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y356SKKEH87SQ6BTDHBEXF
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y38XAV1B6WZH5SX7VY4BS7
+Date & Time: 2026-10-14 20:57:13 (UTC)
+Table ID: 01M4Y356SXV0W7FKB52J77YDYM
+Blinds: 15/30
+Total Pot: 45
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1115) [BTN SB Hero]
+Seat 3: Dylan51 (385) [BB]
+*** HOLE CARDS ***
+l_animal: [6h Tc]
+*** PRE-FLOP ***
+20:57:13 - l_animal: Posts SB 15
+20:57:13 - Dylan51: Posts BB 30
+20:57:17 - l_animal: Folds
+*** SUMMARY ***
+Dylan51 wins main pot of 45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y358RJKSHRTXWZQ7NND3YT
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y38GM8PEVT8YY24CEYEYC9
+Date & Time: 2026-10-14 20:57:00 (UTC)
+Table ID: 01M4Y358RY5NE2FXK6V1G1EYJZ
+Blinds: 15/30
+Total Pot: 300
+Rake: 0
+*** PLAYERS ***
+Seat 1: cherif1234 (150) [SB]
+Seat 2: l_animal (960) [BB Hero]
+Seat 3: perou (390) [BTN]
+*** HOLE CARDS ***
+cherif1234: [6c 7c]
+l_animal: [Kc 5s]
+*** PRE-FLOP ***
+20:57:00 - cherif1234: Posts SB 15
+20:57:00 - l_animal: Posts BB 30
+20:57:02 - perou: Folds
+20:57:04 - cherif1234: Raises to 150 and is all-in
+20:57:11 - l_animal: Calls 120
+*** FLOP *** [4h Kd Th]
+*** TURN *** [4h Kd Th Ac]
+*** RIVER *** [4h Kd Th Ac Td]
+*** SHOWDOWN ***
+cherif1234 shows [6c 7c] (Pair) [Th Td Ac Kd 7c]
+l_animal shows [Kc 5s] (Two Pair) [Kd Kc Th Td Ac]
+*** SUMMARY ***
+l_animal wins main pot of 300
+cherif1234 finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y352TW3N96QZKHVZQ4BMQ7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y385M0STM0M4HE8REKJYNV
+Date & Time: 2026-10-14 20:56:49 (UTC)
+Table ID: 01M4Y352V81JZH45QE06S2Q7S8
+Blinds: 15/30
+Total Pot: 1010
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (995) [BB Hero]
+Seat 3: JNUGEL (505) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [9h 5h]
+JNUGEL: [Td 9c]
+*** PRE-FLOP ***
+20:56:49 - JNUGEL: Posts SB 15
+20:56:49 - l_animal: Posts BB 30
+20:56:50 - JNUGEL: Calls 15
+20:56:56 - l_animal: Checks
+*** FLOP *** [3d 6d Th]
+20:57:12 - l_animal: Checks
+20:57:19 - JNUGEL: Disconnected
+20:57:25 - JNUGEL: Reconnected
+20:57:26 - JNUGEL: Checks
+*** TURN *** [3d 6d Th 9d]
+20:57:31 - l_animal: Bets 39
+20:57:32 - JNUGEL: Raises to 177
+20:57:37 - l_animal: Calls 138
+*** RIVER *** [3d 6d Th 9d Jh]
+20:57:41 - l_animal: Checks
+20:57:41 - JNUGEL: Bets 298 and is all-in
+20:57:43 - l_animal: Calls 298
+*** SHOWDOWN ***
+l_animal shows [9h 5h] (Pair) [9h 9d Jh Th 6d]
+JNUGEL shows [Td 9c] (Two Pair) [Th Td 9d 9c Jh]
+*** SUMMARY ***
+JNUGEL wins main pot of 1010
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y352TW3N96QZKHVZQ4BMQ7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y37Z9AR2M3ZXNXVTRG98ZS
+Date & Time: 2026-10-14 20:56:42 (UTC)
+Table ID: 01M4Y352V81JZH45QE06S2Q7S8
+Blinds: 15/30
+Total Pot: 45
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1010) [BTN SB Hero]
+Seat 3: JNUGEL (490) [BB]
+*** HOLE CARDS ***
+l_animal: [3h 4d]
+*** PRE-FLOP ***
+20:56:42 - l_animal: Posts SB 15
+20:56:42 - JNUGEL: Posts BB 30
+20:56:45 - l_animal: Folds
+*** SUMMARY ***
+JNUGEL wins main pot of 45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y356SKKEH87SQ6BTDHBEXF
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y37MBWX2GC8YHMQ9TA9642
+Date & Time: 2026-10-14 20:56:31 (UTC)
+Table ID: 01M4Y356SXV0W7FKB52J77YDYM
+Blinds: 15/30
+Total Pot: 364
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (980) [BB Hero]
+Seat 3: Dylan51 (520) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [Qd 9h]
+*** PRE-FLOP ***
+20:56:31 - Dylan51: Posts SB 15
+20:56:31 - l_animal: Posts BB 30
+20:56:32 - Dylan51: Calls 15
+20:56:34 - l_animal: Raises to 90
+20:56:37 - Dylan51: Calls 60
+*** FLOP *** [7d Ac 5c]
+20:56:44 - l_animal: Checks
+20:56:45 - Dylan51: Bets 45
+20:57:00 - l_animal: Calls 45
+*** TURN *** [7d Ac 5c Td]
+20:57:05 - l_animal: Checks
+20:57:05 - Dylan51: Checks
+*** RIVER *** [7d Ac 5c Td 2d]
+20:57:08 - l_animal: Bets 94
+20:57:09 - Dylan51: Folds
+*** SUMMARY ***
+l_animal wins main pot of 364
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y358RJKSHRTXWZQ7NND3YT
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y37HGA0833S4R5Q2TCZXAW
+Date & Time: 2026-10-14 20:56:28 (UTC)
+Table ID: 01M4Y358RY5NE2FXK6V1G1EYJZ
+Blinds: 10/20
+Total Pot: 960
+Rake: 0
+*** PLAYERS ***
+Seat 1: cherif1234 (600) [BB]
+Seat 2: l_animal (450) [BTN Hero]
+Seat 3: perou (450) [SB]
+*** HOLE CARDS ***
+cherif1234: [Ad Kd]
+l_animal: [Ks Kc]
+*** PRE-FLOP ***
+20:56:28 - perou: Posts SB 10
+20:56:28 - cherif1234: Posts BB 20
+20:56:32 - l_animal: Raises to 60
+20:56:34 - perou: Calls 50
+20:56:36 - cherif1234: Raises to 100
+20:56:42 - l_animal: Raises to 300
+20:56:45 - perou: Folds
+20:56:47 - cherif1234: Raises to 600 and is all-in
+20:56:48 - l_animal: Calls 150 and is all-in
+*** FLOP *** [3h 9s 3d]
+*** TURN *** [3h 9s 3d 6c]
+*** RIVER *** [3h 9s 3d 6c 5c]
+*** SHOWDOWN ***
+cherif1234 shows [Ad Kd] (Pair) [3h 3d Ad Kd 9s]
+l_animal shows [Ks Kc] (Two Pair) [Ks Kc 3h 3d 9s]
+*** SUMMARY ***
+l_animal wins main pot of 960
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y352TW3N96QZKHVZQ4BMQ7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y37BH15YVNF9T8QT9K6ZYQ
+Date & Time: 2026-10-14 20:56:22 (UTC)
+Table ID: 01M4Y352V81JZH45QE06S2Q7S8
+Blinds: 10/20
+Total Pot: 162
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (950) [BB Hero]
+Seat 3: JNUGEL (550) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [Td Qc]
+*** PRE-FLOP ***
+20:56:22 - JNUGEL: Posts SB 10
+20:56:22 - l_animal: Posts BB 20
+20:56:23 - JNUGEL: Calls 10
+20:56:28 - l_animal: Raises to 60
+20:56:31 - JNUGEL: Calls 40
+*** FLOP *** [5s 7s As]
+20:56:39 - l_animal: Bets 42
+20:56:39 - JNUGEL: Folds
+*** SUMMARY ***
+l_animal wins main pot of 162
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y356SKKEH87SQ6BTDHBEXF
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y36R8H4HTFX6NMJQ0YC0WP
+Date & Time: 2026-10-14 20:56:02 (UTC)
+Table ID: 01M4Y356SXV0W7FKB52J77YDYM
+Blinds: 10/20
+Total Pot: 980
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (490) [BTN SB Hero]
+Seat 3: Dylan51 (1010) [BB]
+*** HOLE CARDS ***
+l_animal: [7c 7s]
+Dylan51: [8s 6c]
+*** PRE-FLOP ***
+20:56:02 - l_animal: Posts SB 10
+20:56:02 - Dylan51: Posts BB 20
+20:56:04 - l_animal: Raises to 60
+20:56:07 - Dylan51: Calls 40
+*** FLOP *** [4c 3c 6d]
+20:56:10 - Dylan51: Checks
+20:56:11 - l_animal: Bets 42
+20:56:12 - Dylan51: Raises to 950 and is all-in
+20:56:21 - l_animal: Calls 388 and is all-in
+*** TURN *** [4c 3c 6d 7d]
+*** RIVER *** [4c 3c 6d 7d Ks]
+*** SHOWDOWN ***
+Dylan51 shows [8s 6c] (Pair) [6d 6c Ks 8s 7d]
+l_animal shows [7c 7s] (Three of a Kind) [7s 7d 7c Ks 6d]
+*** SUMMARY ***
+l_animal wins main pot of 980
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y352TW3N96QZKHVZQ4BMQ7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y36N05QEHWGCFF54C8FSPK
+Date & Time: 2026-10-14 20:55:59 (UTC)
+Table ID: 01M4Y352V81JZH45QE06S2Q7S8
+Blinds: 10/20
+Total Pot: 200
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1000) [BTN SB Hero]
+Seat 3: JNUGEL (500) [BB]
+*** HOLE CARDS ***
+l_animal: [3h 5h]
+*** PRE-FLOP ***
+20:55:59 - l_animal: Posts SB 10
+20:55:59 - JNUGEL: Posts BB 20
+20:56:07 - l_animal: Raises to 50
+20:56:11 - JNUGEL: Calls 30
+*** FLOP *** [Ad As 7h]
+20:56:15 - JNUGEL: Bets 100
+20:56:18 - l_animal: Folds
+*** SUMMARY ***
+JNUGEL wins main pot of 200
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y356SKKEH87SQ6BTDHBEXF
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y36K5XZ8Q5TNA136W737W0
+Date & Time: 2026-10-14 20:55:57 (UTC)
+Table ID: 01M4Y356SXV0W7FKB52J77YDYM
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (480) [BB Hero]
+Seat 3: Dylan51 (1020) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [Tc 6c]
+*** PRE-FLOP ***
+20:55:57 - Dylan51: Posts SB 10
+20:55:57 - l_animal: Posts BB 20
+20:55:59 - Dylan51: Folds
+*** SUMMARY ***
+l_animal wins main pot of 30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y356SKKEH87SQ6BTDHBEXF
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y367SV9H7177BW3RQRXPW7
+Date & Time: 2026-10-14 20:55:45 (UTC)
+Table ID: 01M4Y356SXV0W7FKB52J77YDYM
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (490) [BTN SB Hero]
+Seat 3: Dylan51 (1010) [BB]
+*** HOLE CARDS ***
+l_animal: [8s 5d]
+*** PRE-FLOP ***
+20:55:45 - l_animal: Posts SB 10
+20:55:45 - Dylan51: Posts BB 20
+20:55:54 - l_animal: Folds
+*** SUMMARY ***
+Dylan51 wins main pot of 30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y358RJKSHRTXWZQ7NND3YT
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y35YBJG6JVZDS5XKW93FAF
+Date & Time: 2026-10-14 20:55:36 (UTC)
+Table ID: 01M4Y358RY5NE2FXK6V1G1EYJZ
+Blinds: 10/20
+Total Pot: 150
+Rake: 0
+*** PLAYERS ***
+Seat 1: cherif1234 (500) [BTN]
+Seat 2: l_animal (500) [SB Hero]
+Seat 3: perou (500) [BB]
+*** HOLE CARDS ***
+cherif1234: [Ad 8d]
+l_animal: [4d Qc]
+perou: [4c Td]
+*** PRE-FLOP ***
+20:55:36 - l_animal: Posts SB 10
+20:55:36 - perou: Posts BB 20
+20:55:37 - cherif1234: Calls 20
+20:55:43 - l_animal: Raises to 50
+20:55:44 - perou: Calls 30
+20:55:47 - cherif1234: Calls 30
+*** FLOP *** [2s 8s 7h]
+20:55:52 - l_animal: Checks
+20:55:56 - perou: Checks
+20:55:57 - cherif1234: Checks
+*** TURN *** [2s 8s 7h 5d]
+20:56:08 - l_animal: Checks
+20:56:09 - perou: Checks
+20:56:10 - cherif1234: Checks
+*** RIVER *** [2s 8s 7h 5d 5c]
+20:56:20 - l_animal: Checks
+20:56:21 - perou: Checks
+20:56:22 - cherif1234: Checks
+*** SHOWDOWN ***
+l_animal shows [4d Qc] (Pair) [5d 5c Qc 8s 7h]
+perou shows [4c Td] (Pair) [5d 5c Td 8s 7h]
+cherif1234 shows [Ad 8d] (Two Pair) [8s 8d 5d 5c Ad]
+*** SUMMARY ***
+cherif1234 wins main pot of 150
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y356SKKEH87SQ6BTDHBEXF
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y35KMCDYN94775CM5GT4HQ
+Date & Time: 2026-10-14 20:55:25 (UTC)
+Table ID: 01M4Y356SXV0W7FKB52J77YDYM
+Blinds: 10/20
+Total Pot: 1010
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [SB Hero]
+Seat 2: regis61 (500) [BB]
+Seat 3: Dylan51 (500) [BTN]
+*** HOLE CARDS ***
+l_animal: [4c 6h]
+regis61: [5s 6s]
+Dylan51: [Qc 8c]
+*** PRE-FLOP ***
+20:55:25 - l_animal: Posts SB 10
+20:55:25 - regis61: Posts BB 20
+20:55:26 - Dylan51: Raises to 500 and is all-in
+20:55:33 - l_animal: Folds
+20:55:33 - regis61: Calls 480 and is all-in
+*** FLOP *** [Ad 5h 3h]
+*** TURN *** [Ad 5h 3h Qs]
+*** RIVER *** [Ad 5h 3h Qs Jd]
+*** SHOWDOWN ***
+regis61 shows [5s 6s] (Pair) [5s 5h Ad Qs Jd]
+Dylan51 shows [Qc 8c] (Pair) [Qs Qc Ad Jd 8c]
+*** SUMMARY ***
+Dylan51 wins main pot of 1010
+regis61 finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y352TW3N96QZKHVZQ4BMQ7
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y35FNB0BG8Z2AT0N1X7JK8
+Date & Time: 2026-10-14 20:55:21 (UTC)
+Table ID: 01M4Y352V81JZH45QE06S2Q7S8
+Blinds: 10/20
+Total Pot: 1000
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [SB Hero]
+Seat 2: romane76 (500) [BB]
+Seat 3: JNUGEL (500) [BTN]
+*** HOLE CARDS ***
+l_animal: [5c Kh]
+romane76: [7s As]
+*** PRE-FLOP ***
+20:55:21 - l_animal: Posts SB 10
+20:55:21 - romane76: Posts BB 20
+20:55:22 - JNUGEL: Folds
+20:55:33 - l_animal: Raises to 60
+20:55:36 - romane76: Calls 40
+*** FLOP *** [5h 6s Jh]
+20:55:41 - l_animal: Bets 78
+20:55:43 - romane76: Raises to 440 and is all-in
+20:55:49 - l_animal: Calls 362 and is all-in
+*** TURN *** [5h 6s Jh 9h]
+*** RIVER *** [5h 6s Jh 9h Qc]
+*** SHOWDOWN ***
+l_animal shows [5c Kh] (Pair) [5h 5c Kh Qc Jh]
+romane76 shows [7s As] (High Card) [As Qc Jh 9h 7s]
+*** SUMMARY ***
+l_animal wins main pot of 1000
+romane76 finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y34D7G36X99XTX62H09TGY
+Date & Time: 2026-10-14 20:54:45 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 50/100
+Total Pot: 640
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1180) [BB Hero]
+Seat 3: Dylan51 (320) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [5s Ah]
+Dylan51: [Ks 4h]
+*** PRE-FLOP ***
+20:54:45 - Dylan51: Posts SB 50
+20:54:45 - l_animal: Posts BB 100
+20:54:46 - Dylan51: Raises to 320 and is all-in
+20:54:47 - l_animal: Calls 220
+*** FLOP *** [7h 2h 4c]
+*** TURN *** [7h 2h 4c 5h]
+*** RIVER *** [7h 2h 4c 5h Js]
+*** SHOWDOWN ***
+l_animal shows [5s Ah] (Pair) [5s 5h Ah Js 7h]
+Dylan51 shows [Ks 4h] (Pair) [4h 4c Ks Js 7h]
+*** SUMMARY ***
+l_animal wins main pot of 640
+l_animal finished 1st and wins 0.60 EUR
+Dylan51 finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y33KCPHB6JYBJG81SZXCVJ
+Date & Time: 2026-10-14 20:54:19 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 50/100
+Total Pot: 320
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1340) [BTN SB Hero]
+Seat 3: Dylan51 (160) [BB]
+*** HOLE CARDS ***
+l_animal: [4d 7d]
+Dylan51: [9h 7h]
+*** PRE-FLOP ***
+20:54:19 - l_animal: Posts SB 50
+20:54:19 - Dylan51: Posts BB 100
+20:54:33 - l_animal: Raises to 200
+20:54:33 - Dylan51: Calls 60 and is all-in
+*** FLOP *** [3s Js Th]
+*** TURN *** [3s Js Th Qd]
+*** RIVER *** [3s Js Th Qd Qs]
+*** SHOWDOWN ***
+Dylan51 shows [9h 7h] (Pair) [Qs Qd Js Th 9h]
+l_animal shows [4d 7d] (Pair) [Qs Qd Js Th 7d]
+*** SUMMARY ***
+Dylan51 wins main pot of 320
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y32GT01387E7CYDDAQR0ZX
+Date & Time: 2026-10-14 20:53:43 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 40/80
+Total Pot: 1340
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (670) [BB Hero]
+Seat 3: Dylan51 (830) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [Jd As]
+Dylan51: [2h 6h]
+*** PRE-FLOP ***
+20:53:43 - Dylan51: Posts SB 40
+20:53:43 - l_animal: Posts BB 80
+20:53:45 - Dylan51: Calls 40
+20:53:48 - l_animal: Raises to 200
+20:53:49 - Dylan51: Calls 120
+*** FLOP *** [Qd 7d 4s]
+20:53:56 - l_animal: Checks
+20:53:57 - Dylan51: Bets 80
+20:54:03 - l_animal: Calls 80
+*** TURN *** [Qd 7d 4s 7c]
+20:54:08 - l_animal: Bets 196
+20:54:09 - Dylan51: Raises to 550 and is all-in
+20:54:10 - l_animal: Calls 194 and is all-in
+*** RIVER *** [Qd 7d 4s 7c Kd]
+*** SHOWDOWN ***
+l_animal shows [Jd As] (Pair) [7d 7c As Kd Qd]
+Dylan51 shows [2h 6h] (Pair) [7d 7c Kd Qd 6h]
+*** SUMMARY ***
+l_animal wins main pot of 1340
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y3287H0VM9CY64KJ8CAQP4
+Date & Time: 2026-10-14 20:53:35 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 40/80
+Total Pot: 830
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (870) [BTN SB Hero]
+Seat 3: Dylan51 (630) [BB]
+*** HOLE CARDS ***
+l_animal: [6d Qs]
+*** PRE-FLOP ***
+20:53:35 - l_animal: Posts SB 40
+20:53:35 - Dylan51: Posts BB 80
+20:53:38 - l_animal: Raises to 200
+20:53:38 - Dylan51: Raises to 630 and is all-in
+20:53:40 - l_animal: Folds
+*** SUMMARY ***
+Dylan51 wins main pot of 830
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y31FPTVTK03SWB8TV4MS4M
+Date & Time: 2026-10-14 20:53:09 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 40/80
+Total Pot: 630
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1185) [BB Hero]
+Seat 3: Dylan51 (315) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [Jh 4c]
+Dylan51: [6d Kh]
+*** PRE-FLOP ***
+20:53:09 - Dylan51: Posts SB 40
+20:53:09 - l_animal: Posts BB 80
+20:53:11 - Dylan51: Calls 40
+20:53:11 - l_animal: Checks
+*** FLOP *** [Ks Qc Td]
+20:53:14 - l_animal: Checks
+20:53:15 - Dylan51: Checks
+*** TURN *** [Ks Qc Td 2h]
+20:53:19 - l_animal: Bets 80
+20:53:20 - Dylan51: Raises to 235 and is all-in
+20:53:26 - l_animal: Calls 155
+*** RIVER *** [Ks Qc Td 2h 7s]
+*** SHOWDOWN ***
+l_animal shows [Jh 4c] (High Card) [Ks Qc Jh Td 7s]
+Dylan51 shows [6d Kh] (Pair) [Ks Kh Qc Td 7s]
+*** SUMMARY ***
+Dylan51 wins main pot of 630
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y319C7EAQNJAVMN7P6452Z
+Date & Time: 2026-10-14 20:53:03 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 40/80
+Total Pot: 320
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1105) [BTN SB Hero]
+Seat 3: Dylan51 (395) [BB]
+*** HOLE CARDS ***
+l_animal: [5c 5s]
+*** PRE-FLOP ***
+20:53:03 - l_animal: Posts SB 40
+20:53:03 - Dylan51: Posts BB 80
+20:53:05 - l_animal: Raises to 240
+20:53:06 - Dylan51: Folds
+*** SUMMARY ***
+l_animal wins main pot of 320
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y312DA4C7X3XS7A5ZFVJFZ
+Date & Time: 2026-10-14 20:52:56 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 40/80
+Total Pot: 320
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1025) [BB Hero]
+Seat 3: Dylan51 (475) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [7s Qc]
+*** PRE-FLOP ***
+20:52:56 - Dylan51: Posts SB 40
+20:52:56 - l_animal: Posts BB 80
+20:52:57 - Dylan51: Calls 40
+20:52:58 - l_animal: Raises to 240
+20:53:00 - Dylan51: Folds
+*** SUMMARY ***
+l_animal wins main pot of 320
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y30TSA62J6BZG5TRGMNKXT
+Date & Time: 2026-10-14 20:52:48 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 40/80
+Total Pot: 280
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (945) [BTN SB Hero]
+Seat 3: Dylan51 (555) [BB]
+*** HOLE CARDS ***
+l_animal: [4s Js]
+*** PRE-FLOP ***
+20:52:48 - l_animal: Posts SB 40
+20:52:48 - Dylan51: Posts BB 80
+20:52:51 - l_animal: Raises to 200
+20:52:53 - Dylan51: Folds
+*** SUMMARY ***
+l_animal wins main pot of 280
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y30PA7CAAQE41AP58HQP9H
+Date & Time: 2026-10-14 20:52:43 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 30/60
+Total Pot: 90
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (915) [BB Hero]
+Seat 3: Dylan51 (585) [BTN SB]
+*** HOLE CARDS ***
+l_animal: [8s Qs]
+*** PRE-FLOP ***
+20:52:43 - Dylan51: Posts SB 30
+20:52:43 - l_animal: Posts BB 60
+20:52:45 - Dylan51: Folds
+*** SUMMARY ***
+l_animal wins main pot of 90
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y30BPX13C09W52TKYE1GGV
+Date & Time: 2026-10-14 20:52:33 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 30/60
+Total Pot: 585
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (1065) [BTN SB Hero]
+Seat 3: Dylan51 (435) [BB]
+*** HOLE CARDS ***
+l_animal: [6s Js]
+*** PRE-FLOP ***
+20:52:33 - l_animal: Posts SB 30
+20:52:33 - Dylan51: Posts BB 60
+20:52:36 - l_animal: Raises to 150
+20:52:37 - Dylan51: Raises to 435 and is all-in
+20:52:40 - l_animal: Folds
+*** SUMMARY ***
+Dylan51 wins main pot of 585
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y2ZT6Z875RRT6SENS3DRX5
+Date & Time: 2026-10-14 20:52:15 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 30/60
+Total Pot: 790
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (670) [SB Hero]
+Seat 2: moha3x4 (395) [BB]
+Seat 3: Dylan51 (435) [BTN]
+*** HOLE CARDS ***
+l_animal: [5d Qh]
+moha3x4: [8h Td]
+*** PRE-FLOP ***
+20:52:15 - l_animal: Posts SB 30
+20:52:15 - moha3x4: Posts BB 60
+20:52:16 - Dylan51: Folds
+20:52:19 - l_animal: Raises to 670 and is all-in
+20:52:21 - moha3x4: Calls 335 and is all-in
+*** FLOP *** [As 4d Ad]
+*** TURN *** [As 4d Ad 3c]
+*** RIVER *** [As 4d Ad 3c 7h]
+*** SHOWDOWN ***
+l_animal shows [5d Qh] (Pair) [As Ad Qh 7h 5d]
+moha3x4 shows [8h Td] (Pair) [As Ad Td 8h 7h]
+*** SUMMARY ***
+l_animal wins main pot of 790
+moha3x4 finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RR9VZ3HZDZEDB0MPND2R
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y2ZGN85WN4V17647C7DZ69
+Date & Time: 2026-10-14 20:52:05 (UTC)
+Table ID: 01M4Y2RRA70KX8T18PX7PVBNGJ
+Blinds: 30/60
+Total Pot: 240
+Rake: 0
+*** PLAYERS ***
+Seat 1: Garyvv (1380) [BTN SB]
+Seat 2: l_animal (120) [BB Hero]
+*** HOLE CARDS ***
+Garyvv: [Ks Kc]
+l_animal: [Tc 5c]
+*** PRE-FLOP ***
+20:52:05 - Garyvv: Posts SB 30
+20:52:05 - l_animal: Posts BB 60
+20:52:09 - Garyvv: Raises to 120
+20:52:12 - l_animal: Calls 60 and is all-in
+*** FLOP *** [9h Kh 3s]
+*** TURN *** [9h Kh 3s Th]
+*** RIVER *** [9h Kh 3s Th 7d]
+*** SHOWDOWN ***
+l_animal shows [Tc 5c] (Pair) [Th Tc Kh 9h 7d]
+Garyvv shows [Ks Kc] (Three of a Kind) [Ks Kh Kc Th 9h]
+*** SUMMARY ***
+Garyvv wins main pot of 240
+Garyvv finished 1st and wins 0.40 EUR
+l_animal finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y2Z4AKHQ69YWH0AVF4ZRXA
+Date & Time: 2026-10-14 20:51:52 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 30/60
+Total Pot: 670
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (550) [BB Hero]
+Seat 2: moha3x4 (455) [BTN]
+Seat 3: Dylan51 (495) [SB]
+*** HOLE CARDS ***
+l_animal: [6d 3c]
+*** PRE-FLOP ***
+20:51:52 - Dylan51: Posts SB 30
+20:51:52 - l_animal: Posts BB 60
+20:51:55 - moha3x4: Calls 60
+20:51:55 - Dylan51: Calls 30
+20:52:06 - l_animal: Checks
+*** FLOP *** [2h Js 6c]
+20:52:08 - Dylan51: Checks
+20:52:10 - l_animal: Bets 490 and is all-in
+20:52:11 - moha3x4: Folds
+20:52:11 - Dylan51: Folds
+*** SUMMARY ***
+l_animal wins main pot of 670
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RR9VZ3HZDZEDB0MPND2R
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y2YB5T9Q68RCEJWDJ130F1
+Date & Time: 2026-10-14 20:51:27 (UTC)
+Table ID: 01M4Y2RRA70KX8T18PX7PVBNGJ
+Blinds: 20/40
+Total Pot: 1360
+Rake: 0
+*** PLAYERS ***
+Seat 1: Garyvv (700) [BB]
+Seat 2: l_animal (800) [BTN SB Hero]
+*** HOLE CARDS ***
+Garyvv: [Tc 6c]
+l_animal: [Js 4h]
+*** PRE-FLOP ***
+20:51:27 - l_animal: Posts SB 20
+20:51:27 - Garyvv: Posts BB 40
+20:51:32 - l_animal: Raises to 100
+20:51:33 - Garyvv: Calls 60
+*** FLOP *** [Td As Th]
+20:51:36 - Garyvv: Checks
+20:51:40 - l_animal: Checks
+*** TURN *** [Td As Th 4c]
+20:51:42 - Garyvv: Checks
+20:51:49 - l_animal: Checks
+*** RIVER *** [Td As Th 4c Jd]
+20:51:57 - Garyvv: Bets 580
+20:51:59 - l_animal: Calls 580
+*** SHOWDOWN ***
+Garyvv shows [Tc 6c] (Three of a Kind) [Th Td Tc As Jd]
+l_animal shows [Js 4h] (Two Pair) [Js Jd Th Td As]
+*** SUMMARY ***
+Garyvv wins main pot of 1360
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y2Y8NGK7JDKH6AQ1T12YTR
+Date & Time: 2026-10-14 20:51:24 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 20/40
+Total Pot: 550
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (225) [BTN Hero]
+Seat 2: moha3x4 (680) [SB]
+Seat 3: Dylan51 (595) [BB]
+*** HOLE CARDS ***
+l_animal: [Ks 5h]
+moha3x4: [6d Jd]
+*** PRE-FLOP ***
+20:51:24 - moha3x4: Posts SB 20
+20:51:24 - Dylan51: Posts BB 40
+20:51:34 - l_animal: Raises to 100
+20:51:36 - moha3x4: Calls 80
+20:51:37 - Dylan51: Calls 60
+*** FLOP *** [Ad Kh Jc]
+20:51:40 - moha3x4: Bets 580 and is all-in
+20:51:40 - Dylan51: Folds
+20:51:42 - l_animal: Calls 125 and is all-in
+*** TURN *** [Ad Kh Jc 3h]
+*** RIVER *** [Ad Kh Jc 3h 4s]
+*** SHOWDOWN ***
+moha3x4 shows [6d Jd] (Pair) [Jd Jc Ad Kh 6d]
+l_animal shows [Ks 5h] (Pair) [Ks Kh Ad Jc 5h]
+*** SUMMARY ***
+l_animal wins main pot of 550
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RR9VZ3HZDZEDB0MPND2R
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y2Y6A8E7XZP3HVK8W37H93
+Date & Time: 2026-10-14 20:51:22 (UTC)
+Table ID: 01M4Y2RRA70KX8T18PX7PVBNGJ
+Blinds: 20/40
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 1: Garyvv (720) [BTN SB]
+Seat 2: l_animal (780) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [Ac 5c]
+*** PRE-FLOP ***
+20:51:22 - Garyvv: Posts SB 20
+20:51:22 - l_animal: Posts BB 40
+20:51:23 - Garyvv: Folds
+*** SUMMARY ***
+l_animal wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RR9VZ3HZDZEDB0MPND2R
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y2XY2QB68S10HTM3Q50Q87
+Date & Time: 2026-10-14 20:51:13 (UTC)
+Table ID: 01M4Y2RRA70KX8T18PX7PVBNGJ
+Blinds: 20/40
+Total Pot: 60
+Rake: 0
+*** PLAYERS ***
+Seat 1: Garyvv (700) [BB]
+Seat 2: l_animal (800) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [4s Ts]
+*** PRE-FLOP ***
+20:51:13 - l_animal: Posts SB 20
+20:51:13 - Garyvv: Posts BB 40
+20:51:18 - l_animal: Folds
+*** SUMMARY ***
+Garyvv wins main pot of 60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y2XTAX986Z447P4YBVS4Y5
+Date & Time: 2026-10-14 20:51:09 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 20/40
+Total Pot: 595
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (245) [SB Hero]
+Seat 2: moha3x4 (720) [BB]
+Seat 3: Dylan51 (535) [BTN]
+*** HOLE CARDS ***
+l_animal: [Ks 7c]
+*** PRE-FLOP ***
+20:51:09 - l_animal: Posts SB 20
+20:51:09 - moha3x4: Posts BB 40
+20:51:11 - Dylan51: Raises to 535 and is all-in
+20:51:21 - l_animal: Folds
+20:51:21 - moha3x4: Folds
+*** SUMMARY ***
+Dylan51 wins main pot of 595
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y2XG1CF7SPRF77E0SKAV66
+Date & Time: 2026-10-14 20:50:59 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 20/40
+Total Pot: 535
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (285) [BB Hero]
+Seat 2: moha3x4 (760) [BTN]
+Seat 3: Dylan51 (455) [SB]
+*** HOLE CARDS ***
+l_animal: [3d Ts]
+*** PRE-FLOP ***
+20:50:59 - Dylan51: Posts SB 20
+20:50:59 - l_animal: Posts BB 40
+20:51:02 - moha3x4: Calls 40
+20:51:03 - Dylan51: Raises to 455 and is all-in
+20:51:05 - l_animal: Folds
+20:51:06 - moha3x4: Folds
+*** SUMMARY ***
+Dylan51 wins main pot of 535
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01M4Y2RCJ4WA8TDPEVMZNG4V2Q
+Prize pool: 3.00€
+Multiplier: x3
+Buy In: 1.00€
+Hand ID: 01M4Y2XE16R5QDX26M18GK6EJ3
+Date & Time: 2026-10-14 20:50:57 (UTC)
+Table ID: 01M4Y2RCJEJMY8AYSMR9RH0G9A
+Blinds: 20/40
+Total Pot: 704
+Rake: 0
+*** PLAYERS ***
+Seat 1: SpinSolide (470) [BTN]
+Seat 2: l_animal (252) [SB Hero]
+Seat 3: ELLEXA (778) [BB]
+*** HOLE CARDS ***
+SpinSolide: [8d Ad]
+l_animal: [Ks 4d]
+*** PRE-FLOP ***
+20:50:57 - l_animal: Posts SB 20
+20:50:57 - ELLEXA: Posts BB 40
+20:51:08 - SpinSolide: Raises to 80
+20:51:12 - l_animal: Raises to 200
+20:51:14 - ELLEXA: Calls 160
+20:51:22 - SpinSolide: Calls 120
+*** FLOP *** [Ac Qd Tc]
+20:51:35 - l_animal: Checks
+20:51:37 - ELLEXA: Checks
+20:51:38 - SpinSolide: Bets 40
+20:51:46 - l_animal: Calls 40
+20:51:49 - ELLEXA: Folds
+*** TURN *** [Ac Qd Tc 6s]
+20:51:55 - l_animal: Bets 12 and is all-in
+20:51:56 - SpinSolide: Calls 12
+*** RIVER *** [Ac Qd Tc 6s 7h]
+*** SHOWDOWN ***
+l_animal shows [Ks 4d] (High Card) [Ac Ks Qd Tc 7h]
+SpinSolide shows [8d Ad] (Pair) [Ad Ac Qd Tc 8d]
+*** SUMMARY ***
+SpinSolide wins main pot of 704
+l_animal finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RR9VZ3HZDZEDB0MPND2R
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y2X08H03J0S576YHK18X95
+Date & Time: 2026-10-14 20:50:43 (UTC)
+Table ID: 01M4Y2RRA70KX8T18PX7PVBNGJ
+Blinds: 20/40
+Total Pot: 400
+Rake: 0
+*** PLAYERS ***
+Seat 1: Garyvv (700) [BTN]
+Seat 2: l_animal (600) [SB Hero]
+Seat 3: AceKingFort (200) [BB]
+*** HOLE CARDS ***
+l_animal: [Ac Qd]
+AceKingFort: [5s 9s]
+*** PRE-FLOP ***
+20:50:43 - l_animal: Posts SB 20
+20:50:43 - AceKingFort: Posts BB 40
+20:50:44 - Garyvv: Folds
+20:50:48 - l_animal: Raises to 120
+20:50:50 - AceKingFort: Calls 80
+*** FLOP *** [7s Ad 9c]
+20:51:02 - l_animal: Bets 84
+20:51:03 - AceKingFort: Calls 80 and is all-in
+*** TURN *** [7s Ad 9c 8d]
+*** RIVER *** [7s Ad 9c 8d 7c]
+*** SHOWDOWN ***
+l_animal shows [Ac Qd] (Two Pair) [Ad Ac 7s 7c Qd]
+AceKingFort shows [5s 9s] (Two Pair) [9s 9c 7s 7c Ad]
+*** SUMMARY ***
+l_animal wins main pot of 400
+AceKingFort finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RR9VZ3HZDZEDB0MPND2R
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y2WSG4MAMVP8H060VT8RY2
+Date & Time: 2026-10-14 20:50:36 (UTC)
+Table ID: 01M4Y2RRA70KX8T18PX7PVBNGJ
+Blinds: 15/30
+Total Pot: 45
+Rake: 0
+*** PLAYERS ***
+Seat 1: Garyvv (715) [SB]
+Seat 2: l_animal (585) [BB Hero]
+Seat 3: AceKingFort (200) [BTN]
+*** HOLE CARDS ***
+l_animal: [3s Qh]
+*** PRE-FLOP ***
+20:50:36 - Garyvv: Posts SB 15
+20:50:36 - l_animal: Posts BB 30
+20:50:38 - AceKingFort: Folds
+20:50:39 - Garyvv: Folds
+*** SUMMARY ***
+l_animal wins main pot of 45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01M4Y2RCJ4WA8TDPEVMZNG4V2Q
+Prize pool: 3.00€
+Multiplier: x3
+Buy In: 1.00€
+Hand ID: 01M4Y2WGMA6N59M8JX5SHJAQ9Q
+Date & Time: 2026-10-14 20:50:27 (UTC)
+Table ID: 01M4Y2RCJEJMY8AYSMR9RH0G9A
+Blinds: 15/30
+Total Pot: 120
+Rake: 0
+*** PLAYERS ***
+Seat 1: SpinSolide (410) [SB]
+Seat 2: l_animal (282) [BB Hero]
+Seat 3: ELLEXA (808) [BTN]
+*** HOLE CARDS ***
+l_animal: [4s Tc]
+*** PRE-FLOP ***
+20:50:27 - SpinSolide: Posts SB 15
+20:50:27 - l_animal: Posts BB 30
+20:50:30 - ELLEXA: Calls 30
+20:50:31 - SpinSolide: Calls 15
+20:50:33 - l_animal: Checks
+*** FLOP *** [5d Ac 5h]
+20:50:36 - SpinSolide: Checks
+20:50:39 - l_animal: Checks
+20:50:40 - ELLEXA: Checks
+*** TURN *** [5d Ac 5h Jc]
+20:50:43 - SpinSolide: Bets 30
+20:50:46 - l_animal: Folds
+20:50:53 - ELLEXA: Folds
+*** SUMMARY ***
+SpinSolide wins main pot of 120
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y2WB2R38W5KC3RT7KPMCWX
+Date & Time: 2026-10-14 20:50:21 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 15/30
+Total Pot: 225
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (360) [BTN Hero]
+Seat 2: moha3x4 (610) [SB]
+Seat 3: Dylan51 (530) [BB]
+*** HOLE CARDS ***
+l_animal: [Js 2s]
+moha3x4: [Qs As]
+Dylan51: [6s Qc]
+*** PRE-FLOP ***
+20:50:21 - moha3x4: Posts SB 15
+20:50:21 - Dylan51: Posts BB 30
+20:50:27 - l_animal: Raises to 75
+20:50:30 - moha3x4: Calls 60
+20:50:30 - Dylan51: Calls 45
+*** FLOP *** [4d 5h 8c]
+20:50:34 - moha3x4: Checks
+20:50:34 - Dylan51: Checks
+20:50:36 - l_animal: Checks
+*** TURN *** [4d 5h 8c 4c]
+20:50:39 - moha3x4: Checks
+20:50:39 - Dylan51: Checks
+20:50:49 - l_animal: Checks
+*** RIVER *** [4d 5h 8c 4c Ts]
+20:50:52 - moha3x4: Checks
+20:50:52 - Dylan51: Checks
+20:50:53 - l_animal: Checks
+*** SHOWDOWN ***
+moha3x4 shows [Qs As] (Pair) [4d 4c As Qs Ts]
+Dylan51 shows [6s Qc] (Pair) [4d 4c Qc Ts 8c]
+l_animal shows [Js 2s] (Pair) [4d 4c Js Ts 8c]
+*** SUMMARY ***
+moha3x4 wins main pot of 225
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RR9VZ3HZDZEDB0MPND2R
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y2WA8K0N57E1REAX7RSNRC
+Date & Time: 2026-10-14 20:50:20 (UTC)
+Table ID: 01M4Y2RRA70KX8T18PX7PVBNGJ
+Blinds: 15/30
+Total Pot: 135
+Rake: 0
+*** PLAYERS ***
+Seat 1: Garyvv (745) [BB]
+Seat 2: l_animal (540) [BTN Hero]
+Seat 3: AceKingFort (215) [SB]
+*** HOLE CARDS ***
+l_animal: [6d Kh]
+*** PRE-FLOP ***
+20:50:20 - AceKingFort: Posts SB 15
+20:50:20 - Garyvv: Posts BB 30
+20:50:24 - l_animal: Raises to 90
+20:50:25 - AceKingFort: Folds
+20:50:32 - Garyvv: Folds
+*** SUMMARY ***
+l_animal wins main pot of 135
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RR9VZ3HZDZEDB0MPND2R
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y2VJQ84NQ3J8X2YJJG95K6
+Date & Time: 2026-10-14 20:49:56 (UTC)
+Table ID: 01M4Y2RRA70KX8T18PX7PVBNGJ
+Blinds: 15/30
+Total Pot: 75
+Rake: 0
+*** PLAYERS ***
+Seat 1: Garyvv (700) [BTN]
+Seat 2: l_animal (555) [SB Hero]
+Seat 3: AceKingFort (245) [BB]
+*** HOLE CARDS ***
+Garyvv: [Ks 3h]
+l_animal: [2d Qs]
+AceKingFort: [8c 6d]
+*** PRE-FLOP ***
+20:49:56 - l_animal: Posts SB 15
+20:49:56 - AceKingFort: Posts BB 30
+20:49:58 - Garyvv: Calls 30
+20:49:59 - l_animal: Folds
+20:50:01 - AceKingFort: Checks
+*** FLOP *** [4c Kc 4d]
+20:50:04 - AceKingFort: Checks
+20:50:07 - Garyvv: Checks
+*** TURN *** [4c Kc 4d 7d]
+20:50:09 - AceKingFort: Checks
+20:50:10 - Garyvv: Checks
+*** RIVER *** [4c Kc 4d 7d Jd]
+20:50:13 - AceKingFort: Checks
+20:50:14 - Garyvv: Checks
+*** SHOWDOWN ***
+AceKingFort shows [8c 6d] (Pair) [4d 4c Kc Jd 8c]
+Garyvv shows [Ks 3h] (Two Pair) [Ks Kc 4d 4c Jd]
+*** SUMMARY ***
+Garyvv wins main pot of 75
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01M4Y2RCJ4WA8TDPEVMZNG4V2Q
+Prize pool: 3.00€
+Multiplier: x3
+Buy In: 1.00€
+Hand ID: 01M4Y2VJ1MDD6EBT3EQ8C1RY1R
+Date & Time: 2026-10-14 20:49:55 (UTC)
+Table ID: 01M4Y2RCJEJMY8AYSMR9RH0G9A
+Blinds: 15/30
+Total Pot: 150
+Rake: 0
+*** PLAYERS ***
+Seat 1: SpinSolide (470) [BB]
+Seat 2: l_animal (282) [BTN Hero]
+Seat 3: ELLEXA (748) [SB]
+*** HOLE CARDS ***
+l_animal: [2s 7d]
+*** PRE-FLOP ***
+20:49:55 - ELLEXA: Posts SB 15
+20:49:55 - SpinSolide: Posts BB 30
+20:49:56 - SpinSolide: Reconnected
+20:49:57 - l_animal: Folds
+20:49:59 - ELLEXA: Calls 15
+20:49:59 - SpinSolide: Disconnected
+20:50:00 - SpinSolide: Reconnected
+20:50:02 - SpinSolide: Raises to 60
+20:50:03 - ELLEXA: Calls 30
+*** FLOP *** [9d Ac 7s]
+20:50:06 - ELLEXA: Checks
+20:50:09 - SpinSolide: Checks
+*** TURN *** [9d Ac 7s Th]
+20:50:15 - ELLEXA: Checks
+20:50:19 - SpinSolide: Checks
+*** RIVER *** [9d Ac 7s Th Qs]
+20:50:22 - ELLEXA: Bets 30
+20:50:23 - SpinSolide: Folds
+*** SUMMARY ***
+ELLEXA wins main pot of 150
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y2V9VM6FMD3CHZVGBE6M3Y
+Date & Time: 2026-10-14 20:49:47 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 10/20
+Total Pot: 390
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (370) [SB Hero]
+Seat 2: moha3x4 (410) [BB]
+Seat 3: Dylan51 (720) [BTN]
+*** HOLE CARDS ***
+l_animal: [3s 8c]
+moha3x4: [9c 8d]
+Dylan51: [5s Jc]
+*** PRE-FLOP ***
+20:49:47 - l_animal: Posts SB 10
+20:49:47 - moha3x4: Posts BB 20
+20:49:48 - Dylan51: Calls 20
+20:49:53 - l_animal: Folds
+20:49:54 - moha3x4: Checks
+*** FLOP *** [7h 5h 2h]
+20:49:58 - moha3x4: Checks
+20:49:59 - Dylan51: Bets 20
+20:50:00 - moha3x4: Calls 20
+*** TURN *** [7h 5h 2h 2d]
+20:50:03 - moha3x4: Checks
+20:50:09 - Dylan51: Bets 20
+20:50:10 - moha3x4: Calls 20
+*** RIVER *** [7h 5h 2h 2d 9s]
+20:50:13 - moha3x4: Checks
+20:50:14 - Dylan51: Bets 130
+20:50:15 - moha3x4: Calls 130
+*** SHOWDOWN ***
+moha3x4 shows [9c 8d] (Two Pair) [9s 9c 2h 2d 8d]
+Dylan51 shows [5s Jc] (Two Pair) [5s 5h 2h 2d Jc]
+*** SUMMARY ***
+moha3x4 wins main pot of 390
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01M4Y2RCJ4WA8TDPEVMZNG4V2Q
+Prize pool: 3.00€
+Multiplier: x3
+Buy In: 1.00€
+Hand ID: 01M4Y2V2T0J8KS4Q2R8SG3WPFC
+Date & Time: 2026-10-14 20:49:40 (UTC)
+Table ID: 01M4Y2RCJEJMY8AYSMR9RH0G9A
+Blinds: 15/30
+Total Pot: 45
+Rake: 0
+*** PLAYERS ***
+Seat 1: SpinSolide (470) [BTN]
+Seat 2: l_animal (297) [SB Hero]
+Seat 3: ELLEXA (733) [BB]
+*** HOLE CARDS ***
+l_animal: [2h Td]
+*** PRE-FLOP ***
+20:49:40 - l_animal: Posts SB 15
+20:49:40 - ELLEXA: Posts BB 30
+20:49:42 - SpinSolide: Folds
+20:49:52 - l_animal: Folds
+*** SUMMARY ***
+ELLEXA wins main pot of 45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RR9VZ3HZDZEDB0MPND2R
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y2TR5D36TM0ZXJPQB44NHR
+Date & Time: 2026-10-14 20:49:29 (UTC)
+Table ID: 01M4Y2RRA70KX8T18PX7PVBNGJ
+Blinds: 10/20
+Total Pot: 363
+Rake: 0
+*** PLAYERS ***
+Seat 1: Garyvv (710) [SB]
+Seat 2: l_animal (440) [BB Hero]
+Seat 3: AceKingFort (350) [BTN]
+*** HOLE CARDS ***
+l_animal: [9c Tc]
+*** PRE-FLOP ***
+20:49:29 - Garyvv: Posts SB 10
+20:49:29 - l_animal: Posts BB 20
+20:49:33 - AceKingFort: Calls 20
+20:49:33 - Garyvv: Folds
+20:49:36 - l_animal: Raises to 60
+20:49:39 - AceKingFort: Calls 40
+*** FLOP *** [Jh Qd 3h]
+20:49:46 - l_animal: Bets 45
+20:49:47 - AceKingFort: Calls 45
+*** TURN *** [Jh Qd 3h Kh]
+20:49:51 - l_animal: Bets 143
+20:49:53 - AceKingFort: Folds
+*** SUMMARY ***
+l_animal wins main pot of 363
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y2TQ8CK3CZQYJ0A8B2FANJ
+Date & Time: 2026-10-14 20:49:28 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 10/20
+Total Pot: 720
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (430) [BB Hero]
+Seat 2: moha3x4 (470) [BTN]
+Seat 3: Dylan51 (600) [SB]
+*** HOLE CARDS ***
+l_animal: [Jh 8s]
+*** PRE-FLOP ***
+20:49:28 - Dylan51: Posts SB 10
+20:49:28 - l_animal: Posts BB 20
+20:49:30 - moha3x4: Calls 20
+20:49:30 - Dylan51: Calls 10
+20:49:35 - l_animal: Raises to 60
+20:49:36 - moha3x4: Calls 40
+20:49:37 - Dylan51: Raises to 600 and is all-in
+20:49:42 - l_animal: Folds
+20:49:44 - moha3x4: Folds
+*** SUMMARY ***
+Dylan51 wins main pot of 720
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01M4Y2RCJ4WA8TDPEVMZNG4V2Q
+Prize pool: 3.00€
+Multiplier: x3
+Buy In: 1.00€
+Hand ID: 01M4Y2T81EDAP3P9FKGARJAMW6
+Date & Time: 2026-10-14 20:49:12 (UTC)
+Table ID: 01M4Y2RCJEJMY8AYSMR9RH0G9A
+Blinds: 10/20
+Total Pot: 181
+Rake: 0
+*** PLAYERS ***
+Seat 1: SpinSolide (480) [SB]
+Seat 2: l_animal (237) [BB Hero]
+Seat 3: ELLEXA (783) [BTN]
+*** HOLE CARDS ***
+l_animal: [8c 9d]
+*** PRE-FLOP ***
+20:49:12 - SpinSolide: Posts SB 10
+20:49:12 - l_animal: Posts BB 20
+20:49:14 - ELLEXA: Calls 20
+20:49:23 - SpinSolide: Folds
+20:49:26 - l_animal: Raises to 50
+20:49:28 - ELLEXA: Calls 30
+*** FLOP *** [Td Jd Qc]
+20:49:32 - l_animal: Bets 71
+20:49:36 - ELLEXA: Folds
+*** SUMMARY ***
+l_animal wins main pot of 181
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y2SYQYFA48RR7NFYKQ8EMN
+Date & Time: 2026-10-14 20:49:03 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 10/20
+Total Pot: 260
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (490) [BTN Hero]
+Seat 2: moha3x4 (480) [SB]
+Seat 3: Dylan51 (530) [BB]
+*** HOLE CARDS ***
+l_animal: [Qs 7h]
+*** PRE-FLOP ***
+20:49:03 - moha3x4: Posts SB 10
+20:49:03 - Dylan51: Posts BB 20
+20:49:10 - l_animal: Raises to 60
+20:49:14 - moha3x4: Folds
+20:49:15 - Dylan51: Calls 40
+*** FLOP *** [8h Jc Kc]
+20:49:17 - Dylan51: Checks
+20:49:20 - l_animal: Checks
+*** TURN *** [8h Jc Kc 7c]
+20:49:23 - Dylan51: Bets 130
+20:49:24 - l_animal: Folds
+*** SUMMARY ***
+Dylan51 wins main pot of 260
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RR9VZ3HZDZEDB0MPND2R
+Prize pool: 0.40€
+Multiplier: x2
+Buy In: 0.20€
+Hand ID: 01M4Y2SDA3R101MFQW7EG0H31T
+Date & Time: 2026-10-14 20:48:45 (UTC)
+Table ID: 01M4Y2RRA70KX8T18PX7PVBNGJ
+Blinds: 10/20
+Total Pot: 520
+Rake: 0
+*** PLAYERS ***
+Seat 1: Garyvv (500) [BB]
+Seat 2: l_animal (500) [BTN Hero]
+Seat 3: AceKingFort (500) [SB]
+*** HOLE CARDS ***
+l_animal: [Jd 3s]
+*** PRE-FLOP ***
+20:48:45 - AceKingFort: Posts SB 10
+20:48:45 - Garyvv: Posts BB 20
+20:48:55 - l_animal: Raises to 60
+20:48:57 - AceKingFort: Calls 50
+20:48:59 - Garyvv: Calls 40
+*** FLOP *** [7s Tc 5s]
+20:49:02 - AceKingFort: Checks
+20:49:05 - Garyvv: Bets 90
+20:49:13 - l_animal: Folds
+20:49:14 - AceKingFort: Calls 90
+*** TURN *** [7s Tc 5s 8d]
+20:49:17 - AceKingFort: Checks
+20:49:24 - Garyvv: Bets 160
+20:49:25 - AceKingFort: Folds
+*** SUMMARY ***
+Garyvv wins main pot of 520
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 0.20€
+Game ID: 01M4Y2RY5M7N8QTJPH7SSQDTJ0
+Prize pool: 0.60€
+Multiplier: x3
+Buy In: 0.20€
+Hand ID: 01M4Y2SB2TBZ2GBD9Z0JKMBWD3
+Date & Time: 2026-10-14 20:48:43 (UTC)
+Table ID: 01M4Y2RY60T5VY7KSB0Q0Y9CBC
+Blinds: 10/20
+Total Pot: 530
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [SB Hero]
+Seat 2: moha3x4 (500) [BB]
+Seat 3: Dylan51 (500) [BTN]
+*** HOLE CARDS ***
+l_animal: [Js 4h]
+*** PRE-FLOP ***
+20:48:43 - l_animal: Posts SB 10
+20:48:43 - moha3x4: Posts BB 20
+20:48:46 - Dylan51: Calls 20
+20:48:48 - l_animal: Folds
+20:48:50 - moha3x4: Checks
+*** FLOP *** [8h 6h 3s]
+20:48:54 - moha3x4: Checks
+20:48:57 - Dylan51: Bets 480 and is all-in
+20:48:59 - moha3x4: Folds
+*** SUMMARY ***
+Dylan51 wins main pot of 530
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01M4Y2RCJ4WA8TDPEVMZNG4V2Q
+Prize pool: 3.00€
+Multiplier: x3
+Buy In: 1.00€
+Hand ID: 01M4Y2RSESQA8WHWHB63JSYJDA
+Date & Time: 2026-10-14 20:48:25 (UTC)
+Table ID: 01M4Y2RCJEJMY8AYSMR9RH0G9A
+Blinds: 10/20
+Total Pot: 737
+Rake: 0
+*** PLAYERS ***
+Seat 1: SpinSolide (500) [BB]
+Seat 2: l_animal (500) [BTN Hero]
+Seat 3: ELLEXA (500) [SB]
+*** HOLE CARDS ***
+l_animal: [8c Kc]
+*** PRE-FLOP ***
+20:48:25 - ELLEXA: Posts SB 10
+20:48:25 - SpinSolide: Posts BB 20
+20:48:29 - l_animal: Raises to 60
+20:48:31 - ELLEXA: Calls 50
+20:48:38 - SpinSolide: Folds
+*** FLOP *** [7h 3d Ah]
+20:48:41 - ELLEXA: Checks
+20:48:43 - l_animal: Bets 91
+20:48:45 - ELLEXA: Calls 91
+*** TURN *** [7h 3d Ah 4d]
+20:48:47 - ELLEXA: Checks
+20:48:51 - l_animal: Bets 112
+20:48:54 - ELLEXA: Calls 112
+*** RIVER *** [7h 3d Ah 4d 6d]
+20:49:02 - ELLEXA: Bets 191
+20:49:09 - l_animal: Folds
+*** SUMMARY ***
+ELLEXA wins main pot of 737

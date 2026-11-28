@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Poker Analysis</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%E2%99%A0%3C/text%3E%3C/svg%3E">
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>Poker Analysis</h1>
+    <p id="meta" class="muted"></p>
+  </div>
+  <div class="actions">
+    <button id="btn-copy" class="btn primary" title="Copie le rapport Markdown des mains filtrées, prêt à coller dans un LLM">Copier pour LLM</button>
+    <button id="btn-md" class="btn">Rapport .md</button>
+    <button id="btn-json" class="btn">Stats .json</button>
+    <button id="btn-csv" class="btn">Mains .csv</button>
+    <button id="btn-theme" class="btn ghost" aria-label="Changer de thème">◐</button>
+  </div>
+</header>
+
+<section class="filters" aria-label="Filtres">
+  <div id="filters"></div>
+  <div class="filter-foot">
+    <span id="filter-summary" class="muted"></span>
+    <button id="btn-reset" class="btn small ghost">Réinitialiser les filtres</button>
+  </div>
+</section>
+
+<nav class="tabs" role="tablist">
+  <button role="tab" data-tab="overview" class="active">Vue d'ensemble</button>
+  <button role="tab" data-tab="grid">Grille des mains</button>
+  <button role="tab" data-tab="luck">Chance</button>
+  <button role="tab" data-tab="tourn">Tournois &amp; Spins</button>
+  <button role="tab" data-tab="segments">Segments</button>
+  <button role="tab" data-tab="hands">Mains jouées</button>
+</nav>
+
+<main>
+  <section id="tab-overview" class="tab active"></section>
+  <section id="tab-grid" class="tab"></section>
+  <section id="tab-luck" class="tab"></section>
+  <section id="tab-tourn" class="tab"></section>
+  <section id="tab-segments" class="tab"></section>
+  <section id="tab-hands" class="tab"></section>
+</main>
+<div id="tooltip" role="tooltip"></div>
+<div id="toast"></div>
+
+<script>/*__DATA__*/</script>
+<script>/*__STATS__*/</script>
+<script>/*__REPORT__*/</script>
+<script>/*__APP__*/</script>
+</body>
+</html>

@@ -1,0 +1,928 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXGPPMGY2XVABP84GKM41WH0
+Hand ID: 01KXGWCRJVGHF29KHQYZ5RXYWP
+Date & Time: 2026-07-14 17:56:59 (UTC)
+Table ID: 01KXGPPMGY43NP2KZG0ZWVECEX
+Blinds: €0.02/€0.05
+Total Pot: €0.40
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: minilynx (€5.00)
+Seat 2: mergezkeb25 (€9.04)
+Seat 3: KrMAmnesia (€2.64) [BTN]
+Seat 4: Kifran65 (€2.67) [SB]
+Seat 5: Jouuul (€5.00) [BB]
+Seat 6: l_animal (€5.04) [Hero]
+*** HOLE CARDS ***
+l_animal: [7d Th]
+*** PRE-FLOP ***
+17:56:59 - Kifran65: Posts SB €0.02
+17:56:59 - Jouuul: Posts BB €0.05
+17:57:01 - l_animal: Folds
+17:57:05 - minilynx: Raises to €0.14
+17:57:10 - mergezkeb25: Folds
+17:57:10 - KrMAmnesia: Folds
+17:57:12 - Kifran65: Folds
+17:57:20 - Jouuul: Calls €0.09
+*** FLOP *** [9d 2d Jd]
+17:57:22 - Jouuul: Sits in
+17:57:23 - Jouuul: Checks
+17:57:25 - Jouuul: Sits in
+17:57:26 - minilynx: Bets €0.10
+17:57:27 - mergezkeb25: Sits in
+17:57:30 - Jouuul: Folds
+*** SUMMARY ***
+minilynx wins main pot of €0.39
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXGPPMGY2XVABP84GKM41WH0
+Hand ID: 01KXGWBF7HJ6WZR6565AKBR9RS
+Date & Time: 2026-07-14 17:56:16 (UTC)
+Table ID: 01KXGPPMGY43NP2KZG0ZWVECEX
+Blinds: €0.02/€0.05
+Total Pot: €5.33
+Rake: €0.29
+*** PLAYERS ***
+Seat 1: minilynx (€5.00)
+Seat 2: mergezkeb25 (€9.04) [BTN]
+Seat 3: KrMAmnesia (€5.28) [SB]
+Seat 4: Kifran65 (€2.72) [BB]
+Seat 6: l_animal (€2.64) [Hero]
+*** HOLE CARDS ***
+KrMAmnesia: [Th 7d]
+l_animal: [9d Jc]
+*** PRE-FLOP ***
+17:56:16 - KrMAmnesia: Posts SB €0.02
+17:56:16 - Kifran65: Posts BB €0.05
+17:56:20 - l_animal: Raises to €0.15
+17:56:20 - minilynx: Folds
+17:56:20 - mergezkeb25: Folds
+17:56:23 - KrMAmnesia: Calls €0.13
+17:56:27 - Kifran65: Folds
+*** FLOP *** [5s Ks 7s]
+17:56:32 - KrMAmnesia: Bets €0.22
+17:56:36 - l_animal: Raises to €1.01
+17:56:39 - KrMAmnesia: Calls €0.79
+*** TURN *** [5s Ks 7s 9s]
+17:56:42 - KrMAmnesia: Bets €2.37
+17:56:50 - l_animal: Calls €1.48 and is all-in
+*** RIVER *** [5s Ks 7s 9s Qc]
+17:56:52 - mergezkeb25: Sits in
+*** SHOWDOWN ***
+KrMAmnesia shows [Th 7d] (Pair) [7s 7d Ks Qc Th]
+l_animal shows [9d Jc] (Pair) [9s 9d Ks Qc Jc]
+*** SUMMARY ***
+l_animal wins main pot of €5.04
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXGPPMGY2XVABP84GKM41WH0
+Hand ID: 01KXGWAFBGMXHC1ADFZ8BSHD3X
+Date & Time: 2026-07-14 17:55:44 (UTC)
+Table ID: 01KXGPPMGY43NP2KZG0ZWVECEX
+Blinds: €0.02/€0.05
+Total Pot: €0.52
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: minilynx (€5.00) [BTN]
+Seat 2: mergezkeb25 (€9.06) [SB]
+Seat 3: KrMAmnesia (€5.12) [BB]
+Seat 4: Kifran65 (€2.72)
+Seat 6: l_animal (€2.79) [Hero]
+*** HOLE CARDS ***
+l_animal: [5c Qc]
+*** PRE-FLOP ***
+17:55:44 - mergezkeb25: Posts SB €0.02
+17:55:44 - KrMAmnesia: Posts BB €0.05
+17:55:47 - Kifran65: Folds
+17:55:54 - l_animal: Raises to €0.15
+17:55:54 - minilynx: Folds
+17:56:01 - mergezkeb25: Folds
+17:56:03 - KrMAmnesia: Calls €0.10
+*** FLOP *** [2h Th 9s]
+17:56:07 - KrMAmnesia: Bets €0.20
+17:56:13 - l_animal: Folds
+*** SUMMARY ***
+KrMAmnesia wins main pot of €0.51
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXGPPMGY2XVABP84GKM41WH0
+Hand ID: 01KXGW8TXH7D5MQD392DYM0TJB
+Date & Time: 2026-07-14 17:54:50 (UTC)
+Table ID: 01KXGPPMGY43NP2KZG0ZWVECEX
+Blinds: €0.02/€0.05
+Total Pot: €9.12
+Rake: €0.06
+*** PLAYERS ***
+Seat 1: minilynx (€5.00) [SB]
+Seat 2: mergezkeb25 (€5.00) [BB]
+Seat 3: KrMAmnesia (€5.12)
+Seat 4: Kifran65 (€2.72)
+Seat 6: l_animal (€6.89) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [5h Kc]
+*** PRE-FLOP ***
+17:54:50 - minilynx: Posts SB €0.02
+17:54:50 - mergezkeb25: Posts BB €0.05
+17:54:51 - mergezkeb25: Sits in
+17:54:53 - KrMAmnesia: Folds
+17:54:54 - Kifran65: Folds
+17:54:56 - l_animal: Calls €0.05
+17:54:56 - minilynx: Folds
+17:55:00 - mergezkeb25: Raises to €0.35
+17:55:02 - l_animal: Calls €0.30
+*** FLOP *** [9c 2h 2c]
+17:55:06 - mergezkeb25: Checks
+17:55:08 - l_animal: Bets €0.25
+17:55:11 - mergezkeb25: Calls €0.25
+*** TURN *** [9c 2h 2c Qh]
+17:55:13 - mergezkeb25: Checks
+17:55:16 - l_animal: Bets €0.42
+17:55:20 - mergezkeb25: Raises to €1.39
+17:55:25 - l_animal: Raises to €3.50
+17:55:27 - mergezkeb25: Raises to €4.40 and is all-in
+17:55:40 - l_animal: Folds
+*** SUMMARY ***
+mergezkeb25 wins main pot of €9.06
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXGPPMGY2XVABP84GKM41WH0
+Hand ID: 01KXGW715E2TYPW57D5EGCSEBA
+Date & Time: 2026-07-14 17:53:51 (UTC)
+Table ID: 01KXGPPMGY43NP2KZG0ZWVECEX
+Blinds: €0.02/€0.05
+Total Pot: €0.22
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: minilynx (€5.00) [BB]
+Seat 2: mergezkeb25 (€5.00)
+Seat 3: KrMAmnesia (€5.00)
+Seat 4: Kifran65 (€2.77) [BTN]
+Seat 6: l_animal (€6.91) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [6c Tc]
+*** PRE-FLOP ***
+17:53:51 - l_animal: Posts SB €0.02
+17:53:51 - minilynx: Posts BB €0.05
+17:53:51 - KrMAmnesia: Posts BB €0.05
+17:53:55 - mergezkeb25: Folds
+17:53:56 - KrMAmnesia: Checks
+17:54:00 - Kifran65: Calls €0.05
+17:54:03 - l_animal: Folds
+17:54:08 - minilynx: Checks
+*** FLOP *** [6s 2s Kh]
+17:54:12 - minilynx: Checks
+17:54:17 - mergezkeb25: Sits in
+17:54:19 - mergezkeb25: Sits in
+17:54:24 - KrMAmnesia: Bets €0.05
+17:54:40 - mergezkeb25: Sits in
+17:54:47 - Kifran65: Folds
+17:54:47 - minilynx: Folds
+*** SUMMARY ***
+KrMAmnesia wins main pot of €0.22
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXGPPMGY2XVABP84GKM41WH0
+Hand ID: 01KXGW6660HYFDFWP57DDCZZ01
+Date & Time: 2026-07-14 17:53:23 (UTC)
+Table ID: 01KXGPPMGY43NP2KZG0ZWVECEX
+Blinds: €0.02/€0.05
+Total Pot: €0.30
+Rake: €0.01
+*** PLAYERS ***
+Seat 2: mergezkeb25 (€5.00) [BTN]
+Seat 4: Kifran65 (€2.92) [SB]
+Seat 6: l_animal (€6.77) [BB Hero]
+*** HOLE CARDS ***
+Kifran65: [Qd Ac]
+l_animal: [8c Td]
+*** PRE-FLOP ***
+17:53:23 - Kifran65: Posts SB €0.02
+17:53:23 - l_animal: Posts BB €0.05
+17:53:26 - mergezkeb25: Folds
+17:53:27 - Kifran65: Calls €0.03
+17:53:27 - l_animal: Checks
+*** FLOP *** [3s 9s 8d]
+17:53:32 - Kifran65: Checks
+17:53:33 - l_animal: Checks
+*** TURN *** [3s 9s 8d Ts]
+17:53:35 - Kifran65: Checks
+17:53:37 - l_animal: Checks
+*** RIVER *** [3s 9s 8d Ts Qc]
+17:53:39 - Kifran65: Checks
+17:53:42 - l_animal: Bets €0.10
+17:53:45 - Kifran65: Calls €0.10
+*** SHOWDOWN ***
+Kifran65 shows [Qd Ac] (Pair) [Qd Qc Ac Ts 9s]
+l_animal shows [8c Td] (Two Pair) [Ts Td 8d 8c Qc]
+*** SUMMARY ***
+l_animal wins main pot of €0.29
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXGPPMGY2XVABP84GKM41WH0
+Hand ID: 01KXGW50VGKXA4Q0ZTGQYEVG5R
+Date & Time: 2026-07-14 17:52:45 (UTC)
+Table ID: 01KXGPPMGY43NP2KZG0ZWVECEX
+Blinds: €0.02/€0.05
+Total Pot: €1.58
+Rake: €0.05
+*** PLAYERS ***
+Seat 2: mergezkeb25 (€5.00) [SB]
+Seat 4: Kifran65 (€2.48) [BB]
+Seat 5: 100k_pot (€7.13)
+Seat 6: l_animal (€7.24) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [Qc Js]
+*** PRE-FLOP ***
+17:52:45 - mergezkeb25: Posts SB €0.02
+17:52:45 - Kifran65: Posts BB €0.05
+17:52:53 - 100k_pot: Folds
+17:52:56 - l_animal: Raises to €0.15
+17:52:56 - mergezkeb25: Folds
+17:52:59 - Kifran65: Raises to €0.47
+17:53:01 - l_animal: Calls €0.32
+*** FLOP *** [Kc 9s 7s]
+17:53:06 - Kifran65: Bets €0.62
+17:53:20 - l_animal: Folds
+*** SUMMARY ***
+Kifran65 wins main pot of €1.53
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXGPPMGY2XVABP84GKM41WH0
+Hand ID: 01KXGW3RBJT9H87RYDD437AWRT
+Date & Time: 2026-07-14 17:52:03 (UTC)
+Table ID: 01KXGPPMGY43NP2KZG0ZWVECEX
+Blinds: €0.02/€0.05
+Total Pot: €4.95
+Rake: €0.27
+*** PLAYERS ***
+Seat 2: mergezkeb25 (€5.00) [BB]
+Seat 3: damdam54 (€2.39)
+Seat 4: Kifran65 (€2.50)
+Seat 5: 100k_pot (€7.13) [BTN]
+Seat 6: l_animal (€4.95) [SB Hero]
+*** HOLE CARDS ***
+damdam54: [Kc Qd]
+l_animal: [As Ks]
+*** PRE-FLOP ***
+17:52:03 - Kifran65: Posts SB €0.02
+17:52:03 - l_animal: Posts SB €0.02
+17:52:03 - mergezkeb25: Posts BB €0.05
+17:52:05 - 100k_pot: Sits in
+17:52:06 - damdam54: Calls €0.05
+17:52:07 - Kifran65: Folds
+17:52:08 - 100k_pot: Folds
+17:52:10 - l_animal: Raises to €0.15
+17:52:16 - 100k_pot: Sits in
+17:52:24 - mergezkeb25: Calls €0.10
+17:52:27 - damdam54: Calls €0.10
+*** FLOP *** [3d 4s Kd]
+17:52:31 - l_animal: Bets €0.16
+17:52:33 - mergezkeb25: Folds
+17:52:33 - 100k_pot: Sits in
+17:52:34 - damdam54: Raises to €2.24 and is all-in
+17:52:35 - l_animal: Calls €2.08
+*** TURN *** [3d 4s Kd 6h]
+*** RIVER *** [3d 4s Kd 6h Ac]
+*** SHOWDOWN ***
+l_animal shows [As Ks] (Two Pair) [As Ac Ks Kd 6h]
+damdam54 shows [Kc Qd] (Pair) [Kd Kc Ac Qd 6h]
+*** SUMMARY ***
+l_animal wins main pot of €4.68
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXGPPMGY2XVABP84GKM41WH0
+Hand ID: 01KXGW2PTDBP4769TBQ6JCZ6Q2
+Date & Time: 2026-07-14 17:51:29 (UTC)
+Table ID: 01KXGPPMGY43NP2KZG0ZWVECEX
+Blinds: €0.02/€0.05
+Total Pot: €0.17
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: Aexetan (€5.00)
+Seat 2: mergezkeb25 (€5.00)
+Seat 3: damdam54 (€2.32) [BTN]
+Seat 5: 100k_pot (€7.15) [SB]
+Seat 6: l_animal (€5.00) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [8d 2d]
+*** PRE-FLOP ***
+17:51:29 - 100k_pot: Posts SB €0.02
+17:51:29 - l_animal: Posts BB €0.05
+17:51:30 - mergezkeb25: Sits in
+17:51:31 - Aexetan: Folds
+17:51:32 - mergezkeb25: Folds
+17:51:32 - mergezkeb25: Sits in
+17:51:34 - damdam54: Calls €0.05
+17:51:54 - 100k_pot: Folds
+17:51:54 - l_animal: Checks
+*** FLOP *** [3s Ad Th]
+17:51:57 - l_animal: Checks
+17:51:59 - damdam54: Bets €0.05
+17:52:00 - l_animal: Folds
+*** SUMMARY ***
+damdam54 wins main pot of €0.17
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXEJXA277M4WFWQR01J9ZF18
+Hand ID: 01KXET2Y79BCR5GWV2FQM5ZV8G
+Date & Time: 2026-07-13 22:38:11 (UTC)
+Table ID: 01KXEJXA27ZEHMYKMPHSZ8PBX0
+Blinds: €0.02/€0.05
+Total Pot: €0.17
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: CrackMyNuts2 (€5.00) [BB]
+Seat 2: l_animal (€3.43) [Hero]
+Seat 3: pleinelucarn (€2.61)
+Seat 4: Guts07 (€10.08)
+Seat 5: QB94500 (€11.30) [BTN]
+Seat 6: Je t attends (€5.71) [SB]
+*** HOLE CARDS ***
+l_animal: [Ts 8c]
+*** PRE-FLOP ***
+22:38:11 - Je t attends: Posts SB €0.02
+22:38:11 - CrackMyNuts2: Posts BB €0.05
+22:38:19 - l_animal: Folds
+22:38:19 - pleinelucarn: Folds
+22:38:25 - Guts07: Folds
+22:38:26 - QB94500: Raises to €0.10
+22:38:28 - Je t attends: Folds
+22:38:28 - CrackMyNuts2: Folds
+*** SUMMARY ***
+QB94500 wins main pot of €0.17
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXEJXA277M4WFWQR01J9ZF18
+Hand ID: 01KXET1MKJJW9S93SVX9SXM6Y5
+Date & Time: 2026-07-13 22:37:28 (UTC)
+Table ID: 01KXEJXA27ZEHMYKMPHSZ8PBX0
+Blinds: €0.02/€0.05
+Total Pot: €1.30
+Rake: €0.04
+*** PLAYERS ***
+Seat 1: CrackMyNuts2 (€5.00)
+Seat 2: l_animal (€3.05) [Hero]
+Seat 3: pleinelucarn (€2.61)
+Seat 4: Guts07 (€10.08) [BTN]
+Seat 5: QB94500 (€11.67) [SB]
+Seat 6: Je t attends (€5.76) [BB]
+*** HOLE CARDS ***
+l_animal: [Qd Kh]
+*** PRE-FLOP ***
+22:37:28 - QB94500: Posts SB €0.02
+22:37:28 - Je t attends: Posts BB €0.05
+22:37:35 - CrackMyNuts2: Folds
+22:37:40 - l_animal: Raises to €0.15
+22:37:42 - pleinelucarn: Folds
+22:37:45 - Guts07: Folds
+22:37:46 - QB94500: Calls €0.13
+22:37:53 - Je t attends: Folds
+*** FLOP *** [Ah Td Ac]
+22:37:57 - QB94500: Bets €0.22
+22:38:02 - l_animal: Calls €0.22
+*** TURN *** [Ah Td Ac 7h]
+22:38:04 - QB94500: Checks
+22:38:06 - l_animal: Bets €0.51
+22:38:07 - QB94500: Folds
+*** SUMMARY ***
+l_animal wins main pot of €1.26
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXEJXA277M4WFWQR01J9ZF18
+Hand ID: 01KXET0R0CJRHHFM4JQ5SY29TA
+Date & Time: 2026-07-13 22:36:59 (UTC)
+Table ID: 01KXEJXA27ZEHMYKMPHSZ8PBX0
+Blinds: €0.02/€0.05
+Total Pot: €0.07
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: CrackMyNuts2 (€5.00)
+Seat 2: l_animal (€3.05) [Hero]
+Seat 3: pleinelucarn (€2.61) [BTN]
+Seat 4: Guts07 (€10.10) [SB]
+Seat 5: QB94500 (€11.65) [BB]
+Seat 6: Je t attends (€5.76)
+*** HOLE CARDS ***
+l_animal: [2h Td]
+*** PRE-FLOP ***
+22:36:59 - Guts07: Posts SB €0.02
+22:36:59 - QB94500: Posts BB €0.05
+22:37:03 - Je t attends: Folds
+22:37:03 - CrackMyNuts2: Folds
+22:37:03 - l_animal: Folds
+22:37:21 - pleinelucarn: Folds
+22:37:25 - Guts07: Folds
+*** SUMMARY ***
+QB94500 wins main pot of €0.07
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXEJXA277M4WFWQR01J9ZF18
+Hand ID: 01KXESZ40ADS56G7AHSACVAFPE
+Date & Time: 2026-07-13 22:36:06 (UTC)
+Table ID: 01KXEJXA27ZEHMYKMPHSZ8PBX0
+Blinds: €0.02/€0.05
+Total Pot: €3.90
+Rake: €0.14
+*** PLAYERS ***
+Seat 1: CrackMyNuts2 (€5.00)
+Seat 2: l_animal (€4.29) [BTN Hero]
+Seat 3: pleinelucarn (€2.63) [SB]
+Seat 4: Guts07 (€8.88) [BB]
+Seat 5: QB94500 (€11.75)
+Seat 6: Je t attends (€5.76)
+*** HOLE CARDS ***
+l_animal: [6d As]
+*** PRE-FLOP ***
+22:36:06 - pleinelucarn: Posts SB €0.02
+22:36:06 - Guts07: Posts BB €0.05
+22:36:07 - QB94500: Raises to €0.10
+22:36:10 - Je t attends: Folds
+22:36:15 - CrackMyNuts2: Folds
+22:36:16 - l_animal: Raises to €0.30
+22:36:18 - pleinelucarn: Folds
+22:36:25 - Guts07: Raises to €1.24
+22:36:27 - QB94500: Folds
+22:36:32 - l_animal: Calls €0.94
+*** FLOP *** [8c Kc 3h]
+22:36:36 - Guts07: Checks
+22:36:39 - l_animal: Checks
+*** TURN *** [8c Kc 3h Ks]
+22:36:44 - Guts07: Bets €1.30
+22:36:55 - l_animal: Folds
+*** SUMMARY ***
+Guts07 wins main pot of €3.76
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXEJXA277M4WFWQR01J9ZF18
+Hand ID: 01KXESX2H2B1Y9B3QHVRFXA12F
+Date & Time: 2026-07-13 22:34:58 (UTC)
+Table ID: 01KXEJXA27ZEHMYKMPHSZ8PBX0
+Blinds: €0.02/€0.05
+Total Pot: €7.62
+Rake: €0.41
+*** PLAYERS ***
+Seat 1: CrackMyNuts2 (€5.00) [BTN]
+Seat 2: l_animal (€4.31) [SB Hero]
+Seat 3: pleinelucarn (€2.78) [BB]
+Seat 4: Guts07 (€5.00)
+Seat 5: QB94500 (€15.08)
+Seat 6: Je t attends (€5.76)
+*** HOLE CARDS ***
+l_animal: [4d 5d]
+Guts07: [Jh Th]
+QB94500: [Qd 9s]
+*** PRE-FLOP ***
+22:34:58 - l_animal: Posts SB €0.02
+22:34:58 - pleinelucarn: Posts BB €0.05
+22:35:03 - Guts07: Raises to €0.15
+22:35:04 - QB94500: Calls €0.15
+22:35:08 - Je t attends: Folds
+22:35:13 - CrackMyNuts2: Calls €0.15
+22:35:17 - l_animal: Folds
+22:35:20 - pleinelucarn: Calls €0.10
+*** FLOP *** [8s 9h 6c]
+22:35:24 - pleinelucarn: Checks
+22:35:33 - Guts07: Bets €0.21
+22:35:34 - QB94500: Calls €0.21
+22:35:38 - CrackMyNuts2: Calls €0.21
+22:35:38 - pleinelucarn: Folds
+*** TURN *** [8s 9h 6c 8d]
+22:35:42 - Guts07: Bets €0.43
+22:35:43 - QB94500: Calls €0.43
+22:35:47 - CrackMyNuts2: Calls €0.43
+*** RIVER *** [8s 9h 6c 8d Qh]
+22:35:51 - Guts07: Bets €2.54
+22:35:52 - QB94500: Calls €2.54
+22:36:00 - CrackMyNuts2: Folds
+*** SHOWDOWN ***
+Guts07 shows [Jh Th] (Straight) [Qh Jh Th 9h 8s]
+QB94500 shows [Qd 9s] (Two Pair) [Qh Qd 9s 9h 8s]
+*** SUMMARY ***
+Guts07 wins main pot of €7.21
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXEJXA277M4WFWQR01J9ZF18
+Hand ID: 01KXESTXC7S8PKDM1BT8VHXDKT
+Date & Time: 2026-07-13 22:33:48 (UTC)
+Table ID: 01KXEJXA27ZEHMYKMPHSZ8PBX0
+Blinds: €0.02/€0.05
+Total Pot: €0.27
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: CrackMyNuts2 (€5.00) [SB]
+Seat 2: l_animal (€4.36) [BB Hero]
+Seat 3: pleinelucarn (€2.62)
+Seat 4: Guts07 (€5.00)
+Seat 5: QB94500 (€15.18)
+Seat 6: Je t attends (€5.76) [BTN]
+*** HOLE CARDS ***
+l_animal: [4h Qs]
+pleinelucarn: [Ts 4s]
+QB94500: [3h Jc]
+*** PRE-FLOP ***
+22:33:48 - CrackMyNuts2: Posts SB €0.02
+22:33:48 - l_animal: Posts BB €0.05
+22:33:51 - pleinelucarn: Calls €0.05
+22:33:59 - Guts07: Folds
+22:34:00 - QB94500: Raises to €0.10
+22:34:10 - Je t attends: Folds
+22:34:10 - CrackMyNuts2: Folds
+22:34:10 - l_animal: Folds
+22:34:14 - pleinelucarn: Calls €0.05
+*** FLOP *** [9s 7d 5c]
+22:34:29 - pleinelucarn: Checks
+22:34:30 - QB94500: Checks
+*** TURN *** [9s 7d 5c 4c]
+22:34:48 - pleinelucarn: Checks
+22:34:49 - QB94500: Checks
+*** RIVER *** [9s 7d 5c 4c 7c]
+22:34:52 - pleinelucarn: Checks
+22:34:53 - QB94500: Checks
+*** SHOWDOWN ***
+pleinelucarn shows [Ts 4s] (Two Pair) [7d 7c 4s 4c Ts]
+QB94500 shows [3h Jc] (Pair) [7d 7c Jc 9s 5c]
+*** SUMMARY ***
+pleinelucarn wins main pot of €0.26
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXEJXA277M4WFWQR01J9ZF18
+Hand ID: 01KXESSQMCYQ88HC4EJFWB3KJ7
+Date & Time: 2026-07-13 22:33:09 (UTC)
+Table ID: 01KXEJXA27ZEHMYKMPHSZ8PBX0
+Blinds: €0.02/€0.05
+Total Pot: €1.90
+Rake: €0.10
+*** PLAYERS ***
+Seat 1: CrackMyNuts2 (€5.00) [BB]
+Seat 2: l_animal (€4.36) [Hero]
+Seat 3: pleinelucarn (€2.67)
+Seat 4: Guts07 (€5.36)
+Seat 5: QB94500 (€14.27) [BTN]
+Seat 6: Je t attends (€5.78) [SB]
+*** HOLE CARDS ***
+l_animal: [6s 7s]
+Guts07: [Kd Kc]
+QB94500: [Qc 2c]
+*** PRE-FLOP ***
+22:33:09 - Je t attends: Posts SB €0.02
+22:33:09 - CrackMyNuts2: Posts BB €0.05
+22:33:16 - l_animal: Folds
+22:33:18 - pleinelucarn: Calls €0.05
+22:33:21 - Guts07: Raises to €0.50
+22:33:23 - QB94500: Calls €0.50
+22:33:29 - Je t attends: Folds
+22:33:29 - CrackMyNuts2: Folds
+22:33:29 - pleinelucarn: Folds
+*** FLOP *** [Ad 5c 3h]
+22:33:33 - Guts07: Checks
+22:33:34 - QB94500: Checks
+*** TURN *** [Ad 5c 3h Ts]
+22:33:37 - Guts07: Bets €0.39
+22:33:38 - QB94500: Calls €0.39
+*** RIVER *** [Ad 5c 3h Ts 4d]
+22:33:41 - Guts07: Checks
+22:33:42 - QB94500: Checks
+*** SHOWDOWN ***
+Guts07 shows [Kd Kc] (Pair) [Kd Kc Ad Ts 5c]
+QB94500 shows [Qc 2c] (Straight) [Ad 5c 4d 3h 2c]
+*** SUMMARY ***
+QB94500 wins main pot of €1.80
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXEJXA277M4WFWQR01J9ZF18
+Hand ID: 01KXESRJS3B8V15TANZSYYRC2R
+Date & Time: 2026-07-13 22:32:31 (UTC)
+Table ID: 01KXEJXA27ZEHMYKMPHSZ8PBX0
+Blinds: €0.02/€0.05
+Total Pot: €0.83
+Rake: €0.04
+*** PLAYERS ***
+Seat 1: CrackMyNuts2 (€5.00)
+Seat 2: l_animal (€4.75) [Hero]
+Seat 3: pleinelucarn (€2.67)
+Seat 4: Guts07 (€5.36) [BTN]
+Seat 5: QB94500 (€13.87) [SB]
+Seat 6: Je t attends (€5.83) [BB]
+*** HOLE CARDS ***
+l_animal: [Kh 5h]
+QB94500: [9d Js]
+*** PRE-FLOP ***
+22:32:31 - QB94500: Posts SB €0.02
+22:32:31 - Je t attends: Posts BB €0.05
+22:32:38 - CrackMyNuts2: Folds
+22:32:39 - l_animal: Raises to €0.15
+22:32:39 - pleinelucarn: Folds
+22:32:44 - Guts07: Folds
+22:32:44 - QB94500: Calls €0.13
+22:32:48 - Je t attends: Folds
+*** FLOP *** [Qs Ks Jd]
+22:32:51 - QB94500: Bets €0.12
+22:32:53 - l_animal: Raises to €0.24
+22:32:54 - QB94500: Calls €0.12
+*** TURN *** [Qs Ks Jd Tc]
+22:32:56 - QB94500: Checks
+22:32:59 - l_animal: Checks
+*** RIVER *** [Qs Ks Jd Tc Qd]
+22:33:01 - QB94500: Checks
+22:33:03 - l_animal: Checks
+*** SHOWDOWN ***
+QB94500 shows [9d Js] (Straight) [Ks Qs Js Tc 9d]
+l_animal shows [Kh 5h] (Two Pair) [Ks Kh Qs Qd Jd]
+*** SUMMARY ***
+QB94500 wins main pot of €0.79
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXEJXA277M4WFWQR01J9ZF18
+Hand ID: 01KXESQJFJTN9X8PGQJN99S1YZ
+Date & Time: 2026-07-13 22:31:58 (UTC)
+Table ID: 01KXEJXA27ZEHMYKMPHSZ8PBX0
+Blinds: €0.02/€0.05
+Total Pot: €0.96
+Rake: €0.05
+*** PLAYERS ***
+Seat 1: CrackMyNuts2 (€5.00)
+Seat 2: l_animal (€4.75) [Hero]
+Seat 3: pleinelucarn (€2.23) [BTN]
+Seat 4: Guts07 (€5.38) [SB]
+Seat 5: QB94500 (€14.34) [BB]
+Seat 6: Je t attends (€5.83)
+*** HOLE CARDS ***
+l_animal: [Js 3c]
+pleinelucarn: [5c 8c]
+QB94500: [6d 8d]
+*** PRE-FLOP ***
+22:31:58 - Guts07: Posts SB €0.02
+22:31:58 - QB94500: Posts BB €0.05
+22:32:01 - Je t attends: Folds
+22:32:03 - CrackMyNuts2: Folds
+22:32:03 - l_animal: Folds
+22:32:05 - pleinelucarn: Calls €0.05
+22:32:09 - Guts07: Folds
+22:32:10 - QB94500: Checks
+*** FLOP *** [3h 4s 6c]
+22:32:13 - QB94500: Bets €0.05
+22:32:16 - pleinelucarn: Calls €0.05
+*** TURN *** [3h 4s 6c 2h]
+22:32:18 - QB94500: Bets €0.05
+22:32:19 - pleinelucarn: Raises to €0.10
+22:32:21 - QB94500: Calls €0.05
+*** RIVER *** [3h 4s 6c 2h 2s]
+22:32:23 - QB94500: Checks
+22:32:24 - pleinelucarn: Bets €0.27
+22:32:25 - QB94500: Calls €0.27
+*** SHOWDOWN ***
+QB94500 shows [6d 8d] (Two Pair) [6d 6c 2s 2h 8d]
+pleinelucarn shows [5c 8c] (Straight) [6c 5c 4s 3h 2h]
+*** SUMMARY ***
+pleinelucarn wins main pot of €0.91
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXEJXA277M4WFWQR01J9ZF18
+Hand ID: 01KXESNS65BWZ7BBNZFM7R201B
+Date & Time: 2026-07-13 22:31:00 (UTC)
+Table ID: 01KXEJXA27ZEHMYKMPHSZ8PBX0
+Blinds: €0.02/€0.05
+Total Pot: €0.33
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: CrackMyNuts2 (€5.00)
+Seat 2: l_animal (€4.75) [BTN Hero]
+Seat 3: pleinelucarn (€2.28) [SB]
+Seat 4: Guts07 (€5.20) [BB]
+Seat 5: QB94500 (€14.48)
+Seat 6: Je t attends (€5.83)
+*** HOLE CARDS ***
+l_animal: [6h Jc]
+Guts07: [Td Jh]
+QB94500: [4d 3c]
+*** PRE-FLOP ***
+22:31:00 - pleinelucarn: Posts SB €0.02
+22:31:00 - Guts07: Posts BB €0.05
+22:31:01 - QB94500: Calls €0.05
+22:31:03 - Je t attends: Folds
+22:31:05 - CrackMyNuts2: Folds
+22:31:05 - l_animal: Folds
+22:31:07 - pleinelucarn: Calls €0.03
+22:31:15 - Guts07: Checks
+*** FLOP *** [2s Jd 6d]
+22:31:20 - pleinelucarn: Checks
+22:31:24 - Guts07: Bets €0.09
+22:31:25 - QB94500: Calls €0.09
+22:31:29 - pleinelucarn: Folds
+*** TURN *** [2s Jd 6d Qs]
+22:31:41 - Guts07: Checks
+22:31:42 - QB94500: Checks
+*** RIVER *** [2s Jd 6d Qs 4s]
+22:31:51 - Guts07: Checks
+22:31:52 - QB94500: Checks
+*** SHOWDOWN ***
+Guts07 shows [Td Jh] (Pair) [Jh Jd Qs Td 6d]
+QB94500 shows [4d 3c] (Pair) [4s 4d Qs Jd 6d]
+*** SUMMARY ***
+Guts07 wins main pot of €0.32
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXEJXA277M4WFWQR01J9ZF18
+Hand ID: 01KXESMMXWR078F3GQ40W36BHA
+Date & Time: 2026-07-13 22:30:22 (UTC)
+Table ID: 01KXEJXA27ZEHMYKMPHSZ8PBX0
+Blinds: €0.02/€0.05
+Total Pot: €0.49
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: CrackMyNuts2 (€5.00) [BTN]
+Seat 2: l_animal (€4.85) [SB Hero]
+Seat 3: pleinelucarn (€2.38) [BB]
+Seat 4: Guts07 (€5.20)
+Seat 5: QB94500 (€14.29)
+Seat 6: Je t attends (€5.83)
+*** HOLE CARDS ***
+l_animal: [9c 7c]
+*** PRE-FLOP ***
+22:30:22 - l_animal: Posts SB €0.02
+22:30:22 - pleinelucarn: Posts BB €0.05
+22:30:25 - Guts07: Folds
+22:30:26 - QB94500: Raises to €0.10
+22:30:28 - Je t attends: Folds
+22:30:28 - CrackMyNuts2: Folds
+22:30:31 - l_animal: Calls €0.08
+22:30:32 - pleinelucarn: Calls €0.05
+*** FLOP *** [As Kc 9h]
+22:30:36 - l_animal: Checks
+22:30:39 - pleinelucarn: Checks
+22:30:40 - QB94500: Checks
+*** TURN *** [As Kc 9h Kd]
+22:30:46 - l_animal: Checks
+22:30:48 - pleinelucarn: Checks
+22:30:49 - QB94500: Bets €0.19
+22:30:51 - l_animal: Folds
+22:30:56 - pleinelucarn: Folds
+*** SUMMARY ***
+QB94500 wins main pot of €0.48
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01KXEJXA277M4WFWQR01J9ZF18
+Hand ID: 01KXESKQ309VPQNCDZ9E8CNTP3
+Date & Time: 2026-07-13 22:29:52 (UTC)
+Table ID: 01KXEJXA27ZEHMYKMPHSZ8PBX0
+Blinds: €0.02/€0.05
+Total Pot: €0.32
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: CrackMyNuts2 (€5.00) [SB]
+Seat 2: l_animal (€5.00) [BB Hero]
+Seat 3: pleinelucarn (€2.38)
+Seat 4: Guts07 (€5.20)
+Seat 5: QB94500 (€14.13)
+Seat 6: Je t attends (€5.83) [BTN]
+*** HOLE CARDS ***
+l_animal: [As 6c]
+QB94500: [8s Jd]
+*** PRE-FLOP ***
+22:29:52 - CrackMyNuts2: Posts SB €0.02
+22:29:52 - l_animal: Posts BB €0.05
+22:29:55 - pleinelucarn: Folds
+22:29:56 - Guts07: Folds
+22:29:57 - QB94500: Calls €0.05
+22:29:58 - Je t attends: Folds
+22:29:58 - CrackMyNuts2: Folds
+22:30:04 - l_animal: Raises to €0.15
+22:30:05 - QB94500: Calls €0.10
+*** FLOP *** [9s Kc 2d]
+22:30:09 - l_animal: Checks
+22:30:09 - QB94500: Checks
+*** TURN *** [9s Kc 2d Jc]
+22:30:12 - l_animal: Checks
+22:30:13 - QB94500: Checks
+*** RIVER *** [9s Kc 2d Jc Td]
+22:30:16 - l_animal: Checks
+22:30:16 - QB94500: Checks
+*** SHOWDOWN ***
+l_animal shows [As 6c] (High Card) [As Kc Jc Td 9s]
+QB94500 shows [8s Jd] (Pair) [Jd Jc Kc Td 9s]
+*** SUMMARY ***
+QB94500 wins main pot of €0.31

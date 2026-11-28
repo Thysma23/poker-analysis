@@ -1,0 +1,4510 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BC4MPP5FDSATB24NGZ7R6H
+Date & Time: 2026-11-13 21:13:41 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €0.60
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00)
+Seat 2: BauskoADubai (€13.26) [BTN]
+Seat 3: dlkze (€11.78) [SB]
+Seat 4: kalaa (€10.00) [BB]
+Seat 5: l_animal (€2.57) [Hero]
+Seat 6: mon50 (€10.11)
+*** HOLE CARDS ***
+l_animal: [2h Qh]
+*** PRE-FLOP ***
+21:13:41 - dlkze: Posts SB €0.05
+21:13:41 - kalaa: Posts BB €0.10
+21:13:46 - l_animal: Folds
+21:14:24 - mon50: Folds
+21:14:24 - Bagheera: Folds
+21:14:24 - BauskoADubai: Calls €0.10
+21:14:29 - dlkze: Calls €0.05
+21:14:31 - kalaa: Checks
+*** FLOP *** [2d Ks Td]
+21:14:38 - dlkze: Bets €0.30
+21:14:40 - kalaa: Folds
+21:14:46 - BauskoADubai: Folds
+*** SUMMARY ***
+dlkze wins main pot of €0.59
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BC3066XF1H3KCBDHS17Y88
+Date & Time: 2026-11-13 21:12:48 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €1.20
+Rake: €0.06
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00) [BTN]
+Seat 2: BauskoADubai (€12.72) [SB]
+Seat 3: dlkze (€12.38) [BB]
+Seat 4: kalaa (€10.00)
+Seat 5: l_animal (€2.57) [Hero]
+Seat 6: mon50 (€10.11)
+*** HOLE CARDS ***
+BauskoADubai: [4d 7h]
+dlkze: [4c 9c]
+l_animal: [6s 4s]
+*** PRE-FLOP ***
+21:12:48 - BauskoADubai: Posts SB €0.05
+21:12:48 - dlkze: Posts BB €0.10
+21:12:50 - kalaa: Folds
+21:12:52 - l_animal: Folds
+21:12:53 - mon50: Folds
+21:13:05 - Bagheera: Folds
+21:13:05 - BauskoADubai: Calls €0.05
+21:13:08 - dlkze: Checks
+*** FLOP *** [Ah Qh 8s]
+21:13:13 - BauskoADubai: Checks
+21:13:15 - dlkze: Checks
+*** TURN *** [Ah Qh 8s 9h]
+21:13:17 - BauskoADubai: Checks
+21:13:19 - dlkze: Bets €0.10
+21:13:20 - BauskoADubai: Calls €0.10
+*** RIVER *** [Ah Qh 8s 9h Kh]
+21:13:32 - BauskoADubai: Bets €0.40
+21:13:35 - dlkze: Calls €0.40
+*** SHOWDOWN ***
+BauskoADubai shows [4d 7h] (Flush) [Ah Kh Qh 9h 7h]
+dlkze shows [4c 9c] (Pair) [9h 9c Ah Kh Qh]
+*** SUMMARY ***
+BauskoADubai wins main pot of €1.14
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BC0491X409DRDWXZBS7PF1
+Date & Time: 2026-11-13 21:11:13 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €13.46
+Rake: €0.74
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00) [SB]
+Seat 2: BauskoADubai (€6.25) [BB]
+Seat 3: dlkze (€12.38)
+Seat 4: kalaa (€10.00)
+Seat 5: l_animal (€8.82) [Hero]
+Seat 6: mon50 (€11.02) [BTN]
+*** HOLE CARDS ***
+BauskoADubai: [Jd 2c]
+l_animal: [Td Ah]
+*** PRE-FLOP ***
+21:11:13 - Bagheera: Posts SB €0.05
+21:11:13 - BauskoADubai: Posts BB €0.10
+21:11:32 - dlkze: Folds
+21:11:32 - kalaa: Folds
+21:11:36 - l_animal: Raises to €0.30
+21:11:37 - mon50: Calls €0.30
+21:11:38 - Bagheera: Folds
+21:11:38 - BauskoADubai: Calls €0.20
+*** FLOP *** [4c Ts Js]
+21:11:42 - BauskoADubai: Bets €0.61
+21:11:47 - l_animal: Calls €0.61
+21:11:49 - mon50: Calls €0.61
+*** TURN *** [4c Ts Js 3s]
+21:11:57 - BauskoADubai: Bets €0.97
+21:12:11 - l_animal: Calls €0.97
+21:12:11 - mon50: Folds
+*** RIVER *** [4c Ts Js 3s Qd]
+21:12:19 - BauskoADubai: Bets €1.65
+21:12:38 - l_animal: Raises to €6.94 and is all-in
+21:12:41 - BauskoADubai: Calls €2.72 and is all-in
+*** SHOWDOWN ***
+BauskoADubai shows [Jd 2c] (Pair) [Js Jd Qd Ts 4c]
+l_animal shows [Td Ah] (Pair) [Ts Td Ah Qd Js]
+*** SUMMARY ***
+BauskoADubai wins main pot of €12.72
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BBXQ9ZCXYGAK82SPSVDSG4
+Date & Time: 2026-11-13 21:09:55 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €9.33
+Rake: €0.51
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00) [BB]
+Seat 2: BauskoADubai (€10.84)
+Seat 3: dlkze (€12.38)
+Seat 4: kalaa (€10.00)
+Seat 5: l_animal (€4.59) [BTN Hero]
+Seat 6: mon50 (€11.07) [SB]
+*** HOLE CARDS ***
+BauskoADubai: [Kd Tc]
+l_animal: [Kh 4s]
+*** PRE-FLOP ***
+21:09:55 - mon50: Posts SB €0.05
+21:09:55 - Bagheera: Posts BB €0.10
+21:09:59 - BauskoADubai: Raises to €0.20
+21:10:03 - dlkze: Folds
+21:10:05 - kalaa: Folds
+21:10:16 - l_animal: Raises to €0.60
+21:10:26 - mon50: Folds
+21:10:30 - Bagheera: Folds
+21:10:32 - BauskoADubai: Calls €0.40
+*** FLOP *** [Ts 8s Kc]
+21:10:39 - BauskoADubai: Bets €0.47
+21:10:44 - l_animal: Calls €0.47
+*** TURN *** [Ts 8s Kc 6s]
+21:10:48 - BauskoADubai: Bets €1.48
+21:10:55 - l_animal: Calls €1.48
+*** RIVER *** [Ts 8s Kc 6s 2s]
+21:10:59 - BauskoADubai: Bets €8.29 and is all-in
+21:11:06 - l_animal: Calls €2.04 and is all-in
+*** SHOWDOWN ***
+BauskoADubai shows [Kd Tc] (Two Pair) [Kd Kc Ts Tc 8s]
+l_animal shows [Kh 4s] (Flush) [Ts 8s 6s 4s 2s]
+*** SUMMARY ***
+l_animal wins main pot of €8.82
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BBV7D91D838PC0NGEHVVGK
+Date & Time: 2026-11-13 21:08:33 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €2.64
+Rake: €0.08
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00)
+Seat 2: BauskoADubai (€9.82)
+Seat 3: dlkze (€12.88)
+Seat 4: kalaa (€10.00) [BTN]
+Seat 5: l_animal (€5.09) [SB Hero]
+Seat 6: mon50 (€11.17) [BB]
+*** HOLE CARDS ***
+l_animal: [5h As]
+*** PRE-FLOP ***
+21:08:33 - l_animal: Posts SB €0.05
+21:08:33 - mon50: Posts BB €0.10
+21:08:38 - Bagheera: Folds
+21:08:38 - BauskoADubai: Calls €0.10
+21:08:46 - dlkze: Calls €0.10
+21:08:46 - kalaa: Folds
+21:08:54 - l_animal: Raises to €0.50
+21:08:56 - mon50: Folds
+21:09:00 - BauskoADubai: Calls €0.40
+21:09:07 - dlkze: Calls €0.40
+*** FLOP *** [Qh Jh Ks]
+21:09:20 - l_animal: Checks
+21:09:24 - BauskoADubai: Bets €1.04
+21:09:28 - dlkze: Folds
+21:09:51 - l_animal: Folds
+*** SUMMARY ***
+BauskoADubai wins main pot of €2.56
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BBS1Q41P02D3QW52D9JB72
+Date & Time: 2026-11-13 21:07:21 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €1.95
+Rake: €0.10
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00)
+Seat 2: BauskoADubai (€10.77)
+Seat 3: dlkze (€12.88) [BTN]
+Seat 4: kalaa (€10.00) [SB]
+Seat 5: l_animal (€4.19) [BB Hero]
+Seat 6: mon50 (€11.17)
+*** HOLE CARDS ***
+BauskoADubai: [5s 3s]
+l_animal: [6c 6h]
+*** PRE-FLOP ***
+21:07:21 - kalaa: Posts SB €0.05
+21:07:21 - l_animal: Posts BB €0.10
+21:07:24 - mon50: Folds
+21:07:28 - Bagheera: Folds
+21:07:28 - BauskoADubai: Calls €0.10
+21:07:37 - dlkze: Folds
+21:07:40 - kalaa: Folds
+21:07:44 - l_animal: Raises to €0.40
+21:07:48 - BauskoADubai: Calls €0.30
+*** FLOP *** [Qc Ks 2d]
+21:07:54 - l_animal: Checks
+21:07:56 - BauskoADubai: Checks
+*** TURN *** [Qc Ks 2d 5c]
+21:07:59 - l_animal: Checks
+21:08:02 - BauskoADubai: Bets €0.55
+21:08:20 - l_animal: Calls €0.55
+*** RIVER *** [Qc Ks 2d 5c 7c]
+21:08:24 - l_animal: Checks
+21:08:27 - BauskoADubai: Checks
+*** SHOWDOWN ***
+l_animal shows [6c 6h] (Pair) [6h 6c Ks Qc 7c]
+BauskoADubai shows [5s 3s] (Pair) [5s 5c Ks Qc 7c]
+*** SUMMARY ***
+l_animal wins main pot of €1.85
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BBPXGAP0EQN1XS5EFTK128
+Date & Time: 2026-11-13 21:06:12 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €3.65
+Rake: €0.20
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00)
+Seat 2: BauskoADubai (€9.07) [BTN]
+Seat 3: dlkze (€12.93) [SB]
+Seat 4: kalaa (€10.00) [BB]
+Seat 5: l_animal (€5.94) [Hero]
+Seat 6: mon50 (€11.17)
+*** HOLE CARDS ***
+BauskoADubai: [5c 5d]
+l_animal: [7d Ac]
+*** PRE-FLOP ***
+21:06:12 - dlkze: Posts SB €0.05
+21:06:12 - kalaa: Posts BB €0.10
+21:06:19 - l_animal: Raises to €0.30
+21:06:22 - mon50: Folds
+21:06:34 - Bagheera: Folds
+21:06:34 - BauskoADubai: Calls €0.30
+21:06:42 - dlkze: Folds
+21:06:44 - kalaa: Folds
+*** FLOP *** [6c 3c Kd]
+21:06:56 - l_animal: Bets €0.26
+21:06:58 - BauskoADubai: Calls €0.26
+*** TURN *** [6c 3c Kd 8s]
+21:07:02 - l_animal: Bets €0.44
+21:07:05 - BauskoADubai: Calls €0.44
+*** RIVER *** [6c 3c Kd 8s 3h]
+21:07:09 - l_animal: Bets €0.75
+21:07:15 - BauskoADubai: Calls €0.75
+*** SHOWDOWN ***
+l_animal shows [7d Ac] (Pair) [3h 3c Ac Kd 8s]
+BauskoADubai shows [5c 5d] (Two Pair) [5d 5c 3h 3c Kd]
+*** SUMMARY ***
+BauskoADubai wins main pot of €3.45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BBME1CW81VBJH09Y666KC5
+Date & Time: 2026-11-13 21:04:50 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €3.10
+Rake: €0.08
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00) [BTN]
+Seat 2: BauskoADubai (€9.12) [SB]
+Seat 3: dlkze (€13.43) [BB]
+Seat 4: kalaa (€10.00)
+Seat 5: l_animal (€6.44) [Hero]
+Seat 6: mon50 (€10.20)
+*** HOLE CARDS ***
+l_animal: [Jc Kd]
+*** PRE-FLOP ***
+21:04:50 - BauskoADubai: Posts SB €0.05
+21:04:50 - dlkze: Posts BB €0.10
+21:04:52 - kalaa: Folds
+21:04:57 - l_animal: Raises to €0.30
+21:04:59 - mon50: Raises to €0.50
+21:05:21 - Bagheera: Folds
+21:05:21 - BauskoADubai: Folds
+21:05:26 - dlkze: Calls €0.40
+21:05:29 - l_animal: Calls €0.20
+*** FLOP *** [3d Qc Ad]
+21:05:33 - dlkze: Checks
+21:05:37 - l_animal: Checks
+21:05:40 - mon50: Bets €1.55
+21:05:48 - dlkze: Folds
+21:06:08 - l_animal: Folds
+*** SUMMARY ***
+mon50 wins main pot of €3.02
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BBJ9PV9H7JJNP19NKSJPVB
+Date & Time: 2026-11-13 21:03:40 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €2.97
+Rake: €0.16
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00) [SB]
+Seat 2: BauskoADubai (€10.53) [BB]
+Seat 3: dlkze (€12.03)
+Seat 4: kalaa (€10.00)
+Seat 5: l_animal (€6.44) [Hero]
+Seat 6: mon50 (€10.30) [BTN]
+*** HOLE CARDS ***
+BauskoADubai: [4h Ts]
+dlkze: [8h 9d]
+l_animal: [3h 7c]
+*** PRE-FLOP ***
+21:03:40 - Bagheera: Posts SB €0.05
+21:03:40 - BauskoADubai: Posts BB €0.10
+21:03:45 - dlkze: Calls €0.10
+21:03:45 - kalaa: Folds
+21:03:45 - l_animal: Folds
+21:03:49 - mon50: Calls €0.10
+21:03:55 - Bagheera: Folds
+21:03:55 - BauskoADubai: Checks
+*** FLOP *** [Jc Jd Qd]
+21:04:00 - BauskoADubai: Checks
+21:04:02 - dlkze: Checks
+21:04:05 - mon50: Checks
+*** TURN *** [Jc Jd Qd Th]
+21:04:09 - BauskoADubai: Bets €0.12
+21:04:21 - dlkze: Calls €0.12
+21:04:21 - mon50: Folds
+*** RIVER *** [Jc Jd Qd Th 7d]
+21:04:27 - BauskoADubai: Bets €0.20
+21:04:41 - dlkze: Raises to €1.19
+21:04:44 - BauskoADubai: Calls €0.99
+*** SHOWDOWN ***
+BauskoADubai shows [4h Ts] (Two Pair) [Jd Jc Ts Th Qd]
+dlkze shows [8h 9d] (Straight) [Qd Jc Th 9d 8h]
+*** SUMMARY ***
+dlkze wins main pot of €2.81
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BBFX9W2W89BTXRKZMTAYT5
+Date & Time: 2026-11-13 21:02:22 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €1.14
+Rake: €0.06
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00) [BB]
+Seat 2: BauskoADubai (€10.63)
+Seat 3: dlkze (€12.03)
+Seat 4: kalaa (€10.00)
+Seat 5: l_animal (€6.44) [BTN Hero]
+Seat 6: mon50 (€9.74) [SB]
+*** HOLE CARDS ***
+Bagheera: [9c 4c]
+l_animal: [4s 3h]
+mon50: [Td Qh]
+*** PRE-FLOP ***
+21:02:22 - mon50: Posts SB €0.05
+21:02:22 - Bagheera: Posts BB €0.10
+21:02:27 - BauskoADubai: Calls €0.10
+21:02:31 - dlkze: Folds
+21:02:31 - kalaa: Folds
+21:02:31 - l_animal: Folds
+21:02:31 - mon50: Calls €0.05
+21:02:37 - Bagheera: Checks
+*** FLOP *** [2d 3c 2c]
+21:02:47 - mon50: Checks
+21:02:57 - Bagheera: Checks
+21:03:05 - BauskoADubai: Checks
+*** TURN *** [2d 3c 2c Th]
+21:03:14 - mon50: Bets €0.19
+21:03:18 - Bagheera: Calls €0.19
+21:03:19 - BauskoADubai: Folds
+*** RIVER *** [2d 3c 2c Th 4d]
+21:03:24 - mon50: Bets €0.23
+21:03:34 - Bagheera: Calls €0.23
+*** SHOWDOWN ***
+mon50 shows [Td Qh] (Two Pair) [Th Td 2d 2c Qh]
+Bagheera shows [9c 4c] (Two Pair) [4d 4c 2d 2c Th]
+*** SUMMARY ***
+mon50 wins main pot of €1.08
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BBEKGHQX6T4T7NYTQ9C8PV
+Date & Time: 2026-11-13 21:01:39 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €0.41
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00)
+Seat 2: BauskoADubai (€10.73)
+Seat 3: dlkze (€12.03)
+Seat 4: kalaa (€10.00) [BTN]
+Seat 5: l_animal (€6.49) [SB Hero]
+Seat 6: mon50 (€9.60) [BB]
+*** HOLE CARDS ***
+l_animal: [Qc 3d]
+*** PRE-FLOP ***
+21:01:39 - l_animal: Posts SB €0.05
+21:01:39 - mon50: Posts BB €0.10
+21:01:46 - Bagheera: Folds
+21:01:48 - BauskoADubai: Calls €0.10
+21:01:50 - dlkze: Folds
+21:01:50 - kalaa: Folds
+21:01:59 - l_animal: Folds
+21:02:01 - mon50: Checks
+*** FLOP *** [Ac Kh Ad]
+21:02:05 - mon50: Checks
+21:02:07 - BauskoADubai: Checks
+*** TURN *** [Ac Kh Ad 3h]
+21:02:10 - mon50: Bets €0.16
+21:02:19 - BauskoADubai: Folds
+*** SUMMARY ***
+mon50 wins main pot of €0.40
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BBB0G61PT1J0SKR2DNA21Q
+Date & Time: 2026-11-13 20:59:41 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €22.70
+Rake: €1.24
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00)
+Seat 2: BauskoADubai (€9.65)
+Seat 3: dlkze (€10.95) [BTN]
+Seat 4: kalaa (€10.00) [SB]
+Seat 5: l_animal (€9.44) [BB Hero]
+Seat 6: mon50 (€10.00)
+*** HOLE CARDS ***
+BauskoADubai: [Kd 3s]
+dlkze: [Tc Ks]
+l_animal: [Kh 3h]
+*** PRE-FLOP ***
+20:59:41 - kalaa: Posts SB €0.05
+20:59:41 - l_animal: Posts BB €0.10
+20:59:48 - mon50: Raises to €0.40
+20:59:54 - Bagheera: Folds
+20:59:54 - BauskoADubai: Calls €0.40
+20:59:58 - dlkze: Calls €0.40
+21:00:04 - kalaa: Folds
+21:00:15 - l_animal: Calls €0.30
+*** FLOP *** [Jc Td Kc]
+21:00:20 - l_animal: Bets €0.57
+21:00:22 - mon50: Folds
+21:00:25 - BauskoADubai: Calls €0.57
+21:00:32 - dlkze: Raises to €2.55
+21:00:52 - l_animal: Calls €1.98
+21:00:57 - BauskoADubai: Calls €1.98
+*** TURN *** [Jc Td Kc Ah]
+21:01:07 - l_animal: Checks
+21:01:11 - mon50: Sits in
+21:01:18 - BauskoADubai: Bets €6.70 and is all-in
+21:01:26 - dlkze: Calls €6.70
+21:01:31 - l_animal: Folds
+*** RIVER *** [Jc Td Kc Ah Jd]
+*** SHOWDOWN ***
+BauskoADubai shows [Kd 3s] (Two Pair) [Kd Kc Jd Jc Ah]
+dlkze shows [Tc Ks] (Two Pair) [Ks Kc Jd Jc Ah]
+*** SUMMARY ***
+BauskoADubai wins main pot of €10.73
+dlkze wins main pot of €10.73
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BB9PYWMY62DKJCY0VETMFJ
+Date & Time: 2026-11-13 20:58:59 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €1.65
+Rake: €0.05
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00)
+Seat 2: BauskoADubai (€9.65) [BTN]
+Seat 3: dlkze (€11.25) [SB]
+Seat 4: kalaa (€10.00) [BB]
+Seat 5: l_animal (€8.79) [Hero]
+Seat 6: mon50 (€10.30)
+*** HOLE CARDS ***
+l_animal: [Ac 8s]
+*** PRE-FLOP ***
+20:58:59 - dlkze: Posts SB €0.05
+20:58:59 - kalaa: Posts BB €0.10
+20:59:05 - l_animal: Raises to €0.30
+20:59:09 - mon50: Calls €0.30
+20:59:11 - Bagheera: Folds
+20:59:11 - BauskoADubai: Folds
+20:59:16 - dlkze: Calls €0.25
+20:59:21 - kalaa: Folds
+*** FLOP *** [Qs 2s 8d]
+20:59:25 - dlkze: Checks
+20:59:29 - l_animal: Bets €0.65
+20:59:29 - mon50: Folds
+20:59:38 - dlkze: Folds
+*** SUMMARY ***
+l_animal wins main pot of €1.60
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BB8MMHCY7N24D26J9HA6G9
+Date & Time: 2026-11-13 20:58:24 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €0.40
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00) [BTN]
+Seat 2: BauskoADubai (€9.75) [SB]
+Seat 3: dlkze (€11.06) [BB]
+Seat 5: l_animal (€8.79) [Hero]
+Seat 6: mon50 (€10.40)
+*** HOLE CARDS ***
+l_animal: [Jc 8s]
+*** PRE-FLOP ***
+20:58:24 - BauskoADubai: Posts SB €0.05
+20:58:24 - dlkze: Posts BB €0.10
+20:58:32 - l_animal: Folds
+20:58:32 - mon50: Calls €0.10
+20:58:39 - Bagheera: Folds
+20:58:42 - BauskoADubai: Calls €0.05
+20:58:44 - dlkze: Checks
+*** FLOP *** [7c 9h Ks]
+20:58:47 - BauskoADubai: Checks
+20:58:49 - dlkze: Bets €0.10
+20:58:55 - mon50: Folds
+20:58:56 - BauskoADubai: Folds
+*** SUMMARY ***
+dlkze wins main pot of €0.39
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BB6S467MMW3YJ3Z47DQMR0
+Date & Time: 2026-11-13 20:57:23 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €1.65
+Rake: €0.09
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00) [SB]
+Seat 2: BauskoADubai (€9.85) [BB]
+Seat 3: dlkze (€10.00)
+Seat 5: l_animal (€9.29) [Hero]
+Seat 6: mon50 (€10.90) [BTN]
+*** HOLE CARDS ***
+dlkze: [3d 2c]
+l_animal: [8c Ks]
+mon50: [7c 3c]
+*** PRE-FLOP ***
+20:57:23 - Bagheera: Posts SB €0.05
+20:57:23 - BauskoADubai: Posts BB €0.10
+20:57:23 - dlkze: Posts BB €0.10
+20:57:27 - dlkze: Checks
+20:57:32 - l_animal: Raises to €0.40
+20:57:35 - mon50: Calls €0.40
+20:57:45 - Bagheera: Folds
+20:57:45 - BauskoADubai: Folds
+20:57:48 - dlkze: Calls €0.30
+*** FLOP *** [5h 2d As]
+20:57:54 - dlkze: Checks
+20:57:58 - l_animal: Checks
+20:57:59 - mon50: Checks
+*** TURN *** [5h 2d As Js]
+20:58:04 - dlkze: Bets €0.10
+20:58:06 - l_animal: Calls €0.10
+20:58:11 - mon50: Calls €0.10
+*** RIVER *** [5h 2d As Js Qs]
+20:58:17 - dlkze: Checks
+20:58:18 - l_animal: Checks
+20:58:18 - mon50: Checks
+*** SHOWDOWN ***
+dlkze shows [3d 2c] (Pair) [2d 2c As Qs Js]
+l_animal shows [8c Ks] (High Card) [As Ks Qs Js 8c]
+mon50 shows [7c 3c] (High Card) [As Qs Js 7c 5h]
+*** SUMMARY ***
+dlkze wins main pot of €1.56
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BB580ZS55K3D50M8PGGAMA
+Date & Time: 2026-11-13 20:56:33 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €1.05
+Rake: €0.05
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00) [BB]
+Seat 2: BauskoADubai (€10.00)
+Seat 5: l_animal (€8.69) [BTN Hero]
+Seat 6: mon50 (€11.30) [SB]
+*** HOLE CARDS ***
+l_animal: [8d Jh]
+mon50: [7h Th]
+*** PRE-FLOP ***
+20:56:33 - BauskoADubai: Posts SB €0.05
+20:56:33 - mon50: Posts SB €0.05
+20:56:33 - Bagheera: Posts BB €0.10
+20:56:33 - BauskoADubai: Posts BB €0.10
+20:56:35 - BauskoADubai: Checks
+20:56:39 - l_animal: Raises to €0.40
+20:56:42 - Bagheera: Sits in
+20:56:46 - mon50: Calls €0.35
+20:56:50 - Bagheera: Folds
+20:56:53 - BauskoADubai: Folds
+*** FLOP *** [4d Kh 9h]
+20:57:00 - mon50: Checks
+20:57:03 - l_animal: Checks
+*** TURN *** [4d Kh 9h Kc]
+20:57:06 - mon50: Checks
+20:57:08 - l_animal: Checks
+*** RIVER *** [4d Kh 9h Kc 3s]
+20:57:12 - mon50: Checks
+20:57:17 - l_animal: Checks
+*** SHOWDOWN ***
+mon50 shows [7h Th] (Pair) [Kh Kc Th 9h 7h]
+l_animal shows [8d Jh] (Pair) [Kh Kc Jh 9h 8d]
+*** SUMMARY ***
+l_animal wins main pot of €1.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BB3WJNYENR1C6FBQ04CPCX
+Date & Time: 2026-11-13 20:55:48 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €2.92
+Rake: €0.16
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00) [BTN]
+Seat 5: l_animal (€10.15) [SB Hero]
+Seat 6: mon50 (€10.00) [BB]
+*** HOLE CARDS ***
+l_animal: [Jh Ts]
+mon50: [Ac 9c]
+*** PRE-FLOP ***
+20:55:48 - l_animal: Posts SB €0.05
+20:55:48 - mon50: Posts BB €0.10
+20:55:52 - Bagheera: Folds
+20:55:58 - l_animal: Raises to €0.30
+20:56:01 - mon50: Calls €0.20
+*** FLOP *** [Ad 8d 4h]
+20:56:07 - l_animal: Bets €0.21
+20:56:09 - mon50: Calls €0.21
+*** TURN *** [Ad 8d 4h 2d]
+20:56:18 - l_animal: Bets €0.35
+20:56:20 - mon50: Calls €0.35
+*** RIVER *** [Ad 8d 4h 2d Th]
+20:56:24 - l_animal: Bets €0.60
+20:56:27 - mon50: Calls €0.60
+*** SHOWDOWN ***
+l_animal shows [Jh Ts] (Pair) [Ts Th Ad Jh 8d]
+mon50 shows [Ac 9c] (Pair) [Ad Ac Th 9c 8d]
+*** SUMMARY ***
+mon50 wins main pot of €2.76
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BB3CGMTKR7TA4W20VKAJAR
+Date & Time: 2026-11-13 20:55:32 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €0.40
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00) [BB]
+Seat 5: l_animal (€10.05) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [6d Kc]
+*** PRE-FLOP ***
+20:55:32 - l_animal: Posts SB €0.05
+20:55:32 - Bagheera: Posts BB €0.10
+20:55:39 - l_animal: Raises to €0.30
+20:55:45 - Bagheera: Folds
+*** SUMMARY ***
+l_animal wins main pot of €0.40
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7BB1QZ0BV7T2S6BF76K0KZK
+Hand ID: 01M7BB2THFNG0J928KJJJ62XRK
+Date & Time: 2026-11-13 20:55:13 (UTC)
+Table ID: 01M7BB1QZ0BZPTH32V3TXQHATA
+Blinds: €0.05/€0.10
+Total Pot: €0.15
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: Bagheera (€10.00) [BTN SB]
+Seat 5: l_animal (€10.00) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [9s 4c]
+*** PRE-FLOP ***
+20:55:13 - Bagheera: Posts SB €0.05
+20:55:13 - l_animal: Posts BB €0.10
+20:55:16 - Bagheera: Sits in
+20:55:28 - Bagheera: Folds
+*** SUMMARY ***
+l_animal wins main pot of €0.15
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0TXG39Z8Q94533VD587SA
+Date & Time: 2026-11-13 17:56:08 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €14.70
+Rake: €0.41
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.25) [BTN]
+Seat 2: vaness_a (€21.55) [SB]
+Seat 3: Droogba13240 (€13.55) [BB]
+Seat 4: l_animal (€11.42) [Hero]
+Seat 5: fabbbz (€10.00)
+*** HOLE CARDS ***
+l_animal: [Qd Jc]
+*** PRE-FLOP ***
+17:56:08 - vaness_a: Posts SB €0.05
+17:56:08 - Droogba13240: Posts BB €0.10
+17:56:15 - l_animal: Raises to €0.30
+17:56:18 - fabbbz: Calls €0.30
+17:56:20 - PatGarrett: Calls €0.30
+17:56:25 - vaness_a: Calls €0.25
+17:56:28 - Droogba13240: Folds
+*** FLOP *** [5s 4c 7h]
+17:56:31 - vaness_a: Checks
+17:56:38 - l_animal: Checks
+17:56:40 - fabbbz: Checks
+17:56:45 - PatGarrett: Bets €0.65
+17:56:47 - vaness_a: Calls €0.65
+17:56:55 - l_animal: Calls €0.65
+17:56:55 - fabbbz: Folds
+*** TURN *** [5s 4c 7h 8h]
+17:57:00 - vaness_a: Checks
+17:57:03 - l_animal: Checks
+17:57:15 - PatGarrett: Bets €0.81
+17:57:29 - vaness_a: Raises to €2.15
+17:57:30 - l_animal: Folds
+17:57:38 - PatGarrett: Calls €1.34
+*** RIVER *** [5s 4c 7h 8h 5c]
+17:57:49 - vaness_a: Checks
+17:57:54 - PatGarrett: Bets €7.15 and is all-in
+17:58:14 - vaness_a: Folds
+*** SUMMARY ***
+PatGarrett wins main pot of €14.29
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0T256HXSM7NMEHQEJV8CM
+Date & Time: 2026-11-13 17:55:40 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.45
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.30) [SB]
+Seat 2: vaness_a (€21.65) [BB]
+Seat 3: Droogba13240 (€13.55)
+Seat 4: l_animal (€11.27) [Hero]
+Seat 5: fabbbz (€10.00) [BTN]
+*** HOLE CARDS ***
+l_animal: [Ad 7d]
+*** PRE-FLOP ***
+17:55:40 - PatGarrett: Posts SB €0.05
+17:55:40 - vaness_a: Posts BB €0.10
+17:55:53 - Droogba13240: Folds
+17:55:56 - l_animal: Raises to €0.30
+17:55:56 - fabbbz: Folds
+17:55:56 - PatGarrett: Folds
+17:56:05 - vaness_a: Folds
+*** SUMMARY ***
+l_animal wins main pot of €0.45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0S6Y1X7SFK02STXNSYMXE
+Date & Time: 2026-11-13 17:55:12 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €1.30
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00) [BB]
+Seat 2: vaness_a (€21.65)
+Seat 3: Droogba13240 (€13.80)
+Seat 4: l_animal (€11.27) [BTN Hero]
+Seat 5: fabbbz (€10.05) [SB]
+*** HOLE CARDS ***
+l_animal: [8d 3h]
+*** PRE-FLOP ***
+17:55:12 - fabbbz: Posts SB €0.05
+17:55:12 - PatGarrett: Posts BB €0.10
+17:55:14 - vaness_a: Folds
+17:55:17 - Droogba13240: Raises to €0.25
+17:55:22 - l_animal: Folds
+17:55:22 - fabbbz: Folds
+17:55:35 - PatGarrett: Raises to €1.00
+17:55:37 - Droogba13240: Folds
+*** SUMMARY ***
+PatGarrett wins main pot of €1.30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0RA2GASE72QB2N6MZC2V5
+Date & Time: 2026-11-13 17:54:43 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.45
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00)
+Seat 2: vaness_a (€21.65)
+Seat 3: Droogba13240 (€13.65) [BTN]
+Seat 4: l_animal (€11.32) [SB Hero]
+Seat 5: fabbbz (€10.15) [BB]
+*** HOLE CARDS ***
+l_animal: [5h 8s]
+*** PRE-FLOP ***
+17:54:43 - l_animal: Posts SB €0.05
+17:54:43 - fabbbz: Posts BB €0.10
+17:54:48 - PatGarrett: Folds
+17:54:52 - vaness_a: Folds
+17:55:02 - Droogba13240: Raises to €0.30
+17:55:09 - l_animal: Folds
+17:55:09 - fabbbz: Folds
+*** SUMMARY ***
+Droogba13240 wins main pot of €0.45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0PRWAQWEX32NMXXK1VYQ6
+Date & Time: 2026-11-13 17:53:53 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €8.44
+Rake: €0.46
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00)
+Seat 2: vaness_a (€21.65) [BTN]
+Seat 3: Droogba13240 (€9.74) [SB]
+Seat 4: l_animal (€11.42) [BB Hero]
+Seat 5: fabbbz (€10.35)
+Seat 6: Shabjoe (€4.07)
+*** HOLE CARDS ***
+Droogba13240: [Ac Kd]
+l_animal: [6s 3d]
+Shabjoe: [Jd As]
+*** PRE-FLOP ***
+17:53:53 - Droogba13240: Posts SB €0.05
+17:53:53 - l_animal: Posts BB €0.10
+17:53:57 - fabbbz: Raises to €0.20
+17:54:00 - Shabjoe: Raises to €0.50
+17:54:03 - PatGarrett: Folds
+17:54:03 - vaness_a: Folds
+17:54:11 - Droogba13240: Raises to €9.74 and is all-in
+17:54:11 - l_animal: Folds
+17:54:27 - fabbbz: Folds
+17:54:31 - Shabjoe: Calls €3.57 and is all-in
+*** FLOP *** [7c Qs Ad]
+*** TURN *** [7c Qs Ad Qc]
+*** RIVER *** [7c Qs Ad Qc 5s]
+*** SHOWDOWN ***
+Droogba13240 shows [Ac Kd] (Two Pair) [Ad Ac Qs Qc Kd]
+Shabjoe shows [Jd As] (Two Pair) [As Ad Qs Qc Jd]
+*** SUMMARY ***
+Droogba13240 wins main pot of €7.98
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0MR2J8W2WGHNHT5TS1A4N
+Date & Time: 2026-11-13 17:52:46 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.70
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00) [BTN]
+Seat 2: vaness_a (€21.70) [SB]
+Seat 3: Droogba13240 (€9.84) [BB]
+Seat 4: l_animal (€11.42) [Hero]
+Seat 5: fabbbz (€10.11)
+Seat 6: Shabjoe (€4.17)
+*** HOLE CARDS ***
+l_animal: [6s Js]
+*** PRE-FLOP ***
+17:52:46 - vaness_a: Posts SB €0.05
+17:52:46 - Droogba13240: Posts BB €0.10
+17:52:51 - l_animal: Folds
+17:52:51 - fabbbz: Calls €0.10
+17:52:51 - Shabjoe: Calls €0.10
+17:52:58 - PatGarrett: Folds
+17:53:00 - vaness_a: Folds
+17:53:06 - Droogba13240: Checks
+*** FLOP *** [7s As 2s]
+17:53:21 - Droogba13240: Checks
+17:53:22 - fabbbz: Checks
+17:53:26 - Shabjoe: Checks
+*** TURN *** [7s As 2s 3h]
+17:53:32 - Droogba13240: Checks
+17:53:35 - fabbbz: Bets €0.35
+17:53:39 - Shabjoe: Folds
+17:53:49 - Droogba13240: Folds
+*** SUMMARY ***
+fabbbz wins main pot of €0.69
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0KY2Y5FBPJRFMSET6NC2D
+Date & Time: 2026-11-13 17:52:20 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.41
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00) [SB]
+Seat 2: vaness_a (€21.80) [BB]
+Seat 3: Droogba13240 (€9.84)
+Seat 4: l_animal (€11.42) [Hero]
+Seat 5: fabbbz (€10.11)
+Seat 6: Shabjoe (€4.03) [BTN]
+*** HOLE CARDS ***
+l_animal: [7h 3s]
+*** PRE-FLOP ***
+17:52:20 - PatGarrett: Posts SB €0.05
+17:52:20 - vaness_a: Posts BB €0.10
+17:52:22 - Droogba13240: Folds
+17:52:22 - l_animal: Folds
+17:52:29 - fabbbz: Folds
+17:52:29 - Shabjoe: Calls €0.10
+17:52:34 - PatGarrett: Folds
+17:52:34 - vaness_a: Checks
+*** FLOP *** [7d 9d Ts]
+17:52:35 - Droogba13240: Sits in
+17:52:38 - vaness_a: Checks
+17:52:40 - Shabjoe: Bets €0.16
+17:52:43 - vaness_a: Folds
+*** SUMMARY ***
+Shabjoe wins main pot of €0.40
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0HERYN8SG3EZXT0EJMZNH
+Date & Time: 2026-11-13 17:50:58 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €2.49
+Rake: €0.13
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00) [BB]
+Seat 2: vaness_a (€22.05)
+Seat 3: Droogba13240 (€8.35)
+Seat 4: l_animal (€11.42) [Hero]
+Seat 5: fabbbz (€10.36) [BTN]
+Seat 6: Shabjoe (€4.90) [SB]
+*** HOLE CARDS ***
+Droogba13240: [9d 9c]
+l_animal: [9h 7c]
+Shabjoe: [8s 6s]
+*** PRE-FLOP ***
+17:50:58 - Shabjoe: Posts SB €0.05
+17:50:58 - PatGarrett: Posts BB €0.10
+17:51:25 - vaness_a: Raises to €0.25
+17:51:28 - Droogba13240: Calls €0.25
+17:51:28 - l_animal: Folds
+17:51:32 - fabbbz: Calls €0.25
+17:51:32 - Shabjoe: Calls €0.20
+17:51:34 - PatGarrett: Calls €0.15
+*** FLOP *** [7d 5d 7s]
+17:51:37 - Shabjoe: Checks
+17:51:41 - PatGarrett: Checks
+17:51:42 - vaness_a: Checks
+17:51:48 - Droogba13240: Bets €0.62
+17:51:52 - fabbbz: Folds
+17:51:53 - Shabjoe: Calls €0.62
+17:51:55 - PatGarrett: Folds
+17:51:57 - vaness_a: Folds
+*** TURN *** [7d 5d 7s Kd]
+17:51:59 - Shabjoe: Checks
+17:52:02 - Droogba13240: Checks
+*** RIVER *** [7d 5d 7s Kd 3s]
+17:52:04 - Shabjoe: Checks
+17:52:14 - Droogba13240: Checks
+*** SHOWDOWN ***
+Shabjoe shows [8s 6s] (Pair) [7s 7d Kd 8s 6s]
+Droogba13240 shows [9d 9c] (Two Pair) [9d 9c 7s 7d Kd]
+*** SUMMARY ***
+Droogba13240 wins main pot of €2.36
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0GPKV4M2ZKX5S25N8NGJ1
+Date & Time: 2026-11-13 17:50:34 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.20
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00)
+Seat 2: vaness_a (€22.05)
+Seat 3: Droogba13240 (€8.35)
+Seat 4: l_animal (€11.42) [BTN Hero]
+Seat 5: fabbbz (€10.27) [SB]
+Seat 6: Shabjoe (€5.00) [BB]
+*** HOLE CARDS ***
+l_animal: [3c 9s]
+fabbbz: [6d 8d]
+Shabjoe: [Kd 5s]
+*** PRE-FLOP ***
+17:50:34 - fabbbz: Posts SB €0.05
+17:50:34 - Shabjoe: Posts BB €0.10
+17:50:39 - PatGarrett: Folds
+17:50:39 - vaness_a: Folds
+17:50:39 - Droogba13240: Folds
+17:50:39 - l_animal: Folds
+17:50:41 - fabbbz: Calls €0.05
+17:50:42 - Shabjoe: Checks
+*** FLOP *** [2c Ad As]
+17:50:45 - fabbbz: Checks
+17:50:46 - Shabjoe: Checks
+*** TURN *** [2c Ad As 8c]
+17:50:48 - fabbbz: Checks
+17:50:49 - Shabjoe: Checks
+*** RIVER *** [2c Ad As 8c 4s]
+17:50:52 - fabbbz: Checks
+17:50:52 - Shabjoe: Checks
+*** SHOWDOWN ***
+fabbbz shows [6d 8d] (Two Pair) [As Ad 8d 8c 6d]
+Shabjoe shows [Kd 5s] (Pair) [As Ad Kd 8c 5s]
+*** SUMMARY ***
+fabbbz wins main pot of €0.19
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0G1N4277RRRRDJPKE54Q6
+Date & Time: 2026-11-13 17:50:12 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €1.10
+Rake: €0.03
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00)
+Seat 2: vaness_a (€22.30)
+Seat 3: Droogba13240 (€8.35) [BTN]
+Seat 4: l_animal (€11.47) [SB Hero]
+Seat 5: fabbbz (€10.00) [BB]
+*** HOLE CARDS ***
+l_animal: [6h 9c]
+*** PRE-FLOP ***
+17:50:12 - l_animal: Posts SB €0.05
+17:50:12 - fabbbz: Posts BB €0.10
+17:50:13 - Droogba13240: Sits in
+17:50:15 - PatGarrett: Folds
+17:50:16 - vaness_a: Sits in
+17:50:21 - vaness_a: Raises to €0.25
+17:50:23 - Droogba13240: Folds
+17:50:23 - l_animal: Folds
+17:50:25 - fabbbz: Calls €0.15
+*** FLOP *** [8s Kc 3d]
+17:50:29 - fabbbz: Bets €0.55
+17:50:30 - vaness_a: Folds
+*** SUMMARY ***
+fabbbz wins main pot of €1.07
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0EAT6CRCKV935PSKTX7PQ
+Date & Time: 2026-11-13 17:49:16 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.75
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00)
+Seat 2: vaness_a (€22.30) [BTN]
+Seat 3: Droogba13240 (€8.12) [SB]
+Seat 4: l_animal (€11.72) [BB Hero]
+Seat 5: MucKSee (€10.15)
+*** HOLE CARDS ***
+l_animal: [9h Th]
+*** PRE-FLOP ***
+17:49:16 - Droogba13240: Posts SB €0.05
+17:49:16 - l_animal: Posts BB €0.10
+17:49:17 - MucKSee: Folds
+17:49:20 - MucKSee: Sits out
+17:49:24 - PatGarrett: Folds
+17:49:41 - vaness_a: Folds
+17:49:54 - Droogba13240: Raises to €0.25
+17:49:58 - l_animal: Calls €0.15
+*** FLOP *** [3s 4s 2h]
+17:50:03 - Droogba13240: Bets €0.25
+17:50:09 - l_animal: Folds
+*** SUMMARY ***
+Droogba13240 wins main pot of €0.73
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0DYMAYXX2M7PWNGVJZY7D
+Date & Time: 2026-11-13 17:49:04 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.45
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00) [BTN]
+Seat 2: vaness_a (€22.35) [SB]
+Seat 3: Droogba13240 (€8.22) [BB]
+Seat 4: l_animal (€11.72) [Hero]
+Seat 5: MucKSee (€10.00)
+*** HOLE CARDS ***
+l_animal: [5s 2h]
+*** PRE-FLOP ***
+17:49:04 - vaness_a: Posts SB €0.05
+17:49:04 - Droogba13240: Posts BB €0.10
+17:49:06 - l_animal: Folds
+17:49:08 - MucKSee: Raises to €0.30
+17:49:11 - PatGarrett: Folds
+17:49:11 - vaness_a: Folds
+17:49:13 - Droogba13240: Folds
+*** SUMMARY ***
+MucKSee wins main pot of €0.45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0BXS245SN4YQ3QTYS78MR
+Date & Time: 2026-11-13 17:47:57 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €19.62
+Rake: €1.07
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00) [BB]
+Seat 2: vaness_a (€13.26)
+Seat 3: Droogba13240 (€8.22)
+Seat 4: l_animal (€12.02) [Hero]
+Seat 5: MucKSee (€10.00) [BTN]
+Seat 6: FayaSouple (€9.46) [SB]
+*** HOLE CARDS ***
+vaness_a: [Qs Qd]
+l_animal: [2c Ah]
+FayaSouple: [9h Kh]
+*** PRE-FLOP ***
+17:47:57 - FayaSouple: Posts SB €0.05
+17:47:57 - PatGarrett: Posts BB €0.10
+17:48:01 - vaness_a: Raises to €0.30
+17:48:01 - Droogba13240: Folds
+17:48:02 - l_animal: Calls €0.30
+17:48:10 - MucKSee: Calls €0.30
+17:48:14 - FayaSouple: Raises to €1.60
+17:48:17 - PatGarrett: Folds
+17:48:29 - vaness_a: Raises to €4.00
+17:48:29 - l_animal: Folds
+17:48:31 - MucKSee: Folds
+17:48:35 - FayaSouple: Calls €2.40
+*** FLOP *** [8h Th 7c]
+17:48:46 - FayaSouple: Bets €3.04
+17:48:51 - vaness_a: Raises to €6.08
+17:48:54 - FayaSouple: Calls €2.42 and is all-in
+*** TURN *** [8h Th 7c 7h]
+*** RIVER *** [8h Th 7c 7h Qh]
+*** SHOWDOWN ***
+FayaSouple shows [9h Kh] (Flush) [Kh Qh Th 9h 8h]
+vaness_a shows [Qs Qd] (Full House) [Qs Qh Qd 7h 7c]
+*** SUMMARY ***
+vaness_a wins main pot of €18.55
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0AW349DF6JPD2V2BGTGCR
+Date & Time: 2026-11-13 17:47:23 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €1.07
+Rake: €0.03
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00)
+Seat 2: vaness_a (€13.26)
+Seat 3: Droogba13240 (€8.22)
+Seat 4: l_animal (€12.02) [BTN Hero]
+Seat 5: MucKSee (€10.00) [SB]
+Seat 6: FayaSouple (€9.19) [BB]
+*** HOLE CARDS ***
+l_animal: [8c 6h]
+*** PRE-FLOP ***
+17:47:23 - FayaSouple: Posts SB €0.05
+17:47:23 - MucKSee: Posts SB €0.05
+17:47:23 - FayaSouple: Posts BB €0.10
+17:47:32 - PatGarrett: Folds
+17:47:33 - vaness_a: Folds
+17:47:35 - Droogba13240: Folds
+17:47:35 - l_animal: Folds
+17:47:38 - MucKSee: Raises to €0.30
+17:47:40 - FayaSouple: Calls €0.20
+*** FLOP *** [4s Jh 7d]
+17:47:47 - MucKSee: Checks
+17:47:50 - FayaSouple: Bets €0.42
+17:47:54 - MucKSee: Folds
+*** SUMMARY ***
+FayaSouple wins main pot of €1.04
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0AE38JR8628VRA00828AY
+Date & Time: 2026-11-13 17:47:08 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.45
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00)
+Seat 2: vaness_a (€13.11)
+Seat 3: Droogba13240 (€8.22) [BTN]
+Seat 4: l_animal (€12.07) [SB Hero]
+Seat 5: MucKSee (€10.00) [BB]
+*** HOLE CARDS ***
+l_animal: [9h Td]
+*** PRE-FLOP ***
+17:47:08 - l_animal: Posts SB €0.05
+17:47:08 - MucKSee: Posts BB €0.10
+17:47:11 - PatGarrett: Folds
+17:47:14 - vaness_a: Raises to €0.30
+17:47:17 - Droogba13240: Folds
+17:47:17 - l_animal: Folds
+17:47:19 - MucKSee: Folds
+*** SUMMARY ***
+vaness_a wins main pot of €0.45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0A0ZJ5TTNDPW5DMB0GPYE
+Date & Time: 2026-11-13 17:46:55 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.40
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00)
+Seat 2: vaness_a (€12.96) [BTN]
+Seat 3: Droogba13240 (€8.27) [SB]
+Seat 4: l_animal (€12.17) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [8h Tc]
+*** PRE-FLOP ***
+17:46:55 - Droogba13240: Posts SB €0.05
+17:46:55 - l_animal: Posts BB €0.10
+17:46:58 - PatGarrett: Folds
+17:47:00 - vaness_a: Raises to €0.25
+17:47:05 - Droogba13240: Folds
+17:47:05 - l_animal: Folds
+*** SUMMARY ***
+vaness_a wins main pot of €0.40
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B09MDK57N6NDGHF0SYVVGZ
+Date & Time: 2026-11-13 17:46:42 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.40
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00) [BTN]
+Seat 2: vaness_a (€12.86) [SB]
+Seat 3: Droogba13240 (€8.37) [BB]
+Seat 4: l_animal (€12.17) [Hero]
+*** HOLE CARDS ***
+l_animal: [2h 6s]
+*** PRE-FLOP ***
+17:46:42 - vaness_a: Posts SB €0.05
+17:46:42 - Droogba13240: Posts BB €0.10
+17:46:44 - l_animal: Folds
+17:46:47 - PatGarrett: Folds
+17:46:50 - vaness_a: Raises to €0.30
+17:46:51 - Droogba13240: Folds
+*** SUMMARY ***
+vaness_a wins main pot of €0.40
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B090Q8KQMR5RP0JGCFA58Z
+Date & Time: 2026-11-13 17:46:22 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.45
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00) [SB]
+Seat 2: vaness_a (€12.96) [BB]
+Seat 3: Droogba13240 (€8.37)
+Seat 4: l_animal (€12.02) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [Qh 2h]
+*** PRE-FLOP ***
+17:46:22 - PatGarrett: Posts SB €0.05
+17:46:22 - vaness_a: Posts BB €0.10
+17:46:25 - Droogba13240: Folds
+17:46:31 - l_animal: Raises to €0.30
+17:46:31 - PatGarrett: Folds
+17:46:39 - vaness_a: Folds
+*** SUMMARY ***
+l_animal wins main pot of €0.45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B071JJ90C0GSF14G6YFDQR
+Date & Time: 2026-11-13 17:45:17 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €7.32
+Rake: €0.40
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00)
+Seat 2: vaness_a (€9.65)
+Seat 3: Droogba13240 (€8.37) [BTN]
+Seat 4: l_animal (€15.63) [SB Hero]
+Seat 5: theSunisBack (€10.00) [BB]
+*** HOLE CARDS ***
+vaness_a: [Ah Ac]
+l_animal: [Tc Ks]
+*** PRE-FLOP ***
+17:45:17 - l_animal: Posts SB €0.05
+17:45:17 - theSunisBack: Posts BB €0.10
+17:45:22 - PatGarrett: Folds
+17:45:25 - vaness_a: Raises to €0.30
+17:45:34 - Droogba13240: Folds
+17:45:37 - l_animal: Calls €0.25
+17:45:41 - theSunisBack: Folds
+*** FLOP *** [Js Kd Jd]
+17:45:48 - l_animal: Bets €0.24
+17:45:52 - vaness_a: Calls €0.24
+*** TURN *** [Js Kd Jd 2s]
+17:45:55 - l_animal: Bets €0.41
+17:46:05 - vaness_a: Calls €0.41
+*** RIVER *** [Js Kd Jd 2s As]
+17:46:10 - l_animal: Bets €0.70
+17:46:14 - vaness_a: Raises to €2.66
+17:46:16 - l_animal: Calls €1.96
+*** SHOWDOWN ***
+l_animal shows [Tc Ks] (Two Pair) [Ks Kd Js Jd As]
+vaness_a shows [Ah Ac] (Full House) [As Ah Ac Js Jd]
+*** SUMMARY ***
+vaness_a wins main pot of €6.92
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B0558N0PGHP358WG5HE25Q
+Date & Time: 2026-11-13 17:44:15 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €7.75
+Rake: €0.42
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00)
+Seat 2: vaness_a (€9.65) [BTN]
+Seat 3: Droogba13240 (€8.42) [SB]
+Seat 4: l_animal (€12.15) [BB Hero]
+Seat 5: theSunisBack (€12.83)
+*** HOLE CARDS ***
+l_animal: [Qc Jc]
+theSunisBack: [Ad Th]
+*** PRE-FLOP ***
+17:44:15 - Droogba13240: Posts SB €0.05
+17:44:15 - l_animal: Posts BB €0.10
+17:44:20 - theSunisBack: Raises to €0.25
+17:44:20 - PatGarrett: Folds
+17:44:20 - vaness_a: Folds
+17:44:29 - Droogba13240: Folds
+17:44:34 - l_animal: Calls €0.15
+*** FLOP *** [2c 4c Td]
+17:44:38 - l_animal: Bets €0.19
+17:44:46 - theSunisBack: Raises to €0.72
+17:44:49 - l_animal: Calls €0.53
+*** TURN *** [2c 4c Td 8h]
+17:44:54 - l_animal: Bets €0.69
+17:45:00 - theSunisBack: Calls €0.69
+*** RIVER *** [2c 4c Td 8h 5c]
+17:45:08 - l_animal: Bets €2.19
+17:45:11 - theSunisBack: Calls €2.19
+*** SHOWDOWN ***
+l_animal shows [Qc Jc] (Flush) [Qc Jc 5c 4c 2c]
+theSunisBack shows [Ad Th] (Pair) [Th Td Ad 8h 5c]
+*** SUMMARY ***
+l_animal wins main pot of €7.33
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B04TXCSY0MBSQMXTVMEZVX
+Date & Time: 2026-11-13 17:44:05 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.15
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00) [BTN]
+Seat 2: vaness_a (€9.70) [SB]
+Seat 3: Droogba13240 (€8.37) [BB]
+Seat 4: l_animal (€12.15) [Hero]
+Seat 5: theSunisBack (€12.83)
+*** HOLE CARDS ***
+l_animal: [7d 2s]
+*** PRE-FLOP ***
+17:44:05 - vaness_a: Posts SB €0.05
+17:44:05 - Droogba13240: Posts BB €0.10
+17:44:06 - l_animal: Folds
+17:44:10 - theSunisBack: Folds
+17:44:12 - PatGarrett: Folds
+17:44:12 - vaness_a: Folds
+*** SUMMARY ***
+Droogba13240 wins main pot of €0.15
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B03F030K7DE3YQA7GHR8YS
+Date & Time: 2026-11-13 17:43:20 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €1.56
+Rake: €0.05
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00) [SB]
+Seat 2: vaness_a (€10.00) [BB]
+Seat 3: Droogba13240 (€8.37)
+Seat 4: l_animal (€12.45) [Hero]
+Seat 5: theSunisBack (€12.23) [BTN]
+*** HOLE CARDS ***
+l_animal: [9h Kh]
+*** PRE-FLOP ***
+17:43:20 - PatGarrett: Posts SB €0.05
+17:43:20 - vaness_a: Posts BB €0.10
+17:43:22 - Droogba13240: Folds
+17:43:23 - l_animal: Raises to €0.30
+17:43:25 - theSunisBack: Calls €0.30
+17:43:30 - PatGarrett: Folds
+17:43:31 - vaness_a: Calls €0.20
+*** FLOP *** [Jd 4h As]
+17:43:34 - vaness_a: Checks
+17:43:42 - l_animal: Checks
+17:43:44 - theSunisBack: Bets €0.61
+17:43:47 - vaness_a: Folds
+17:44:01 - l_animal: Folds
+*** SUMMARY ***
+theSunisBack wins main pot of €1.51
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B02C3ZCN3TRS6BV78QWGKA
+Date & Time: 2026-11-13 17:42:44 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.45
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00) [BB]
+Seat 2: vaness_a (€10.00)
+Seat 3: Droogba13240 (€8.37)
+Seat 4: l_animal (€12.30) [BTN Hero]
+Seat 5: theSunisBack (€12.28) [SB]
+*** HOLE CARDS ***
+l_animal: [7d Kc]
+*** PRE-FLOP ***
+17:42:44 - theSunisBack: Posts SB €0.05
+17:42:44 - PatGarrett: Posts BB €0.10
+17:42:48 - vaness_a: Folds
+17:43:03 - Droogba13240: Folds
+17:43:14 - l_animal: Raises to €0.30
+17:43:15 - theSunisBack: Folds
+17:43:16 - PatGarrett: Folds
+*** SUMMARY ***
+l_animal wins main pot of €0.45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B01X1Z6A8PJHB7R020TF6H
+Date & Time: 2026-11-13 17:42:29 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.15
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00)
+Seat 2: vaness_a (€10.00)
+Seat 3: Droogba13240 (€8.37) [BTN]
+Seat 4: l_animal (€12.35) [SB Hero]
+Seat 5: theSunisBack (€12.23) [BB]
+*** HOLE CARDS ***
+l_animal: [2d Kc]
+*** PRE-FLOP ***
+17:42:29 - l_animal: Posts SB €0.05
+17:42:29 - theSunisBack: Posts BB €0.10
+17:42:33 - PatGarrett: Folds
+17:42:37 - vaness_a: Folds
+17:42:41 - Droogba13240: Folds
+17:42:41 - l_animal: Folds
+*** SUMMARY ***
+theSunisBack wins main pot of €0.15
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B018HDVMAJN57RZF44NMEQ
+Date & Time: 2026-11-13 17:42:08 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.74
+Rake: €0.03
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00)
+Seat 2: vaness_a (€10.00) [BTN]
+Seat 3: Droogba13240 (€8.42) [SB]
+Seat 4: l_animal (€12.60) [BB Hero]
+Seat 5: theSunisBack (€11.96)
+*** HOLE CARDS ***
+l_animal: [4c Qs]
+*** PRE-FLOP ***
+17:42:08 - Droogba13240: Posts SB €0.05
+17:42:08 - l_animal: Posts BB €0.10
+17:42:10 - theSunisBack: Raises to €0.25
+17:42:13 - PatGarrett: Folds
+17:42:13 - vaness_a: Folds
+17:42:14 - Droogba13240: Folds
+17:42:16 - l_animal: Calls €0.15
+*** FLOP *** [3c 6s 3s]
+17:42:22 - l_animal: Checks
+17:42:24 - theSunisBack: Bets €0.19
+17:42:25 - l_animal: Folds
+*** SUMMARY ***
+theSunisBack wins main pot of €0.71
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7B00Y413G5WEJ5NEM5B7YKV
+Date & Time: 2026-11-13 17:41:57 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.15
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00) [BTN]
+Seat 2: vaness_a (€10.05) [SB]
+Seat 3: Droogba13240 (€8.37) [BB]
+Seat 4: l_animal (€12.60) [Hero]
+Seat 5: theSunisBack (€11.96)
+*** HOLE CARDS ***
+l_animal: [8s 2s]
+*** PRE-FLOP ***
+17:41:57 - vaness_a: Posts SB €0.05
+17:41:57 - Droogba13240: Posts BB €0.10
+17:42:00 - l_animal: Folds
+17:42:01 - theSunisBack: Folds
+17:42:04 - PatGarrett: Folds
+17:42:04 - vaness_a: Folds
+*** SUMMARY ***
+Droogba13240 wins main pot of €0.15
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7AZY7TY6RY9Q4SZJ1NNYCAB
+Date & Time: 2026-11-13 17:40:29 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.40
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: PatGarrett (€10.00) [BB]
+Seat 2: vaness_a (€9.90)
+Seat 3: Droogba13240 (€8.37)
+Seat 4: l_animal (€12.60) [Hero]
+Seat 5: theSunisBack (€11.96) [BTN]
+Seat 6: FayaSouple (€9.24) [SB]
+*** HOLE CARDS ***
+l_animal: [4s Jd]
+*** PRE-FLOP ***
+17:40:29 - FayaSouple: Posts SB €0.05
+17:40:29 - PatGarrett: Posts BB €0.10
+17:40:49 - vaness_a: Raises to €0.25
+17:40:57 - Droogba13240: Folds
+17:40:57 - l_animal: Folds
+17:41:04 - theSunisBack: Folds
+17:41:36 - Droogba13240: Sits in
+17:41:54 - FayaSouple: Sits out
+17:41:54 - FayaSouple: Folds
+17:41:54 - PatGarrett: Folds
+*** SUMMARY ***
+vaness_a wins main pot of €0.40
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7AZXFG2V1DCVRT6CKGWBSYN
+Date & Time: 2026-11-13 17:40:04 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.45
+Rake: €0.00
+*** PLAYERS ***
+Seat 2: vaness_a (€9.90)
+Seat 3: Droogba13240 (€8.37)
+Seat 4: l_animal (€12.45) [BTN Hero]
+Seat 5: theSunisBack (€12.01) [SB]
+Seat 6: FayaSouple (€9.34) [BB]
+*** HOLE CARDS ***
+l_animal: [8c 7s]
+*** PRE-FLOP ***
+17:40:04 - theSunisBack: Posts SB €0.05
+17:40:04 - FayaSouple: Posts BB €0.10
+17:40:06 - vaness_a: Folds
+17:40:18 - Droogba13240: Folds
+17:40:21 - l_animal: Raises to €0.30
+17:40:25 - theSunisBack: Folds
+17:40:25 - FayaSouple: Folds
+*** SUMMARY ***
+l_animal wins main pot of €0.45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7AZTVJT9C2KESJYMWVPS4RY
+Date & Time: 2026-11-13 17:38:38 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €7.59
+Rake: €0.25
+*** PLAYERS ***
+Seat 2: vaness_a (€9.90)
+Seat 3: Droogba13240 (€8.87) [BTN]
+Seat 4: l_animal (€9.90) [SB Hero]
+Seat 5: theSunisBack (€12.51) [BB]
+Seat 6: FayaSouple (€11.14)
+*** HOLE CARDS ***
+l_animal: [3d 3h]
+*** PRE-FLOP ***
+17:38:38 - l_animal: Posts SB €0.05
+17:38:38 - theSunisBack: Posts BB €0.10
+17:38:40 - FayaSouple: Calls €0.10
+17:38:40 - vaness_a: Folds
+17:38:43 - Droogba13240: Calls €0.10
+17:38:45 - l_animal: Raises to €0.50
+17:38:50 - theSunisBack: Calls €0.40
+17:38:55 - FayaSouple: Calls €0.40
+17:38:58 - vaness_a: Sits in
+17:39:04 - Droogba13240: Calls €0.40
+*** FLOP *** [Ad 4d 4h]
+17:39:11 - l_animal: Checks
+17:39:15 - theSunisBack: Checks
+17:39:20 - FayaSouple: Checks
+17:39:22 - Droogba13240: Checks
+*** TURN *** [Ad 4d 4h 9s]
+17:39:27 - l_animal: Checks
+17:39:29 - theSunisBack: Checks
+17:39:36 - FayaSouple: Bets €1.30
+17:39:39 - Droogba13240: Folds
+17:39:42 - l_animal: Calls €1.30
+17:39:44 - theSunisBack: Folds
+*** RIVER *** [Ad 4d 4h 9s Ah]
+17:39:47 - l_animal: Bets €2.99
+17:40:00 - FayaSouple: Folds
+*** SUMMARY ***
+l_animal wins main pot of €7.34
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AXPTE0Z4Z79CRRTAN1TA6B
+Hand ID: 01M7AZT9M18VBVFMXTR49C47J3
+Date & Time: 2026-11-13 17:38:19 (UTC)
+Table ID: 01M7AXPTE0N2FE4RGHBMGPC35K
+Blinds: €0.05/€0.10
+Total Pot: €0.50
+Rake: €0.00
+*** PLAYERS ***
+Seat 2: vaness_a (€9.90) [BTN]
+Seat 3: Droogba13240 (€8.92) [SB]
+Seat 4: l_animal (€10.00) [BB Hero]
+Seat 5: theSunisBack (€12.51)
+Seat 6: FayaSouple (€10.99)
+*** HOLE CARDS ***
+l_animal: [5c 8d]
+*** PRE-FLOP ***
+17:38:19 - Droogba13240: Posts SB €0.05
+17:38:19 - l_animal: Posts BB €0.10
+17:38:21 - theSunisBack: Folds
+17:38:27 - FayaSouple: Raises to €0.35
+17:38:27 - vaness_a: Folds
+17:38:32 - Droogba13240: Folds
+17:38:34 - l_animal: Folds
+*** SUMMARY ***
+FayaSouple wins main pot of €0.50
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AJZPN1PHJNKCZMBVEKQDVT
+Hand ID: 01M7AKFEVH27JSAXXJ3WS4S5HM
+Date & Time: 2026-11-13 14:02:41 (UTC)
+Table ID: 01M7AJZPN2GRMH0R8378C3NNDT
+Blinds: €0.05/€0.10
+Total Pot: €4.12
+Rake: €0.12
+*** PLAYERS ***
+Seat 1: LAUORANA (€10.14) [SB]
+Seat 2: PiqueAchu (€19.94) [BB]
+Seat 3: l_animal (€0.93) [Hero]
+Seat 4: Emidio (€18.63)
+Seat 5: cjabr (€11.08) [BTN]
+*** HOLE CARDS ***
+l_animal: [3h 8s]
+*** PRE-FLOP ***
+14:02:41 - LAUORANA: Posts SB €0.05
+14:02:41 - PiqueAchu: Posts BB €0.10
+14:02:44 - l_animal: Folds
+14:02:44 - Emidio: Folds
+14:03:05 - cjabr: Raises to €0.20
+14:03:10 - LAUORANA: Calls €0.15
+14:03:12 - PiqueAchu: Calls €0.10
+*** FLOP *** [Td 5s 4d]
+14:03:16 - LAUORANA: Checks
+14:03:21 - PiqueAchu: Bets €0.19
+14:03:22 - cjabr: Calls €0.19
+14:03:27 - LAUORANA: Calls €0.19
+*** TURN *** [Td 5s 4d Tc]
+14:03:31 - LAUORANA: Checks
+14:03:40 - PiqueAchu: Bets €0.58
+14:03:45 - cjabr: Folds
+14:03:47 - LAUORANA: Calls €0.58
+*** RIVER *** [Td 5s 4d Tc 2h]
+14:03:49 - LAUORANA: Checks
+14:03:59 - PiqueAchu: Bets €1.79
+14:04:01 - LAUORANA: Folds
+*** SUMMARY ***
+PiqueAchu wins main pot of €4.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AJZPN1PHJNKCZMBVEKQDVT
+Hand ID: 01M7AKE981SB0VD63QF50H0BM9
+Date & Time: 2026-11-13 14:02:03 (UTC)
+Table ID: 01M7AJZPN2GRMH0R8378C3NNDT
+Blinds: €0.05/€0.10
+Total Pot: €0.25
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: LAUORANA (€10.00) [BB]
+Seat 2: PiqueAchu (€19.94)
+Seat 3: l_animal (€0.93) [Hero]
+Seat 4: Emidio (€18.73) [BTN]
+Seat 5: cjabr (€11.13) [SB]
+*** HOLE CARDS ***
+LAUORANA: [Ah 6d]
+l_animal: [5s 9d]
+Emidio: [6c Qs]
+*** PRE-FLOP ***
+14:02:03 - cjabr: Posts SB €0.05
+14:02:03 - LAUORANA: Posts BB €0.10
+14:02:05 - PiqueAchu: Folds
+14:02:06 - l_animal: Folds
+14:02:10 - Emidio: Calls €0.10
+14:02:13 - cjabr: Folds
+14:02:16 - LAUORANA: Checks
+*** FLOP *** [5d 2s Th]
+14:02:20 - LAUORANA: Checks
+14:02:26 - Emidio: Checks
+*** TURN *** [5d 2s Th 4d]
+14:02:30 - LAUORANA: Checks
+14:02:31 - Emidio: Checks
+*** RIVER *** [5d 2s Th 4d Kh]
+14:02:34 - LAUORANA: Checks
+14:02:35 - Emidio: Checks
+*** SHOWDOWN ***
+LAUORANA shows [Ah 6d] (High Card) [Ah Kh Th 6d 5d]
+Emidio shows [6c Qs] (High Card) [Kh Qs Th 6c 5d]
+*** SUMMARY ***
+LAUORANA wins main pot of €0.24
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AJZPN1PHJNKCZMBVEKQDVT
+Hand ID: 01M7AKCCDGN4YA1WAS6D6EAKVY
+Date & Time: 2026-11-13 14:01:01 (UTC)
+Table ID: 01M7AJZPN2GRMH0R8378C3NNDT
+Blinds: €0.05/€0.10
+Total Pot: €19.81
+Rake: €1.08
+*** PLAYERS ***
+Seat 1: Damcr7 (€7.69)
+Seat 2: PiqueAchu (€19.94)
+Seat 3: l_animal (€10.53) [BTN Hero]
+Seat 4: Emidio (€9.60) [SB]
+Seat 5: cjabr (€11.74) [BB]
+*** HOLE CARDS ***
+l_animal: [Jd As]
+Emidio: [5s Js]
+*** PRE-FLOP ***
+14:01:01 - Emidio: Posts SB €0.05
+14:01:01 - cjabr: Posts BB €0.10
+14:01:03 - Damcr7: Folds
+14:01:07 - Damcr7: Sits out
+14:01:09 - PiqueAchu: Folds
+14:01:10 - l_animal: Raises to €0.30
+14:01:12 - Emidio: Calls €0.25
+14:01:14 - cjabr: Calls €0.20
+*** FLOP *** [Qs Ah 2s]
+14:01:17 - Emidio: Checks
+14:01:19 - cjabr: Checks
+14:01:20 - l_animal: Bets €0.31
+14:01:24 - Emidio: Calls €0.31
+14:01:26 - cjabr: Calls €0.31
+*** TURN *** [Qs Ah 2s 4s]
+14:01:29 - Emidio: Checks
+14:01:30 - cjabr: Checks
+14:01:33 - l_animal: Checks
+*** RIVER *** [Qs Ah 2s 4s 3d]
+14:01:50 - Emidio: Bets €8.99 and is all-in
+14:01:52 - cjabr: Folds
+14:01:56 - l_animal: Calls €8.99
+*** SHOWDOWN ***
+Emidio shows [5s Js] (Flush) [Qs Js 5s 4s 2s]
+l_animal shows [Jd As] (Pair) [As Ah Qs Jd 4s]
+*** SUMMARY ***
+Emidio wins main pot of €18.73
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AJZPN1PHJNKCZMBVEKQDVT
+Hand ID: 01M7AKA9TSMVRNSRAQ2TFNFMSS
+Date & Time: 2026-11-13 13:59:52 (UTC)
+Table ID: 01M7AJZPN2GRMH0R8378C3NNDT
+Blinds: €0.05/€0.10
+Total Pot: €20.49
+Rake: €1.12
+*** PLAYERS ***
+Seat 1: Damcr7 (€7.79)
+Seat 2: PiqueAchu (€10.00) [BTN]
+Seat 3: l_animal (€11.86) [SB Hero]
+Seat 4: Emidio (€9.70) [BB]
+Seat 5: cjabr (€11.84)
+Seat 6: debloco (€9.43)
+*** HOLE CARDS ***
+PiqueAchu: [8d Ad]
+l_animal: [Tc Kc]
+debloco: [3h Th]
+*** PRE-FLOP ***
+13:59:52 - l_animal: Posts SB €0.05
+13:59:52 - Emidio: Posts BB €0.10
+13:59:55 - cjabr: Calls €0.10
+13:59:56 - debloco: Calls €0.10
+13:59:56 - Damcr7: Calls €0.10
+14:00:04 - PiqueAchu: Raises to €0.60
+14:00:07 - l_animal: Calls €0.55
+14:00:09 - Emidio: Folds
+14:00:09 - cjabr: Folds
+14:00:09 - debloco: Calls €0.50
+14:00:18 - Damcr7: Folds
+*** FLOP *** [Td Ah 8s]
+14:00:24 - l_animal: Bets €0.73
+14:00:28 - debloco: Calls €0.73
+14:00:38 - PiqueAchu: Calls €0.73
+*** TURN *** [Td Ah 8s 3c]
+14:00:43 - l_animal: Checks
+14:00:45 - debloco: Bets €8.10 and is all-in
+14:00:51 - PiqueAchu: Raises to €8.67 and is all-in
+14:00:52 - l_animal: Folds
+*** RIVER *** [Td Ah 8s 3c 4s]
+*** SHOWDOWN ***
+debloco shows [3h Th] (Two Pair) [Th Td 3h 3c Ah]
+PiqueAchu shows [8d Ad] (Two Pair) [Ah Ad 8s 8d Td]
+*** SUMMARY ***
+PiqueAchu wins main pot of €19.37
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AJZPN1PHJNKCZMBVEKQDVT
+Hand ID: 01M7AK9FWNMQ91FD8DJ0Z8M1KH
+Date & Time: 2026-11-13 13:59:26 (UTC)
+Table ID: 01M7AJZPN2GRMH0R8378C3NNDT
+Blinds: €0.05/€0.10
+Total Pot: €7.79
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: Damcr7 (€7.34) [BTN]
+Seat 2: PiqueAchu (€10.00) [SB]
+Seat 3: l_animal (€11.96) [BB Hero]
+Seat 4: Emidio (€9.80)
+Seat 5: cjabr (€12.04)
+Seat 6: debloco (€9.43)
+*** HOLE CARDS ***
+l_animal: [6h 9h]
+*** PRE-FLOP ***
+13:59:26 - PiqueAchu: Posts SB €0.05
+13:59:26 - l_animal: Posts BB €0.10
+13:59:35 - Emidio: Calls €0.10
+13:59:38 - cjabr: Raises to €0.20
+13:59:40 - debloco: Folds
+13:59:42 - Damcr7: Raises to €7.34 and is all-in
+13:59:42 - PiqueAchu: Folds
+13:59:44 - l_animal: Folds
+13:59:46 - Emidio: Folds
+13:59:49 - cjabr: Folds
+*** SUMMARY ***
+Damcr7 wins main pot of €7.79
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AJZPN1PHJNKCZMBVEKQDVT
+Hand ID: 01M7AK775V7B7NHVNWKVG8HHER
+Date & Time: 2026-11-13 13:58:11 (UTC)
+Table ID: 01M7AJZPN2GRMH0R8378C3NNDT
+Blinds: €0.05/€0.10
+Total Pot: €7.80
+Rake: €0.21
+*** PLAYERS ***
+Seat 1: Damcr7 (€8.99) [SB]
+Seat 2: PiqueAchu (€10.00) [BB]
+Seat 3: l_animal (€12.16) [Hero]
+Seat 4: Emidio (€9.80)
+Seat 5: cjabr (€10.00)
+Seat 6: debloco (€9.63) [BTN]
+*** HOLE CARDS ***
+l_animal: [9s Ah]
+*** PRE-FLOP ***
+13:58:11 - Damcr7: Posts SB €0.05
+13:58:11 - PiqueAchu: Posts BB €0.10
+13:58:11 - cjabr: Posts BB €0.10
+13:58:21 - l_animal: Raises to €0.20
+13:58:21 - Emidio: Folds
+13:58:23 - cjabr: Calls €0.10
+13:58:25 - debloco: Calls €0.20
+13:58:27 - Damcr7: Calls €0.15
+13:58:30 - PiqueAchu: Calls €0.10
+*** FLOP *** [5h 5c Qs]
+13:58:33 - Damcr7: Checks
+13:58:40 - PiqueAchu: Checks
+13:58:41 - l_animal: Checks
+13:58:46 - cjabr: Bets €0.35
+13:58:49 - debloco: Folds
+13:58:49 - Damcr7: Calls €0.35
+13:58:50 - PiqueAchu: Folds
+13:58:55 - l_animal: Folds
+*** TURN *** [5h 5c Qs 7s]
+13:58:59 - Damcr7: Checks
+13:59:01 - cjabr: Bets €1.10
+13:59:15 - Damcr7: Calls €1.10
+*** RIVER *** [5h 5c Qs 7s 6s]
+13:59:20 - Damcr7: Checks
+13:59:21 - cjabr: Bets €3.90
+13:59:22 - debloco: Sits in
+13:59:23 - Damcr7: Folds
+*** SUMMARY ***
+cjabr wins main pot of €7.59
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AJZPN1PHJNKCZMBVEKQDVT
+Hand ID: 01M7AK6F7P9K8XB5MC7Q9NPNBP
+Date & Time: 2026-11-13 13:57:47 (UTC)
+Table ID: 01M7AJZPN2GRMH0R8378C3NNDT
+Blinds: €0.05/€0.10
+Total Pot: €9.02
+Rake: €0.03
+*** PLAYERS ***
+Seat 1: Damcr7 (€8.67) [BB]
+Seat 2: PiqueAchu (€10.00)
+Seat 3: l_animal (€12.46) [Hero]
+Seat 4: Emidio (€9.80) [BTN]
+Seat 6: debloco (€9.68) [SB]
+*** HOLE CARDS ***
+l_animal: [Th Kd]
+*** PRE-FLOP ***
+13:57:47 - debloco: Posts SB €0.05
+13:57:47 - Damcr7: Posts BB €0.10
+13:57:49 - PiqueAchu: Folds
+13:57:51 - l_animal: Raises to €0.30
+13:57:52 - Emidio: Folds
+13:57:55 - debloco: Folds
+13:57:56 - Damcr7: Calls €0.20
+*** FLOP *** [8c 3d Qd]
+13:57:58 - Damcr7: Checks
+13:58:01 - l_animal: Checks
+*** TURN *** [8c 3d Qd 9d]
+13:58:04 - Damcr7: Bets €8.37 and is all-in
+13:58:08 - l_animal: Folds
+*** SUMMARY ***
+Damcr7 wins main pot of €8.99
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AJZPN1PHJNKCZMBVEKQDVT
+Hand ID: 01M7AK5B4HA9ZBGZ3NDKM9XZNB
+Date & Time: 2026-11-13 13:57:10 (UTC)
+Table ID: 01M7AJZPN2GRMH0R8378C3NNDT
+Blinds: €0.05/€0.10
+Total Pot: €0.20
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: Damcr7 (€8.67)
+Seat 2: PiqueAchu (€10.00)
+Seat 3: l_animal (€12.46) [BTN Hero]
+Seat 4: Emidio (€9.90) [SB]
+Seat 6: debloco (€9.59) [BB]
+*** HOLE CARDS ***
+l_animal: [4h 9c]
+Emidio: [9s 4s]
+debloco: [Qc 8h]
+*** PRE-FLOP ***
+13:57:10 - Emidio: Posts SB €0.05
+13:57:10 - debloco: Posts BB €0.10
+13:57:12 - Damcr7: Folds
+13:57:12 - PiqueAchu: Folds
+13:57:12 - l_animal: Folds
+13:57:13 - Emidio: Calls €0.05
+13:57:21 - debloco: Checks
+*** FLOP *** [3c 7d Kh]
+13:57:27 - Emidio: Checks
+13:57:29 - debloco: Checks
+*** TURN *** [3c 7d Kh Ad]
+13:57:36 - Emidio: Checks
+13:57:37 - debloco: Checks
+*** RIVER *** [3c 7d Kh Ad 6s]
+13:57:40 - Emidio: Checks
+13:57:41 - debloco: Checks
+*** SHOWDOWN ***
+Emidio shows [9s 4s] (High Card) [Ad Kh 9s 7d 6s]
+debloco shows [Qc 8h] (High Card) [Ad Kh Qc 8h 7d]
+*** SUMMARY ***
+debloco wins main pot of €0.19
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AJZPN1PHJNKCZMBVEKQDVT
+Hand ID: 01M7AK4BFD3DMY49NX95EG8DXW
+Date & Time: 2026-11-13 13:56:37 (UTC)
+Table ID: 01M7AJZPN2GRMH0R8378C3NNDT
+Blinds: €0.05/€0.10
+Total Pot: €12.66
+Rake: €0.20
+*** PLAYERS ***
+Seat 1: Damcr7 (€10.17)
+Seat 2: PiqueAchu (€10.00) [BTN]
+Seat 3: l_animal (€10.46) [SB Hero]
+Seat 4: Emidio (€10.00) [BB]
+Seat 6: debloco (€9.69)
+*** HOLE CARDS ***
+l_animal: [8d 8c]
+*** PRE-FLOP ***
+13:56:37 - l_animal: Posts SB €0.05
+13:56:37 - Emidio: Posts BB €0.10
+13:56:40 - debloco: Calls €0.10
+13:56:40 - Damcr7: Calls €0.10
+13:56:44 - PiqueAchu: Raises to €0.50
+13:56:47 - l_animal: Raises to €1.50
+13:56:49 - Emidio: Folds
+13:56:51 - debloco: Folds
+13:56:53 - Damcr7: Calls €1.40
+13:56:55 - PiqueAchu: Folds
+*** FLOP *** [7h 7c 7s]
+13:56:59 - l_animal: Bets €8.96 and is all-in
+13:57:07 - Damcr7: Folds
+*** SUMMARY ***
+l_animal wins main pot of €12.46
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7AJZPN1PHJNKCZMBVEKQDVT
+Hand ID: 01M7AK2TV5JXF0GP5ZM23M9XQP
+Date & Time: 2026-11-13 13:55:48 (UTC)
+Table ID: 01M7AJZPN2GRMH0R8378C3NNDT
+Blinds: €0.05/€0.10
+Total Pot: €1.02
+Rake: €0.05
+*** PLAYERS ***
+Seat 1: Damcr7 (€10.17) [BTN]
+Seat 2: PiqueAchu (€10.09) [SB]
+Seat 3: l_animal (€10.00) [BB Hero]
+Seat 6: debloco (€9.69)
+*** HOLE CARDS ***
+PiqueAchu: [Ah 9s]
+l_animal: [Ad Th]
+*** PRE-FLOP ***
+13:55:48 - PiqueAchu: Posts SB €0.05
+13:55:48 - l_animal: Posts BB €0.10
+13:55:51 - debloco: Folds
+13:55:51 - Damcr7: Folds
+13:55:54 - PiqueAchu: Raises to €0.30
+13:55:57 - l_animal: Calls €0.20
+*** FLOP *** [5c 4d 8h]
+13:56:02 - PiqueAchu: Checks
+13:56:04 - l_animal: Bets €0.21
+13:56:04 - debloco: Sits in
+13:56:10 - PiqueAchu: Calls €0.21
+*** TURN *** [5c 4d 8h Ks]
+13:56:17 - PiqueAchu: Checks
+13:56:20 - l_animal: Checks
+*** RIVER *** [5c 4d 8h Ks 3c]
+13:56:29 - PiqueAchu: Checks
+13:56:31 - l_animal: Checks
+*** SHOWDOWN ***
+PiqueAchu shows [Ah 9s] (High Card) [Ah Ks 9s 8h 5c]
+l_animal shows [Ad Th] (High Card) [Ad Ks Th 8h 5c]
+*** SUMMARY ***
+l_animal wins main pot of €0.97
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AJ3VJXSF14ZNR5543VXCKQ
+Date & Time: 2026-11-13 13:38:53 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.63
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.03)
+Seat 2: sapeur-c0ngo (€5.84)
+Seat 3: Charlie Harp (€4.67) [BTN]
+Seat 4: Кillspree (€4.74) [SB]
+Seat 5: Rasetamom (€4.66) [BB]
+Seat 6: l_animal (€4.34) [Hero]
+*** HOLE CARDS ***
+l_animal: [3d 3s]
+*** PRE-FLOP ***
+13:38:53 - Кillspree: Posts SB €0.02
+13:38:53 - Rasetamom: Posts BB €0.05
+13:39:06 - l_animal: Raises to €0.15
+13:39:08 - poloberzet63: Folds
+13:39:11 - sapeur-c0ngo: Calls €0.15
+13:39:14 - Charlie Harp: Folds
+13:39:14 - Кillspree: Folds
+13:39:16 - Rasetamom: Calls €0.10
+*** FLOP *** [8h 5h 3h]
+13:39:19 - Rasetamom: Checks
+13:39:26 - l_animal: Bets €0.16
+13:39:29 - sapeur-c0ngo: Folds
+13:39:37 - Rasetamom: Folds
+*** SUMMARY ***
+l_animal wins main pot of €0.61
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AJ1T4A5KPQ1FTS3KEGP7YW
+Date & Time: 2026-11-13 13:37:46 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €2.56
+Rake: €0.05
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.03)
+Seat 2: sapeur-c0ngo (€5.11) [BTN]
+Seat 3: Charlie Harp (€4.93) [SB]
+Seat 4: Кillspree (€5.00) [BB]
+Seat 5: Rasetamom (€4.92)
+Seat 6: l_animal (€4.34) [Hero]
+*** HOLE CARDS ***
+l_animal: [6d 2c]
+*** PRE-FLOP ***
+13:37:46 - Charlie Harp: Posts SB €0.02
+13:37:46 - Кillspree: Posts BB €0.05
+13:37:48 - Rasetamom: Calls €0.05
+13:37:51 - l_animal: Folds
+13:37:52 - poloberzet63: Folds
+13:37:55 - sapeur-c0ngo: Raises to €0.11
+13:38:08 - Charlie Harp: Calls €0.09
+13:38:08 - Кillspree: Calls €0.06
+13:38:09 - Rasetamom: Calls €0.06
+*** FLOP *** [8d 5s 2s]
+13:38:16 - Charlie Harp: Bets €0.15
+13:38:18 - Кillspree: Calls €0.15
+13:38:19 - Rasetamom: Calls €0.15
+13:38:21 - sapeur-c0ngo: Calls €0.15
+*** TURN *** [8d 5s 2s Jd]
+13:38:26 - Charlie Harp: Checks
+13:38:29 - Кillspree: Checks
+13:38:30 - Rasetamom: Checks
+13:38:33 - sapeur-c0ngo: Bets €1.52
+13:38:44 - Charlie Harp: Folds
+13:38:44 - Кillspree: Folds
+13:38:49 - Rasetamom: Folds
+*** SUMMARY ***
+sapeur-c0ngo wins main pot of €2.51
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AHZGVDVP0RVY2754CWVWA9
+Date & Time: 2026-11-13 13:36:31 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €2.32
+Rake: €0.05
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.03) [BTN]
+Seat 2: sapeur-c0ngo (€5.91) [SB]
+Seat 3: Charlie Harp (€5.00) [BB]
+Seat 5: Rasetamom (€4.92)
+Seat 6: l_animal (€3.52) [Hero]
+*** HOLE CARDS ***
+l_animal: [Kh Ks]
+*** PRE-FLOP ***
+13:36:31 - Charlie Harp: Posts SB €0.02
+13:36:31 - sapeur-c0ngo: Posts SB €0.02
+13:36:31 - Charlie Harp: Posts BB €0.05
+13:36:33 - Rasetamom: Folds
+13:36:39 - l_animal: Raises to €0.15
+13:36:39 - poloberzet63: Folds
+13:36:50 - sapeur-c0ngo: Calls €0.13
+13:36:52 - Charlie Harp: Folds
+*** FLOP *** [5d 8d 3h]
+13:36:58 - sapeur-c0ngo: Bets €0.12
+13:37:10 - l_animal: Calls €0.12
+*** TURN *** [5d 8d 3h 9c]
+13:37:13 - sapeur-c0ngo: Sits in
+13:37:17 - sapeur-c0ngo: Bets €0.20
+13:37:21 - l_animal: Calls €0.20
+*** RIVER *** [5d 8d 3h 9c 8c]
+13:37:28 - sapeur-c0ngo: Bets €0.33
+13:37:39 - l_animal: Raises to €0.98
+13:37:42 - sapeur-c0ngo: Folds
+*** SUMMARY ***
+l_animal wins main pot of €2.27
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AHXW23R8P3ATD5QEG96F5T
+Date & Time: 2026-11-13 13:35:37 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.48
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.05) [SB]
+Seat 2: sapeur-c0ngo (€6.08) [BB]
+Seat 5: Rasetamom (€4.74)
+Seat 6: l_animal (€3.52) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [3h 5c]
+*** PRE-FLOP ***
+13:35:37 - poloberzet63: Posts SB €0.02
+13:35:37 - sapeur-c0ngo: Posts BB €0.05
+13:35:47 - Rasetamom: Calls €0.05
+13:35:47 - l_animal: Folds
+13:35:48 - poloberzet63: Folds
+13:35:48 - sapeur-c0ngo: Checks
+*** FLOP *** [3c Qs 8d]
+13:35:54 - sapeur-c0ngo: Checks
+13:35:56 - Rasetamom: Checks
+*** TURN *** [3c Qs 8d 5d]
+13:36:01 - sapeur-c0ngo: Checks
+13:36:04 - Rasetamom: Bets €0.12
+13:36:08 - sapeur-c0ngo: Calls €0.12
+*** RIVER *** [3c Qs 8d 5d 9c]
+13:36:16 - sapeur-c0ngo: Checks
+13:36:18 - Rasetamom: Bets €0.12
+13:36:27 - sapeur-c0ngo: Folds
+*** SUMMARY ***
+Rasetamom wins main pot of €0.47
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AHXB4BP8P804SRBJ5T5SWA
+Date & Time: 2026-11-13 13:35:19 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.20
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.10) [BB]
+Seat 2: sapeur-c0ngo (€6.01)
+Seat 5: Rasetamom (€4.74) [BTN]
+Seat 6: l_animal (€3.54) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [Kd 4s]
+*** PRE-FLOP ***
+13:35:19 - sapeur-c0ngo: Posts SB €0.02
+13:35:19 - l_animal: Posts SB €0.02
+13:35:19 - poloberzet63: Posts BB €0.05
+13:35:24 - sapeur-c0ngo: Raises to €0.11
+13:35:24 - Rasetamom: Folds
+13:35:30 - l_animal: Folds
+13:35:33 - poloberzet63: Folds
+*** SUMMARY ***
+sapeur-c0ngo wins main pot of €0.20
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AHVJMCYDJVNB7VNBYEBXWF
+Date & Time: 2026-11-13 13:34:21 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €1.24
+Rake: €0.06
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.71) [BTN]
+Seat 5: Rasetamom (€4.76) [SB]
+Seat 6: l_animal (€2.97) [BB Hero]
+*** HOLE CARDS ***
+poloberzet63: [Ac 4h]
+l_animal: [2d Kc]
+*** PRE-FLOP ***
+13:34:21 - Rasetamom: Posts SB €0.02
+13:34:21 - l_animal: Posts BB €0.05
+13:34:29 - poloberzet63: Raises to €0.15
+13:34:37 - Rasetamom: Folds
+13:34:39 - l_animal: Calls €0.10
+*** FLOP *** [2s Td 2c]
+13:34:45 - l_animal: Checks
+13:34:49 - poloberzet63: Bets €0.11
+13:34:56 - l_animal: Calls €0.11
+*** TURN *** [2s Td 2c Th]
+13:35:01 - l_animal: Checks
+13:35:03 - poloberzet63: Checks
+*** RIVER *** [2s Td 2c Th Jd]
+13:35:12 - l_animal: Bets €0.35
+13:35:13 - poloberzet63: Calls €0.35
+*** SHOWDOWN ***
+l_animal shows [2d Kc] (Full House) [Th Td 2s 2d 2c]
+poloberzet63 shows [Ac 4h] (Two Pair) [Th Td 2s 2c Ac]
+*** SUMMARY ***
+l_animal wins main pot of €1.18
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AHSMDK879GASVPFQZ5GQ87
+Date & Time: 2026-11-13 13:33:18 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €3.75
+Rake: €0.11
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.73) [SB]
+Seat 2: sapeur-c0ngo (€5.00) [BB]
+Seat 4: MaRiE-sTuArT (€7.15)
+Seat 5: Rasetamom (€4.81)
+Seat 6: l_animal (€3.97) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [Td Qd]
+*** PRE-FLOP ***
+13:33:18 - poloberzet63: Posts SB €0.02
+13:33:18 - sapeur-c0ngo: Posts BB €0.05
+13:33:20 - MaRiE-sTuArT: Calls €0.05
+13:33:21 - Rasetamom: Calls €0.05
+13:33:29 - l_animal: Raises to €0.25
+13:33:35 - poloberzet63: Folds
+13:33:39 - sapeur-c0ngo: Raises to €1.00
+13:33:51 - MaRiE-sTuArT: Folds
+13:33:51 - Rasetamom: Folds
+13:33:58 - MaRiE-sTuArT: Sits out
+13:34:07 - l_animal: Calls €0.75
+*** FLOP *** [4c 2h 5h]
+13:34:15 - sapeur-c0ngo: Bets €1.63
+13:34:18 - l_animal: Folds
+*** SUMMARY ***
+sapeur-c0ngo wins main pot of €3.64
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AHR3WKPRAXKZWZVVMSYQ0H
+Date & Time: 2026-11-13 13:32:28 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.26
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.60) [BB]
+Seat 2: sapeur-c0ngo (€5.00)
+Seat 4: MaRiE-sTuArT (€7.15)
+Seat 5: Rasetamom (€4.93) [BTN]
+Seat 6: l_animal (€3.99) [SB Hero]
+*** HOLE CARDS ***
+poloberzet63: [9c Kc]
+Rasetamom: [5d Ad]
+l_animal: [2s 8d]
+*** PRE-FLOP ***
+13:32:28 - l_animal: Posts SB €0.02
+13:32:28 - poloberzet63: Posts BB €0.05
+13:32:34 - sapeur-c0ngo: Folds
+13:32:44 - MaRiE-sTuArT: Folds
+13:32:45 - Rasetamom: Calls €0.05
+13:32:52 - l_animal: Folds
+13:32:55 - poloberzet63: Raises to €0.12
+13:32:56 - Rasetamom: Calls €0.07
+*** FLOP *** [9d Js 2c]
+13:33:01 - poloberzet63: Checks
+13:33:02 - Rasetamom: Checks
+*** TURN *** [9d Js 2c 7d]
+13:33:06 - poloberzet63: Checks
+13:33:07 - Rasetamom: Checks
+*** RIVER *** [9d Js 2c 7d Jh]
+13:33:11 - poloberzet63: Checks
+13:33:12 - Rasetamom: Checks
+*** SHOWDOWN ***
+poloberzet63 shows [9c Kc] (Two Pair) [Js Jh 9d 9c Kc]
+Rasetamom shows [5d Ad] (Pair) [Js Jh Ad 9d 7d]
+*** SUMMARY ***
+poloberzet63 wins main pot of €0.25
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AHQFPTNV2DVMWHD0PKAH0P
+Date & Time: 2026-11-13 13:32:07 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.07
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.60)
+Seat 2: sapeur-c0ngo (€5.00)
+Seat 4: MaRiE-sTuArT (€7.15) [BTN]
+Seat 5: Rasetamom (€4.95) [SB]
+Seat 6: l_animal (€3.97) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [7c Tc]
+*** PRE-FLOP ***
+13:32:07 - Rasetamom: Posts SB €0.02
+13:32:07 - l_animal: Posts BB €0.05
+13:32:13 - poloberzet63: Folds
+13:32:16 - sapeur-c0ngo: Folds
+13:32:25 - MaRiE-sTuArT: Folds
+13:32:25 - Rasetamom: Folds
+*** SUMMARY ***
+l_animal wins main pot of €0.07
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AHNGVFN59CQMTF2XE22B03
+Date & Time: 2026-11-13 13:31:03 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.75
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.60)
+Seat 2: sapeur-c0ngo (€5.00)
+Seat 3: lapaps (€5.39) [BTN]
+Seat 4: MaRiE-sTuArT (€7.35) [SB]
+Seat 5: Rasetamom (€5.00) [BB]
+Seat 6: l_animal (€3.97) [Hero]
+*** HOLE CARDS ***
+l_animal: [5h 2d]
+*** PRE-FLOP ***
+13:31:03 - MaRiE-sTuArT: Posts SB €0.02
+13:31:03 - Rasetamom: Posts BB €0.05
+13:31:08 - l_animal: Folds
+13:31:09 - poloberzet63: Folds
+13:31:22 - sapeur-c0ngo: Disconnected
+13:31:24 - sapeur-c0ngo: Reconnected
+13:31:40 - sapeur-c0ngo: Folds
+13:31:40 - lapaps: Calls €0.05
+13:31:42 - MaRiE-sTuArT: Raises to €0.20
+13:31:52 - Rasetamom: Folds
+13:31:53 - lapaps: Calls €0.15
+*** FLOP *** [7h Kc 9h]
+13:31:57 - MaRiE-sTuArT: Checks
+13:31:59 - lapaps: Bets €0.30
+13:32:04 - MaRiE-sTuArT: Folds
+*** SUMMARY ***
+lapaps wins main pot of €0.73
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AHKQT3AGQAW3G63WX24RKG
+Date & Time: 2026-11-13 13:30:04 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €1.01
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.99)
+Seat 2: sapeur-c0ngo (€5.00) [BTN]
+Seat 3: lapaps (€4.97) [SB]
+Seat 4: MaRiE-sTuArT (€7.40) [BB]
+Seat 6: l_animal (€3.97) [Hero]
+*** HOLE CARDS ***
+l_animal: [Jc 9h]
+*** PRE-FLOP ***
+13:30:04 - lapaps: Posts SB €0.02
+13:30:04 - MaRiE-sTuArT: Posts BB €0.05
+13:30:20 - l_animal: Folds
+13:30:23 - poloberzet63: Raises to €0.12
+13:30:27 - sapeur-c0ngo: Folds
+13:30:28 - lapaps: Calls €0.10
+13:30:31 - MaRiE-sTuArT: Folds
+*** FLOP *** [Jd 6c 5h]
+13:30:34 - lapaps: Checks
+13:30:38 - poloberzet63: Bets €0.10
+13:30:39 - lapaps: Calls €0.10
+*** TURN *** [Jd 6c 5h 8d]
+13:30:42 - lapaps: Checks
+13:30:45 - poloberzet63: Bets €0.17
+13:30:48 - lapaps: Raises to €0.35
+13:31:00 - poloberzet63: Folds
+*** SUMMARY ***
+lapaps wins main pot of €0.99
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AHHBBY9XB6V83JG05BN30R
+Date & Time: 2026-11-13 13:28:46 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €3.96
+Rake: €0.21
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.99) [BTN]
+Seat 2: sapeur-c0ngo (€5.00) [SB]
+Seat 3: lapaps (€5.00) [BB]
+Seat 4: MaRiE-sTuArT (€7.40)
+Seat 5: k1509 (€12.43)
+Seat 6: l_animal (€4.09) [Hero]
+*** HOLE CARDS ***
+lapaps: [Ks Th]
+k1509: [Qc 7c]
+l_animal: [Kc 9s]
+*** PRE-FLOP ***
+13:28:46 - sapeur-c0ngo: Posts SB €0.02
+13:28:46 - lapaps: Posts BB €0.05
+13:28:55 - MaRiE-sTuArT: Folds
+13:28:57 - k1509: Raises to €0.12
+13:29:14 - l_animal: Calls €0.12
+13:29:16 - poloberzet63: Folds
+13:29:18 - sapeur-c0ngo: Folds
+13:29:24 - lapaps: Raises to €0.62
+13:29:28 - k1509: Calls €0.50
+13:29:43 - l_animal: Folds
+*** FLOP *** [4s As 6s]
+13:29:46 - lapaps: Checks
+13:29:48 - k1509: Bets €0.48
+13:29:49 - lapaps: Calls €0.48
+*** TURN *** [4s As 6s 4d]
+13:29:51 - lapaps: Checks
+13:29:52 - k1509: Checks
+*** RIVER *** [4s As 6s 4d 6h]
+13:29:55 - lapaps: Bets €0.81
+13:29:59 - k1509: Calls €0.81
+*** SHOWDOWN ***
+lapaps shows [Ks Th] (Two Pair) [6s 6h 4s 4d As]
+k1509 shows [Qc 7c] (Two Pair) [6s 6h 4s 4d As]
+*** SUMMARY ***
+lapaps wins main pot of €1.88
+k1509 wins main pot of €1.87
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AHDM5QC0HP00TJTQAD13GV
+Date & Time: 2026-11-13 13:26:44 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €3.76
+Rake: €0.15
+*** PLAYERS ***
+Seat 1: poloberzet63 (€6.01) [SB]
+Seat 2: sapeur-c0ngo (€5.00) [BB]
+Seat 4: MaRiE-sTuArT (€7.40)
+Seat 5: k1509 (€11.15)
+Seat 6: l_animal (€5.45) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [6h Ad]
+*** PRE-FLOP ***
+13:26:44 - poloberzet63: Posts SB €0.02
+13:26:44 - sapeur-c0ngo: Posts BB €0.05
+13:26:49 - MaRiE-sTuArT: Folds
+13:26:52 - k1509: Raises to €0.17
+13:27:05 - l_animal: Raises to €0.42
+13:27:07 - poloberzet63: Folds
+13:27:20 - sapeur-c0ngo: Folds
+13:27:23 - k1509: Calls €0.25
+*** FLOP *** [8c 9c Ks]
+13:27:29 - k1509: Bets €0.05
+13:27:46 - l_animal: Raises to €0.37
+13:27:50 - k1509: Calls €0.32
+*** TURN *** [8c 9c Ks Kc]
+13:27:52 - k1509: Checks
+13:27:56 - l_animal: Bets €0.57
+13:27:58 - k1509: Calls €0.57
+*** RIVER *** [8c 9c Ks Kc Js]
+13:28:07 - k1509: Bets €0.97
+13:28:43 - l_animal: Folds
+*** SUMMARY ***
+k1509 wins main pot of €3.61
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AHB6D5F8BPB8YXTND9Q1KW
+Date & Time: 2026-11-13 13:25:25 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €4.02
+Rake: €0.08
+*** PLAYERS ***
+Seat 1: poloberzet63 (€6.06) [BB]
+Seat 4: MaRiE-sTuArT (€7.40)
+Seat 5: k1509 (€12.40) [BTN]
+Seat 6: l_animal (€4.23) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [9c Ts]
+*** PRE-FLOP ***
+13:25:25 - l_animal: Posts SB €0.02
+13:25:25 - poloberzet63: Posts BB €0.05
+13:25:31 - MaRiE-sTuArT: Folds
+13:25:35 - k1509: Raises to €0.17
+13:25:46 - l_animal: Calls €0.15
+13:25:46 - poloberzet63: Folds
+*** FLOP *** [Tc Th 5s]
+13:25:51 - l_animal: Checks
+13:25:54 - k1509: Bets €0.25
+13:26:04 - l_animal: Calls €0.25
+*** TURN *** [Tc Th 5s Jc]
+13:26:08 - l_animal: Checks
+13:26:11 - k1509: Bets €0.31
+13:26:19 - l_animal: Calls €0.31
+*** RIVER *** [Tc Th 5s Jc Js]
+13:26:28 - l_animal: Checks
+13:26:30 - k1509: Bets €0.52
+13:26:38 - l_animal: Raises to €1.99
+13:26:41 - k1509: Folds
+*** SUMMARY ***
+l_animal wins main pot of €3.94
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AHA6XN5Y300W66KWECWACA
+Date & Time: 2026-11-13 13:24:52 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.15
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: poloberzet63 (€6.06)
+Seat 2: m1m1 (€5.00)
+Seat 4: MaRiE-sTuArT (€7.40) [BTN]
+Seat 5: k1509 (€12.35) [SB]
+Seat 6: l_animal (€4.28) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [Ts 6c]
+*** PRE-FLOP ***
+13:24:52 - k1509: Posts SB €0.02
+13:24:52 - l_animal: Posts BB €0.05
+13:25:00 - poloberzet63: Folds
+13:25:01 - m1m1: Folds
+13:25:03 - m1m1: Sits out
+13:25:03 - MaRiE-sTuArT: Folds
+13:25:03 - k1509: Calls €0.03
+13:25:05 - l_animal: Checks
+*** FLOP *** [3d 3h 7d]
+13:25:12 - k1509: Bets €0.05
+13:25:21 - l_animal: Folds
+*** SUMMARY ***
+k1509 wins main pot of €0.15
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AH9VQRKM33PH8G3Z5SHG6M
+Date & Time: 2026-11-13 13:24:41 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.07
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: poloberzet63 (€6.06)
+Seat 2: m1m1 (€5.00) [BTN]
+Seat 4: MaRiE-sTuArT (€7.42) [SB]
+Seat 5: k1509 (€12.33) [BB]
+Seat 6: l_animal (€4.28) [Hero]
+*** HOLE CARDS ***
+l_animal: [4s 2c]
+*** PRE-FLOP ***
+13:24:41 - MaRiE-sTuArT: Posts SB €0.02
+13:24:41 - k1509: Posts BB €0.05
+13:24:46 - l_animal: Folds
+13:24:47 - poloberzet63: Folds
+13:24:47 - m1m1: Folds
+13:24:49 - MaRiE-sTuArT: Folds
+*** SUMMARY ***
+k1509 wins main pot of €0.07
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AH6T18WJVQS2PNPJK11ST9
+Date & Time: 2026-11-13 13:23:01 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €2.49
+Rake: €0.10
+*** PLAYERS ***
+Seat 1: poloberzet63 (€6.06) [BTN]
+Seat 2: m1m1 (€5.00) [SB]
+Seat 3: An64 (€1.17) [BB]
+Seat 4: MaRiE-sTuArT (€7.42)
+Seat 5: k1509 (€11.38)
+Seat 6: l_animal (€5.08) [Hero]
+*** HOLE CARDS ***
+l_animal: [6h 7c]
+*** PRE-FLOP ***
+13:23:01 - m1m1: Posts SB €0.02
+13:23:01 - An64: Posts BB €0.05
+13:23:04 - MaRiE-sTuArT: Folds
+13:23:07 - k1509: Calls €0.05
+13:23:23 - l_animal: Raises to €0.20
+13:23:34 - poloberzet63: Folds
+13:23:43 - m1m1: Calls €0.18
+13:23:43 - An64: Folds
+13:23:46 - k1509: Calls €0.15
+*** FLOP *** [6c 8c 3d]
+13:23:50 - An64: Sits out
+13:23:50 - m1m1: Checks
+13:23:54 - k1509: Bets €0.22
+13:24:03 - l_animal: Calls €0.22
+13:24:03 - m1m1: Folds
+*** TURN *** [6c 8c 3d Ac]
+13:24:07 - k1509: Bets €0.38
+13:24:13 - l_animal: Calls €0.38
+*** RIVER *** [6c 8c 3d Ac 5s]
+13:24:17 - k1509: Bets €0.64
+13:24:37 - l_animal: Folds
+*** SUMMARY ***
+k1509 wins main pot of €2.39
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AH5742YE6N4GZ7XJCFA0K8
+Date & Time: 2026-11-13 13:22:09 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €6.63
+Rake: €0.36
+*** PLAYERS ***
+Seat 1: poloberzet63 (€6.08) [SB]
+Seat 2: m1m1 (€5.00) [BB]
+Seat 3: An64 (€4.39)
+Seat 4: MaRiE-sTuArT (€7.42)
+Seat 5: k1509 (€8.33)
+Seat 6: l_animal (€5.20) [BTN Hero]
+*** HOLE CARDS ***
+An64: [Ah 7d]
+k1509: [2s 6c]
+l_animal: [8c Jd]
+*** PRE-FLOP ***
+13:22:09 - poloberzet63: Posts SB €0.02
+13:22:09 - m1m1: Posts BB €0.05
+13:22:11 - An64: Calls €0.05
+13:22:15 - MaRiE-sTuArT: Folds
+13:22:18 - k1509: Raises to €0.12
+13:22:28 - l_animal: Calls €0.12
+13:22:28 - poloberzet63: Folds
+13:22:31 - m1m1: Folds
+13:22:31 - An64: Calls €0.07
+*** FLOP *** [2h Ad 2c]
+13:22:36 - An64: Checks
+13:22:39 - k1509: Bets €0.27
+13:22:42 - l_animal: Folds
+13:22:42 - An64: Calls €0.27
+*** TURN *** [2h Ad 2c 6s]
+13:22:45 - An64: Checks
+13:22:47 - k1509: Bets €0.62
+13:22:48 - An64: Calls €0.62
+*** RIVER *** [2h Ad 2c 6s Jh]
+13:22:50 - An64: Checks
+13:22:52 - k1509: Bets €2.21
+13:22:55 - An64: Calls €2.21
+*** SHOWDOWN ***
+An64 shows [Ah 7d] (Two Pair) [Ah Ad 2h 2c Jh]
+k1509 shows [2s 6c] (Full House) [6s 6c 2s 2h 2c]
+*** SUMMARY ***
+k1509 wins main pot of €6.27
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AH427JR1N4KJ97VTJF1NNZ
+Date & Time: 2026-11-13 13:21:31 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.68
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: poloberzet63 (€6.13) [BB]
+Seat 2: m1m1 (€5.00)
+Seat 3: An64 (€4.61)
+Seat 4: MaRiE-sTuArT (€7.42)
+Seat 5: k1509 (€8.06) [BTN]
+Seat 6: l_animal (€5.22) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [6s Td]
+*** PRE-FLOP ***
+13:21:31 - l_animal: Posts SB €0.02
+13:21:31 - poloberzet63: Posts BB €0.05
+13:21:34 - m1m1: Folds
+13:21:35 - An64: Calls €0.05
+13:21:43 - MaRiE-sTuArT: Folds
+13:21:46 - k1509: Raises to €0.22
+13:21:53 - l_animal: Folds
+13:21:53 - poloberzet63: Folds
+13:21:55 - An64: Calls €0.17
+*** FLOP *** [7d Ts Ad]
+13:21:58 - An64: Checks
+13:22:01 - k1509: Bets €0.17
+13:22:05 - An64: Folds
+*** SUMMARY ***
+k1509 wins main pot of €0.66
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AH20N0ST92R5EAB0ECE1HZ
+Date & Time: 2026-11-13 13:20:24 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €1.80
+Rake: €0.03
+*** PLAYERS ***
+Seat 1: poloberzet63 (€6.13)
+Seat 2: m1m1 (€5.00)
+Seat 3: An64 (€4.61)
+Seat 4: MaRiE-sTuArT (€7.42) [BTN]
+Seat 5: k1509 (€8.63) [SB]
+Seat 6: l_animal (€4.68) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [2s Kh]
+*** PRE-FLOP ***
+13:20:24 - k1509: Posts SB €0.02
+13:20:24 - l_animal: Posts BB €0.05
+13:20:27 - poloberzet63: Folds
+13:20:30 - m1m1: Folds
+13:20:37 - An64: Folds
+13:20:38 - MaRiE-sTuArT: Folds
+13:20:45 - k1509: Raises to €0.15
+13:20:53 - l_animal: Calls €0.10
+*** FLOP *** [Kc Tc 7d]
+13:20:58 - k1509: Bets €0.19
+13:21:11 - l_animal: Calls €0.19
+*** TURN *** [Kc Tc 7d 8h]
+13:21:16 - k1509: Bets €0.23
+13:21:24 - l_animal: Raises to €0.89
+13:21:28 - k1509: Folds
+*** SUMMARY ***
+l_animal wins main pot of €1.77
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AGZV9EEE94BHYYKDWXK6MG
+Date & Time: 2026-11-13 13:19:13 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €1.80
+Rake: €0.09
+*** PLAYERS ***
+Seat 1: poloberzet63 (€6.13)
+Seat 2: m1m1 (€5.00)
+Seat 3: An64 (€4.61) [BTN]
+Seat 4: MaRiE-sTuArT (€8.32) [SB]
+Seat 5: k1509 (€7.82) [BB]
+Seat 6: l_animal (€4.68) [Hero]
+*** HOLE CARDS ***
+MaRiE-sTuArT: [6h As]
+k1509: [Ts 9c]
+l_animal: [4d 3c]
+*** PRE-FLOP ***
+13:19:13 - MaRiE-sTuArT: Posts SB €0.02
+13:19:13 - k1509: Posts BB €0.05
+13:19:19 - l_animal: Folds
+13:19:24 - poloberzet63: Folds
+13:19:28 - m1m1: Folds
+13:19:28 - An64: Folds
+13:19:31 - MaRiE-sTuArT: Calls €0.03
+13:19:34 - k1509: Raises to €0.15
+13:19:40 - MaRiE-sTuArT: Calls €0.10
+*** FLOP *** [Ac Qc Tc]
+13:19:49 - MaRiE-sTuArT: Checks
+13:19:51 - k1509: Bets €0.10
+13:19:59 - MaRiE-sTuArT: Calls €0.10
+*** TURN *** [Ac Qc Tc 2s]
+13:20:01 - MaRiE-sTuArT: Checks
+13:20:02 - k1509: Bets €0.05
+13:20:08 - MaRiE-sTuArT: Raises to €0.20
+13:20:12 - k1509: Calls €0.15
+*** RIVER *** [Ac Qc Tc 2s 9s]
+13:20:15 - MaRiE-sTuArT: Bets €0.45
+13:20:18 - k1509: Calls €0.45
+*** SHOWDOWN ***
+MaRiE-sTuArT shows [6h As] (Pair) [As Ac Qc Tc 9s]
+k1509 shows [Ts 9c] (Two Pair) [Ts Tc 9s 9c Ac]
+*** SUMMARY ***
+k1509 wins main pot of €1.71
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AGYMM68F32PHAHPEC6RFC2
+Date & Time: 2026-11-13 13:18:33 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.57
+Rake: €0.03
+*** PLAYERS ***
+Seat 1: poloberzet63 (€6.13)
+Seat 2: m1m1 (€5.22) [BTN]
+Seat 3: An64 (€4.33) [SB]
+Seat 4: MaRiE-sTuArT (€8.37) [BB]
+Seat 6: l_animal (€4.68) [Hero]
+*** HOLE CARDS ***
+m1m1: [Jd Ah]
+An64: [5h 5c]
+l_animal: [Ts 4s]
+*** PRE-FLOP ***
+13:18:33 - An64: Posts SB €0.02
+13:18:33 - MaRiE-sTuArT: Posts BB €0.05
+13:18:37 - l_animal: Folds
+13:18:38 - poloberzet63: Folds
+13:18:41 - m1m1: Raises to €0.12
+13:18:43 - An64: Calls €0.10
+13:18:47 - MaRiE-sTuArT: Folds
+*** FLOP *** [6c Ks Td]
+13:18:50 - An64: Checks
+13:18:56 - m1m1: Bets €0.14
+13:18:57 - An64: Calls €0.14
+*** TURN *** [6c Ks Td 2d]
+13:18:59 - An64: Checks
+13:19:02 - m1m1: Checks
+*** RIVER *** [6c Ks Td 2d Kh]
+13:19:06 - An64: Checks
+13:19:07 - m1m1: Checks
+*** SHOWDOWN ***
+An64 shows [5h 5c] (Two Pair) [Ks Kh 5h 5c Td]
+m1m1 shows [Jd Ah] (Pair) [Ks Kh Ah Jd Td]
+*** SUMMARY ***
+An64 wins main pot of €0.54
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AGY3TRRJAF6AXK3SJWNSM7
+Date & Time: 2026-11-13 13:18:16 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.20
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: poloberzet63 (€6.13) [BTN]
+Seat 2: m1m1 (€5.17) [SB]
+Seat 3: An64 (€4.38) [BB]
+Seat 4: MaRiE-sTuArT (€8.37)
+Seat 6: l_animal (€4.68) [Hero]
+*** HOLE CARDS ***
+l_animal: [3h 4s]
+*** PRE-FLOP ***
+13:18:16 - m1m1: Posts SB €0.02
+13:18:16 - An64: Posts BB €0.05
+13:18:19 - MaRiE-sTuArT: Folds
+13:18:25 - l_animal: Folds
+13:18:27 - poloberzet63: Folds
+13:18:30 - m1m1: Raises to €0.15
+13:18:30 - An64: Folds
+*** SUMMARY ***
+m1m1 wins main pot of €0.20
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AGXB6QBRP8P1MVDC47GMK1
+Date & Time: 2026-11-13 13:17:51 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.19
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: poloberzet63 (€6.15) [SB]
+Seat 2: m1m1 (€5.22) [BB]
+Seat 3: An64 (€4.31)
+Seat 4: MaRiE-sTuArT (€8.37)
+Seat 6: l_animal (€4.68) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [2c 6s]
+*** PRE-FLOP ***
+13:17:51 - poloberzet63: Posts SB €0.02
+13:17:51 - m1m1: Posts BB €0.05
+13:17:52 - An64: Calls €0.05
+13:17:54 - MaRiE-sTuArT: Folds
+13:17:58 - l_animal: Folds
+13:18:00 - poloberzet63: Folds
+13:18:00 - m1m1: Checks
+*** FLOP *** [3c Ac Tc]
+13:18:04 - m1m1: Checks
+13:18:04 - An64: Checks
+*** TURN *** [3c Ac Tc 9h]
+13:18:07 - m1m1: Checks
+13:18:07 - An64: Checks
+*** RIVER *** [3c Ac Tc 9h Qc]
+13:18:09 - m1m1: Checks
+13:18:11 - An64: Bets €0.07
+13:18:13 - m1m1: Folds
+*** SUMMARY ***
+An64 wins main pot of €0.19
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AGW98BP8N9E48MNJJB86CJ
+Date & Time: 2026-11-13 13:17:16 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.44
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.94) [BB]
+Seat 2: m1m1 (€5.22)
+Seat 3: An64 (€4.52)
+Seat 4: MaRiE-sTuArT (€8.37) [BTN]
+Seat 6: l_animal (€4.70) [SB Hero]
+*** HOLE CARDS ***
+poloberzet63: [3s 9s]
+An64: [7c Qs]
+l_animal: [Th 6h]
+*** PRE-FLOP ***
+13:17:16 - l_animal: Posts SB €0.02
+13:17:16 - poloberzet63: Posts BB €0.05
+13:17:18 - m1m1: Folds
+13:17:18 - An64: Calls €0.05
+13:17:19 - MaRiE-sTuArT: Folds
+13:17:24 - l_animal: Folds
+13:17:26 - poloberzet63: Checks
+*** FLOP *** [2s 8h 7s]
+13:17:30 - poloberzet63: Checks
+13:17:30 - An64: Checks
+*** TURN *** [2s 8h 7s Jh]
+13:17:35 - poloberzet63: Checks
+13:17:35 - An64: Checks
+*** RIVER *** [2s 8h 7s Jh 8s]
+13:17:44 - poloberzet63: Bets €0.16
+13:17:45 - An64: Calls €0.16
+*** SHOWDOWN ***
+poloberzet63 shows [3s 9s] (Flush) [9s 8s 7s 3s 2s]
+An64 shows [7c Qs] (Two Pair) [8s 8h 7s 7c Qs]
+*** SUMMARY ***
+poloberzet63 wins main pot of €0.42
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AGTRR6ZKT04W2H6P6Y7XBP
+Date & Time: 2026-11-13 13:16:26 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.52
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.78)
+Seat 2: m1m1 (€5.22)
+Seat 3: An64 (€4.52) [BTN]
+Seat 4: MaRiE-sTuArT (€8.39) [SB]
+Seat 6: l_animal (€4.85) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [4s Ac]
+*** PRE-FLOP ***
+13:16:26 - MaRiE-sTuArT: Posts SB €0.02
+13:16:26 - l_animal: Posts BB €0.05
+13:16:34 - poloberzet63: Raises to €0.15
+13:16:34 - m1m1: Folds
+13:16:34 - An64: Folds
+13:16:38 - MaRiE-sTuArT: Folds
+13:16:42 - l_animal: Calls €0.10
+*** FLOP *** [2d 7c 9s]
+13:16:49 - l_animal: Checks
+13:16:54 - poloberzet63: Bets €0.20
+13:17:13 - l_animal: Folds
+*** SUMMARY ***
+poloberzet63 wins main pot of €0.51
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AGSM4DX2VD5CQFPBF0XDVB
+Date & Time: 2026-11-13 13:15:49 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.41
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.78)
+Seat 2: m1m1 (€5.06) [BTN]
+Seat 3: An64 (€4.64) [SB]
+Seat 4: MaRiE-sTuArT (€8.44) [BB]
+Seat 6: l_animal (€4.85) [Hero]
+*** HOLE CARDS ***
+l_animal: [4c 2d]
+*** PRE-FLOP ***
+13:15:49 - An64: Posts SB €0.02
+13:15:49 - MaRiE-sTuArT: Posts BB €0.05
+13:15:53 - l_animal: Folds
+13:15:55 - poloberzet63: Folds
+13:15:59 - m1m1: Raises to €0.12
+13:16:01 - An64: Calls €0.10
+13:16:03 - MaRiE-sTuArT: Folds
+*** FLOP *** [8d 9d Kd]
+13:16:09 - An64: Checks
+13:16:12 - m1m1: Checks
+*** TURN *** [8d 9d Kd 6d]
+13:16:14 - An64: Checks
+13:16:21 - m1m1: Bets €0.12
+13:16:23 - An64: Folds
+*** SUMMARY ***
+m1m1 wins main pot of €0.40
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AGRCP9VDJQXV3Z7P5YHTBT
+Date & Time: 2026-11-13 13:15:08 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.64
+Rake: €0.01
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.78) [BTN]
+Seat 2: m1m1 (€5.08) [SB]
+Seat 3: An64 (€4.48) [BB]
+Seat 4: MaRiE-sTuArT (€8.59)
+Seat 6: l_animal (€4.85) [Hero]
+*** HOLE CARDS ***
+l_animal: [9s 7s]
+*** PRE-FLOP ***
+13:15:08 - m1m1: Posts SB €0.02
+13:15:08 - An64: Posts BB €0.05
+13:15:14 - MaRiE-sTuArT: Raises to €0.15
+13:15:24 - l_animal: Folds
+13:15:25 - poloberzet63: Folds
+13:15:25 - m1m1: Folds
+13:15:26 - An64: Calls €0.10
+*** FLOP *** [5h 4s 8s]
+13:15:29 - An64: Checks
+13:15:33 - MaRiE-sTuArT: Checks
+*** TURN *** [5h 4s 8s As]
+13:15:35 - An64: Checks
+13:15:38 - MaRiE-sTuArT: Checks
+*** RIVER *** [5h 4s 8s As 8h]
+13:15:42 - An64: Bets €0.32
+13:15:45 - MaRiE-sTuArT: Folds
+*** SUMMARY ***
+An64 wins main pot of €0.63
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AGNTP75YDE2DMVWHH3RCKW
+Date & Time: 2026-11-13 13:13:44 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.52
+Rake: €0.02
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.80) [SB]
+Seat 2: m1m1 (€5.13) [BB]
+Seat 3: An64 (€4.63)
+Seat 4: MaRiE-sTuArT (€8.24)
+Seat 6: l_animal (€5.00) [BTN Hero]
+*** HOLE CARDS ***
+An64: [4h Kh]
+MaRiE-sTuArT: [2d 2h]
+l_animal: [4c Kd]
+*** PRE-FLOP ***
+13:13:44 - poloberzet63: Posts SB €0.02
+13:13:44 - m1m1: Posts BB €0.05
+13:13:46 - An64: Calls €0.05
+13:13:51 - MaRiE-sTuArT: Raises to €0.15
+13:13:59 - l_animal: Calls €0.15
+13:14:02 - poloberzet63: Folds
+13:14:17 - m1m1: Folds
+13:14:17 - An64: Calls €0.10
+*** FLOP *** [Ts 6s 3d]
+13:14:21 - An64: Checks
+13:14:23 - MaRiE-sTuArT: Checks
+13:14:32 - l_animal: Checks
+*** TURN *** [Ts 6s 3d 6c]
+13:14:36 - An64: Checks
+13:14:39 - MaRiE-sTuArT: Checks
+13:14:45 - l_animal: Checks
+*** RIVER *** [Ts 6s 3d 6c Ah]
+13:14:47 - An64: Checks
+13:15:01 - MaRiE-sTuArT: Checks
+13:15:02 - l_animal: Checks
+*** SHOWDOWN ***
+An64 shows [4h Kh] (Pair) [6s 6c Ah Kh Ts]
+MaRiE-sTuArT shows [2d 2h] (Two Pair) [6s 6c 2h 2d Ah]
+l_animal shows [4c Kd] (Pair) [6s 6c Ah Kd Ts]
+*** SUMMARY ***
+MaRiE-sTuArT wins main pot of €0.50
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AGN84A0WWMF7W8EKRD613H
+Date & Time: 2026-11-13 13:13:25 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.19
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.85) [BB]
+Seat 2: m1m1 (€5.06)
+Seat 3: An64 (€4.63)
+Seat 4: MaRiE-sTuArT (€8.24) [BTN]
+Seat 6: l_animal (€5.02) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [7h Kd]
+*** PRE-FLOP ***
+13:13:25 - l_animal: Posts SB €0.02
+13:13:25 - poloberzet63: Posts BB €0.05
+13:13:32 - m1m1: Raises to €0.12
+13:13:33 - An64: Folds
+13:13:35 - MaRiE-sTuArT: Folds
+13:13:38 - l_animal: Folds
+13:13:41 - poloberzet63: Folds
+*** SUMMARY ***
+m1m1 wins main pot of €0.19
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.02/0.05 6 Max
+Game ID: 01M7AEXAKSSHXRDC81XZ4B1HE4
+Hand ID: 01M7AGMXJ80S4NKEPPEHVGQ8YB
+Date & Time: 2026-11-13 13:13:15 (UTC)
+Table ID: 01M7AEXAKST285MENVWW73FJB2
+Blinds: €0.02/€0.05
+Total Pot: €0.07
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: poloberzet63 (€5.85)
+Seat 2: m1m1 (€5.06)
+Seat 3: An64 (€4.63) [BTN]
+Seat 4: MaRiE-sTuArT (€8.26) [SB]
+Seat 6: l_animal (€5.00) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [3h 9s]
+*** PRE-FLOP ***
+13:13:15 - MaRiE-sTuArT: Posts SB €0.02
+13:13:15 - l_animal: Posts BB €0.05
+13:13:18 - poloberzet63: Folds
+13:13:19 - m1m1: Folds
+13:13:19 - An64: Folds
+13:13:22 - MaRiE-sTuArT: Folds
+*** SUMMARY ***
+l_animal wins main pot of €0.07
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A7XPFP86D0HP1GKVE5BTFF
+Date & Time: 2026-11-13 10:40:45 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €1.70
+Rake: €0.03
+*** PLAYERS ***
+Seat 1: yassty (€2.81)
+Seat 2: La Quinta (€11.56) [BTN]
+Seat 3: vaness_a (€9.90) [SB]
+Seat 4: ghost amère (€10.21) [BB]
+Seat 5: l_animal (€20.27) [Hero]
+Seat 6: kalaa (€10.95)
+*** HOLE CARDS ***
+l_animal: [8h Qc]
+*** PRE-FLOP ***
+10:40:45 - vaness_a: Posts SB €0.05
+10:40:45 - ghost amère: Posts BB €0.10
+10:40:51 - l_animal: Folds
+10:40:51 - kalaa: Folds
+10:40:53 - yassty: Calls €0.10
+10:40:56 - La Quinta: Raises to €0.25
+10:41:25 - vaness_a: Folds
+10:41:27 - ghost amère: Folds
+10:41:31 - yassty: Calls €0.15
+*** FLOP *** [Js 9c 6s]
+10:41:46 - yassty: Bets €0.10
+10:41:51 - La Quinta: Raises to €0.95
+10:42:00 - yassty: Folds
+*** SUMMARY ***
+La Quinta wins main pot of €1.67
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A7VHX9P3DVJ80DF4WCC3C1
+Date & Time: 2026-11-13 10:39:35 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €1.95
+Rake: €0.10
+*** PLAYERS ***
+Seat 1: yassty (€2.81) [BTN]
+Seat 2: La Quinta (€11.61) [SB]
+Seat 3: vaness_a (€10.00) [BB]
+Seat 4: ghost amère (€10.21)
+Seat 5: l_animal (€21.17) [Hero]
+Seat 6: kalaa (€10.00)
+*** HOLE CARDS ***
+l_animal: [6c Qc]
+kalaa: [Th Kh]
+*** PRE-FLOP ***
+10:39:35 - La Quinta: Posts SB €0.05
+10:39:35 - vaness_a: Posts BB €0.10
+10:39:47 - ghost amère: Folds
+10:39:54 - l_animal: Raises to €0.30
+10:39:56 - kalaa: Raises to €0.90
+10:39:58 - yassty: Folds
+10:40:00 - La Quinta: Folds
+10:40:06 - vaness_a: Folds
+10:40:13 - l_animal: Calls €0.60
+*** FLOP *** [2s 4s Ah]
+10:40:18 - l_animal: Checks
+10:40:21 - kalaa: Checks
+*** TURN *** [2s 4s Ah 4c]
+10:40:24 - l_animal: Checks
+10:40:26 - kalaa: Checks
+*** RIVER *** [2s 4s Ah 4c 3s]
+10:40:38 - l_animal: Checks
+10:40:39 - kalaa: Checks
+*** SHOWDOWN ***
+l_animal shows [6c Qc] (Pair) [4s 4c Ah Qc 6c]
+kalaa shows [Th Kh] (Pair) [4s 4c Ah Kh Th]
+*** SUMMARY ***
+kalaa wins main pot of €1.85
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A7SEA677J1YVT7WH6FR5WB
+Date & Time: 2026-11-13 10:38:26 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €1.64
+Rake: €0.05
+*** PLAYERS ***
+Seat 1: yassty (€2.86) [SB]
+Seat 2: La Quinta (€11.14) [BB]
+Seat 4: ghost amère (€10.21)
+Seat 5: l_animal (€21.17) [Hero]
+Seat 6: kalaa (€10.00) [BTN]
+*** HOLE CARDS ***
+l_animal: [5s 2s]
+*** PRE-FLOP ***
+10:38:26 - yassty: Posts SB €0.05
+10:38:26 - La Quinta: Posts BB €0.10
+10:38:33 - ghost amère: Folds
+10:38:39 - l_animal: Folds
+10:38:42 - kalaa: Raises to €0.22
+10:38:44 - yassty: Folds
+10:39:03 - La Quinta: Calls €0.12
+*** FLOP *** [Kd 9c 3s]
+10:39:09 - La Quinta: Checks
+10:39:11 - kalaa: Checks
+*** TURN *** [Kd 9c 3s 4c]
+10:39:17 - La Quinta: Bets €0.25
+10:39:20 - kalaa: Calls €0.25
+*** RIVER *** [Kd 9c 3s 4c Jh]
+10:39:30 - La Quinta: Bets €0.65
+10:39:31 - kalaa: Folds
+*** SUMMARY ***
+La Quinta wins main pot of €1.59
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A7PD6N992415CMCVWZEZCJ
+Date & Time: 2026-11-13 10:36:46 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €7.65
+Rake: €0.42
+*** PLAYERS ***
+Seat 1: yassty (€6.41) [BB]
+Seat 2: La Quinta (€11.39)
+Seat 4: ghost amère (€6.53)
+Seat 5: l_animal (€21.42) [BTN Hero]
+Seat 6: kalaa (€10.00) [SB]
+*** HOLE CARDS ***
+yassty: [Ks 6c]
+ghost amère: [Js 6s]
+l_animal: [3c As]
+*** PRE-FLOP ***
+10:36:46 - kalaa: Posts SB €0.05
+10:36:46 - yassty: Posts BB €0.10
+10:37:01 - La Quinta: Raises to €0.25
+10:37:03 - ghost amère: Calls €0.25
+10:37:05 - l_animal: Calls €0.25
+10:37:05 - kalaa: Folds
+10:37:10 - yassty: Calls €0.15
+*** FLOP *** [Qc Jd 4s]
+10:37:18 - yassty: Checks
+10:37:27 - La Quinta: Checks
+10:37:28 - ghost amère: Checks
+10:37:31 - l_animal: Checks
+*** TURN *** [Qc Jd 4s 6h]
+10:37:42 - yassty: Bets €1.05
+10:37:51 - La Quinta: Folds
+10:37:54 - ghost amère: Calls €1.05
+10:37:56 - l_animal: Folds
+*** RIVER *** [Qc Jd 4s 6h 7h]
+10:38:08 - yassty: Bets €1.10
+10:38:11 - ghost amère: Raises to €2.25
+10:38:20 - yassty: Calls €1.15
+10:38:20 - kalaa: Sits in
+*** SHOWDOWN ***
+yassty shows [Ks 6c] (Pair) [6h 6c Ks Qc Jd]
+ghost amère shows [Js 6s] (Two Pair) [Js Jd 6s 6h Qc]
+*** SUMMARY ***
+ghost amère wins main pot of €7.23
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A7N38M0H3H338NPC5NAVWT
+Date & Time: 2026-11-13 10:36:03 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €0.40
+Rake: €0.00
+*** PLAYERS ***
+Seat 1: yassty (€6.41)
+Seat 2: La Quinta (€11.24)
+Seat 4: ghost amère (€6.53) [BTN]
+Seat 5: l_animal (€21.47) [SB Hero]
+Seat 6: kalaa (€10.00) [BB]
+*** HOLE CARDS ***
+l_animal: [Td 5d]
+*** PRE-FLOP ***
+10:36:03 - l_animal: Posts SB €0.05
+10:36:03 - kalaa: Posts BB €0.10
+10:36:08 - yassty: Folds
+10:36:12 - La Quinta: Raises to €0.25
+10:36:14 - ghost amère: Folds
+10:36:14 - l_animal: Folds
+10:36:43 - kalaa: Folds
+*** SUMMARY ***
+La Quinta wins main pot of €0.40
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A7J4CHEMSV38825PKTR2SN
+Date & Time: 2026-11-13 10:34:26 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €3.46
+Rake: €0.19
+*** PLAYERS ***
+Seat 1: yassty (€6.51)
+Seat 2: La Quinta (€11.24)
+Seat 3: EvyaSociable (€7.00) [BTN]
+Seat 4: ghost amère (€4.89) [SB]
+Seat 5: l_animal (€23.10) [BB Hero]
+Seat 6: kalaa (€10.00)
+*** HOLE CARDS ***
+ghost amère: [Th As]
+l_animal: [3d 5s]
+*** PRE-FLOP ***
+10:34:26 - ghost amère: Posts SB €0.05
+10:34:26 - l_animal: Posts BB €0.10
+10:34:28 - kalaa: Folds
+10:34:36 - yassty: Calls €0.10
+10:34:39 - La Quinta: Folds
+10:34:41 - EvyaSociable: Calls €0.10
+10:34:43 - ghost amère: Calls €0.05
+10:34:43 - l_animal: Checks
+*** FLOP *** [Js Jc 5h]
+10:34:47 - ghost amère: Bets €0.40
+10:34:56 - l_animal: Calls €0.40
+10:35:10 - yassty: Folds
+10:35:10 - EvyaSociable: Folds
+*** TURN *** [Js Jc 5h Ts]
+10:35:25 - EvyaSociable: Sits out
+10:35:40 - ghost amère: Bets €0.42
+10:35:51 - l_animal: Calls €0.42
+*** RIVER *** [Js Jc 5h Ts 7s]
+10:35:54 - ghost amère: Bets €0.71
+10:35:57 - l_animal: Calls €0.71
+*** SHOWDOWN ***
+ghost amère shows [Th As] (Two Pair) [Js Jc Ts Th As]
+l_animal shows [3d 5s] (Two Pair) [Js Jc 5s 5h Ts]
+*** SUMMARY ***
+ghost amère wins main pot of €3.27
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A7EZXG6AYD876PKPNXKEQR
+Date & Time: 2026-11-13 10:32:43 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €13.86
+Rake: €0.76
+*** PLAYERS ***
+Seat 1: yassty (€8.01)
+Seat 2: La Quinta (€11.24) [BTN]
+Seat 3: EvyaSociable (€7.30) [SB]
+Seat 4: ghost amère (€10.92) [BB]
+Seat 5: l_animal (€16.03) [Hero]
+Seat 6: kalaa (€10.00)
+*** HOLE CARDS ***
+ghost amère: [4d Ks]
+l_animal: [Kh Ah]
+*** PRE-FLOP ***
+10:32:43 - EvyaSociable: Posts SB €0.05
+10:32:43 - ghost amère: Posts BB €0.10
+10:32:47 - l_animal: Raises to €0.30
+10:32:48 - kalaa: Folds
+10:32:52 - yassty: Calls €0.30
+10:32:52 - La Quinta: Folds
+10:32:55 - EvyaSociable: Calls €0.25
+10:33:10 - ghost amère: Calls €0.20
+*** FLOP *** [6h 7h 4h]
+10:33:19 - EvyaSociable: Checks
+10:33:30 - ghost amère: Bets €1.20
+10:33:40 - l_animal: Calls €1.20
+10:33:46 - yassty: Calls €1.20
+10:33:46 - EvyaSociable: Folds
+*** TURN *** [6h 7h 4h 4s]
+10:33:48 - ghost amère: Disconnected
+10:33:53 - ghost amère: Reconnected
+10:33:58 - ghost amère: Checks
+10:34:03 - l_animal: Bets €1.68
+10:34:09 - yassty: Folds
+10:34:10 - ghost amère: Calls €1.68
+*** RIVER *** [6h 7h 4h 4s Js]
+10:34:13 - ghost amère: Checks
+10:34:19 - l_animal: Bets €2.85
+10:34:20 - ghost amère: Calls €2.85
+*** SHOWDOWN ***
+ghost amère shows [4d Ks] (Three of a Kind) [4s 4h 4d Ks Js]
+l_animal shows [Kh Ah] (Flush) [Ah Kh 7h 6h 4h]
+*** SUMMARY ***
+l_animal wins main pot of €13.10
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A7CNVA5F62W3409DCTVDB1
+Date & Time: 2026-11-13 10:31:27 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €1.05
+Rake: €0.05
+*** PLAYERS ***
+Seat 1: yassty (€7.41) [BTN]
+Seat 2: La Quinta (€11.29) [SB]
+Seat 3: EvyaSociable (€7.40) [BB]
+Seat 4: ghost amère (€11.02)
+Seat 5: l_animal (€16.43) [Hero]
+Seat 6: kalaa (€10.00)
+*** HOLE CARDS ***
+yassty: [7h Ks]
+l_animal: [9d Jd]
+*** PRE-FLOP ***
+10:31:27 - La Quinta: Posts SB €0.05
+10:31:27 - EvyaSociable: Posts BB €0.10
+10:31:33 - ghost amère: Calls €0.10
+10:31:40 - l_animal: Raises to €0.40
+10:31:40 - kalaa: Folds
+10:31:43 - yassty: Calls €0.40
+10:31:43 - La Quinta: Folds
+10:31:46 - EvyaSociable: Folds
+10:31:55 - La Quinta: Sits in
+10:31:58 - ghost amère: Folds
+*** FLOP *** [5c 6c Ah]
+10:32:05 - l_animal: Checks
+10:32:07 - La Quinta: Sits in
+10:32:10 - yassty: Checks
+*** TURN *** [5c 6c Ah Ac]
+10:32:15 - l_animal: Checks
+10:32:17 - yassty: Checks
+*** RIVER *** [5c 6c Ah Ac 8s]
+10:32:33 - l_animal: Checks
+10:32:37 - yassty: Checks
+*** SHOWDOWN ***
+l_animal shows [9d Jd] (Pair) [Ah Ac Jd 9d 8s]
+yassty shows [7h Ks] (Pair) [Ah Ac Ks 8s 7h]
+*** SUMMARY ***
+yassty wins main pot of €1.00
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A79WW2GQGKS2AQWG24FRVF
+Date & Time: 2026-11-13 10:29:56 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €6.83
+Rake: €0.37
+*** PLAYERS ***
+Seat 1: yassty (€7.46) [SB]
+Seat 2: La Quinta (€11.39) [BB]
+Seat 3: EvyaSociable (€7.50)
+Seat 4: ghost amère (€11.52)
+Seat 5: l_animal (€13.01) [Hero]
+Seat 6: kalaa (€10.00) [BTN]
+*** HOLE CARDS ***
+l_animal: [7s Ts]
+kalaa: [Ad Jh]
+*** PRE-FLOP ***
+10:29:56 - yassty: Posts SB €0.05
+10:29:56 - La Quinta: Posts BB €0.10
+10:29:59 - EvyaSociable: Calls €0.10
+10:30:02 - ghost amère: Calls €0.10
+10:30:06 - l_animal: Raises to €0.50
+10:30:16 - kalaa: Calls €0.50
+10:30:23 - yassty: Folds
+10:30:25 - La Quinta: Folds
+10:30:27 - EvyaSociable: Folds
+10:30:29 - ghost amère: Calls €0.40
+*** FLOP *** [3d 9s Ah]
+10:30:33 - ghost amère: Checks
+10:30:42 - l_animal: Checks
+10:30:45 - kalaa: Bets €0.61
+10:31:00 - ghost amère: Folds
+10:31:01 - l_animal: Calls €0.61
+*** TURN *** [3d 9s Ah 4s]
+10:31:04 - l_animal: Checks
+10:31:11 - kalaa: Checks
+*** RIVER *** [3d 9s Ah 4s 5s]
+10:31:16 - l_animal: Bets €1.93
+10:31:21 - kalaa: Calls €1.93
+*** SHOWDOWN ***
+l_animal shows [7s Ts] (Flush) [Ts 9s 7s 5s 4s]
+kalaa shows [Ad Jh] (Pair) [Ah Ad Jh 9s 5s]
+*** SUMMARY ***
+l_animal wins main pot of €6.46
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A75ZPV44JB0JZS9XZK86YT
+Date & Time: 2026-11-13 10:27:48 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €6.31
+Rake: €0.34
+*** PLAYERS ***
+Seat 1: yassty (€10.00) [BB]
+Seat 2: La Quinta (€11.39)
+Seat 3: EvyaSociable (€8.68)
+Seat 4: ghost amère (€11.52)
+Seat 5: l_animal (€9.58) [BTN Hero]
+Seat 6: kalaa (€10.00) [SB]
+*** HOLE CARDS ***
+yassty: [Js 7c]
+l_animal: [3d Qc]
+*** PRE-FLOP ***
+10:27:48 - kalaa: Posts SB €0.05
+10:27:48 - yassty: Posts BB €0.10
+10:27:51 - La Quinta: Folds
+10:27:54 - EvyaSociable: Calls €0.10
+10:28:00 - ghost amère: Folds
+10:28:04 - l_animal: Raises to €0.40
+10:28:09 - kalaa: Folds
+10:28:35 - yassty: Calls €0.30
+10:28:36 - EvyaSociable: Calls €0.30
+*** FLOP *** [6d Jh 4d]
+10:29:00 - yassty: Bets €0.10
+10:29:02 - EvyaSociable: Calls €0.10
+10:29:03 - l_animal: Calls €0.10
+*** TURN *** [6d Jh 4d Qs]
+10:29:10 - yassty: Bets €0.10
+10:29:12 - EvyaSociable: Calls €0.10
+10:29:16 - l_animal: Raises to €0.68
+10:29:22 - yassty: Calls €0.58
+10:29:24 - EvyaSociable: Calls €0.58
+*** RIVER *** [6d Jh 4d Qs 5c]
+10:29:36 - yassty: Bets €0.10
+10:29:43 - EvyaSociable: Folds
+10:29:47 - l_animal: Raises to €1.36
+10:29:50 - yassty: Calls €1.26
+*** SHOWDOWN ***
+yassty shows [Js 7c] (Pair) [Js Jh Qs 7c 6d]
+l_animal shows [3d Qc] (Pair) [Qs Qc Jh 6d 5c]
+*** SUMMARY ***
+l_animal wins main pot of €5.97
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A7424K3VM9W6S8B7GKR8VP
+Date & Time: 2026-11-13 10:26:45 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €4.22
+Rake: €0.17
+*** PLAYERS ***
+Seat 2: La Quinta (€11.64)
+Seat 3: EvyaSociable (€10.07)
+Seat 4: ghost amère (€11.52) [BTN]
+Seat 5: l_animal (€8.01) [SB Hero]
+Seat 6: kalaa (€10.00) [BB]
+*** HOLE CARDS ***
+l_animal: [Qh Qd]
+*** PRE-FLOP ***
+10:26:45 - l_animal: Posts SB €0.05
+10:26:45 - kalaa: Posts BB €0.10
+10:26:51 - La Quinta: Raises to €0.25
+10:26:57 - EvyaSociable: Calls €0.25
+10:27:06 - ghost amère: Folds
+10:27:10 - l_animal: Raises to €0.75
+10:27:10 - kalaa: Folds
+10:27:18 - La Quinta: Folds
+10:27:25 - EvyaSociable: Calls €0.50
+*** FLOP *** [6d Th 9h]
+10:27:31 - l_animal: Bets €0.64
+10:27:33 - EvyaSociable: Calls €0.64
+*** TURN *** [6d Th 9h 6c]
+10:27:37 - l_animal: Bets €1.09
+10:27:45 - EvyaSociable: Folds
+*** SUMMARY ***
+l_animal wins main pot of €4.05
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A734X950STAA8TY0G2Q110
+Date & Time: 2026-11-13 10:26:15 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €0.20
+Rake: €0.01
+*** PLAYERS ***
+Seat 2: La Quinta (€11.64)
+Seat 3: EvyaSociable (€10.07) [BTN]
+Seat 4: ghost amère (€11.43) [SB]
+Seat 5: l_animal (€8.11) [BB Hero]
+*** HOLE CARDS ***
+ghost amère: [4s Kc]
+l_animal: [4c Th]
+*** PRE-FLOP ***
+10:26:15 - ghost amère: Posts SB €0.05
+10:26:15 - l_animal: Posts BB €0.10
+10:26:17 - La Quinta: Folds
+10:26:20 - EvyaSociable: Folds
+10:26:25 - ghost amère: Calls €0.05
+10:26:25 - l_animal: Checks
+*** FLOP *** [3s 8s Jh]
+10:26:28 - ghost amère: Checks
+10:26:29 - l_animal: Checks
+*** TURN *** [3s 8s Jh Qh]
+10:26:34 - ghost amère: Checks
+10:26:35 - l_animal: Checks
+*** RIVER *** [3s 8s Jh Qh 7d]
+10:26:38 - ghost amère: Checks
+10:26:39 - l_animal: Checks
+*** SHOWDOWN ***
+ghost amère shows [4s Kc] (High Card) [Kc Qh Jh 8s 7d]
+l_animal shows [4c Th] (High Card) [Qh Jh Th 8s 7d]
+*** SUMMARY ***
+ghost amère wins main pot of €0.19
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A71P3WEE35G4K86821RR9J
+Date & Time: 2026-11-13 10:25:27 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €7.76
+Rake: €0.31
+*** PLAYERS ***
+Seat 2: La Quinta (€11.64) [BTN]
+Seat 3: EvyaSociable (€10.12) [SB]
+Seat 4: ghost amère (€8.84) [BB]
+Seat 5: l_animal (€10.96) [Hero]
+*** HOLE CARDS ***
+l_animal: [Kh Ks]
+*** PRE-FLOP ***
+10:25:27 - EvyaSociable: Posts SB €0.05
+10:25:27 - ghost amère: Posts BB €0.10
+10:25:31 - l_animal: Raises to €0.30
+10:25:34 - La Quinta: Folds
+10:25:36 - EvyaSociable: Folds
+10:25:37 - ghost amère: Raises to €0.95
+10:25:43 - l_animal: Raises to €2.85
+10:25:44 - ghost amère: Calls €1.90
+*** FLOP *** [5d As 6c]
+10:25:47 - ghost amère: Checks
+10:25:51 - l_animal: Checks
+*** TURN *** [5d As 6c 8c]
+10:25:54 - ghost amère: Bets €2.01
+10:26:12 - l_animal: Folds
+*** SUMMARY ***
+ghost amère wins main pot of €7.45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A70N4DHYM4BSAFNAJX4P6H
+Date & Time: 2026-11-13 10:24:53 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €3.36
+Rake: €0.05
+*** PLAYERS ***
+Seat 2: La Quinta (€11.69) [SB]
+Seat 3: EvyaSociable (€10.22) [BB]
+Seat 4: ghost amère (€9.85)
+Seat 5: l_animal (€9.85) [BTN Hero]
+*** HOLE CARDS ***
+l_animal: [Qh As]
+*** PRE-FLOP ***
+10:24:53 - La Quinta: Posts SB €0.05
+10:24:53 - EvyaSociable: Posts BB €0.10
+10:24:56 - ghost amère: Calls €0.10
+10:24:59 - l_animal: Raises to €0.40
+10:25:01 - La Quinta: Folds
+10:25:03 - EvyaSociable: Folds
+10:25:04 - ghost amère: Calls €0.30
+*** FLOP *** [6s 6c 5h]
+10:25:10 - ghost amère: Bets €0.61
+10:25:15 - l_animal: Raises to €1.80
+10:25:24 - La Quinta: Sits in
+10:25:24 - ghost amère: Folds
+*** SUMMARY ***
+l_animal wins main pot of €3.31
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A6Z1A8GE8EQTCS0PGGQ74Y
+Date & Time: 2026-11-13 10:24:00 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €0.55
+Rake: €0.03
+*** PLAYERS ***
+Seat 1: theSunisBack (€10.00) [BB]
+Seat 2: La Quinta (€11.94)
+Seat 3: EvyaSociable (€10.22)
+Seat 4: ghost amère (€9.85) [BTN]
+Seat 5: l_animal (€9.90) [SB Hero]
+*** HOLE CARDS ***
+theSunisBack: [Kd Jh]
+La Quinta: [Qh Jc]
+l_animal: [5c 2h]
+*** PRE-FLOP ***
+10:24:00 - l_animal: Posts SB €0.05
+10:24:00 - theSunisBack: Posts BB €0.10
+10:24:07 - La Quinta: Raises to €0.25
+10:24:11 - EvyaSociable: Folds
+10:24:11 - ghost amère: Folds
+10:24:11 - l_animal: Folds
+10:24:13 - theSunisBack: Calls €0.15
+*** FLOP *** [9s 6h 4c]
+10:24:17 - theSunisBack: Checks
+10:24:23 - La Quinta: Checks
+*** TURN *** [9s 6h 4c 7h]
+10:24:32 - theSunisBack: Checks
+10:24:39 - La Quinta: Checks
+*** RIVER *** [9s 6h 4c 7h Tc]
+10:24:42 - theSunisBack: Checks
+10:24:47 - La Quinta: Checks
+*** SHOWDOWN ***
+theSunisBack shows [Kd Jh] (High Card) [Kd Jh Tc 9s 7h]
+La Quinta shows [Qh Jc] (High Card) [Qh Jc Tc 9s 7h]
+*** SUMMARY ***
+theSunisBack wins main pot of €0.52
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Cash Game
+Game Type: NL Texas Hold'em
+Game Name: NLHE 0.05/0.1 6 Max
+Game ID: 01M7A6KJW5PZT376F83D2WW6VR
+Hand ID: 01M7A6XX8N39P0YC3C7PWG1R65
+Date & Time: 2026-11-13 10:23:23 (UTC)
+Table ID: 01M7A6KJW59FJQGY7XGTBPFQB8
+Blinds: €0.05/€0.10
+Total Pot: €1.30
+Rake: €0.03
+*** PLAYERS ***
+Seat 1: theSunisBack (€10.00)
+Seat 2: La Quinta (€11.94)
+Seat 3: EvyaSociable (€9.85) [BTN]
+Seat 4: ghost amère (€9.90) [SB]
+Seat 5: l_animal (€10.00) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [4c Th]
+*** PRE-FLOP ***
+10:23:23 - ghost amère: Posts SB €0.05
+10:23:23 - l_animal: Posts BB €0.10
+10:23:26 - theSunisBack: Raises to €0.25
+10:23:27 - La Quinta: Sits in
+10:23:29 - La Quinta: Folds
+10:23:32 - EvyaSociable: Calls €0.25
+10:23:33 - ghost amère: Folds
+10:23:33 - l_animal: Folds
+*** FLOP *** [9h 3c 3h]
+10:23:36 - theSunisBack: Checks
+10:23:38 - EvyaSociable: Checks
+*** TURN *** [9h 3c 3h Kc]
+10:23:47 - theSunisBack: Checks
+10:23:49 - EvyaSociable: Checks
+*** RIVER *** [9h 3c 3h Kc 4d]
+10:23:53 - theSunisBack: Checks
+10:23:55 - EvyaSociable: Bets €0.65
+10:23:57 - theSunisBack: Folds
+*** SUMMARY ***
+EvyaSociable wins main pot of €1.27

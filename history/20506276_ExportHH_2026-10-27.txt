@@ -1,0 +1,115 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M5YGP8RW1BBMVWX29B8QQA2T
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M5YGS0DME81XAJ8C6DM9D5ZR
+Date & Time: 2026-10-27 11:08:54 (UTC)
+Table ID: 01M5YGP8SNMD4B6XXJQTXGWY8Q
+Blinds: 15/30
+Total Pot: 40
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (20) [BB Hero]
+Seat 2: DROSED (470) [BTN]
+Seat 3: AlphaGo (1010) [SB]
+*** HOLE CARDS ***
+l_animal: [Qh 7c]
+AlphaGo: [Kh Qd]
+*** PRE-FLOP ***
+11:08:54 - AlphaGo: Posts SB 15
+11:08:54 - l_animal: Posts BB 20 and is all-in
+11:08:58 - DROSED: Folds
+11:08:59 - AlphaGo: Calls 15
+*** FLOP *** [5s 3s 3d]
+*** TURN *** [5s 3s 3d Jd]
+*** RIVER *** [5s 3s 3d Jd Ts]
+*** SHOWDOWN ***
+AlphaGo shows [Kh Qd] (Pair) [3s 3d Kh Qd Jd]
+l_animal shows [Qh 7c] (Pair) [3s 3d Qh Jd Ts]
+*** SUMMARY ***
+AlphaGo wins main pot of 40
+l_animal finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M5YGP8RW1BBMVWX29B8QQA2T
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M5YGQ6NWK3A8RPEVFVVPBNQZ
+Date & Time: 2026-10-27 11:07:54 (UTC)
+Table ID: 01M5YGP8SNMD4B6XXJQTXGWY8Q
+Blinds: 10/20
+Total Pot: 1010
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (520) [BTN Hero]
+Seat 2: DROSED (480) [SB]
+Seat 3: AlphaGo (500) [BB]
+*** HOLE CARDS ***
+l_animal: [Qd 3h]
+AlphaGo: [Jh Kh]
+*** PRE-FLOP ***
+11:07:54 - DROSED: Posts SB 10
+11:07:54 - AlphaGo: Posts BB 20
+11:07:58 - l_animal: Raises to 50
+11:08:03 - DROSED: Folds
+11:08:07 - AlphaGo: Calls 30
+*** FLOP *** [7c Ts Qh]
+11:08:18 - AlphaGo: Checks
+11:08:26 - l_animal: Bets 60
+11:08:29 - AlphaGo: Calls 60
+*** TURN *** [7c Ts Qh 7s]
+11:08:32 - AlphaGo: Checks
+11:08:37 - l_animal: Bets 140
+11:08:39 - AlphaGo: Calls 140
+*** RIVER *** [7c Ts Qh 7s 9s]
+11:08:43 - AlphaGo: Bets 250 and is all-in
+11:08:47 - l_animal: Calls 250
+*** SHOWDOWN ***
+AlphaGo shows [Jh Kh] (Straight) [Kh Qh Jh Ts 9s]
+l_animal shows [Qd 3h] (Two Pair) [Qh Qd 7s 7c Ts]
+*** SUMMARY ***
+AlphaGo wins main pot of 1010
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M5YGP8RW1BBMVWX29B8QQA2T
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M5YGPWK66J2AX7ZBAXSY25X6
+Date & Time: 2026-10-27 11:07:44 (UTC)
+Table ID: 01M5YGP8SNMD4B6XXJQTXGWY8Q
+Blinds: 10/20
+Total Pot: 70
+Rake: 0
+*** PLAYERS ***
+Seat 1: l_animal (500) [SB Hero]
+Seat 2: DROSED (500) [BB]
+Seat 3: AlphaGo (500) [BTN]
+*** HOLE CARDS ***
+l_animal: [5s Jh]
+*** PRE-FLOP ***
+11:07:44 - l_animal: Posts SB 10
+11:07:44 - DROSED: Posts BB 20
+11:07:47 - AlphaGo: Folds
+11:07:51 - l_animal: Raises to 50
+11:07:51 - DROSED: Folds
+*** SUMMARY ***
+l_animal wins main pot of 70

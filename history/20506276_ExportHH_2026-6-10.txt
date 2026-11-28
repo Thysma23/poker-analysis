@@ -1,0 +1,446 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTSPFZ4J0G36M04MG6P83TW0
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTSPPFEGVS9HC6DNXVSCKVTG
+Date & Time: 2026-06-10 21:23:30 (UTC)
+Table ID: 01KTSPFZ4ZE3V5AS55QMJZMABR
+Blinds: 30/60
+Total Pot: 934
+Rake: 0
+*** PLAYERS ***
+Seat 1: savannah69 (931) [BB]
+Seat 2: l_animal (204) [BTN Hero]
+Seat 3: fredbetout (365) [SB]
+*** HOLE CARDS ***
+savannah69: [Qs Tc]
+l_animal: [3h 3c]
+fredbetout: [8s Ac]
+*** PRE-FLOP ***
+21:23:30 - fredbetout: Posts SB 30
+21:23:30 - savannah69: Posts BB 60
+21:23:32 - l_animal: Raises to 204 and is all-in
+21:23:34 - fredbetout: Calls 174
+21:23:38 - savannah69: Calls 144
+*** FLOP *** [9s 8c 6c]
+21:23:43 - fredbetout: Bets 161 and is all-in
+21:23:45 - savannah69: Calls 161
+*** TURN *** [9s 8c 6c Qd]
+*** RIVER *** [9s 8c 6c Qd 2s]
+*** SHOWDOWN ***
+fredbetout shows [8s Ac] (Pair) [8s 8c Ac Qd 9s]
+savannah69 shows [Qs Tc] (Pair) [Qs Qd Tc 9s 8c]
+l_animal shows [3h 3c] (Pair) [3h 3c Qd 9s 8c]
+*** SUMMARY ***
+savannah69 wins main pot of 612
+savannah69 wins 1st side pot of 322
+savannah69 finished 1st and wins 6.00 EUR
+l_animal finished 3rd
+fredbetout finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTSPFZ4J0G36M04MG6P83TW0
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTSPN3ZRCXMDTV10KTDE9VA1
+Date & Time: 2026-06-10 21:22:45 (UTC)
+Table ID: 01KTSPFZ4ZE3V5AS55QMJZMABR
+Blinds: 20/40
+Total Pot: 120
+Rake: 0
+*** PLAYERS ***
+Seat 1: savannah69 (851) [BTN]
+Seat 2: l_animal (244) [SB Hero]
+Seat 3: fredbetout (405) [BB]
+*** HOLE CARDS ***
+savannah69: [Kd 3h]
+l_animal: [5h 6s]
+fredbetout: [4c 6h]
+*** PRE-FLOP ***
+21:22:45 - l_animal: Posts SB 20
+21:22:45 - fredbetout: Posts BB 40
+21:22:48 - savannah69: Calls 40
+21:22:52 - l_animal: Calls 20
+21:22:55 - fredbetout: Checks
+*** FLOP *** [Td Ad As]
+21:22:59 - l_animal: Checks
+21:23:03 - fredbetout: Checks
+21:23:06 - savannah69: Checks
+*** TURN *** [Td Ad As Jd]
+21:23:08 - l_animal: Checks
+21:23:10 - fredbetout: Checks
+21:23:11 - savannah69: Checks
+*** RIVER *** [Td Ad As Jd Jc]
+21:23:14 - l_animal: Checks
+21:23:23 - fredbetout: Checks
+21:23:24 - savannah69: Checks
+*** SHOWDOWN ***
+l_animal shows [5h 6s] (Two Pair) [As Ad Jd Jc Td]
+fredbetout shows [4c 6h] (Two Pair) [As Ad Jd Jc Td]
+savannah69 shows [Kd 3h] (Two Pair) [As Ad Jd Jc Kd]
+*** SUMMARY ***
+savannah69 wins main pot of 120
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTSPFZ4J0G36M04MG6P83TW0
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTSPKY9Q9TRDVP3V3YZWYA08
+Date & Time: 2026-06-10 21:22:07 (UTC)
+Table ID: 01KTSPFZ4ZE3V5AS55QMJZMABR
+Blinds: 15/30
+Total Pot: 702
+Rake: 0
+*** PLAYERS ***
+Seat 1: savannah69 (470) [SB]
+Seat 2: l_animal (565) [BB Hero]
+Seat 3: fredbetout (465) [BTN]
+*** HOLE CARDS ***
+savannah69: [Ad 5s]
+l_animal: [5h 6s]
+*** PRE-FLOP ***
+21:22:07 - savannah69: Posts SB 15
+21:22:07 - l_animal: Posts BB 30
+21:22:09 - fredbetout: Calls 30
+21:22:11 - savannah69: Calls 15
+21:22:13 - l_animal: Checks
+*** FLOP *** [7s Ts Ac]
+21:22:16 - savannah69: Bets 30
+21:22:20 - l_animal: Calls 30
+21:22:21 - fredbetout: Calls 30
+*** TURN *** [7s Ts Ac 6c]
+21:22:24 - savannah69: Bets 117
+21:22:27 - l_animal: Calls 117
+21:22:29 - fredbetout: Folds
+*** RIVER *** [7s Ts Ac 6c Kc]
+21:22:32 - savannah69: Checks
+21:22:35 - l_animal: Bets 144
+21:22:39 - savannah69: Calls 144
+*** SHOWDOWN ***
+savannah69 shows [Ad 5s] (Pair) [Ad Ac Kc Ts 7s]
+l_animal shows [5h 6s] (Pair) [6s 6c Ac Kc Ts]
+*** SUMMARY ***
+savannah69 wins main pot of 702
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTSPFZ4J0G36M04MG6P83TW0
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTSPKPBKZTERJVEKJ10MYD51
+Date & Time: 2026-06-10 21:21:59 (UTC)
+Table ID: 01KTSPFZ4ZE3V5AS55QMJZMABR
+Blinds: 15/30
+Total Pot: 120
+Rake: 0
+*** PLAYERS ***
+Seat 1: savannah69 (500) [BB]
+Seat 2: l_animal (565) [BTN Hero]
+Seat 3: fredbetout (435) [SB]
+*** HOLE CARDS ***
+l_animal: [9s 5d]
+*** PRE-FLOP ***
+21:21:59 - fredbetout: Posts SB 15
+21:21:59 - savannah69: Posts BB 30
+21:22:00 - l_animal: Folds
+21:22:03 - fredbetout: Raises to 90
+21:22:03 - savannah69: Folds
+*** SUMMARY ***
+fredbetout wins main pot of 120
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTSPFZ4J0G36M04MG6P83TW0
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTSPK0WM30614GFHG1D21JR2
+Date & Time: 2026-06-10 21:21:37 (UTC)
+Table ID: 01KTSPFZ4ZE3V5AS55QMJZMABR
+Blinds: 15/30
+Total Pot: 105
+Rake: 0
+*** PLAYERS ***
+Seat 1: savannah69 (455) [BTN]
+Seat 2: l_animal (580) [SB Hero]
+Seat 3: fredbetout (465) [BB]
+*** HOLE CARDS ***
+l_animal: [5c 9h]
+*** PRE-FLOP ***
+21:21:37 - l_animal: Posts SB 15
+21:21:37 - fredbetout: Posts BB 30
+21:21:39 - savannah69: Calls 30
+21:21:42 - l_animal: Folds
+21:21:43 - fredbetout: Checks
+*** FLOP *** [As 8s 4h]
+21:21:52 - fredbetout: Checks
+21:21:54 - savannah69: Bets 30
+21:21:55 - fredbetout: Folds
+*** SUMMARY ***
+savannah69 wins main pot of 105
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTSPFZ4J0G36M04MG6P83TW0
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTSPJJ33CSYFZ0F73DD677ZF
+Date & Time: 2026-06-10 21:21:22 (UTC)
+Table ID: 01KTSPFZ4ZE3V5AS55QMJZMABR
+Blinds: 15/30
+Total Pot: 105
+Rake: 0
+*** PLAYERS ***
+Seat 1: savannah69 (470) [SB]
+Seat 2: l_animal (610) [BB Hero]
+Seat 3: fredbetout (420) [BTN]
+*** HOLE CARDS ***
+l_animal: [6h Td]
+*** PRE-FLOP ***
+21:21:22 - savannah69: Posts SB 15
+21:21:22 - l_animal: Posts BB 30
+21:21:23 - fredbetout: Calls 30
+21:21:26 - savannah69: Folds
+21:21:28 - l_animal: Checks
+*** FLOP *** [Ks Js 3c]
+21:21:31 - l_animal: Checks
+21:21:32 - fredbetout: Bets 30
+21:21:33 - l_animal: Folds
+*** SUMMARY ***
+fredbetout wins main pot of 105
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTSPFZ4J0G36M04MG6P83TW0
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTSPHEZH7AB6CX10NC23P4NK
+Date & Time: 2026-06-10 21:20:46 (UTC)
+Table ID: 01KTSPFZ4ZE3V5AS55QMJZMABR
+Blinds: 10/20
+Total Pot: 40
+Rake: 0
+*** PLAYERS ***
+Seat 1: savannah69 (490) [BB]
+Seat 2: l_animal (610) [BTN Hero]
+Seat 3: fredbetout (400) [SB]
+*** HOLE CARDS ***
+savannah69: [5d 6c]
+l_animal: [3c 8c]
+fredbetout: [6s 7d]
+*** PRE-FLOP ***
+21:20:46 - fredbetout: Posts SB 10
+21:20:46 - savannah69: Posts BB 20
+21:20:47 - l_animal: Folds
+21:20:53 - fredbetout: Calls 10
+21:20:54 - savannah69: Checks
+*** FLOP *** [Th As 3d]
+21:21:00 - fredbetout: Checks
+21:21:02 - savannah69: Checks
+*** TURN *** [Th As 3d 9s]
+21:21:05 - fredbetout: Checks
+21:21:09 - savannah69: Checks
+*** RIVER *** [Th As 3d 9s 9d]
+21:21:12 - fredbetout: Checks
+21:21:16 - savannah69: Checks
+*** SHOWDOWN ***
+fredbetout shows [6s 7d] (Pair) [9s 9d As Th 7d]
+savannah69 shows [5d 6c] (Pair) [9s 9d As Th 6c]
+*** SUMMARY ***
+fredbetout wins main pot of 40
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTSPFZ4J0G36M04MG6P83TW0
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTSPH5V4T2YRFBQ1AN546FVH
+Date & Time: 2026-06-10 21:20:36 (UTC)
+Table ID: 01KTSPFZ4ZE3V5AS55QMJZMABR
+Blinds: 10/20
+Total Pot: 80
+Rake: 0
+*** PLAYERS ***
+Seat 1: savannah69 (490) [BTN]
+Seat 2: l_animal (590) [SB Hero]
+Seat 3: fredbetout (420) [BB]
+*** HOLE CARDS ***
+l_animal: [8h Qh]
+*** PRE-FLOP ***
+21:20:36 - l_animal: Posts SB 10
+21:20:36 - fredbetout: Posts BB 20
+21:20:39 - savannah69: Folds
+21:20:41 - l_animal: Raises to 60
+21:20:42 - fredbetout: Folds
+*** SUMMARY ***
+l_animal wins main pot of 80
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTSPFZ4J0G36M04MG6P83TW0
+Prize pool: 6.00€
+Multiplier: x3
+Buy In: 2.00€
+Hand ID: 01KTSPGBYS4GTSMJTNRBQ8RDCY
+Date & Time: 2026-06-10 21:20:10 (UTC)
+Table ID: 01KTSPFZ4ZE3V5AS55QMJZMABR
+Blinds: 10/20
+Total Pot: 280
+Rake: 0
+*** PLAYERS ***
+Seat 1: savannah69 (500) [SB]
+Seat 2: l_animal (500) [BB Hero]
+Seat 3: fredbetout (500) [BTN]
+*** HOLE CARDS ***
+l_animal: [Ah Th]
+*** PRE-FLOP ***
+21:20:10 - savannah69: Posts SB 10
+21:20:10 - l_animal: Posts BB 20
+21:20:13 - fredbetout: Calls 20
+21:20:21 - savannah69: Folds
+21:20:24 - l_animal: Raises to 80
+21:20:26 - fredbetout: Calls 60
+*** FLOP *** [9c Qs 6h]
+21:20:30 - l_animal: Bets 110
+21:20:33 - fredbetout: Folds
+*** SUMMARY ***
+l_animal wins main pot of 280
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTSPDJYKK29T5B6VQVJHW7XG
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01KTSPF0MFADMEP9V0AMCGPT4V
+Date & Time: 2026-06-10 21:19:25 (UTC)
+Table ID: 01KTSPDJYZC6A6GBKEYY6A6Q0F
+Blinds: 10/20
+Total Pot: 1000
+Rake: 0
+*** PLAYERS ***
+Seat 1: Ozrel1570 (1000) [BTN SB]
+Seat 3: l_animal (500) [BB Hero]
+*** HOLE CARDS ***
+Ozrel1570: [Ts 9h]
+l_animal: [Ks Kc]
+*** PRE-FLOP ***
+21:19:25 - Ozrel1570: Posts SB 10
+21:19:25 - l_animal: Posts BB 20
+21:19:27 - Ozrel1570: Calls 10
+21:19:31 - l_animal: Raises to 80
+21:19:32 - Ozrel1570: Calls 60
+*** FLOP *** [Jh Tc Qs]
+21:19:37 - l_animal: Bets 56
+21:19:39 - Ozrel1570: Raises to 920 and is all-in
+21:19:40 - l_animal: Calls 364 and is all-in
+*** TURN *** [Jh Tc Qs Th]
+*** RIVER *** [Jh Tc Qs Th 6c]
+*** SHOWDOWN ***
+l_animal shows [Ks Kc] (Two Pair) [Ks Kc Th Tc Qs]
+Ozrel1570 shows [Ts 9h] (Three of a Kind) [Ts Th Tc Qs Jh]
+*** SUMMARY ***
+Ozrel1570 wins main pot of 1000
+Ozrel1570 finished 1st and wins 4.00 EUR
+l_animal finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTSPDJYKK29T5B6VQVJHW7XG
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01KTSPDZWQDQ99T9X88TT0ZCT8
+Date & Time: 2026-06-10 21:18:52 (UTC)
+Table ID: 01KTSPDJYZC6A6GBKEYY6A6Q0F
+Blinds: 10/20
+Total Pot: 1000
+Rake: 0
+*** PLAYERS ***
+Seat 1: Ozrel1570 (500) [SB]
+Seat 2: haïlé (500) [BB]
+Seat 3: l_animal (500) [BTN Hero]
+*** HOLE CARDS ***
+Ozrel1570: [Ah Kc]
+haïlé: [Jd Ks]
+l_animal: [3d Tc]
+*** PRE-FLOP ***
+21:18:52 - Ozrel1570: Posts SB 10
+21:18:52 - haïlé: Posts BB 20
+21:18:53 - l_animal: Folds
+21:19:07 - Ozrel1570: Raises to 60
+21:19:09 - haïlé: Raises to 100
+21:19:11 - Ozrel1570: Raises to 500 and is all-in
+21:19:14 - haïlé: Calls 400 and is all-in
+*** FLOP *** [Ts Td 7d]
+*** TURN *** [Ts Td 7d 9d]
+*** RIVER *** [Ts Td 7d 9d 9h]
+*** SHOWDOWN ***
+Ozrel1570 shows [Ah Kc] (Two Pair) [Ts Td 9h 9d Ah]
+haïlé shows [Jd Ks] (Two Pair) [Ts Td 9h 9d Ks]
+*** SUMMARY ***
+Ozrel1570 wins main pot of 1000
+haïlé finished 3rd

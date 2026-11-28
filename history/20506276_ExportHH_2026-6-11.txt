@@ -1,0 +1,44 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01KTTYRDM09YQ76Q7MWBFJGZ9R
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01KTTYS40374S2TE59ZH6H3CMB
+Date & Time: 2026-06-11 09:04:00 (UTC)
+Table ID: 01KTTYRDMEZH2MSP62ZZ1QHY6D
+Blinds: 10/20
+Total Pot: 1500
+Rake: 0
+*** PLAYERS ***
+Seat 1: golas (500) [SB]
+Seat 2: jonathannn (500) [BB]
+Seat 3: l_animal (500) [BTN Hero]
+*** HOLE CARDS ***
+golas: [3s As]
+jonathannn: [Td Jh]
+l_animal: [Qc Qh]
+*** PRE-FLOP ***
+09:04:00 - golas: Posts SB 10
+09:04:00 - jonathannn: Posts BB 20
+09:04:04 - l_animal: Raises to 70
+09:04:06 - golas: Raises to 120
+09:04:07 - jonathannn: Calls 100
+09:04:08 - l_animal: Raises to 500 and is all-in
+09:04:11 - golas: Calls 380 and is all-in
+09:04:11 - jonathannn: Calls 380 and is all-in
+*** FLOP *** [Tc 9d 3d]
+*** TURN *** [Tc 9d 3d Ac]
+*** RIVER *** [Tc 9d 3d Ac Th]
+*** SHOWDOWN ***
+golas shows [3s As] (Two Pair) [As Ac Th Tc 9d]
+jonathannn shows [Td Jh] (Three of a Kind) [Th Td Tc Ac Jh]
+l_animal shows [Qc Qh] (Two Pair) [Qh Qc Th Tc Ac]
+*** SUMMARY ***
+jonathannn wins main pot of 1500
+jonathannn finished 1st and wins 4.00 EUR
+golas finished 2nd
+l_animal finished 2nd

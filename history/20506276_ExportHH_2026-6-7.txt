@@ -1,0 +1,329 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01KTFRA3JQKEQC57GW0193VKCJ
+Prize pool: 2.00€
+Multiplier: x2
+Buy In: 1.00€
+Hand ID: 01KTFRGB0BZ0X7G7S8PEWSET3D
+Date & Time: 2026-06-07 00:42:42 (UTC)
+Table ID: 01KTFRA3K2D7KE1132SANSFKD6
+Blinds: 30/60
+Total Pot: 770
+Rake: 0
+*** PLAYERS ***
+Seat 1: jojo92 (1115) [BTN SB]
+Seat 3: l_animal (385) [BB Hero]
+*** HOLE CARDS ***
+jojo92: [Th Js]
+l_animal: [Ac 5d]
+*** PRE-FLOP ***
+00:42:42 - jojo92: Posts SB 30
+00:42:42 - l_animal: Posts BB 60
+00:42:43 - jojo92: Raises to 150
+00:42:46 - l_animal: Raises to 375
+00:42:47 - jojo92: Calls 225
+*** FLOP *** [2h Qd 4h]
+00:42:50 - l_animal: Bets 10 and is all-in
+00:42:50 - jojo92: Calls 10
+*** TURN *** [2h Qd 4h Qh]
+*** RIVER *** [2h Qd 4h Qh Tc]
+*** SHOWDOWN ***
+l_animal shows [Ac 5d] (Pair) [Qh Qd Ac Tc 5d]
+jojo92 shows [Th Js] (Two Pair) [Qh Qd Th Tc Js]
+*** SUMMARY ***
+jojo92 wins main pot of 770
+jojo92 finished 1st and wins 2.00 EUR
+l_animal finished 2nd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01KTFRA3JQKEQC57GW0193VKCJ
+Prize pool: 2.00€
+Multiplier: x2
+Buy In: 1.00€
+Hand ID: 01KTFRFSQTK9DYDQAA6DQ6YAZG
+Date & Time: 2026-06-07 00:42:24 (UTC)
+Table ID: 01KTFRA3K2D7KE1132SANSFKD6
+Blinds: 20/40
+Total Pot: 324
+Rake: 0
+*** PLAYERS ***
+Seat 1: jojo92 (995) [BB]
+Seat 3: l_animal (505) [BTN SB Hero]
+*** HOLE CARDS ***
+l_animal: [5c Jc]
+*** PRE-FLOP ***
+00:42:24 - l_animal: Posts SB 20
+00:42:24 - jojo92: Posts BB 40
+00:42:28 - l_animal: Raises to 80
+00:42:29 - jojo92: Raises to 120
+00:42:30 - l_animal: Calls 40
+*** FLOP *** [Ts Td Th]
+00:42:33 - jojo92: Bets 84
+00:42:38 - l_animal: Folds
+*** SUMMARY ***
+jojo92 wins main pot of 324
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01KTFRA3JQKEQC57GW0193VKCJ
+Prize pool: 2.00€
+Multiplier: x2
+Buy In: 1.00€
+Hand ID: 01KTFREZTNX001X1QY481BBHDZ
+Date & Time: 2026-06-07 00:41:57 (UTC)
+Table ID: 01KTFRA3K2D7KE1132SANSFKD6
+Blinds: 20/40
+Total Pot: 360
+Rake: 0
+*** PLAYERS ***
+Seat 1: jojo92 (1175) [BTN SB]
+Seat 3: l_animal (325) [BB Hero]
+*** HOLE CARDS ***
+jojo92: [8d As]
+l_animal: [7c Tc]
+*** PRE-FLOP ***
+00:41:57 - jojo92: Posts SB 20
+00:41:57 - l_animal: Posts BB 40
+00:41:59 - jojo92: Raises to 80
+00:42:00 - l_animal: Calls 40
+*** FLOP *** [3h Kd Td]
+00:42:04 - l_animal: Checks
+00:42:05 - jojo92: Bets 40
+00:42:07 - l_animal: Calls 40
+*** TURN *** [3h Kd Td 4c]
+00:42:10 - l_animal: Checks
+00:42:12 - jojo92: Bets 60
+00:42:14 - l_animal: Calls 60
+*** RIVER *** [3h Kd Td 4c Qs]
+00:42:17 - l_animal: Checks
+00:42:18 - jojo92: Checks
+*** SHOWDOWN ***
+l_animal shows [7c Tc] (Pair) [Td Tc Kd Qs 7c]
+jojo92 shows [8d As] (High Card) [As Kd Qs Td 8d]
+*** SUMMARY ***
+l_animal wins main pot of 360
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01KTFRA3JQKEQC57GW0193VKCJ
+Prize pool: 2.00€
+Multiplier: x2
+Buy In: 1.00€
+Hand ID: 01KTFRE612BB3HZR2AWD2YDRD0
+Date & Time: 2026-06-07 00:41:31 (UTC)
+Table ID: 01KTFRA3K2D7KE1132SANSFKD6
+Blinds: 15/30
+Total Pot: 253
+Rake: 0
+*** PLAYERS ***
+Seat 1: jojo92 (1041) [BB]
+Seat 2: omarshar (119) [BTN]
+Seat 3: l_animal (340) [SB Hero]
+*** HOLE CARDS ***
+jojo92: [9s Qs]
+omarshar: [7c 5c]
+l_animal: [4h 7d]
+*** PRE-FLOP ***
+00:41:31 - l_animal: Posts SB 15
+00:41:31 - jojo92: Posts BB 30
+00:41:36 - omarshar: Calls 30
+00:41:36 - l_animal: Folds
+00:41:38 - jojo92: Raises to 75
+00:41:39 - omarshar: Calls 45
+*** FLOP *** [7s Qc Qd]
+00:41:44 - jojo92: Bets 30
+00:41:46 - omarshar: Raises to 44 and is all-in
+00:41:47 - jojo92: Calls 14
+*** TURN *** [7s Qc Qd Ac]
+*** RIVER *** [7s Qc Qd Ac Ah]
+*** SHOWDOWN ***
+jojo92 shows [9s Qs] (Full House) [Ah Ac Qs Qd Qc]
+omarshar shows [7c 5c] (Two Pair) [Ah Ac Qd Qc 7c]
+*** SUMMARY ***
+jojo92 wins main pot of 253
+omarshar finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01KTFRA3JQKEQC57GW0193VKCJ
+Prize pool: 2.00€
+Multiplier: x2
+Buy In: 1.00€
+Hand ID: 01KTFRD5ZZA3JH00HSK6CS4KNX
+Date & Time: 2026-06-07 00:40:58 (UTC)
+Table ID: 01KTFRA3K2D7KE1132SANSFKD6
+Blinds: 15/30
+Total Pot: 119
+Rake: 0
+*** PLAYERS ***
+Seat 1: jojo92 (1041) [BTN]
+Seat 2: omarshar (89) [SB]
+Seat 3: l_animal (370) [BB Hero]
+*** HOLE CARDS ***
+l_animal: [5s Jh]
+*** PRE-FLOP ***
+00:40:58 - omarshar: Posts SB 15
+00:40:58 - l_animal: Posts BB 30
+00:41:14 - jojo92: Sits out
+00:41:14 - jojo92: Folds
+00:41:15 - jojo92: Sits in
+00:41:16 - omarshar: Raises to 89 and is all-in
+00:41:28 - l_animal: Folds
+*** SUMMARY ***
+omarshar wins main pot of 119
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01KTFRA3JQKEQC57GW0193VKCJ
+Prize pool: 2.00€
+Multiplier: x2
+Buy In: 1.00€
+Hand ID: 01KTFRBRD3MD6SGWMPY939R3VK
+Date & Time: 2026-06-07 00:40:11 (UTC)
+Table ID: 01KTFRA3K2D7KE1132SANSFKD6
+Blinds: 10/20
+Total Pot: 840
+Rake: 0
+*** PLAYERS ***
+Seat 1: jojo92 (571) [SB]
+Seat 2: omarshar (459) [BB]
+Seat 3: l_animal (470) [BTN Hero]
+*** HOLE CARDS ***
+jojo92: [9d Td]
+omarshar: [Tc Ac]
+l_animal: [4s 3s]
+*** PRE-FLOP ***
+00:40:11 - jojo92: Posts SB 10
+00:40:11 - omarshar: Posts BB 20
+00:40:14 - l_animal: Raises to 60
+00:40:15 - jojo92: Calls 50
+00:40:18 - omarshar: Raises to 100
+00:40:20 - l_animal: Calls 40
+00:40:20 - jojo92: Calls 40
+*** FLOP *** [Qs Kd Qd]
+00:40:25 - jojo92: Bets 40
+00:40:29 - omarshar: Raises to 100
+00:40:37 - l_animal: Folds
+00:40:37 - jojo92: Calls 60
+*** TURN *** [Qs Kd Qd 4d]
+00:40:40 - jojo92: Bets 50
+00:40:43 - omarshar: Raises to 100
+00:40:45 - jojo92: Calls 50
+*** RIVER *** [Qs Kd Qd 4d 7d]
+00:40:50 - jojo92: Bets 70
+00:40:52 - omarshar: Calls 70
+*** SHOWDOWN ***
+jojo92 shows [9d Td] (Flush) [Kd Qd Td 9d 7d]
+omarshar shows [Tc Ac] (Pair) [Qs Qd Ac Kd Tc]
+*** SUMMARY ***
+jojo92 wins main pot of 840
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01KTFRA3JQKEQC57GW0193VKCJ
+Prize pool: 2.00€
+Multiplier: x2
+Buy In: 1.00€
+Hand ID: 01KTFRBJB3A2YPK2SBRNAF7J8H
+Date & Time: 2026-06-07 00:40:05 (UTC)
+Table ID: 01KTFRA3K2D7KE1132SANSFKD6
+Blinds: 10/20
+Total Pot: 30
+Rake: 0
+*** PLAYERS ***
+Seat 1: jojo92 (561) [BB]
+Seat 2: omarshar (459) [BTN]
+Seat 3: l_animal (480) [SB Hero]
+*** HOLE CARDS ***
+l_animal: [7s 2c]
+*** PRE-FLOP ***
+00:40:05 - l_animal: Posts SB 10
+00:40:05 - jojo92: Posts BB 20
+00:40:08 - omarshar: Folds
+00:40:08 - l_animal: Folds
+*** SUMMARY ***
+jojo92 wins main pot of 30
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 1€
+Game ID: 01KTFRA3JQKEQC57GW0193VKCJ
+Prize pool: 2.00€
+Multiplier: x2
+Buy In: 1.00€
+Hand ID: 01KTFRARNASBS14NXNR9HSSSD8
+Date & Time: 2026-06-07 00:39:39 (UTC)
+Table ID: 01KTFRA3K2D7KE1132SANSFKD6
+Blinds: 10/20
+Total Pot: 102
+Rake: 0
+*** PLAYERS ***
+Seat 1: jojo92 (500) [BTN]
+Seat 2: omarshar (500) [SB]
+Seat 3: l_animal (500) [BB Hero]
+*** HOLE CARDS ***
+jojo92: [3c 9d]
+omarshar: [3d 4h]
+l_animal: [5c 2h]
+*** PRE-FLOP ***
+00:39:39 - omarshar: Posts SB 10
+00:39:39 - l_animal: Posts BB 20
+00:39:42 - jojo92: Calls 20
+00:39:44 - omarshar: Calls 10
+00:39:44 - l_animal: Checks
+*** FLOP *** [Jc 7d 6h]
+00:39:48 - omarshar: Checks
+00:39:48 - l_animal: Checks
+00:39:48 - jojo92: Checks
+*** TURN *** [Jc 7d 6h 6s]
+00:39:51 - omarshar: Checks
+00:39:51 - l_animal: Checks
+00:39:52 - jojo92: Bets 21
+00:39:54 - omarshar: Calls 21
+00:39:54 - l_animal: Folds
+*** RIVER *** [Jc 7d 6h 6s 2s]
+00:39:58 - omarshar: Checks
+00:39:59 - jojo92: Checks
+*** SHOWDOWN ***
+omarshar shows [3d 4h] (Pair) [6s 6h Jc 7d 4h]
+jojo92 shows [3c 9d] (Pair) [6s 6h Jc 9d 7d]
+*** SUMMARY ***
+jojo92 wins main pot of 102

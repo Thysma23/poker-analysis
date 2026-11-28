@@ -1,0 +1,301 @@
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3HRV823XAAG21YPMY67ME5C
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3HS0MVTCV5643FE2N8TYKR0
+Date & Time: 2026-09-27 15:51:21 (UTC)
+Table ID: 01M3HRV82ER3DQ9NFJMXK6006D
+Blinds: 20/40
+Total Pot: 730
+Rake: 0
+*** PLAYERS ***
+Seat 1: mems17 (425) [BB]
+Seat 2: l_animal (355) [BTN Hero]
+Seat 3: vitinho1 (720) [SB]
+*** HOLE CARDS ***
+mems17: [4h 8h]
+l_animal: [4s Ac]
+*** PRE-FLOP ***
+15:51:21 - vitinho1: Posts SB 20
+15:51:21 - mems17: Posts BB 40
+15:51:25 - l_animal: Raises to 120
+15:51:25 - vitinho1: Folds
+15:51:28 - mems17: Calls 80
+*** FLOP *** [8d 4c Kh]
+15:51:31 - mems17: Bets 40
+15:51:33 - l_animal: Raises to 133
+15:51:34 - mems17: Raises to 305 and is all-in
+15:51:36 - l_animal: Calls 102 and is all-in
+*** TURN *** [8d 4c Kh Jd]
+*** RIVER *** [8d 4c Kh Jd 6d]
+*** SHOWDOWN ***
+mems17 shows [4h 8h] (Two Pair) [8h 8d 4h 4c Kh]
+l_animal shows [4s Ac] (Pair) [4s 4c Ac Kh Jd]
+*** SUMMARY ***
+mems17 wins main pot of 730
+l_animal finished 3rd
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3HRV823XAAG21YPMY67ME5C
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3HRYZ3EZYFTMB20PTJRGCTG
+Date & Time: 2026-09-27 15:50:26 (UTC)
+Table ID: 01M3HRV82ER3DQ9NFJMXK6006D
+Blinds: 15/30
+Total Pot: 720
+Rake: 0
+*** PLAYERS ***
+Seat 1: mems17 (455) [BTN]
+Seat 2: l_animal (700) [SB Hero]
+Seat 3: vitinho1 (345) [BB]
+*** HOLE CARDS ***
+l_animal: [7h Kh]
+vitinho1: [Ac Td]
+*** PRE-FLOP ***
+15:50:26 - l_animal: Posts SB 15
+15:50:26 - vitinho1: Posts BB 30
+15:50:27 - mems17: Reconnected
+15:50:30 - mems17: Disconnected
+15:50:54 - mems17: Reconnected
+15:50:55 - mems17: Calls 30
+15:50:59 - l_animal: Raises to 120
+15:51:01 - vitinho1: Raises to 345 and is all-in
+15:51:07 - mems17: Folds
+15:51:09 - l_animal: Calls 225
+*** FLOP *** [Ts 2d Jd]
+*** TURN *** [Ts 2d Jd Ad]
+*** RIVER *** [Ts 2d Jd Ad Ks]
+*** SHOWDOWN ***
+l_animal shows [7h Kh] (Pair) [Ks Kh Ad Jd Ts]
+vitinho1 shows [Ac Td] (Two Pair) [Ad Ac Ts Td Ks]
+*** SUMMARY ***
+vitinho1 wins main pot of 720
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3HRV823XAAG21YPMY67ME5C
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3HRYKY6FDKNA04EY6DYK7B4
+Date & Time: 2026-09-27 15:50:15 (UTC)
+Table ID: 01M3HRV82ER3DQ9NFJMXK6006D
+Blinds: 15/30
+Total Pot: 165
+Rake: 0
+*** PLAYERS ***
+Seat 1: mems17 (470) [SB]
+Seat 2: l_animal (655) [BB Hero]
+Seat 3: vitinho1 (375) [BTN]
+*** HOLE CARDS ***
+l_animal: [Ks 9c]
+*** PRE-FLOP ***
+15:50:15 - mems17: Posts SB 15
+15:50:15 - l_animal: Posts BB 30
+15:50:16 - vitinho1: Calls 30
+15:50:17 - mems17: Folds
+15:50:21 - l_animal: Raises to 120
+15:50:23 - vitinho1: Folds
+*** SUMMARY ***
+l_animal wins main pot of 165
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3HRV823XAAG21YPMY67ME5C
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3HRY839WKA2ZNFGEEHSPW3X
+Date & Time: 2026-09-27 15:50:03 (UTC)
+Table ID: 01M3HRV82ER3DQ9NFJMXK6006D
+Blinds: 15/30
+Total Pot: 45
+Rake: 0
+*** PLAYERS ***
+Seat 1: mems17 (455) [BB]
+Seat 2: l_animal (655) [BTN Hero]
+Seat 3: vitinho1 (390) [SB]
+*** HOLE CARDS ***
+l_animal: [8d 7h]
+*** PRE-FLOP ***
+15:50:03 - vitinho1: Posts SB 15
+15:50:03 - mems17: Posts BB 30
+15:50:11 - l_animal: Folds
+15:50:11 - vitinho1: Folds
+*** SUMMARY ***
+mems17 wins main pot of 45
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3HRV823XAAG21YPMY67ME5C
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3HRXWVBKDS2G97SV5ZA3V7D
+Date & Time: 2026-09-27 15:49:51 (UTC)
+Table ID: 01M3HRV82ER3DQ9NFJMXK6006D
+Blinds: 15/30
+Total Pot: 455
+Rake: 0
+*** PLAYERS ***
+Seat 1: mems17 (410) [BTN]
+Seat 2: l_animal (670) [SB Hero]
+Seat 3: vitinho1 (420) [BB]
+*** HOLE CARDS ***
+l_animal: [Jh 6d]
+*** PRE-FLOP ***
+15:49:51 - l_animal: Posts SB 15
+15:49:51 - vitinho1: Posts BB 30
+15:49:55 - mems17: Raises to 410 and is all-in
+15:49:58 - l_animal: Folds
+15:49:59 - vitinho1: Folds
+*** SUMMARY ***
+mems17 wins main pot of 455
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3HRV823XAAG21YPMY67ME5C
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3HRXP5D3S6HY86NJ4YY1R7V
+Date & Time: 2026-09-27 15:49:44 (UTC)
+Table ID: 01M3HRV82ER3DQ9NFJMXK6006D
+Blinds: 15/30
+Total Pot: 410
+Rake: 0
+*** PLAYERS ***
+Seat 1: mems17 (380) [SB]
+Seat 2: l_animal (700) [BB Hero]
+Seat 3: vitinho1 (420) [BTN]
+*** HOLE CARDS ***
+l_animal: [7s 5h]
+*** PRE-FLOP ***
+15:49:44 - mems17: Posts SB 15
+15:49:44 - l_animal: Posts BB 30
+15:49:45 - vitinho1: Folds
+15:49:47 - mems17: Raises to 380 and is all-in
+15:49:48 - l_animal: Folds
+*** SUMMARY ***
+mems17 wins main pot of 410
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3HRV823XAAG21YPMY67ME5C
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3HRX55WYR1KH8BP30BHY247
+Date & Time: 2026-09-27 15:49:27 (UTC)
+Table ID: 01M3HRV82ER3DQ9NFJMXK6006D
+Blinds: 10/20
+Total Pot: 760
+Rake: 0
+*** PLAYERS ***
+Seat 1: mems17 (380) [BB]
+Seat 2: l_animal (700) [BTN Hero]
+Seat 3: vitinho1 (420) [SB]
+*** HOLE CARDS ***
+mems17: [Qs 8d]
+l_animal: [3h 7c]
+vitinho1: [Js Ts]
+*** PRE-FLOP ***
+15:49:27 - vitinho1: Posts SB 10
+15:49:27 - mems17: Posts BB 20
+15:49:29 - l_animal: Folds
+15:49:30 - vitinho1: Raises to 40
+15:49:31 - mems17: Raises to 380 and is all-in
+15:49:32 - vitinho1: Calls 340
+*** FLOP *** [Jh 4h 6h]
+*** TURN *** [Jh 4h 6h Ah]
+*** RIVER *** [Jh 4h 6h Ah 8h]
+*** SHOWDOWN ***
+vitinho1 shows [Js Ts] (Flush) [Ah Jh 8h 6h 4h]
+mems17 shows [Qs 8d] (Flush) [Ah Jh 8h 6h 4h]
+*** SUMMARY ***
+mems17 wins main pot of 380
+vitinho1 wins main pot of 380
+
+------------
+
+*** HEADER ***
+Site: Betclic.fr
+Game Mode: Spin
+Game Type: NL Texas Hold'em
+Game Name: Spin & Rush 2€
+Game ID: 01M3HRV823XAAG21YPMY67ME5C
+Prize pool: 4.00€
+Multiplier: x2
+Buy In: 2.00€
+Hand ID: 01M3HRVX5JVX66TYQ8H8ZMA37A
+Date & Time: 2026-09-27 15:48:46 (UTC)
+Table ID: 01M3HRV82ER3DQ9NFJMXK6006D
+Blinds: 10/20
+Total Pot: 432
+Rake: 0
+*** PLAYERS ***
+Seat 1: mems17 (500) [BTN]
+Seat 2: l_animal (500) [SB Hero]
+Seat 3: vitinho1 (500) [BB]
+*** HOLE CARDS ***
+l_animal: [Td Ah]
+*** PRE-FLOP ***
+15:48:46 - l_animal: Posts SB 10
+15:48:46 - vitinho1: Posts BB 20
+15:48:48 - mems17: Calls 20
+15:48:53 - l_animal: Raises to 80
+15:48:54 - vitinho1: Calls 60
+15:48:58 - mems17: Calls 60
+*** FLOP *** [Ac 6h Ad]
+15:49:03 - l_animal: Checks
+15:49:04 - vitinho1: Checks
+15:49:05 - mems17: Bets 20
+15:49:08 - l_animal: Raises to 40
+15:49:09 - vitinho1: Folds
+15:49:10 - mems17: Calls 20
+*** TURN *** [Ac 6h Ad 3c]
+15:49:15 - l_animal: Checks
+15:49:15 - mems17: Checks
+*** RIVER *** [Ac 6h Ad 3c 4d]
+15:49:18 - l_animal: Bets 112
+15:49:24 - mems17: Folds
+*** SUMMARY ***
+l_animal wins main pot of 432
